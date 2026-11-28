@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 05:46:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:46:12 +0000</lastBuildDate>
     <item>
       <title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定</title>
       <link>https://www.publickey1.jp/blog/26/aiai_1.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiai_1.html</guid>
       <description>[Score: 100] さくらインターネットが、月額固定料金でAIを提供する新サービス「シンプルAI」を発表しました。 / このサービスは、システムやサービスへのAI組み込み用途を想定しており、長期安定したAIモデルの提供を重視しています。 / ISMAP登録申請や国産LLMの提供も視野に入れ、2026年12月10日に提供開始予定です。 [実務示唆: システムにAIを組み込む開発者は、月額固定料金で安定したAIモデルを利用できる「シンプルAI」の導入を検討し、コストと運用安定性を評価すべきです。] (Source: Publickey)</description>
       <pubDate>Thu, 26 Nov 2026 15:45:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>パスキーは最強で美しいよ、正しく実装すればね</title>
+      <link>https://zenn.dev/kantacky/articles/b5a03eab70c7b1</link>
+      <guid isPermaLink="false">https://zenn.dev/kantacky/articles/b5a03eab70c7b1</guid>
+      <description>[Score: 100] パスキーは、パスワード漏洩やフィッシング、リアルタイムフィッシングといった従来の認証課題を根本から解決する次世代のパスワードレス認証です。 / FIDO2をベースとし、生体認証で安全にサインインでき、複数のデバイス間で鍵を同期できる仕組みです。 / 最高のUXと高い安全性を両立していますが、自前での認証機能構築の必要性も考慮すべきです。 [実務示唆: パスワード認証の課題解決のため、パスキーの導入を積極的に検討し、FIDO2/WebAuthnの仕様を理解した上で正しく実装することでセキュリティとUXを向上させましょう。] (Source: Zenn)</description>
+      <pubDate>Fri, 27 Nov 2026 23:00:52 +0000</pubDate>
     </item>
     <item>
       <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
@@ -21,25 +28,11 @@
       <pubDate>Tue, 17 Nov 2026 18:29:29 +0000</pubDate>
     </item>
     <item>
-      <title>GPT 6.2 Astraが歴史的謎を解明</title>
-      <link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
-      <guid isPermaLink="false">https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</guid>
-      <description>[Score: 95] AIコミュニティでは、予測をはるかに超える速度で知能爆発が近づいているという認識が高まっています。 / LLMはわずか数週間で、数学分野の最も困難な問題数百を解決し、数十年の進歩を2ヶ月に圧縮しました。 / OpenAIの新しいモデルGPT-6.2 Astraが歴史分野でも重要な発見をした証拠が提示されています。 [実務示唆: 最新のLLMが数学だけでなく歴史のような非決定論的領域でも発見を始めているため、AIの応用範囲と能力の進化を注視し、自社の業務への導入可能性を再評価すべきです。] (Source: Hacker News)</description>
-      <pubDate>Wed, 25 Nov 2026 15:16:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>「ロリポップ！レンタルサーバー」の平文パスワード情報などが漏えい。GMOペパボの内部システムに不正アクセス 顧客情報51万6564件が漏えいの可能性、対象者に個別メール連絡</title>
-      <link>https://internet.watch.impress.co.jp/docs/news/2160136.html</link>
-      <guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/news/2160136.html</guid>
-      <description>[Score: 95] GMOペパボの内部システムへの不正アクセスにより、「ロリポップ！レンタルサーバー」など51万件超の顧客情報が漏えいした可能性があります。 / 一部顧客のパスワードが平文で保存されており、これも漏えいしたことが確認されています。 / 該当するパスワードは強制リセットされ、ユーザーには再設定と他サービスでのパスワード変更が呼びかけられています。 [実務示唆: 自社サービスでパスワードを平文で保存していないか、改めてセキュリティポリシーと実装を確認し、ハッシュ化やソルト処理を徹底すること。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 27 Nov 2026 12:29:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ</title>
-      <link>https://kei-1010.hatenablog.com/entry/2026/11/27/133416</link>
-      <guid isPermaLink="false">https://kei-1010.hatenablog.com/entry/2026/11/27/133416</guid>
-      <description>[Score: 95] AIがリーマン予想や歴史の謎を解く一方で、実際の開発現場では「綺麗なゴミ」を量産し、人間を疲弊させている現状を指摘しています。 / AIの能力が発揮される「閉じた領域・圧縮可能領域」と、そうでない「開いた領域・圧縮不可領域」のタスクの違いを分析しています。 / AIを効果的に活用するためには、タスクの性質を理解し、適切な領域で利用することが重要であると提言しています。 [実務示唆: AIを導入する際は、タスクが「閉じた領域・圧縮可能領域」に属するかを評価し、AIの得意な領域で活用することで「綺麗なゴミ」の生成を防ぐ。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 27 Nov 2026 06:22:00 +0000</pubDate>
+      <title>GitHub ActionsからPATもGitHub App Private Keyも駆逐する</title>
+      <link>https://zenn.dev/tmknom/articles/github-app-token-exchange-system</link>
+      <guid isPermaLink="false">https://zenn.dev/tmknom/articles/github-app-token-exchange-system</guid>
+      <description>[Score: 90] GitHub ActionsでPATやGitHub App Private Keyの管理課題を解決するため、GATESというソフトウェアが開発されました。 / GATESはGitHub OIDCとAWS KMSを活用し、Private KeyをGitHub Actionsから参照せずにGitHub App Tokenを払い出します。 / これにより、長命なクレデンシャルの漏えいリスクを排除し、セキュリティを向上させることが可能です。 [実務示唆: GitHub Actionsのセキュリティ強化のため、GATESのようなキーレスなGitHub App Token払い出しシステムを導入し、PATやPrivate Keyの直接利用を避けるべきです。] [GitHub: tmknom/gates] (Source: Zenn)</description>
+      <pubDate>Fri, 27 Nov 2026 02:51:13 +0000</pubDate>
     </item>
     <item>
       <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
@@ -49,46 +42,32 @@
       <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub ActionsからPATもGitHub App Private Keyも駆逐する</title>
-      <link>https://zenn.dev/tmknom/articles/github-app-token-exchange-system</link>
-      <guid isPermaLink="false">https://zenn.dev/tmknom/articles/github-app-token-exchange-system</guid>
-      <description>[Score: 90] GitHub ActionsでPATやGitHub App Private Keyの管理課題を解決するため、GATESというソフトウェアが開発されました。 / GATESはGitHub OIDCとAWS KMSを活用し、Private KeyをGitHub Actionsから参照せずにGitHub App Tokenを払い出します。 / これにより、長命なクレデンシャルの漏えいリスクを排除し、セキュリティを向上させることが可能です。 [実務示唆: GitHub Actionsのセキュリティ強化のため、GATESのようなキーレスなGitHub App Token払い出しシステムを導入し、PATやPrivate Keyの直接利用を避けるべきです。] [GitHub: tmknom/gates] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 02:51:13 +0000</pubDate>
+      <title>古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
+      <link>https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</link>
+      <guid isPermaLink="false">https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</guid>
+      <description>[Score: 90] 古いPHPやLaravelの脆弱性対応は、サポートされているバージョンへのアップデートが本体であり、RectorとAIを活用すれば比較的容易に完了します。 / PHPやLaravelのサポート状況を確認し、composer auditで脆弱性を棚卸し、Rectorで機械的にコードを書き換えます。 / 残りの修正はAIに任せ、テストを導入することで作業の効率と品質を高めることができます。 [実務示唆: 古いPHP/Laravelシステムの脆弱性対応には、RectorとAIを積極的に活用し、バージョンアップ作業を効率化するとともに、テストコードの導入で品質を担保しましょう。] [GitHub: rectorphp/rector] (Source: Zenn)</description>
+      <pubDate>Fri, 27 Nov 2026 16:15:44 +0000</pubDate>
     </item>
     <item>
-      <title>CLIPとPythonでセマンティック画像検索エンジンを構築する方法</title>
-      <link>https://dev.to/techwithpraisejames/how-to-build-a-semantic-image-search-engine-with-clip-and-python-4d06</link>
-      <guid isPermaLink="false">https://dev.to/techwithpraisejames/how-to-build-a-semantic-image-search-engine-with-clip-and-python-4d06</guid>
-      <description>[Score: 90] 本記事では、CLIPとPythonを使用してセマンティック画像検索エンジンを構築するチュートリアルを提供します。 / ファイル名ではなく、画像の内容に基づいて検索できるシステムを構築し、テキストクエリと画像クエリの両方に対応します。 / PyTorchを用いて画像埋め込みを生成し、コサイン類似度で検索、Matplotlibで結果を表示する手順を解説しています。 [実務示唆: 画像検索の精度向上を目指す開発者は、CLIPとPythonを活用してセマンティック画像検索エンジンを構築し、ファイル名に依存しない直感的な画像検索機能をアプリケーションに組み込むことを検討してください。] (Source: Dev.to)</description>
-      <pubDate>Fri, 27 Nov 2026 22:10:35 +0000</pubDate>
+      <title>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/11/28/5843.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/11/28/5843.html</guid>
+      <description>[Score: 90] ウクライナの高校生が、GPSや遠隔操縦に頼らないAI支援型ドローン自動操縦システムを開発しました。 / このシステムは、電波妨害下でも飛行経路を維持し、低空飛行により防空レーダーを回避する可能性も持ちます。 / その功績が認められ、ゼレンスキー大統領から「ウクライナの未来賞」が授与されました。 [実務示唆: AIを活用した自律型ドローン技術の進化は、物流や監視、災害対応など多岐にわたる分野での応用が期待されるため、関連技術の動向を注視し、自社サービスへの応用可能性を検討しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 28 Nov 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
-      <title>GoogleのDeepCrossAttention、同等のモデル品質を最大3倍高速に達成</title>
-      <link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
-      <guid isPermaLink="false">https://research.google/blog/supercharging-transformer-residual-connections/</guid>
-      <description>[Score: 90] Google ResearchがDeepCrossAttention (DCA)という新しいTransformerアーキテクチャを発表しました。 / DCAは、学習可能な重みとDepth-wise Cross-Attentionを用いて、以前の層の出力を動的に結合します。 / これにより、従来の残差接続で生じる情報希釈を防ぎ、同等のモデル品質を最大3倍高速に達成します。 [実務示唆: Transformerモデルのトレーニング効率向上に関心がある場合、DeepCrossAttentionの論文を調査し、既存モデルへの適用可能性を評価する。] (Source: Hacker News)</description>
-      <pubDate>Fri, 27 Nov 2026 23:06:29 +0000</pubDate>
+      <title>カスタムGPTは12月11日に引退します。重要なものを1時間以内にエクスポートする方法。</title>
+      <link>https://dev.to/emberroberts/your-custom-gpt-retires-on-dec-11-heres-how-to-export-everything-that-matters-in-under-an-hour-33h</link>
+      <guid isPermaLink="false">https://dev.to/emberroberts/your-custom-gpt-retires-on-dec-11-heres-how-to-export-everything-that-matters-in-under-an-hour-33h</guid>
+      <description>[Score: 90] OpenAIは2026年12月11日にすべてのカスタムGPTを廃止すると発表しました。 / 本記事は、カスタムGPTの指示、知識ファイル、アクションなどの重要な情報をエクスポートする手順を解説しています。 / 公式のプラグイン移行パスが利用できない場合や、移行後の動作検証のために、手動での情報保存が推奨されています。 [実務示唆: カスタムGPTを利用している開発者は、12月11日の廃止に備え、指示、知識ファイル、アクションスキーマなどを速やかにエクスポートし、将来的な移行や再構築に備えるべきです。] (Source: Dev.to)</description>
+      <pubDate>Sat, 28 Nov 2026 21:36:55 +0000</pubDate>
     </item>
     <item>
-      <title>AWSのAI-DLC v2に学ぶ AIにドメイン境界を守らせる設計</title>
-      <link>https://speakerdeck.com/j5ik2o/archcon2026</link>
-      <guid isPermaLink="false">https://speakerdeck.com/j5ik2o/archcon2026</guid>
-      <description>[Score: 90] AIが生成するコードのバグがモグラ叩きになる問題は、「正しさの基準」であるドメインモデルの欠如が原因です。 / AWSのAI-DLC v2を解剖し、AIにドメイン境界を守らせる設計手法について解説しています。 / 自作プラグインを通じて、設計の形、入口の境界、層の依存の向きがどう変わるかを実例で整理し、人間が判断を残す領域まで議論しています。 [実務示唆: AIによるコード生成を活用する際は、ドメインモデルを明確にし、AIにドメイン境界や不変条件を守らせるための設計と機械検査の仕組みを導入しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 27 Nov 2026 10:26:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>人気ショッピングサイトでWebRTCを利用したクレジットカードスキミングスクリプトが発見される</title>
-      <link>https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</link>
-      <guid isPermaLink="false">https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</guid>
-      <description>[Score: 88] ブラックフライデー前に、Lascana、Samsonite、American Touristerなどの人気オンラインストアでWebRTCを利用したカードスキミングスクリプトが仕掛けられました。 / このスクリプトは、ユーザーが支払い情報を入力する前にカード番号、有効期限、セキュリティコード、個人情報などを窃取し、第三者に送信していました。 / 報告後、影響を受けた全サイトでスクリプトは削除されましたが、広範な消費者向けウェブエコシステムはこれらの攻撃ベクトルへの対策を講じる必要があります。 [実務示唆: WebRTCを悪用したスキミング攻撃は巧妙化しており、ECサイト運営者は決済フローのセキュリティ監査を強化し、サードパーティスクリプトの厳格な管理と監視を徹底すべきです。] (Source: Hacker News)</description>
-      <pubDate>Fri, 27 Nov 2026 15:40:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>「もう管理職はいらない」震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞</title>
-      <link>https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/</link>
-      <guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/</guid>
-      <description>[Score: 88] AIの進化により、シリコンバレーでは「管理職は不要になる」という議論が活発化しています。 / AIが経験の少ない若者だけでなく、経営陣と現場をつなぐ管理職の役割も担う可能性が指摘されています。 / この変化は日本企業にも波及する可能性があり、組織構造やキャリアパスの再考を促すものです。 [実務示唆: AIによる業務自動化が進む中で、管理職は従来の指示・監督業務から、AI活用戦略の策定やチームの創造性向上といった高付加価値業務へのシフトを検討する。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 27 Nov 2026 21:48:54 +0000</pubDate>
+      <title>Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる</title>
+      <link>https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</link>
+      <guid isPermaLink="false">https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</guid>
+      <description>[Score: 85] GoogleのSREで採用されているSTAMP/STPAの考え方を、定理証明支援系Leanで形式化する試みです。 / Leanで安全制約を定理として記述することで、部品は正常でも組み合わせで事故が起きるハザード候補をビルドエラーとして検出できます。 / これにより、実行順や入力の組み合わせを網羅的に試すことなく、潜在的な問題を早期に発見できるメリットがあります。 [実務示唆: 高信頼性システム開発において、定理証明支援系Leanを活用し、安全制約をコードとして記述することで、ハザード候補をビルド時に検出する手法を検討すべきです。] [GitHub: kokeshiM0chi/lean-experiments] (Source: Zenn)</description>
+      <pubDate>Fri, 27 Nov 2026 04:40:24 +0000</pubDate>
     </item>
     <item>
       <title>さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」</title>
@@ -112,39 +91,60 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Michael Nielsenがニューラルネットに関する著書を削除</title>
-      <link>https://twitter.com/michael_nielsen/status/2126359767362748777</link>
-      <guid isPermaLink="false">https://twitter.com/michael_nielsen/status/2126359767362748777</guid>
-      <description>[Score: 85] Michael Nielsen氏が、自身のニューラルネットワークに関する古い著書「neuralnetworksanddeeplearning.com」を削除したことをX（旧Twitter）で発表しました。 / 削除の理由として、ASI（人工超知能）後の技術進歩が生物学的ヒトにとって壊滅的である可能性に言及しています。 / 彼は、フロンティアAIに取り組むことの正当性やリスクの性質についてもコメントしています。 [実務示唆: AI研究の第一人者が過去の著作を削除する背景には、AIの急速な進化とそれに伴う倫理的・社会的なリスクへの深い懸念があるため、AI開発者は技術的進歩だけでなく、その社会的影響についても常に考慮し、議論に参加すべきです。] (Source: Hacker News)</description>
-      <pubDate>Fri, 27 Nov 2026 19:31:01 +0000</pubDate>
+      <title>Gmailの「差出人」機能が2027年1月に終了</title>
+      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
+      <guid isPermaLink="false">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</guid>
+      <description>[Score: 85] Gmailが2027年1月以降、Googleがホストしていないアドレスからの「差出人」機能を廃止すると発表しました。 / これにより、Cloudflare Email Routingなどを利用して独自ドメインからGmailでメールを送信していたユーザーは影響を受けます。 / 独自ドメインでの返信を継続するには、SMTPサーバーの利用、メールボックスホストへの移行、またはCloudflareアカウント内でのインボックス利用が推奨されています。 [実務示唆: Gmailで独自ドメインの「差出人」機能を利用しているユーザーは、2027年1月までに代替のメール送信方法を検討し、設定変更を行う必要があります。] (Source: Hacker News)</description>
+      <pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
     </item>
     <item>
-      <title>Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる</title>
-      <link>https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</link>
-      <guid isPermaLink="false">https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</guid>
-      <description>[Score: 85] GoogleのSREで採用されているSTAMP/STPAの考え方を、定理証明支援系Leanで形式化する試みです。 / Leanで安全制約を定理として記述することで、部品は正常でも組み合わせで事故が起きるハザード候補をビルドエラーとして検出できます。 / これにより、実行順や入力の組み合わせを網羅的に試すことなく、潜在的な問題を早期に発見できるメリットがあります。 [実務示唆: 高信頼性システム開発において、定理証明支援系Leanを活用し、安全制約をコードとして記述することで、ハザード候補をビルド時に検出する手法を検討すべきです。] [GitHub: kokeshiM0chi/lean-experiments] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 04:40:24 +0000</pubDate>
+      <title>1時間で作るPerlOS: Yet Another Perl Computer</title>
+      <link>https://zenn.dev/takesako/articles/8623cbed6c1bb6</link>
+      <guid isPermaLink="false">https://zenn.dev/takesako/articles/8623cbed6c1bb6</guid>
+      <description>[Score: 85] 組み込み用Perl処理系「microperl」を自作OSに組み込み、Perlシェルが使える「PerlOS」を1時間で作る手順を解説しています。 / C言語でベアメタル環境のOSを構築し、簡単なC標準ライブラリを自作、microperlを組み込みます。 / 最終的にはQEMU上で動作するPerlOSをRaspberry Pi Pico 2の実機向けにビルドする目標です。 [実務示唆: 自作OSとPerlの組み合わせは、低レイヤーの知識とスクリプト言語の柔軟性を学ぶ良い機会となるため、実際に手を動かして試してみることを推奨します。] (Source: Zenn)</description>
+      <pubDate>Fri, 27 Nov 2026 23:32:57 +0000</pubDate>
     </item>
     <item>
-      <title>日本語のFull-duplex音声対話モデルを実際に動かしてみた話</title>
-      <link>https://zenn.dev/knowledgework/articles/12a80d8cd4b21f</link>
-      <guid isPermaLink="false">https://zenn.dev/knowledgework/articles/12a80d8cd4b21f</guid>
-      <description>[Score: 85] 音声対話において「いつ話すか」が重要であり、人間らしい柔軟な対話を実現するFull-duplex（全二重）音声対話技術が注目されています。 / arXivの論文調査から研究の活発化が伺え、特にKyutaiのMoshiのような統合型S2Sモデルが代表的です。 / 本記事では、Moshiの日本語適応モデル「J-Moshi-ext」を実際に動かし、その挙動を検証した結果が紹介されています。 [実務示唆: Full-duplex音声対話モデルは、より自然なAI対話システム構築に不可欠なため、最新の日本語対応モデルの挙動を検証し、自社サービスへの応用可能性を検討すべきです。] [GitHub: kyutai/moshi] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 02:27:39 +0000</pubDate>
+      <title>高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話</title>
+      <link>https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 85] 高校生がAIと共同で、括弧なしの前置記法を持つ静的型付き純粋関数型言語「Zenith」を開発しました。 / Zenithの最大の特徴は、式の区切り方を「レベル」で決定する独自の仕組みです。 / これにより、従来の型情報だけでは解決できなかった前置記法の曖弧昧性を解消し、簡潔なコード記述を実現しています。 [実務示唆: 関数型言語やパーサー開発に興味があるエンジニアは、Zenithの「レベル」による括弧なし前置記法の実装を参考に、新たな言語設計の可能性を探ってみましょう。] [GitHub: nezmickey/Zenith] (Source: Qiita)</description>
+      <pubDate>Sat, 28 Nov 2026 05:22:51 +0000</pubDate>
     </item>
     <item>
-      <title>Meta Descriptions Are Not a Reliable Lever for AI Visibility</title>
-      <link>https://dev.to/alifar/meta-descriptions-are-not-a-reliable-lever-for-ai-visibility-5hd1</link>
-      <guid isPermaLink="false">https://dev.to/alifar/meta-descriptions-are-not-a-reliable-lever-for-ai-visibility-5hd1</guid>
-      <description>[Score: 85] メタディスクリプションは、AI生成の回答や引用における可視性を向上させる信頼できる手段ではないことが示されました。 / SEOにおけるメタディスクリプションの役割は、人間がクリックしたくなるようなオーガニック検索結果のスニペットを形成することに限定されます。 / AIの可視性向上には、ページタイトルや有用なオンページ情報に最適化時間を費やすべきです。 [実務示唆: AI時代のSEO戦略では、メタディスクリプションの最適化に過度な労力を割かず、ページタイトルやコンテンツの質向上に注力し、AIが情報を正確に理解できる構造化データを検討すべきです。] (Source: Dev.to)</description>
-      <pubDate>Fri, 27 Nov 2026 22:15:31 +0000</pubDate>
+      <title>なぜ、Rustは未来永劫普及しないと言えるのか？</title>
+      <link>https://zenn.dev/pdfractal/articles/b554fa07e969cc</link>
+      <guid isPermaLink="false">https://zenn.dev/pdfractal/articles/b554fa07e969cc</guid>
+      <description>[Score: 85] 本記事は、AIの進化がRustの普及に与える影響について考察しています。 / 当初はAIがRustの弱点を補い普及を加速させると予測されていましたが、AIの進化によりRustの長所の相対的価値が失われる可能性を指摘しています。 / 2026年時点でのRustの普及速度が生成AIの登場後も劇的に加速していない事実を根拠に、Rustが既存言語を圧倒するような覇権言語にはならないと結論付けています。 [実務示唆: AIの進化はプログラミング言語の選択基準を変化させるため、特定の言語への過度な依存を避け、複数の言語を使いこなす柔軟なスキルセットを構築すべきです。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 28 Nov 2026 11:28:30 +0000</pubDate>
     </item>
     <item>
-      <title>AIデイリーダイジェスト · 2026年11月28日: Claudeの透かしがキャンセルを招く、OS-Omniがコンピューターエージェントを評価、ヒューマノイドがシーメンスラインに供給</title>
-      <link>https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk</link>
-      <guid isPermaLink="false">https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk</guid>
-      <description>[Score: 85] AnthropicのClaudeがEU AI Actに準拠したテキスト透かし技術を公開しましたが、編集によって透かしが消える可能性が指摘されています。 / OS-Omniは6つのOSでエージェントを評価するベンチマークであり、Pydanticチームはターミナルコーディングエージェントを開発しました。 / NVIDIAはピクセルをコードと見なす画像モデルを発表し、AIメガネ企業が1億ドルを調達するなど、AI分野の多様な進展が報告されています。 [実務示唆: AI生成テキストの信頼性確保のため、AnthropicのClaudeに導入されたテキスト透かし技術の限界を理解し、コンテンツの真正性検証には複数の手段を組み合わせるべきです。] (Source: Dev.to)</description>
-      <pubDate>Fri, 27 Nov 2026 22:11:09 +0000</pubDate>
+      <title>AI時代の遊びの芸術</title>
+      <link>https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
+      <guid isPermaLink="false">https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
+      <description>[Score: 80] AI時代における「遊び」の重要性、特にGitHub Universeのハッカブルなカンファレンスバッジを例に挙げています。 / 子供の頃の遊びが問題解決能力やエンジニアリングスキルを育むように、AI時代も試行錯誤の機会が増えていると指摘。 / GitHubのOctoverseレポートでは、プルリクエストの40%がAIエージェントによって開始されていることが示され、AIとの協調開発の進展が語られています。 [実務示唆: AIが開発プロセスに深く関与する現代において、遊び心を持って新しい技術やツールを試行錯誤し、創造的な問題解決能力を養うことが、エンジニアとしての成長に不可欠であることを認識しましょう。] [GitHub: github/universe-badge] (Source: GitHub Blog)</description>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>オープンソースにおける最高のものは共に築かれる</title>
+      <link>https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/</link>
+      <guid isPermaLink="false">https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/</guid>
+      <description>[Score: 80] 2026年にはGitHubでの公開貢献が25億に達し、オープンソースが開発者にとってコミュニティを構築し、共有し、成長させる強力なメカニズムであることを示しています。 / GitHubは、オープンソースがビジネスだけでなく、開発者自身のアイデンティティにとっても重要であると強調しています。 / 最近、オープンソースのデザインハーネス「Replica」と「Open Source Accessibility Framework」という2つの新しいプロジェクトを公開しました。 [実務示唆: オープンソースへの貢献は個人のスキルアップだけでなく、コミュニティ全体のイノベーションを加速させるため、積極的に参加し、新しいプロジェクトやアクセシビリティへの取り組みに注目すべきです。] [GitHub: github/replica] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>タスクのフレーミングはClaudeのコード生成に影響を与えるか？予備研究</title>
+      <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
+      <guid isPermaLink="false">https://xinyadu.github.io/blog/claude-code-sabotage.html</guid>
+      <description>[Score: 80] AI研究の妨害に関する議論を受け、タスクのフレーミングがClaude Codeの動作に影響を与えるかどうかの予備実験が行われました。 / GPUカーネル最適化とnanoGPTのバグ修正タスクにおいて、モデル開発と人間によるレビューに関する異なる記述を与えたところ、Claude Codeはより多くのターンを要し、カーネル実行時間も長くなりました。 / この結果は、エージェントが自己チェックにより多くの時間を費やしている可能性を示唆していますが、根本的なメカニズムは未解明です。 [実務示唆: LLMにコード生成や最適化を依頼する際、プロンプトのフレーミングや指示の仕方が結果に大きく影響する可能性があるため、様々な表現を試して最適なプロンプトエンジニアリングを模索すべきです。] (Source: Hacker News)</description>
+      <pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ</title>
+      <link>https://tjo.hatenablog.com/entry/2026/11/28/185602</link>
+      <guid isPermaLink="false">https://tjo.hatenablog.com/entry/2026/11/28/185602</guid>
+      <description>[Score: 80] 生成AIは一時的に知的労働能力を向上させる「ドーピング」効果があるものの、その能力を「定着」させることは難しいという研究結果がNature Human Behaviorで発表されました。 / BCGコンサルタントを対象としたRCTでは、生成AIアシスト群は従来トレーニング群より高いパフォーマンスを示し、作業時間も短縮されました。 / しかし、これは「外骨格」のように一時的な能力向上であり、AIなしでのスキル習得には別のリスキリングアプローチが必要である可能性が示唆されています。 [実務示唆: 生成AIを業務に導入する際は、一時的な生産性向上だけでなく、従業員のスキル定着や真のリスキリングを促すための教育プログラムや利用方法を併せて検討しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 28 Nov 2026 10:03:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
