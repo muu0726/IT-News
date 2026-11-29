@@ -5,14 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:46:11 +0000</lastBuildDate>
-    <item>
-      <title>GitHub ActionsからPATもGitHub App Private Keyも駆逐する</title>
-      <link>https://zenn.dev/tmknom/articles/github-app-token-exchange-system</link>
-      <guid isPermaLink="false">https://zenn.dev/tmknom/articles/github-app-token-exchange-system</guid>
-      <description>[Score: 90] GitHub ActionsでPATやGitHub App Private Keyの管理課題を解決するため、GATESというソフトウェアが開発されました。 / GATESはGitHub OIDCとAWS KMSを活用し、Private KeyをGitHub Actionsから参照せずにGitHub App Tokenを払い出します。 / これにより、長命なクレデンシャルの漏えいリスクを排除し、セキュリティを向上させることが可能です。 [実務示唆: GitHub Actionsのセキュリティ強化のため、GATESのようなキーレスなGitHub App Token払い出しシステムを導入し、PATやPrivate Keyの直接利用を避けるべきです。] [GitHub: tmknom/gates] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 02:51:13 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 21:46:38 +0000</lastBuildDate>
     <item>
       <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
       <link>https://www.publickey1.jp/blog/26/post_310.html</link>
@@ -21,25 +14,11 @@
       <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
     </item>
     <item>
-      <title>サーバールームの象: WordPressサイトの50%以上が1月までにEOLとなるPHPを実行</title>
-      <link>https://adamgreenough.net/blog/wordpress-php-versions/</link>
-      <guid isPermaLink="false">https://adamgreenough.net/blog/wordpress-php-versions/</guid>
-      <description>[Score: 90] WordPressサイトの半数以上が、1月までに公式サポートが終了するPHPバージョンで稼働しています。 / 特にPHP 7.4が依然として多く使われており、PHP 8.2も年末にサポートが終了します。 / WordPress本体やプラグインは新しいPHPバージョンへの移行を進めていますが、多くのサイトが古いPHPに依存している現状が課題です。 [実務示唆: WordPress管理者は、PHPバージョンを速やかに最新のサポート対象バージョンにアップグレードし、セキュリティリスクと機能停止を回避すべき。] [GitHub: WordPress/WordPress] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 01:14:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Innovation Sandbox on AWS v1.4 がリリースされました！</title>
-      <link>https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes</link>
-      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes</guid>
-      <description>[Score: 90] Innovation Sandbox on AWS (ISB) v1.4がリリースされ、AIエージェントによる作業代行機能「Sandbox Spaces」が追加されました。 / これにより、AWSに不慣れな利用者でもAIエージェントとの対話を通じてリソース作成やデプロイが可能になり、学習・検証のハードルが下がります。 / AIの費用と権限を抑える仕組みも導入され、統制の取れたAI活用環境が提供されます。 [実務示唆: AWSでの検証環境構築を効率化したい場合、Innovation Sandbox on AWS v1.4のSandbox Spacesを活用し、AIエージェントによるリソース管理を試すことで、開発・学習コストを削減できる可能性があります。] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 06:44:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる</title>
-      <link>https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</link>
-      <guid isPermaLink="false">https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</guid>
-      <description>[Score: 85] GoogleのSREで採用されているSTAMP/STPAの考え方を、定理証明支援系Leanで形式化する試みです。 / Leanで安全制約を定理として記述することで、部品は正常でも組み合わせで事故が起きるハザード候補をビルドエラーとして検出できます。 / これにより、実行順や入力の組み合わせを網羅的に試すことなく、潜在的な問題を早期に発見できるメリットがあります。 [実務示唆: 高信頼性システム開発において、定理証明支援系Leanを活用し、安全制約をコードとして記述することで、ハザード候補をビルド時に検出する手法を検討すべきです。] [GitHub: kokeshiM0chi/lean-experiments] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 04:40:24 +0000</pubDate>
+      <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
+      <description>[Score: 90] ゼロからレンダリングエンジン「LibWeb」とJavaScriptエンジン「LibJS」を開発しているWebブラウザ「Ladybird」がアルファ版に到達しました。 / 元GitHub創業者らが設立した「Ladybird Browser Initiative」が開発を主導しており、既存エンジンのフォークではない点が特徴です。 / MacとLinuxで利用可能で、今後Windows版も計画されていますが、まだクラッシュする可能性があり、セキュリティ検証も呼びかけられています。 [実務示唆: 新しいWebブラウザ「Ladybird」のアルファ版をMacまたはLinux環境で試用し、そのレンダリングやJavaScript実行の互換性、パフォーマンス、潜在的な脆弱性を検証し、フィードバックを提供することを検討すべきです。] [GitHub: LadybirdBrowser/ladybird] (Source: Publickey)</description>
+      <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -49,67 +28,39 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Gmailの「差出人」機能が2027年1月に終了</title>
-      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
-      <guid isPermaLink="false">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</guid>
-      <description>[Score: 85] Gmailが2027年1月以降、Googleがホストしていないアドレスからの「差出人」機能を廃止すると発表しました。 / これにより、Cloudflare Email Routingなどを利用して独自ドメインからGmailでメールを送信していたユーザーは影響を受けます。 / 独自ドメインでの返信を継続するには、SMTPサーバーの利用、メールボックスホストへの移行、またはCloudflareアカウント内でのインボックス利用が推奨されています。 [実務示唆: Gmailで独自ドメインの「差出人」機能を利用しているユーザーは、2027年1月までに代替のメール送信方法を検討し、設定変更を行う必要があります。] (Source: Hacker News)</description>
-      <pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
+      <title>フェイルオーバーをうまく機能させたいなら、頻繁に利用すること</title>
+      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
+      <guid isPermaLink="false">https://bencane.com/posts/2026-11-25-failover-often/</guid>
+      <description>[Score: 85] バックアップと同様に、フェイルオーバーも頻繁にテストしないと、いざという時に機能しない可能性があります。 / アイドル状態の環境では、データベース接続の陳腐化やファイアウォールルールの変更など、問題が undetected のまま蓄積されることがあります。 / 本番トラフィックを切り替える前に、定期的にフェイルオーバーを実践し、潜在的な問題を早期に発見することが重要です。 [実務示唆: ウォームスタンバイ環境を持つシステムでは、定期的にフェイルオーバーテストを実施し、接続や設定の陳腐化がないか確認することを推奨します。] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
     </item>
     <item>
-      <title>署名付きURLかサーバープロキシアップロードか？アバターとコースメディアのオブジェクトストレージ</title>
-      <link>https://dev.to/pernilsson3147/signed-url-or-server-proxy-upload-object-storage-for-avatars-and-course-media-30ma</link>
-      <guid isPermaLink="false">https://dev.to/pernilsson3147/signed-url-or-server-proxy-upload-object-storage-for-avatars-and-course-media-30ma</guid>
-      <description>[Score: 85] ユーザーのアバターや動画などのメディアファイルをオブジェクトストレージにアップロードする際、署名付きURLとサーバープロキシアップロードのどちらが良いかを議論しています。 / 特にNode.jsサーバーで大容量ファイルを扱う場合、サーバープロキシはメモリやイベントループの負荷が高く、コストがかかることを指摘しています。 / 署名付きURLを使用することで、アプリケーションプロセスを介さずに直接ストレージにアップロードでき、リソースを効率的に利用できると推奨しています。 [実務示唆: 大容量ファイルのアップロード機能を持つWebアプリケーションでは、サーバーリソースの効率化のため、署名付きURLによる直接アップロードを優先的に検討すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 05:39:51 +0000</pubDate>
+      <title>ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道</title>
+      <link>https://zenn.dev/yoss_k3/articles/138243d2bea924</link>
+      <guid isPermaLink="false">https://zenn.dev/yoss_k3/articles/138243d2bea924</guid>
+      <description>[Score: 85] オンプレミスのレガシーアプリをコンテナ化・クラウド移行する際、Fargateではホスト名固定の要件を満たせないケースがあることが判明しました。 / ライセンス認証がホスト名に紐づくアプリの場合、Fargateではタスク入れ替え時に認証が求められる問題が発生します。 / ECS on EC2のbridgeモードを利用することで、ホスト名を固定しつつコンテナ管理のメリットを享受できることが示されました。 [実務示唆: レガシーアプリをコンテナ化する際、ホスト名固定などの特殊要件がある場合は、FargateだけでなくECS on EC2のbridgeモードも選択肢として検討し、要件に合った構成を選定してください。] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>シャーディングを徹底解説：Redditのスレッドから始まったAIとのインタビュー</title>
-      <link>https://dev.to/pranay_raavi/sharding-explored-an-interview-with-ai-that-started-on-a-reddit-thread-4anc</link>
-      <guid isPermaLink="false">https://dev.to/pranay_raavi/sharding-explored-an-interview-with-ai-that-started-on-a-reddit-thread-4anc</guid>
-      <description>[Score: 80] 本記事は、大規模PostgreSQLデプロイメントのシャーディングに関するRedditスレッドをきっかけに、AIとの対話を通じてシャーディングモデルを深掘りしています。 / PostgreSQLのパーティショニングとシャーディングの違い、およびCitusなどの外部ツールによるシャーディングの実装について解説しています。 / OLTPワークロードにおけるシャーディングの課題と、ClickHouseなどの代替ソリューションについても言及しています。 [実務示唆: 大規模データベースのパフォーマンス問題に直面しているエンジニアは、シャーディングの導入を検討する際、PostgreSQLのパーティショニングとの違いを理解し、Citusなどの専用ツールやClickHouseのような代替DBの評価を慎重に行うべきです。] [GitHub: citusdata/citus] (Source: Dev.to)</description>
-      <pubDate>Sat, 28 Nov 2026 21:36:19 +0000</pubDate>
+      <title>Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)</title>
+      <link>https://zenn.dev/5x4x7/articles/d02753e9a6974d</link>
+      <guid isPermaLink="false">https://zenn.dev/5x4x7/articles/d02753e9a6974d</guid>
+      <description>[Score: 75] Proxmox VE上でCisco Modeling Labs (CML) とWindows VMを連携させ、802.1X認証の検証環境を構築する方法が解説されています。 / Open vSwitch (OVS) のデフォルト設定ではEAPoLフレームが転送されないため、`other-config:forward-bpdu=true`を設定して透過させる必要があります。 / CMLのインターフェースでも同様に、Linux Bridgeの`group_fwd_mask`を調整してEAPoLを透過させる設定が求められます。 [実務示唆: Proxmox上で802.1X検証環境を構築する際は、OVSとCMLのLinux Bridge設定でEAPoLフレームが透過するように`forward-bpdu=true`や`group_fwd_mask`を適切に設定してください。] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 02:14:27 +0000</pubDate>
     </item>
     <item>
-      <title>Node.jsロジスティクス料金ロールバックとスタンドアロン機能フラグAPIコントロール</title>
-      <link>https://dev.to/hwpgsd503817/nodejs-logistics-pricing-rollbacks-with-standalone-feature-flag-api-controls-5fjo</link>
-      <guid isPermaLink="false">https://dev.to/hwpgsd503817/nodejs-logistics-pricing-rollbacks-with-standalone-feature-flag-api-controls-5fjo</guid>
-      <description>[Score: 80] Node.jsアプリケーションにおけるロジスティクス料金変更のロールバック戦略と、スタンドアロンの機能フラグAPIの活用について解説しています。 / 新しい料金ルールを導入する際に、以前のルールを保持し、すべての決定ポイントで新しいルールが適用されなくなるまで実行可能にしておく重要性を強調しています。 / ロールバックが完了したことを確認するための運用上の証拠と、PostHogのようなプロダクト分析ツールとの連携についても触れています。 [実務示唆: 料金計算などビジネスロジックの変更を伴うデプロイでは、機能フラグを活用し、ロールバック時の影響を最小限に抑えるための明確な運用手順と検証基準を確立すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 05:39:15 +0000</pubDate>
+      <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
+      <link>https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] ドラマ「VIVANT」をパロディし、1000万ドルを1億ドルと誤送金してしまうシステムをAWS（API Gateway, Lambda, DynamoDB）とTerraformで構築する手順を解説しています。 / 誤送金の原因は、コード自体は問題なく、IAMロールの環境変数UNITの値を変更することで金額を操作するという、コード外の仕込みにあると説明されています。 / 本記事は検証用AWS環境での実施であり、セキュリティ上の脆弱性を意図的に作り出すことで、システム設計における潜在的なリスクを学ぶことを目的としています。 [実務示唆: システム開発ではコードレビューだけでなく、環境変数やIAMポリシーといったコード外の設定が意図しない脆弱性や誤動作を引き起こす可能性があるため、包括的なセキュリティレビューを徹底しましょう。] (Source: Qiita)</description>
+      <pubDate>Sun, 29 Nov 2026 04:40:01 +0000</pubDate>
     </item>
     <item>
-      <title>ユーザーと戦わないフォーム：サインアップおよびお問い合わせフォームのためのAIプロンプト</title>
-      <link>https://dev.to/riona_he_211b12cf8ae69e74/forms-that-dont-fight-your-users-prompting-ai-for-sign-up-and-contact-forms-3e09</link>
-      <guid isPermaLink="false">https://dev.to/riona_he_211b12cf8ae69e74/forms-that-dont-fight-your-users-prompting-ai-for-sign-up-and-contact-forms-3e09</guid>
-      <description>[Score: 78] AIが生成するサインアップフォームやお問い合せフォームが、視覚的には優れていてもユーザー体験が悪いことが多い問題を指摘しています。 / AIにフォームを生成させる際、見た目だけでなく、ユーザーの行動やアクセシビリティに焦点を当てたプロンプトの重要性を強調しています。 / 具体的な改善点として、明確なラベル、分かりやすいエラーメッセージ、最小限のフィールド、キーボード操作対応などを挙げています。 [実務示唆: AIでフォームを生成する際は、単にデザインを指示するだけでなく、「ユーザーが迷わず入力できる」「エラーが分かりやすい」といったユーザー行動とアクセシビリティに関する要件を具体的にプロンプトに含めること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 05:37:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>さくらインターネット、AWSやAzureなど他クラウドでバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表</title>
-      <link>https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html</guid>
-      <description>[Score: 75] さくらインターネットが、マルチクラウドバックアップに対応する大容量ストレージサービス「Object Storage Suite」（OS2）を発表しました。 / ペタバイトクラスのデータに対応し、AWS、Google Cloud、Microsoft Azureなどへのバックアップが可能です。 / データソブリンティやランサムウェア対策を考慮し、2027年中のリリースを目指しています。 [実務示唆: マルチクラウド環境で大容量データのバックアップを検討している企業は、OS2の料金体系や機能詳細を注視し、データ保全戦略への組み込みを検討すべきです。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:42:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: SFOの小さなライブレプリカを作成しました</title>
-      <link>https://tinysfo.com/</link>
-      <guid isPermaLink="false">https://tinysfo.com/</guid>
-      <description>[Score: 75] サンフランシスコ国際空港（SFO）の小さなライブレプリカ「Tiny SFO」が公開されました。 / このレプリカでは、実際のフライトが着陸し、ゲートへ移動し、離陸する様子がリアルタイムで再現されます。 / ベイエリアの風景の中に、空港の動きがミニチュアで表現されています。 [実務示唆: リアルタイムデータと視覚化技術を組み合わせることで、複雑なシステムを分かりやすく表現する新しいアプローチとして、自身のプロジェクトに応用できないか検討してみましょう。] (Source: Hacker News)</description>
-      <pubDate>Sat, 28 Nov 2026 20:19:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>初心者がダイエットアプリ作ってみた【個人開発】</title>
-      <link>https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] 体重を記録しないユニークなダイエットWebアプリ「パシャカロ」をプログラミング初心者がAI（Claude Code）の助けを借りて開発しました。 / このPWAは、理想の写真をトップ画面に表示し、カメラで食事を撮るとAI（Gemini）が料理名とカロリーを推定し自動記録します。 / カメラの無音化やアイコン偽装機能など、ユーザーの挫折を防ぐ工夫が凝らされています。 [実務示唆: AIを活用した個人開発は、プログラミング初心者でもアイデアを形にする強力な手段となるため、AIツールを積極的に利用して自身のアイデアを具現化してみましょう。] (Source: Qiita)</description>
-      <pubDate>Sat, 28 Nov 2026 05:31:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>PocketBaseがGitHubから移行</title>
-      <link>https://github.com/pocketbase/pocketbase/issues/7872</link>
-      <guid isPermaLink="false">https://github.com/pocketbase/pocketbase/issues/7872</guid>
-      <description>[Score: 70] PocketBaseのリポジトリがGitHubからhttps://ganigeorgiev.com/pocketbase/pocketbaseへ移行しました。 / 今後の開発は新しい場所でのみ行われ、GitHubミラーは維持されません。 / ユーザーはリリースやセキュリティアップデートを受け取るために、新しいリポジトリを「再購読」する必要があります。 [実務示唆: PocketBaseユーザーは、最新の更新やセキュリティ情報を得るため、速やかに新しいリポジトリの購読設定を行う必要がある。] [GitHub: pocketbase/pocketbase] (Source: Hacker News)</description>
-      <pubDate>Sat, 28 Nov 2026 22:12:15 +0000</pubDate>
+      <title>プロパティレポートディスパッチ — 米国SMSサービス代替案の添付ファイル予算</title>
+      <link>https://dev.to/titanj53/property-report-dispatch-attachment-budgets-for-us-sms-service-alternatives-5ejm</link>
+      <guid isPermaLink="false">https://dev.to/titanj53/property-report-dispatch-attachment-budgets-for-us-sms-service-alternatives-5ejm</guid>
+      <description>[Score: 65] SMSアラートサービスを選択する前に、レポートの配信契約を決定することが重要です。 / 特に、生成されたレポートをメール添付として送信する場合、受信者が正しいドキュメントを受け取り、配信が滞った際に監査可能な回復パスがあるかが決定的な問題となります。 / レポート添付はメールパスに維持し、完全なエンコードメッセージの予算を確保し、オプションの米国SMSアラートは独自の許可と配信状態を持つ別の通知として扱うべきです。 [実務示唆: レポート配信システムを設計する際は、メール添付とSMS通知を分離し、各メッセージのエンコードサイズを考慮した予算設定と、配信失敗時の回復パスを確保すること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 29 Nov 2026 21:39:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

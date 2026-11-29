@@ -5,14 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:46:11 +0000</lastBuildDate>
-    <item>
-      <title>パスキーは最強で美しいよ、正しく実装すればね</title>
-      <link>https://zenn.dev/kantacky/articles/b5a03eab70c7b1</link>
-      <guid isPermaLink="false">https://zenn.dev/kantacky/articles/b5a03eab70c7b1</guid>
-      <description>[Score: 100] パスキーは、パスワード漏洩やフィッシング、リアルタイムフィッシングといった従来の認証課題を根本から解決する次世代のパスワードレス認証です。 / FIDO2をベースとし、生体認証で安全にサインインでき、複数のデバイス間で鍵を同期できる仕組みです。 / 最高のUXと高い安全性を両立していますが、自前での認証機能構築の必要性も考慮すべきです。 [実務示唆: パスワード認証の課題解決のため、パスキーの導入を積極的に検討し、FIDO2/WebAuthnの仕様を理解した上で正しく実装することでセキュリティとUXを向上させましょう。] (Source: Zenn)</description>
-      <pubDate>Fri, 27 Nov 2026 23:00:52 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 21:46:38 +0000</lastBuildDate>
     <item>
       <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
       <link>https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
@@ -21,25 +14,18 @@
       <pubDate>Tue, 17 Nov 2026 18:29:29 +0000</pubDate>
     </item>
     <item>
-      <title>一億総“標的”時代　Googleアカウントを「高度な保護」で死守する</title>
-      <link>https://www.watch.impress.co.jp/docs/topic/2158618.html</link>
-      <guid isPermaLink="false">https://www.watch.impress.co.jp/docs/topic/2158618.html</guid>
-      <description>[Score: 95] 個人情報漏えいが相次ぎ、AIを駆使したフィッシング詐欺が進化する中で、Googleアカウントのセキュリティ強化が急務とされています。 / Googleが提供する「高度な保護機能プログラム」は、パスキーの利用必須化やハードウェアセキュリティキーの導入により、フィッシング攻撃への耐性を高めます。 / ジャーナリストや企業の幹部など、スパイ攻撃の標的になりやすいユーザー向けに設計されていますが、誰でも無料で利用でき、アカウント乗っ取りのリスクを大幅に低減できます。 [実務示唆: 自身のGoogleアカウントのセキュリティを最大限に高めるため、「高度な保護機能プログラム」への登録を検討し、パスキーやハードウェアセキュリティキーを導入して、フィッシング詐欺から身を守りましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 29 Nov 2026 02:00:25 +0000</pubDate>
+      <title>公開データベースで約20億件の認証情報が流出</title>
+      <link>https://www.expressvpn.com/research/2billion-credentials-exposed</link>
+      <guid isPermaLink="false">https://www.expressvpn.com/research/2billion-credentials-exposed</guid>
+      <description>[Score: 95] パスワード保護も暗号化もされていない公開データベースから、約20億件の認証情報が流出したことが判明しました。 / 流出したデータには、メールアドレス、ログイン名、パスワードに加え、セッショントークン、クッキー、デバイス情報なども含まれています。 / これは過去に発見された中で最大規模の流出であり、マルウェアによる脅威の増大を浮き彫りにしています。 [実務示唆: ユーザーはパスワードマネージャーの利用、多要素認証の有効化、不審なリンクやファイルの開封を避けるなど、個人情報保護の対策を徹底すべきです。] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 17:26:09 +0000</pubDate>
     </item>
     <item>
-      <title>Hoppscotchのシークレット変数はクライアント側に留まるが、プロキシルーティングはネットワーク境界を変更する</title>
-      <link>https://dev.to/andreagomez/hoppscotch-secret-variables-stay-client-side-but-proxy-routing-still-changes-the-network-boundary-4fij</link>
-      <guid isPermaLink="false">https://dev.to/andreagomez/hoppscotch-secret-variables-stay-client-side-but-proxy-routing-still-changes-the-network-boundary-4fij</guid>
-      <description>[Score: 75] HoppscotchはAPI開発環境であり、シークレット変数はクライアントのローカルストレージに保存され、サーバー同期から除外されます。 / この仕組みは情報漏洩のリスクを軽減しますが、非シークレット環境変数や共有ワークスペースを通じて機密情報が露呈する可能性は残ります。 / Hoppscotch v2026.5.0で導入された設定可能なプロキシURLは、ネットワーク境界を変更し、セキュリティ上の考慮事項を増やす可能性があります。 [実務示唆: HoppscotchなどのAPI開発環境を使用する際は、シークレット変数の管理だけでなく、共有ワークスペースの内容やプロキシ設定がネットワーク境界に与える影響を常に意識し、機密情報の取り扱いに細心の注意を払うべきです。] [GitHub: hoppscotch/hoppscotch] (Source: Dev.to)</description>
-      <pubDate>Sat, 28 Nov 2026 21:39:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年11月の米国政府に対するサイバー攻撃：空軍、FBI、CIA、財務省</title>
-      <link>https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/</link>
-      <guid isPermaLink="false">https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/</guid>
-      <description>[Score: 65] 2026年11月に米国政府機関（空軍、FBI、CIA、財務省）がサイバー攻撃の標的になったという報告です。 / 具体的な攻撃内容や被害規模については記事本文が取得できないため不明です。 / 将来のサイバーセキュリティ脅威に対する注意喚起として捉えられます。 [実務示唆: 政府機関を標的としたサイバー攻撃の可能性を常に意識し、最新の脅威情報に基づいたセキュリティ対策の強化を検討しましょう。] (Source: Hacker News)</description>
-      <pubDate>Sat, 28 Nov 2026 21:16:20 +0000</pubDate>
+      <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title>
+      <link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 90] 2026年10〜11月に情報漏えいニュースが急増した背景を分析し、Webシステムからの情報漏えいが32.5倍に増加したことを指摘しています。 / 急増した手口は「Webシステムへの不正アクセス」と「サプライチェーン攻撃」の2つであり、入口は3つ、対策は5つに集約されると解説しています。 / 情報漏えいの全体像を冷静に捉え、効果的な対策を講じるための具体的な指針が示されています。 [実務示唆: Webシステムへの不正アクセスとサプライチェーン攻撃への対策を最優先し、基本的なセキュリティ対策（入口の監視、脆弱性管理、多要素認証など）を徹底的に見直しましょう。] (Source: Qiita)</description>
+      <pubDate>Sun, 29 Nov 2026 19:05:48 +0000</pubDate>
     </item>
   </channel>
 </rss>

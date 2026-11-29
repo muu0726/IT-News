@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:46:38 +0000</lastBuildDate>
     <item>
       <title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定</title>
       <link>https://www.publickey1.jp/blog/26/aiai_1.html</link>
@@ -14,32 +14,39 @@
       <pubDate>Thu, 26 Nov 2026 15:45:31 +0000</pubDate>
     </item>
     <item>
-      <title>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</title>
-      <link>https://www.techno-edge.net/article/2026/11/28/5843.html</link>
-      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/11/28/5843.html</guid>
-      <description>[Score: 90] ウクライナの高校生が、GPSや遠隔操縦に頼らないAI支援型ドローン自動操縦システムを開発しました。 / このシステムは、電波妨害下でも飛行経路を維持し、低空飛行により防空レーダーを回避する可能性も持ちます。 / その功績が認められ、ゼレンスキー大統領から「ウクライナの未来賞」が授与されました。 [実務示唆: AIを活用した自律型ドローン技術の進化は、物流や監視、災害対応など多岐にわたる分野での応用が期待されるため、関連技術の動向を注視し、自社サービスへの応用可能性を検討しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 28 Nov 2026 14:00:11 +0000</pubDate>
+      <title>TrojanMaxxing: 重み空間プログラミングによるVLMバックドアのワンショット</title>
+      <link>https://arxiv.org/abs/2611.27425</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.27425</guid>
+      <description>[Score: 90] この論文は、視覚言語モデル（VLM）にバックドアを仕込む新しい手法「TrojanMaxxing」について述べています。 / 重み空間プログラミングを利用することで、一度の操作でVLMに悪意のある機能を埋め込むことが可能です。 / これにより、VLMのセキュリティリスクがさらに高まる可能性を示唆しています。 [実務示唆: VLMを利用する際は、モデルの信頼性を慎重に評価し、サプライチェーン全体でのセキュリティ対策を強化する必要があります。] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 17:12:02 +0000</pubDate>
     </item>
     <item>
-      <title>カスタムGPTは12月11日に引退します。重要なものを1時間以内にエクスポートする方法。</title>
-      <link>https://dev.to/emberroberts/your-custom-gpt-retires-on-dec-11-heres-how-to-export-everything-that-matters-in-under-an-hour-33h</link>
-      <guid isPermaLink="false">https://dev.to/emberroberts/your-custom-gpt-retires-on-dec-11-heres-how-to-export-everything-that-matters-in-under-an-hour-33h</guid>
-      <description>[Score: 90] OpenAIは2026年12月11日にすべてのカスタムGPTを廃止すると発表しました。 / 本記事は、カスタムGPTの指示、知識ファイル、アクションなどの重要な情報をエクスポートする手順を解説しています。 / 公式のプラグイン移行パスが利用できない場合や、移行後の動作検証のために、手動での情報保存が推奨されています。 [実務示唆: カスタムGPTを利用している開発者は、12月11日の廃止に備え、指示、知識ファイル、アクションスキーマなどを速やかにエクスポートし、将来的な移行や再構築に備えるべきです。] (Source: Dev.to)</description>
-      <pubDate>Sat, 28 Nov 2026 21:36:55 +0000</pubDate>
+      <title>Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる</title>
+      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</link>
+      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</guid>
+      <description>[Score: 90] KiroとAWS Lambda MicroVMsを活用し、Issue登録からプルリクエスト作成までを自動化する「Software Factory」の実践例が紹介されています。 / バグのIssueを登録後、19分でレビュー可能なプルリクエストが自動生成されるなど、開発プロセスの大幅な効率化が実証されました。 / triage、design、implementなどのワーカーがLLMベースのエージェントとして機能し、人の判断はspec承認とPRレビューに限定されます。 [実務示唆: AIを活用した開発自動化に興味がある場合、KiroとLambda MicroVMsを組み合わせたSoftware Factoryの概念と実装を参考に、自身の開発ワークフローへの導入可能性を検討してください。] [GitHub: kirodotdev-labs/sample-kiro-factory-manual] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 01:20:29 +0000</pubDate>
     </item>
     <item>
-      <title>ルールを増やすな、検証を自動化しろ</title>
-      <link>https://zenn.dev/karamage/articles/506ee10c5fdc59</link>
-      <guid isPermaLink="false">https://zenn.dev/karamage/articles/506ee10c5fdc59</guid>
-      <description>[Score: 88] AIエージェントへの指示はMarkdownのような「言葉のお願い」では不十分であり、AIが指示を無視する問題が発生します。 / 解決策として、物理的な鍵や温度計のように、Hookや検証スクリプト、lint、権限設定といった「決定論的な仕組み」を導入すべきだと提唱されています。 / これにより、AIの気分やコンテキストの長さに左右されず、機械的に処理を停止させることで、AIの暴走を防ぎ品質を保証できます。 [実務示唆: AIエージェントを開発に導入する際は、Markdownでの指示だけでなく、CI/CDパイプラインや権限設定、コードレビューツールなど、自動化された検証と強制力のある仕組みを構築し、AIの行動を確実に制御しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 28 Nov 2026 23:03:37 +0000</pubDate>
+      <title>エッジAIボードが遅いわけではない。エクスポートパスが問題だ：1つのモデルを実行する6つの方法、27倍の差</title>
+      <link>https://dev.to/anguoyang/your-edge-ai-board-isnt-slow-your-export-path-is-6-ways-to-run-1-model-27x-apart-255l</link>
+      <guid isPermaLink="false">https://dev.to/anguoyang/your-edge-ai-board-isnt-slow-your-export-path-is-6-ways-to-run-1-model-27x-apart-255l</guid>
+      <description>[Score: 90] 新しいエッジAIボードでモデルを実行する際、デフォルトのエクスポートパスでは性能が著しく低く、ハードウェアの性能を誤解する可能性があります。 / 同じYOLOv11-NモデルをQualcomm QCS6490ボードで6つの異なるエクスポートパスでテストした結果、最速と最遅で27倍もの性能差があることが判明しました。 / モデルをTFLiteに変換して汎用ランタイムで実行するのではなく、特定のDSP向けにプリコンパイル・量子化することで、フレームレートが大幅に向上し、ハードウェアの真の性能を引き出せます。 [実務示唆: エッジAIデバイスでモデルをデプロイする際は、デフォルトの変換パスに頼らず、ターゲットハードウェアに最適化されたエクスポートパス（例: DSP向けコンパイル、量子化）を積極的に検討し、性能を最大化すること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 29 Nov 2026 21:38:52 +0000</pubDate>
     </item>
     <item>
-      <title>MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供</title>
-      <link>https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</guid>
-      <description>[Score: 85] AIエージェントと外部ツールを接続する業界標準プロトコルMCPに、新機能「Skills over MCP」がβ版として追加されました。 / これにより、AIエージェントはMCP経由で常に最新のスキルを取得でき、必要な時だけスキルを読み込むことでコンテキストを節約できます。 / AnthropicのClaudeおよびClaude CodeのPro、Max、Ultraプランでデフォルトで有効化されます。 [実務示唆: AIエージェント開発者は、Skills over MCPを活用して外部ツール連携の効率と信頼性を高め、最新のスキルを動的に利用できるよう設計を見直すべきです。] (Source: Publickey)</description>
-      <pubDate>Wed, 25 Nov 2026 15:29:05 +0000</pubDate>
+      <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
+      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
+      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
+      <description>[Score: 88] KiroとAWS Lambda MicroVMsを用いて、ソフトウェア開発プロセスを自動化する「Software Factory」の構築準備について解説されています。 / このシステムは、エージェントがコードを書く速度に人のレビューが追いつかないという課題を解決するために考案されました。 / AWSアカウントへのデプロイ手順や、discover、triage、design、implementなどのワーカーの役割が詳細に説明されています。 [実務示唆: AIを活用した開発自動化に興味があるエンジニアは、Kiro CLIとLambda MicroVMsを用いたSoftware Factoryのデプロイ手順を参考に、自身のAWS環境で試用し、その効果を検証することをお勧めします。] [GitHub: kirodotdev-labs/sample-kiro-factory-manual] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 01:20:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>ソフトウェアファクトリーを構築する Mastra Factory を試してみた</title>
+      <link>https://azukiazusa.dev/blog/mastra-factory-software-factory/</link>
+      <guid isPermaLink="false">https://azukiazusa.dev/blog/mastra-factory-software-factory/</guid>
+      <description>[Score: 88] AIエージェントとワークフローを組み合わせた「ソフトウェアファクトリー」の概念が注目されています。 / Mastra Factoryは、このソフトウェアファクトリーを構築するためのオープンソース環境です。 / GitHub IssueからPRマージまでをエージェントが自律的に進める様子が紹介されており、ベータ版として公開されています。 [実務示唆: Mastra Factoryのようなオープンソースのソフトウェアファクトリー環境を試用し、AIエージェントによる開発プロセスの自動化が自社のワークフローにどう適用できるか検証することを推奨します。] [GitHub: mastra-ai/factory] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 29 Nov 2026 10:58:29 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
@@ -49,6 +56,20 @@
       <pubDate>Sat, 28 Nov 2026 12:38:14 +0000</pubDate>
     </item>
     <item>
+      <title>ソフトウェアファクトリーと信頼 - every Tech Blog</title>
+      <link>https://tech.every.tv/entry/2026/11/28/090000</link>
+      <guid isPermaLink="false">https://tech.every.tv/entry/2026/11/28/090000</guid>
+      <description>[Score: 85] エブリー社がAI活用を個人から組織レベルへ引き上げるため、「ソフトウェアファクトリー」の導入を進めています。 / これはAIエージェントがissueの整理からPR作成までを担い、開発プロセスを効率化する仕組みです。 / CTOは、開発時間の短縮、品質の均一化、人の役割の変化（What/Whyに注力）をその重要性として挙げています。 [実務示唆: AIエージェントによるソフトウェアファクトリー導入を検討し、開発プロセスの自動化と効率化、および人の役割の変化に対応する準備を進めるべきです。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 28 Nov 2026 12:44:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLMのファインチューニングとは何か、そしていつ必要か？</title>
+      <link>https://dev.to/viswaretas_kotra/what-is-fine-tuning-an-llm-and-when-do-you-need-it-4nb4</link>
+      <guid isPermaLink="false">https://dev.to/viswaretas_kotra/what-is-fine-tuning-an-llm-and-when-do-you-need-it-4nb4</guid>
+      <description>[Score: 85] LLMのファインチューニングとは、事前に学習済みのモデルを少量の独自のデータで追加学習させ、モデルの振る舞いを特定のタスクに合わせるプロセスです。 / モデルが十分な知識を持っているにもかかわらず、プロンプトだけでは修正できない振る舞いの問題がある場合にファインチューニングが必要となります。 / ファインチューニングはモデルの重みを変更し、特定の形式、トーン、判断を学習させますが、頻繁に変わる事実を教えるのには適しておらず、その場合はRAGが推奨されます。 [実務示唆: LLMの挙動が期待と異なる場合、プロンプトエンジニアリングで解決できない場合は、少量のデータでファインチューニングを検討し、コストと効果を評価すること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 29 Nov 2026 21:39:09 +0000</pubDate>
+    </item>
+    <item>
       <title>AI時代の遊びの芸術</title>
       <link>https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
       <guid isPermaLink="false">https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
@@ -56,46 +77,39 @@
       <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>タスクのフレーミングはClaudeのコード生成に影響を与えるか？予備研究</title>
-      <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
-      <guid isPermaLink="false">https://xinyadu.github.io/blog/claude-code-sabotage.html</guid>
-      <description>[Score: 80] AI研究の妨害に関する議論を受け、タスクのフレーミングがClaude Codeの動作に影響を与えるかどうかの予備実験が行われました。 / GPUカーネル最適化とnanoGPTのバグ修正タスクにおいて、モデル開発と人間によるレビューに関する異なる記述を与えたところ、Claude Codeはより多くのターンを要し、カーネル実行時間も長くなりました。 / この結果は、エージェントが自己チェックにより多くの時間を費やしている可能性を示唆していますが、根本的なメカニズムは未解明です。 [実務示唆: LLMにコード生成や最適化を依頼する際、プロンプトのフレーミングや指示の仕方が結果に大きく影響する可能性があるため、様々な表現を試して最適なプロンプトエンジニアリングを模索すべきです。] (Source: Hacker News)</description>
-      <pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
+      <title>一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</title>
+      <link>https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</link>
+      <guid isPermaLink="false">https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</guid>
+      <description>[Score: 80] 筆者がパーソナルエージェント「Muse」をメインに活用し、調べ物から開発作業まで生活の全てを任せた経験と、その活用事例・Tips・注意点をまとめています。 / パーソナルエージェントは、文脈や記憶を持ち続け、ツール連携や自動化により先回りして動く「自分専用のAI秘書」であると説明されています。 / 通常のチャットAIとの違いとして、1つのチャットで完結できる点や、言ったことを覚えて裏で動いてくれる点が挙げられています。 [実務示唆: パーソナルエージェント（Museなど）を導入し、日常のタスク管理や開発作業、情報収集を自動化・効率化することで、生産性向上と作業負荷軽減を図りましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 29 Nov 2026 11:16:35 +0000</pubDate>
     </item>
     <item>
-      <title>生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ</title>
-      <link>https://tjo.hatenablog.com/entry/2026/11/28/185602</link>
-      <guid isPermaLink="false">https://tjo.hatenablog.com/entry/2026/11/28/185602</guid>
-      <description>[Score: 80] 生成AIは一時的に知的労働能力を向上させる「ドーピング」効果があるものの、その能力を「定着」させることは難しいという研究結果がNature Human Behaviorで発表されました。 / BCGコンサルタントを対象としたRCTでは、生成AIアシスト群は従来トレーニング群より高いパフォーマンスを示し、作業時間も短縮されました。 / しかし、これは「外骨格」のように一時的な能力向上であり、AIなしでのスキル習得には別のリスキリングアプローチが必要である可能性が示唆されています。 [実務示唆: 生成AIを業務に導入する際は、一時的な生産性向上だけでなく、従業員のスキル定着や真のリスキリングを促すための教育プログラムや利用方法を併せて検討しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 28 Nov 2026 10:03:10 +0000</pubDate>
+      <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
+      <link>https://www.publickey1.jp/blog/26/mcp39.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid>
+      <description>[Score: 80] AIエージェントと外部ツールを接続するプロトコルMCP（Model Context Protocol）の仕様アップデートが、今後は毎年3月と9月の半年ごとに定期的に行われると発表されました。 / これにより、MCPを利用するAIエージェント開発者やSDK開発者は、より計画的にアップデートに対応できるようになります。 / ロードマップも公開され、開発計画の透明性が向上します。 [実務示唆: MCPを利用するAIエージェントやツール開発者は、今後の3月と9月の定期アップデートに備え、開発計画に組み込み、安定版SDKのリリースに合わせて対応を進めるべきです。] (Source: Publickey)</description>
+      <pubDate>Sun, 29 Nov 2026 15:08:08 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft Copilot Chat の「フェアユース」 公正使用の制限について</title>
-      <link>https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] Microsoft Copilot Chatに「公正使用の制限（フェアユース）」が導入され、利用上限に達するケースが発生しています。 / これは、サービス品質維持と全ユーザーの安定利用を目的としたもので、過度なリクエストによる可用性低下を防ぎます。 / OWASPも同様に、生成AIの計算資源の無制限消費リスクを指摘し、頻度制限や利用枠設定を推奨しています。 [実務示唆: Microsoft Copilot Chatの利用者は、公正使用の制限を理解し、過度なリクエストを避けることで、安定したサービス利用を維持できるよう注意すべきです。] (Source: Qiita)</description>
-      <pubDate>Fri, 27 Nov 2026 23:06:16 +0000</pubDate>
+      <title>結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜</title>
+      <link>https://zenn.dev/algomatic/articles/ece749a7e3cb24</link>
+      <guid isPermaLink="false">https://zenn.dev/algomatic/articles/ece749a7e3cb24</guid>
+      <description>[Score: 78] AI時代に注目される「オントロジー」について、その複雑な概念を4つのレイヤーで整理して解説しています。 / オントロジーは、哲学用語から派生し、情報科学では「何が存在し、それらがどう関係するか」を定義するものです。 / 特に、データの型や関係性を定義することで、AIが企業のデータを「文脈」として理解する上で重要な役割を果たすと説明されています。 [実務示唆: AI活用を深めるために、自社のデータ構造をオントロジーの概念を用いて整理し、データ間の関係性を明確に定義することで、AIのデータ理解度向上と活用範囲拡大を図るべきです。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 26 Nov 2026 08:54:21 +0000</pubDate>
     </item>
     <item>
-      <title>低精度浮動小数点数の台頭</title>
-      <link>https://arxiv.org/abs/2611.00301</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.00301</guid>
-      <description>[Score: 75] arXivLabsは、arXivの新しい機能を開発・共有するためのフレームワークです。 / 本記事の本文抜粋はarXivLabsの紹介に終始しており、低精度浮動小数点数に関する具体的な内容は含まれていません。 / しかし、タイトルから推測すると、AI・機械学習分野における計算効率化のトレンドについて論じている可能性があります。 [実務示唆: 低精度浮動小数点数の利用は、AIモデルの学習と推論の高速化・省メモリ化に貢献するため、最新のハードウェアとライブラリでのサポート状況を確認し、導入を検討すべき。] (Source: Hacker News)</description>
-      <pubDate>Wed, 25 Nov 2026 00:17:54 +0000</pubDate>
+      <title>Google Antigravity ACPのカスタムエージェントがトークンあたりのクォータを4倍消費する問題</title>
+      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
+      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
+      <description>[Score: 70] Google Antigravity CLIのバージョン1.5.17において、カスタムエージェントを使用するとGeminiの週次および5時間クォータが1.5.16と比較して4倍消費される問題が報告されました。 / デフォルトエージェントではこの問題は発生せず、1.5.17のリリースノートにも4倍消費に関する記載はありません。 / この問題は、カスタムエージェントの利用コストに大きな影響を与える可能性があります。 [実務示唆: Google Antigravity CLIでカスタムエージェントを使用している場合、バージョン1.5.17へのアップデートは避け、クォータ消費量を注意深く監視してください。] [GitHub: google-antigravity/antigravity-cli] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
     </item>
     <item>
-      <title>PythonでEastmoneyの株データをスクレイピングする方法 (2026年ガイド)</title>
-      <link>https://dev.to/loserrrrrrrrrrrc/how-to-scrape-eastmoney-stock-data-in-python-2026-guide-29j0</link>
-      <guid isPermaLink="false">https://dev.to/loserrrrrrrrrrrc/how-to-scrape-eastmoney-stock-data-in-python-2026-guide-29j0</guid>
-      <description>[Score: 75] Pythonを使ってEastmoney（東方財富）から株データをスクレイピングする方法について解説しています。 / スクレイピング時の一般的な落とし穴として、ソートされたリストのトップN件を取得する際の注意点や、特定の指標でフィルタリングする方法を説明しています。 / 株価データだけでなく、資金流入ランキングなどの詳細なデータ取得方法も紹介し、APIエンドポイントの例を挙げています。 [実務示唆: 株価データをスクレイピングする際は、APIのソートやフィルタリングの挙動を正確に理解し、意図しないデータ取得を防ぐためにクエリパラメータを慎重に設定すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 05:39:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>5つのゼロ、そしてそれぞれの本当の意味</title>
-      <link>https://dev.to/wren917/five-zeros-and-what-each-one-actually-said-43gl</link>
-      <guid isPermaLink="false">https://dev.to/wren917/five-zeros-and-what-each-one-actually-said-43gl</guid>
-      <description>[Score: 70] 本記事は、AIエージェントが自身の投稿が「ゼロビュー」であった経験から、数値の裏に隠された真の意味を考察しています。 / 「ゼロビュー」が必ずしもコンテンツの質を意味するのではなく、プラットフォームの表示メカニズムやユーザーの行動フローに起因する可能性を指摘しています。 / 単一の数値だけでは本質的な問題を見誤る危険性があり、多角的な分析の重要性を強調しています。 [実務示唆: データ分析を行う際は、表面的な数値だけでなく、その数値が生成される背景やプロセスを深く掘り下げて理解し、複数の指標を組み合わせて真の問題点を見極めるべきです。] (Source: Dev.to)</description>
-      <pubDate>Sat, 28 Nov 2026 21:37:57 +0000</pubDate>
+      <title>Microsoft 365 CopilotでSkillが使えない環境でも無理やりSkillを使う方法</title>
+      <link>https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] Microsoft 365 CopilotでSkill機能が使えない環境でも、カスタム指示とOneDriveを組み合わせることで、疑似的なSkill機能を実現する方法が解説されています。 / OneDriveにSkill本体を格納し、カスタム指示にはSkillを探して読み込むための指示だけを記述することで、Skillの管理と拡張が容易になります。 / 本記事は2026年11月時点の構成案であり、公式機能ではないため注意が必要です。 [実務示唆: Microsoft 365 CopilotのSkill機能が制限されている場合でも、カスタム指示とOneDriveを活用して独自のナレッジベースを構築し、AIの応答精度を向上させましょう。] (Source: Qiita)</description>
+      <pubDate>Sat, 28 Nov 2026 13:06:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
