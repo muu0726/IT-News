@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T06:45:20.641614+09:00",
-  "total_count": 38,
-  "success_count": 38,
+  "generated_at": "2026-11-30T14:45:27.539957+09:00",
+  "total_count": 59,
+  "success_count": 59,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -26,7 +26,7 @@
       "new_at": "2026-11-27T07:33:14.855920+09:00",
       "first_seen": "2026-11-27T07:33:14.855920+09:00",
       "is_hot": true,
-      "hatena_count": 143,
+      "hatena_count": 144,
       "is_prev_seen": true
     },
     {
@@ -195,7 +195,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 31
     },
     {
       "title": "エッジAIボードが遅いわけではない。エクスポートパスが問題だ：1つのモデルを実行する6つの方法、27倍の差",
@@ -218,6 +218,97 @@
       "analysis_status": "ok",
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ポスト量子暗号の採用",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:31:48+00:00",
+      "hn_score": 178,
+      "hn_comments": 78,
+      "summary": "ポスト量子暗号は、量子コンピュータによる既存暗号の解読リスクに対処するための次世代暗号技術です。\nCloudflareがその採用状況について分析しており、セキュリティの未来を形作る重要な動きとなっています。\n企業や組織は、将来的なセキュリティ脅威に備え、ポスト量子暗号への移行計画を検討する必要があります。",
+      "actionable_takeaway": "量子コンピュータの進化を見据え、既存システムの暗号化方式が将来的に安全であるか評価し、ポスト量子暗号への移行計画を早期に策定・検証を開始することを推奨します。",
+      "tags": [
+        "セキュリティ",
+        "暗号",
+        "量子コンピュータ"
+      ],
+      "category": "セキュリティ",
+      "score": 90,
+      "score_reason": "量子コンピュータの脅威が現実味を帯びる中で、ポスト量子暗号への移行はサイバーセキュリティの喫緊の課題であり、その採用動向は非常に重要であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する",
+      "url": "https://zenn.dev/jay_gatsby/articles/c237e520809158",
+      "source": "Zenn",
+      "published": "2026-11-29T16:08:10+00:00",
+      "reading_min": 12,
+      "summary": "DDD（ドメイン駆動設計）において、複数の集約を更新する際にPrismaのトランザクションを引数で引き回す問題に対する解決策を提示しています。\n@nestjs-cls/transactionalライブラリを使用することで、ユースケースメソッドに@Transactional()を付与するだけでトランザクション管理が可能になります。\nこれにより、Prismaの型がドメイン層に漏れ出すことなく、クリーンなアーキテクチャを維持しつつ複数の集約を安全に更新する方法が解説されています。",
+      "actionable_takeaway": "NestJSとPrismaを使用し、DDDで複数の集約を更新する際は、@nestjs-cls/transactionalの導入を検討し、トランザクションの引き回し問題を解決してください。",
+      "github_repo": "gatsby-j/nestjs-prisma-transactional-sample",
+      "tags": [
+        "Prisma",
+        "NestJS",
+        "DDD"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 90,
+      "score_reason": "PrismaとNestJSを利用する開発者にとって、DDDにおけるトランザクション管理の課題を解決する具体的な手法を提供しており、実用性が非常に高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
+      "url": "https://japan.cnet.com/article/35255575/",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T01:56:48+00:00",
+      "reading_min": 2,
+      "summary": "元デジタル相の平将明氏が、AIがRSAなどの公開鍵暗号を破る方法を見つけたとの未確認情報を受け、日本政府に対応準備を要請した。\n科学誌Natureが複数の研究者の発言を報じたもので、詳細は不明だが、米国などの同盟国との連携強化も求めている。\n日本政府は量子コンピューター対策として、2035年までに耐量子計算機暗号（PQC）への移行を目指す方針を既に示している。",
+      "actionable_takeaway": "現行の暗号技術に依存するシステムを持つ企業は、最新の暗号技術動向を注視し、耐量子計算機暗号（PQC）への移行計画を早期に検討・策定することが推奨される。",
+      "tags": [
+        "セキュリティ",
+        "暗号",
+        "AI"
+      ],
+      "category": "セキュリティ",
+      "score": 90,
+      "score_reason": "RSA暗号の解読はインターネット全体のセキュリティ基盤を揺るがす重大な事態であり、政府レベルでの対応が求められるほどの影響力があるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 102
+    },
+    {
+      "title": "LangGraph、OpenAI Agents SDK、CrewAIにDBコミット後の502エラーを注入してみた — 何が壊れたか",
+      "url": "https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc",
+      "source": "Dev.to",
+      "published": "2026-11-30T05:37:02+00:00",
+      "reading_min": 2,
+      "summary": "AIエージェントフレームワーク（LangGraph, OpenAI Agents SDK, CrewAI）が、データベースコミット後のHTTP 502エラー発生時にどのように振る舞うかを検証した記事です。\nLangGraphとOpenAI Agents SDKは冪等性キーがないため、502エラー時に二重注文が発生する可能性があることが示されました。\nCrewAIはループガードとキャッシュにより二重注文を防ぎましたが、APIが何も書き込む前に503エラーを返した場合の挙動に課題があることが指摘されています。",
+      "actionable_takeaway": "AIエージェントを本番環境で利用する際は、分散システム障害時の冪等性確保が重要です。ツール呼び出しにIdempotency-Keyを付与するなどの対策を検討しましょう。",
+      "github_repo": "evhu/agent-fault-check",
+      "tags": [
+        "AIエージェント",
+        "分散システム",
+        "エラーハンドリング"
+      ],
+      "category": "AI・機械学習",
+      "score": 90,
+      "score_reason": "AIエージェントの実運用における重要な課題である分散システム障害時の挙動を具体的に検証しており、開発者にとって非常に実践的な知見を提供しているため高スコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -269,9 +360,31 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 73,
+      "hatena_count": 150,
       "topic_group": 2,
       "topic_size": 3
+    },
+    {
+      "title": "AI にデータを丸ごと読ませてない？",
+      "url": "https://zenn.dev/motimotinotch/articles/afa2b7300c7680",
+      "source": "Zenn",
+      "published": "2026-11-29T10:32:36+00:00",
+      "reading_min": 7,
+      "summary": "AIに大量のデータを丸ごと読ませるのではなく、「Just In Time (JIT)」の考え方で必要な情報だけを読ませる効率的な方法を提案しています。\nリポジトリの情報をAIに分析させる際、README全体ではなく、スクリプトで生成した要約やタグ付きの目次を利用することで、トークン量と精度を改善。\nAnthropicの「effective context engineering for AI agents」の概念に基づき、AIがツールを使って必要な時に必要な情報を取得するアプローチを実践しています。",
+      "actionable_takeaway": "AIエージェントに大量のデータを処理させる際は、JITの原則に基づき、事前に情報を整理・要約するスクリプトやツールを導入し、AIが最小限のコンテキストで判断できるよう工夫してください。",
+      "tags": [
+        "AI",
+        "プロンプトエンジニアリング",
+        "効率化"
+      ],
+      "category": "AI・機械学習",
+      "score": 88,
+      "score_reason": "AIの効率的な利用、特にプロンプトエンジニアリングにおけるコンテキスト管理の重要性を具体例で示しており、AI開発者にとって直接的な改善点を提供する。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
@@ -349,8 +462,8 @@
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
       "published": "2026-11-29T17:02:54+00:00",
-      "hn_score": 201,
-      "hn_comments": 50,
+      "hn_score": 355,
+      "hn_comments": 85,
       "reading_min": 3,
       "summary": "バックアップと同様に、フェイルオーバーも頻繁にテストしないと、いざという時に機能しない可能性があります。\nアイドル状態の環境では、データベース接続の陳腐化やファイアウォールルールの変更など、問題が undetected のまま蓄積されることがあります。\n本番トラフィックを切り替える前に、定期的にフェイルオーバーを実践し、潜在的な問題を早期に発見することが重要です。",
       "actionable_takeaway": "ウォームスタンバイ環境を持つシステムでは、定期的にフェイルオーバーテストを実施し、接続や設定の陳腐化がないか確認することを推奨します。",
@@ -390,7 +503,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
@@ -434,7 +547,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 107
+      "hatena_count": 151
     },
     {
       "title": "LLMのファインチューニングとは何か、そしていつ必要か？",
@@ -457,6 +570,96 @@
       "analysis_status": "ok",
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Claudeと私で準惑星候補を発見",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:39:37+00:00",
+      "hn_score": 246,
+      "hn_comments": 107,
+      "reading_min": 2,
+      "summary": "AIアシスタントClaudeの助けを借りて、太陽系で50番目に大きい準惑星候補が発見されました。\nRubin天文台の2025年のデータから痕跡が見つかり、Claudeが軌道コードのバグを発見したことで、過去のアーカイブ画像からも存在が確認されました。\nこの天体は12年間も公開アーカイブに存在しており、その大きさから準惑星の地位にある可能性が高いとされています。",
+      "actionable_takeaway": "AIは科学的発見のプロセスを加速させる強力なツールであり、データ分析やコードデバッグにおいてAIを活用することで、新たな発見や効率化が期待できます。",
+      "tags": [
+        "AI",
+        "天文学",
+        "データ分析"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "AIが科学的発見に貢献した具体的な事例であり、AIの活用可能性を示す点で非常に重要度が高いと評価しました。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "source": "Zenn",
+      "published": "2026-11-29T23:51:43+00:00",
+      "reading_min": 1,
+      "summary": "本書は、Vite、Cloudflare Workers、Honoを組み合わせたフレームワーク「Void」の仕組みを解説する技術書です。\n開発サーバー、ルーティング、SSR、ハイドレーション、型安全性、ビルド・デプロイまで、Voidの主要な要素を網羅的に学べます。\nCloudflare Workersを活用したモダンなWeb開発に興味があるエンジニアにとって実践的な内容となっています。",
+      "actionable_takeaway": "Cloudflare WorkersとViteを使ったモダンなWeb開発に興味があるエンジニアは、本書を参考に独自のフレームワーク構築や既存プロジェクトへの応用を検討してください。",
+      "tags": [
+        "Cloudflare Workers",
+        "Vite",
+        "Hono"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 85,
+      "score_reason": "Cloudflare WorkersとViteを組み合わせた新しい開発手法を実践的に学べる点で、Web開発者にとって非常に有用性が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
+      "title": "Google Play、個人開発者の住所・電話番号を全世界に公開へ 日本も対象に",
+      "url": "https://japan.cnet.com/article/35255565/",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T23:19:03+00:00",
+      "reading_min": 2,
+      "summary": "Google Playは2027年3月1日から、EEAおよび英国向けにアプリを配信する個人開発者のうち「事業者」に該当する者に対し、住所と電話番号の公開を義務付ける。\nこれらの情報は日本を含む世界中の利用者に表示され、日本の個人開発者も対象となる可能性がある。\n申告期限は2027年2月1日で、未申告の場合アプリの更新停止や削除のリスクがある。",
+      "actionable_takeaway": "Google Playでアプリを公開している個人開発者は、自身の事業形態とアプリの配信地域を確認し、2027年2月1日までにGoogle Play Consoleで事業者申告を行う準備を進める。",
+      "tags": [
+        "Google Play",
+        "個人開発者",
+        "プライバシー"
+      ],
+      "category": "モバイル",
+      "score": 85,
+      "score_reason": "多くの個人開発者に直接影響を与える重要な規約変更であり、対応を怠るとアプリの公開に支障が出る可能性があるため、実務上の影響が大きい。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 103
+    },
+    {
+      "title": "情報セキュリティマネジメント試験で押さえる「脆弱性関連情報の届出」：IPAとJPCERT/CCの役割、公表日の目安、発見者・開発者・運営者の対応をガイドラインで整理",
+      "url": "https://dev.to/ukamiru/qing-bao-sekiyuriteimanezimentoshi-yan-deya-saerucui-ruo-xing-guan-lian-qing-bao-nojie-chu-ipatojpcertccnoyi-ge-gong-biao-ri-nomu-an-fa-jian-zhe-kai-fa-zhe-yun-ying-zhe-nodui-ying-wogaidoraindezheng-li-1bl6",
+      "source": "Dev.to",
+      "published": "2026-11-30T05:37:57+00:00",
+      "reading_min": 2,
+      "summary": "情報セキュリティマネジメント試験で重要な「脆弱性関連情報の届出」について、IPAとJPCERT/CCの役割、公表日の目安、各当事者の対応がガイドラインに基づいて整理されています。\n日本には「情報セキュリティ早期警戒パートナーシップ」という枠組みがあり、IPAが受付機関、JPCERT/CCが調整機関として機能します。\n発見者はIPAに届け出て、JPCERT/CCが開発者と公表日を調整し、JVNで公表される流れが詳細に解説されています。",
+      "actionable_takeaway": "自社製品やWebサイトで脆弱性を発見した場合、IPAの「情報セキュリティ早期警戒パートナーシップガイドライン」に基づき、速やかにIPAへ届け出て適切な対応を検討しましょう。",
+      "tags": [
+        "セキュリティ",
+        "脆弱性管理",
+        "IPA"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "情報セキュリティの基本的な枠組みと具体的な対応フローが詳細に解説されており、実務に直結する重要な情報であるため高スコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -528,7 +731,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 75
+      "hatena_count": 426
     },
     {
       "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
@@ -550,7 +753,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 23
     },
     {
       "title": "FlutterでのTailwind CSS: 2つのAIエージェントに同じページを与えたところ、キーボードフォーカスを正しく処理したのは1つだけだった",
@@ -578,6 +781,29 @@
       "hatena_count": 0
     },
     {
+      "title": "Chrome MV3でロスレスなインプレイスAIチャット -> Obsidian同期を構築する方法（ゼロクラウド、なし）",
+      "url": "https://dev.to/jackieboomboomboom/how-i-built-lossless-in-place-ai-chat-obsidian-sync-in-chrome-mv3-zero-cloud-no--b6g",
+      "source": "Dev.to",
+      "published": "2026-11-30T05:38:26+00:00",
+      "reading_min": 1,
+      "summary": "ChatGPT、ClaudeなどのAIチャットの会話を、Obsidianにローカルでロスレス同期する方法が解説されている。\nChrome MV3拡張機能「KeepThread」を使用し、File System Access APIを活用することで、クラウドやバックエンドサーバーなしで実現。\n既存のMarkdownファイルを上書きせず、HTMLコメント境界内にAIトランスクリプトをラップし、手書きブロックやYAMLキー、タグを保持する。",
+      "actionable_takeaway": "Obsidianユーザーは、KeepThread拡張機能を利用することで、AIチャットの会話履歴をローカル環境で効率的に管理し、既存のノートと統合できるため、情報整理のワークフローを改善できる。",
+      "github_repo": "jackieboomboomboom/KeepThread",
+      "tags": [
+        "Obsidian",
+        "AIチャット",
+        "Chrome拡張機能"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 80,
+      "score_reason": "AIチャットの利用が広がる中で、その履歴をローカルのナレッジベースと連携させる具体的なソリューションを提供しており、プライバシーと利便性を両立させる技術として評価できるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
       "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
       "source": "はてなブックマーク",
@@ -597,7 +823,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 65
+      "hatena_count": 118
     },
     {
       "title": "Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)",
@@ -642,6 +868,74 @@
       "analysis_status": "ok",
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "セルフホスト型ソフトウェア開発ファクトリー",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:36:19+00:00",
+      "hn_score": 95,
+      "hn_comments": 41,
+      "reading_min": 13,
+      "summary": "筆者は、自身のMacBookの負荷軽減とバッテリー問題解決のため、自宅にセルフホスト型のソフトウェア開発環境を構築しました。\nVPN経由でアクセスし、LLMエージェントを24時間稼働させることで、開発作業をオフロードしています。\nハードウェア、ネットワーキング、仮想化、ソフトウェア、ハーネスの各層について詳細に解説されています。",
+      "actionable_takeaway": "ローカル環境の負荷が高い開発者は、自宅サーバーやクラウドを活用したセルフホスト型開発環境を検討し、AIエージェントの導入による作業自動化の可能性を探るべきです。",
+      "tags": [
+        "セルフホスト",
+        "開発環境",
+        "AIエージェント"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "個人の開発効率向上とAI活用を組み合わせた実践的なアプローチであり、多くのエンジニアにとって参考になる情報が含まれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ゲーム理論×シミュレーション: 囚人のジレンマの終了条件と Rust による実装",
+      "url": "https://zenn.dev/akitenkrad/articles/d686aa9761d6e5",
+      "source": "Zenn",
+      "published": "2026-11-29T23:00:05+00:00",
+      "reading_min": 34,
+      "summary": "本記事は、繰り返し囚人のジレンマにおける「終了条件」が戦略に与える影響をゲーム理論とシミュレーションで分析しています。\nプレイヤーが繰り返しの終わりを知っているかどうかで、協力関係の維持や合理的な選択が変化することをRustで実装し検証。\nReplicator Dynamics（複製子動学）を用いて、集団における戦略の進化動態を数値的に計算する手法も紹介されています。",
+      "actionable_takeaway": "ゲーム理論やシミュレーションに興味のあるエンジニアは、Rustで囚人のジレンマの終了条件を変えたシミュレーションを実装し、戦略の進化動態を分析してみることを推奨します。",
+      "tags": [
+        "ゲーム理論",
+        "Rust",
+        "シミュレーション"
+      ],
+      "category": "その他",
+      "score": 75,
+      "score_reason": "ゲーム理論とRustによる実践的なシミュレーションは、アルゴリズム設計やAI戦略の理解に役立つため、一定の技術的価値がある。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Rocket.new（または任意のAIアプリビルダー）からアプリを移行する：技術的チェックリスト",
+      "url": "https://dev.to/hugo_rus_630dd942fcf7cc62/migrating-an-app-off-rocketnew-or-any-ai-app-builder-the-technical-checklist-5gmb",
+      "source": "Dev.to",
+      "published": "2026-11-30T05:38:49+00:00",
+      "reading_min": 7,
+      "summary": "AIアプリビルダーで作成したアプリを別のプラットフォームに移行する際の技術的なチェックリストが提供されている。\n移行作業では、ID、署名、ユーザーアカウント、データ、プッシュ通知、アプリ内課金などをユーザーに気づかれずに引き継ぐ必要がある。\n特に、アプリのバンドルIDやパッケージ名を維持し、ビルド番号を上げて更新としてリリースすること、開発者アカウントの管理が重要とされている。",
+      "actionable_takeaway": "AIアプリビルダーで開発したアプリを移行する際は、既存のアプリのバンドルIDとパッケージ名を維持し、ビルド番号を上げて更新としてリリースすることで、ユーザーへの影響を最小限に抑える。",
+      "tags": [
+        "AIアプリ",
+        "移行",
+        "モバイル開発"
+      ],
+      "category": "モバイル",
+      "score": 75,
+      "score_reason": "AIアプリビルダーの利用が増える中で、その後の運用や移行に関する具体的な技術的課題と解決策を提示しており、実用性が高い情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -737,7 +1031,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 111
+      "hatena_count": 141
     },
     {
       "title": "プロフェッショナルな未来は以前とは違う",
@@ -764,6 +1058,72 @@
       "hatena_count": 0
     },
     {
+      "title": "ITエンジニア採用広報入門",
+      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+      "source": "Zenn",
+      "published": "2026-11-29T22:20:36+00:00",
+      "reading_min": 2,
+      "summary": "本書は、ITエンジニア採用広報の立ち上げから運用、実践までを網羅的に解説するガイドブックです。\n採用広報のミッション定義、ターゲット設定、発信基盤構築、テックブログ運用、社外勉強会企画など多岐にわたるテーマを扱います。\n特に、生成AIを活用した記事制作や情報収集の効率化事例も紹介されており、現代の採用広報に役立つ知見が豊富です。",
+      "actionable_takeaway": "IT企業の採用担当者や技術広報担当者は、本書を参考に採用広報戦略を再構築し、特に生成AIの活用事例を自社のコンテンツ制作に導入することを検討してください。",
+      "tags": [
+        "採用広報",
+        "技術広報",
+        "生成AI"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 70,
+      "score_reason": "ITエンジニア採用広報というニッチながら重要な分野で、実践的なノウハウと生成AI活用事例を提供しており、ビジネス面での有用性が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
+      "url": "https://togetter.com/li/2776710",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T01:36:54+00:00",
+      "reading_min": 3,
+      "summary": "AIポップ好きな店長に、プロンプトを細かく指定して作ったAI画像と、簡易的に生成したAI画像を提示したところ、後者が好評だったという事例。\n飲食店での販促物においては、完璧なデザインよりも、食欲をそそるようなインパクトや親しみやすさが重要であることが示唆されている。\nAI画像生成の進化により、ポン出しでも実用的な品質の画像が生成できるようになっている。",
+      "actionable_takeaway": "AI画像生成ツールを使用する際は、完璧な品質を追求するだけでなく、ターゲット層や利用シーンに合わせた「実用性」や「伝わりやすさ」を重視したプロンプト調整を試す。",
+      "tags": [
+        "AI",
+        "画像生成",
+        "マーケティング"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "AI生成コンテンツの実用性とその評価基準について、具体的な事例を通じて示しており、AIツールの活用におけるユーザー視点の重要性を理解する上で参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 95
+    },
+    {
+      "title": "アンチフィッシングChrome拡張機能：検出の仕組み",
+      "url": "https://dev.to/extensionbooster/anti-phishing-chrome-extensions-how-detection-works-112b",
+      "source": "Dev.to",
+      "published": "2026-11-30T05:37:49+00:00",
+      "reading_min": 3,
+      "summary": "アンチフィッシングChrome拡張機能がどのように脅威を検出するのか、その仕組みと限界について解説しています。\nGoogle Safe Browsingだけでは防ぎきれないフィッシング攻撃に対し、拡張機能が用いる3つの主要な検出技術が紹介されています。\n偽装ドメインやホモグリフ攻撃への対策、そして拡張機能を信頼する前に確認すべき点について具体的な示唆が提供されています。",
+      "actionable_takeaway": "アンチフィッシング拡張機能の導入を検討する際は、ブロックリスト、視覚分析、トラフィックルーティングの各検出方法の特性を理解し、信頼できる開発元か確認しましょう。",
+      "tags": [
+        "セキュリティ",
+        "Chrome拡張機能",
+        "フィッシング"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "Chrome拡張機能によるフィッシング対策の現状と課題を具体的に解説しており、ユーザーや開発者にとって実用的な情報であるため評価しました。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "なぜ1ユーロのメール受信箱を販売できないのか",
       "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Hacker News",
@@ -785,7 +1145,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "プロパティレポートディスパッチ — 米国SMSサービス代替案の添付ファイル予算",
@@ -812,6 +1172,28 @@
       "hatena_count": 0
     },
     {
+      "title": "カンファレンスに出てみたい気持ちも失せてきた",
+      "url": "https://sizu.me/syakushinineko/posts/mrh17o7z82bd",
+      "source": "はてなブックマーク",
+      "published": "2026-11-29T21:07:04+00:00",
+      "reading_min": 5,
+      "summary": "筆者はプログラミングの「コードを書く時間」そのものを愛するエンジニア。\nしかし、AIによるコーディングエージェントの台頭により、その「試行錯誤」や「こだわり」が無駄とされる未来に絶望している。\n趣味としてのプログラミングを仕事にすることへの葛藤と、カンファレンス登壇への意欲喪失が語られている。",
+      "actionable_takeaway": "AIによる自動化が進む中で、自身の専門性や「人間ならではの価値」を再定義し、キャリアパスを検討する良い機会と捉えるべき。",
+      "tags": [
+        "AI",
+        "プログラミング",
+        "キャリア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AIの進化がエンジニアの仕事のあり方に与える影響について、個人の感情を交えながらも本質的な問いを投げかけており、多くのエンジニアが共感し得る内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 216
+    },
+    {
       "title": "私はSnapsが大嫌いだ",
       "url": "https://ifuckinghatesnaps.com/",
       "source": "Hacker News",
@@ -831,6 +1213,54 @@
       "analysis_status": "ok",
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "シアノバクテリアが火星のシミュレーション環境に適応可能",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:36:54+00:00",
+      "hn_score": 69,
+      "hn_comments": 19,
+      "reading_min": 1,
+      "summary": "シアノバクテリアが、シミュレーションされた火星環境下で成長と脂質代謝を変化させ、適応できることが示されました。\nこれは、将来の宇宙ミッションにおける生命維持システムや資源生産への応用可能性を示唆しています。\n過酷な環境下での生物の適応能力に関する研究は、宇宙探査の実現可能性を高める上で重要です。",
+      "actionable_takeaway": "本記事は直接的なIT技術ではありませんが、極限環境での生命維持技術は、将来的な宇宙開発におけるAIやロボティクスとの連携が期待されるため、関連技術の動向に注目しておくべきです。",
+      "tags": [
+        "宇宙生物学",
+        "火星",
+        "生命維持"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "IT技術とは直接関係ないが、宇宙開発という将来的な大きなテーマに関連しており、AIやロボティクスとの連携の可能性も秘めているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "オゼンピックが間接的に妊娠率を高め、予期せぬ妊娠を引き起こす",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:42:42+00:00",
+      "hn_score": 82,
+      "hn_comments": 29,
+      "reading_min": 5,
+      "summary": "肥満や糖尿病治療薬として注目されるGLP-1受容体作動薬（オゼンピックなど）が、予期せぬ妊娠増加につながっていると報じられています。\nこれらの薬剤は体重減少を通じて間接的に生殖能力を高める可能性があり、「#Ozempicbabies」という現象がソーシャルメディアで話題になっています。\n妊娠中の薬剤服用リスクはまだ十分に解明されておらず、服用者は注意が必要です。",
+      "actionable_takeaway": "GLP-1受容体作動薬を服用中の女性は、予期せぬ妊娠の可能性を考慮し、避妊計画や医師との相談を徹底すべきです。",
+      "tags": [
+        "医療",
+        "健康",
+        "GLP-1"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "IT技術とは直接関係ないが、社会的な影響が大きく、健康情報として一定の関心を集めるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -902,22 +1332,70 @@
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "数独の隠されたルール",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "Hacker News",
+      "published": "2026-11-30T03:49:48+00:00",
+      "hn_score": 67,
+      "hn_comments": 28,
+      "reading_min": 4,
+      "summary": "数独には「パズルにはただ一つの解がある」という暗黙のルールが存在します。\nこのルールを前提とすることで、「ユニーク・レクタングル」などの高度な解法が導き出されます。\nこれにより、一見解けないパズルも論理的に解くことが可能になります。",
+      "actionable_takeaway": "数独の解法に行き詰まった際は、「ユニーク・レクタングル」などの唯一解の仮定に基づくテクニックを試すことで、新たな視点が得られるかもしれません。",
+      "tags": [
+        "数独",
+        "パズル",
+        "論理的思考"
+      ],
+      "category": "その他",
+      "score": 40,
+      "score_reason": "特定の技術トレンドや実務に直接的な影響は少ないが、論理的思考の面白さを伝える記事として一定の価値があるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "歴史的な五大湖ばら積み貨物船が解体へ",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "source": "Hacker News",
+      "published": "2026-11-28T01:08:30+00:00",
+      "hn_score": 10,
+      "hn_comments": 1,
+      "reading_min": 3,
+      "summary": "五大湖で最も古いばら積み貨物船の一つであった「Michipicoten」が、2024年6月の構造的故障により解体されることになりました。\n1952年に就航し、72年間もの長きにわたり運用されてきた歴史ある船です。\nこの船は、五大湖の海運史における重要な存在であり、その引退は一つの時代の終わりを告げます。",
+      "actionable_takeaway": "本記事はIT技術とは直接関係ありませんが、長期間運用されるシステムのライフサイクルとメンテナンスの重要性について、異なる分野からの示唆として捉えることができます。",
+      "tags": [
+        "海運",
+        "歴史",
+        "インフラ"
+      ],
+      "category": "その他",
+      "score": 20,
+      "score_reason": "IT技術ニュースとしては直接的な関連性が低く、エンジニアの実務への影響も限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T14:45:27.539957+09:00",
+      "first_seen": "2026-11-30T14:45:27.539957+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-11-30T06:45:20.641614+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-11-30T14:45:27.539957+09:00",
     "summary_lines": [
-      "大規模な認証情報流出が報告され、サイバーセキュリティの脅威が深刻化しています。",
-      "AI分野ではVLMバックドアやエッジAIの性能最適化、ソフトウェアファクトリー構築が注目されます。",
-      "Webブラウザの新規開発や情報漏えい対策、フェイルオーバーの重要性も報じられています。"
+      "約20億件の認証情報流出が発覚し、サイバーセキュリティの脅威が深刻化しています。",
+      "AI分野ではVLMバックドアやエッジAIの性能最適化、AIエージェントの堅牢性が注目されます。",
+      "Webブラウザ「Ladybird」のアルファ版公開やポスト量子暗号の採用検討など、基盤技術の進化も進んでいます。"
     ],
     "focus_tags": [
-      "Cybersecurity",
-      "AI Security",
-      "Software Factory",
-      "Edge AI",
-      "Data Breach"
+      "サイバーセキュリティ",
+      "AI",
+      "情報漏えい",
+      "Webブラウザ",
+      "暗号"
     ]
   }
 }

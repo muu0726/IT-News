@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
     <item>
       <title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定</title>
       <link>https://www.publickey1.jp/blog/26/aiai_1.html</link>
@@ -35,6 +35,13 @@
       <pubDate>Sun, 29 Nov 2026 21:38:52 +0000</pubDate>
     </item>
     <item>
+      <title>LangGraph、OpenAI Agents SDK、CrewAIにDBコミット後の502エラーを注入してみた — 何が壊れたか</title>
+      <link>https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</link>
+      <guid isPermaLink="false">https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</guid>
+      <description>[Score: 90] AIエージェントフレームワーク（LangGraph, OpenAI Agents SDK, CrewAI）が、データベースコミット後のHTTP 502エラー発生時にどのように振る舞うかを検証した記事です。 / LangGraphとOpenAI Agents SDKは冪等性キーがないため、502エラー時に二重注文が発生する可能性があることが示されました。 / CrewAIはループガードとキャッシュにより二重注文を防ぎましたが、APIが何も書き込む前に503エラーを返した場合の挙動に課題があることが指摘されています。 [実務示唆: AIエージェントを本番環境で利用する際は、分散システム障害時の冪等性確保が重要です。ツール呼び出しにIdempotency-Keyを付与するなどの対策を検討しましょう。] [GitHub: evhu/agent-fault-check] (Source: Dev.to)</description>
+      <pubDate>Mon, 30 Nov 2026 05:37:02 +0000</pubDate>
+    </item>
+    <item>
       <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
       <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
       <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
@@ -47,6 +54,13 @@
       <guid isPermaLink="false">https://azukiazusa.dev/blog/mastra-factory-software-factory/</guid>
       <description>[Score: 88] AIエージェントとワークフローを組み合わせた「ソフトウェアファクトリー」の概念が注目されています。 / Mastra Factoryは、このソフトウェアファクトリーを構築するためのオープンソース環境です。 / GitHub IssueからPRマージまでをエージェントが自律的に進める様子が紹介されており、ベータ版として公開されています。 [実務示唆: Mastra Factoryのようなオープンソースのソフトウェアファクトリー環境を試用し、AIエージェントによる開発プロセスの自動化が自社のワークフローにどう適用できるか検証することを推奨します。] [GitHub: mastra-ai/factory] (Source: はてなブックマーク)</description>
       <pubDate>Sun, 29 Nov 2026 10:58:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI にデータを丸ごと読ませてない？</title>
+      <link>https://zenn.dev/motimotinotch/articles/afa2b7300c7680</link>
+      <guid isPermaLink="false">https://zenn.dev/motimotinotch/articles/afa2b7300c7680</guid>
+      <description>[Score: 88] AIに大量のデータを丸ごと読ませるのではなく、「Just In Time (JIT)」の考え方で必要な情報だけを読ませる効率的な方法を提案しています。 / リポジトリの情報をAIに分析させる際、README全体ではなく、スクリプトで生成した要約やタグ付きの目次を利用することで、トークン量と精度を改善。 / Anthropicの「effective context engineering for AI agents」の概念に基づき、AIがツールを使って必要な時に必要な情報を取得するアプローチを実践しています。 [実務示唆: AIエージェントに大量のデータを処理させる際は、JITの原則に基づき、事前に情報を整理・要約するスクリプトやツールを導入し、AIが最小限のコンテキストで判断できるよう工夫してください。] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 10:32:36 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
@@ -70,6 +84,13 @@
       <pubDate>Sun, 29 Nov 2026 21:39:09 +0000</pubDate>
     </item>
     <item>
+      <title>Claudeと私で準惑星候補を発見</title>
+      <link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
+      <guid isPermaLink="false">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</guid>
+      <description>[Score: 85] AIアシスタントClaudeの助けを借りて、太陽系で50番目に大きい準惑星候補が発見されました。 / Rubin天文台の2025年のデータから痕跡が見つかり、Claudeが軌道コードのバグを発見したことで、過去のアーカイブ画像からも存在が確認されました。 / この天体は12年間も公開アーカイブに存在しており、その大きさから準惑星の地位にある可能性が高いとされています。 [実務示唆: AIは科学的発見のプロセスを加速させる強力なツールであり、データ分析やコードデバッグにおいてAIを活用することで、新たな発見や効率化が期待できます。] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 23:39:37 +0000</pubDate>
+    </item>
+    <item>
       <title>AI時代の遊びの芸術</title>
       <link>https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
       <guid isPermaLink="false">https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
@@ -89,27 +110,6 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid>
       <description>[Score: 80] AIエージェントと外部ツールを接続するプロトコルMCP（Model Context Protocol）の仕様アップデートが、今後は毎年3月と9月の半年ごとに定期的に行われると発表されました。 / これにより、MCPを利用するAIエージェント開発者やSDK開発者は、より計画的にアップデートに対応できるようになります。 / ロードマップも公開され、開発計画の透明性が向上します。 [実務示唆: MCPを利用するAIエージェントやツール開発者は、今後の3月と9月の定期アップデートに備え、開発計画に組み込み、安定版SDKのリリースに合わせて対応を進めるべきです。] (Source: Publickey)</description>
       <pubDate>Sun, 29 Nov 2026 15:08:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜</title>
-      <link>https://zenn.dev/algomatic/articles/ece749a7e3cb24</link>
-      <guid isPermaLink="false">https://zenn.dev/algomatic/articles/ece749a7e3cb24</guid>
-      <description>[Score: 78] AI時代に注目される「オントロジー」について、その複雑な概念を4つのレイヤーで整理して解説しています。 / オントロジーは、哲学用語から派生し、情報科学では「何が存在し、それらがどう関係するか」を定義するものです。 / 特に、データの型や関係性を定義することで、AIが企業のデータを「文脈」として理解する上で重要な役割を果たすと説明されています。 [実務示唆: AI活用を深めるために、自社のデータ構造をオントロジーの概念を用いて整理し、データ間の関係性を明確に定義することで、AIのデータ理解度向上と活用範囲拡大を図るべきです。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 26 Nov 2026 08:54:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Antigravity ACPのカスタムエージェントがトークンあたりのクォータを4倍消費する問題</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
-      <description>[Score: 70] Google Antigravity CLIのバージョン1.5.17において、カスタムエージェントを使用するとGeminiの週次および5時間クォータが1.5.16と比較して4倍消費される問題が報告されました。 / デフォルトエージェントではこの問題は発生せず、1.5.17のリリースノートにも4倍消費に関する記載はありません。 / この問題は、カスタムエージェントの利用コストに大きな影響を与える可能性があります。 [実務示唆: Google Antigravity CLIでカスタムエージェントを使用している場合、バージョン1.5.17へのアップデートは避け、クォータ消費量を注意深く監視してください。] [GitHub: google-antigravity/antigravity-cli] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft 365 CopilotでSkillが使えない環境でも無理やりSkillを使う方法</title>
-      <link>https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] Microsoft 365 CopilotでSkill機能が使えない環境でも、カスタム指示とOneDriveを組み合わせることで、疑似的なSkill機能を実現する方法が解説されています。 / OneDriveにSkill本体を格納し、カスタム指示にはSkillを探して読み込むための指示だけを記述することで、Skillの管理と拡張が容易になります。 / 本記事は2026年11月時点の構成案であり、公式機能ではないため注意が必要です。 [実務示唆: Microsoft 365 CopilotのSkill機能が制限されている場合でも、カスタム指示とOneDriveを活用して独自のナレッジベースを構築し、AIの応答精度を向上させましょう。] (Source: Qiita)</description>
-      <pubDate>Sat, 28 Nov 2026 13:06:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

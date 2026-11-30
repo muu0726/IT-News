@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
     <item>
       <title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定</title>
       <link>https://www.publickey1.jp/blog/26/aiai_1.html</link>
@@ -70,6 +70,34 @@
       <pubDate>Sun, 29 Nov 2026 21:38:52 +0000</pubDate>
     </item>
     <item>
+      <title>ポスト量子暗号の採用</title>
+      <link>https://radar.cloudflare.com/post-quantum</link>
+      <guid isPermaLink="false">https://radar.cloudflare.com/post-quantum</guid>
+      <description>[Score: 90] ポスト量子暗号は、量子コンピュータによる既存暗号の解読リスクに対処するための次世代暗号技術です。 / Cloudflareがその採用状況について分析しており、セキュリティの未来を形作る重要な動きとなっています。 / 企業や組織は、将来的なセキュリティ脅威に備え、ポスト量子暗号への移行計画を検討する必要があります。 [実務示唆: 量子コンピュータの進化を見据え、既存システムの暗号化方式が将来的に安全であるか評価し、ポスト量子暗号への移行計画を早期に策定・検証を開始することを推奨します。] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 23:31:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する</title>
+      <link>https://zenn.dev/jay_gatsby/articles/c237e520809158</link>
+      <guid isPermaLink="false">https://zenn.dev/jay_gatsby/articles/c237e520809158</guid>
+      <description>[Score: 90] DDD（ドメイン駆動設計）において、複数の集約を更新する際にPrismaのトランザクションを引数で引き回す問題に対する解決策を提示しています。 / @nestjs-cls/transactionalライブラリを使用することで、ユースケースメソッドに@Transactional()を付与するだけでトランザクション管理が可能になります。 / これにより、Prismaの型がドメイン層に漏れ出すことなく、クリーンなアーキテクチャを維持しつつ複数の集約を安全に更新する方法が解説されています。 [実務示唆: NestJSとPrismaを使用し、DDDで複数の集約を更新する際は、@nestjs-cls/transactionalの導入を検討し、トランザクションの引き回し問題を解決してください。] [GitHub: gatsby-j/nestjs-prisma-transactional-sample] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 16:08:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請</title>
+      <link>https://japan.cnet.com/article/35255575/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35255575/</guid>
+      <description>[Score: 90] 元デジタル相の平将明氏が、AIがRSAなどの公開鍵暗号を破る方法を見つけたとの未確認情報を受け、日本政府に対応準備を要請した。 / 科学誌Natureが複数の研究者の発言を報じたもので、詳細は不明だが、米国などの同盟国との連携強化も求めている。 / 日本政府は量子コンピューター対策として、2035年までに耐量子計算機暗号（PQC）への移行を目指す方針を既に示している。 [実務示唆: 現行の暗号技術に依存するシステムを持つ企業は、最新の暗号技術動向を注視し、耐量子計算機暗号（PQC）への移行計画を早期に検討・策定することが推奨される。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 30 Nov 2026 01:56:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>LangGraph、OpenAI Agents SDK、CrewAIにDBコミット後の502エラーを注入してみた — 何が壊れたか</title>
+      <link>https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</link>
+      <guid isPermaLink="false">https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</guid>
+      <description>[Score: 90] AIエージェントフレームワーク（LangGraph, OpenAI Agents SDK, CrewAI）が、データベースコミット後のHTTP 502エラー発生時にどのように振る舞うかを検証した記事です。 / LangGraphとOpenAI Agents SDKは冪等性キーがないため、502エラー時に二重注文が発生する可能性があることが示されました。 / CrewAIはループガードとキャッシュにより二重注文を防ぎましたが、APIが何も書き込む前に503エラーを返した場合の挙動に課題があることが指摘されています。 [実務示唆: AIエージェントを本番環境で利用する際は、分散システム障害時の冪等性確保が重要です。ツール呼び出しにIdempotency-Keyを付与するなどの対策を検討しましょう。] [GitHub: evhu/agent-fault-check] (Source: Dev.to)</description>
+      <pubDate>Mon, 30 Nov 2026 05:37:02 +0000</pubDate>
+    </item>
+    <item>
       <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
       <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
       <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
@@ -82,6 +110,13 @@
       <guid isPermaLink="false">https://azukiazusa.dev/blog/mastra-factory-software-factory/</guid>
       <description>[Score: 88] AIエージェントとワークフローを組み合わせた「ソフトウェアファクトリー」の概念が注目されています。 / Mastra Factoryは、このソフトウェアファクトリーを構築するためのオープンソース環境です。 / GitHub IssueからPRマージまでをエージェントが自律的に進める様子が紹介されており、ベータ版として公開されています。 [実務示唆: Mastra Factoryのようなオープンソースのソフトウェアファクトリー環境を試用し、AIエージェントによる開発プロセスの自動化が自社のワークフローにどう適用できるか検証することを推奨します。] [GitHub: mastra-ai/factory] (Source: はてなブックマーク)</description>
       <pubDate>Sun, 29 Nov 2026 10:58:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI にデータを丸ごと読ませてない？</title>
+      <link>https://zenn.dev/motimotinotch/articles/afa2b7300c7680</link>
+      <guid isPermaLink="false">https://zenn.dev/motimotinotch/articles/afa2b7300c7680</guid>
+      <description>[Score: 88] AIに大量のデータを丸ごと読ませるのではなく、「Just In Time (JIT)」の考え方で必要な情報だけを読ませる効率的な方法を提案しています。 / リポジトリの情報をAIに分析させる際、README全体ではなく、スクリプトで生成した要約やタグ付きの目次を利用することで、トークン量と精度を改善。 / Anthropicの「effective context engineering for AI agents」の概念に基づき、AIがツールを使って必要な時に必要な情報を取得するアプローチを実践しています。 [実務示唆: AIエージェントに大量のデータを処理させる際は、JITの原則に基づき、事前に情報を整理・要約するスクリプトやツールを導入し、AIが最小限のコンテキストで判断できるよう工夫してください。] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 10:32:36 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
@@ -110,41 +145,6 @@
       <guid isPermaLink="false">https://bencane.com/posts/2026-11-25-failover-often/</guid>
       <description>[Score: 85] バックアップと同様に、フェイルオーバーも頻繁にテストしないと、いざという時に機能しない可能性があります。 / アイドル状態の環境では、データベース接続の陳腐化やファイアウォールルールの変更など、問題が undetected のまま蓄積されることがあります。 / 本番トラフィックを切り替える前に、定期的にフェイルオーバーを実践し、潜在的な問題を早期に発見することが重要です。 [実務示唆: ウォームスタンバイ環境を持つシステムでは、定期的にフェイルオーバーテストを実施し、接続や設定の陳腐化がないか確認することを推奨します。] (Source: Hacker News)</description>
       <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道</title>
-      <link>https://zenn.dev/yoss_k3/articles/138243d2bea924</link>
-      <guid isPermaLink="false">https://zenn.dev/yoss_k3/articles/138243d2bea924</guid>
-      <description>[Score: 85] オンプレミスのレガシーアプリをコンテナ化・クラウド移行する際、Fargateではホスト名固定の要件を満たせないケースがあることが判明しました。 / ライセンス認証がホスト名に紐づくアプリの場合、Fargateではタスク入れ替え時に認証が求められる問題が発生します。 / ECS on EC2のbridgeモードを利用することで、ホスト名を固定しつつコンテナ管理のメリットを享受できることが示されました。 [実務示唆: レガシーアプリをコンテナ化する際、ホスト名固定などの特殊要件がある場合は、FargateだけでなくECS on EC2のbridgeモードも選択肢として検討し、要件に合った構成を選定してください。] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 03:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title>
-      <link>https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 85] 学生エンジニアがReactやNext.jsなどの特定の技術スタックに偏りがちな現状に対し、筆者は警鐘を鳴らしています。 / Spring Bootのような企業向けシステムで広く利用される技術の重要性を説き、技術選定の際には「なぜその技術を選ぶのか」を深く考えるべきだと主張しています。 / 世の中のITシステムは多様であり、流行りの技術だけでなく、幅広い知識と深い思考力がエンジニアには求められることを示唆しています。 [実務示唆: 流行りの技術だけでなく、Spring Bootのようなエンタープライズ分野で広く使われる技術にも目を向け、技術選定の背景や役割を理解するよう努めましょう。] (Source: Qiita)</description>
-      <pubDate>Sun, 29 Nov 2026 07:48:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>ソフトウェアファクトリーと信頼 - every Tech Blog</title>
-      <link>https://tech.every.tv/entry/2026/11/28/090000</link>
-      <guid isPermaLink="false">https://tech.every.tv/entry/2026/11/28/090000</guid>
-      <description>[Score: 85] エブリー社がAI活用を個人から組織レベルへ引き上げるため、「ソフトウェアファクトリー」の導入を進めています。 / これはAIエージェントがissueの整理からPR作成までを担い、開発プロセスを効率化する仕組みです。 / CTOは、開発時間の短縮、品質の均一化、人の役割の変化（What/Whyに注力）をその重要性として挙げています。 [実務示唆: AIエージェントによるソフトウェアファクトリー導入を検討し、開発プロセスの自動化と効率化、および人の役割の変化に対応する準備を進めるべきです。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 28 Nov 2026 12:44:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>LLMのファインチューニングとは何か、そしていつ必要か？</title>
-      <link>https://dev.to/viswaretas_kotra/what-is-fine-tuning-an-llm-and-when-do-you-need-it-4nb4</link>
-      <guid isPermaLink="false">https://dev.to/viswaretas_kotra/what-is-fine-tuning-an-llm-and-when-do-you-need-it-4nb4</guid>
-      <description>[Score: 85] LLMのファインチューニングとは、事前に学習済みのモデルを少量の独自のデータで追加学習させ、モデルの振る舞いを特定のタスクに合わせるプロセスです。 / モデルが十分な知識を持っているにもかかわらず、プロンプトだけでは修正できない振る舞いの問題がある場合にファインチューニングが必要となります。 / ファインチューニングはモデルの重みを変更し、特定の形式、トーン、判断を学習させますが、頻繁に変わる事実を教えるのには適しておらず、その場合はRAGが推奨されます。 [実務示唆: LLMの挙動が期待と異なる場合、プロンプトエンジニアリングで解決できない場合は、少量のデータでファインチューニングを検討し、コストと効果を評価すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 21:39:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI時代の遊びの芸術</title>
-      <link>https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
-      <guid isPermaLink="false">https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
-      <description>[Score: 80] AI時代における「遊び」の重要性、特にGitHub Universeのハッカブルなカンファレンスバッジを例に挙げています。 / 子供の頃の遊びが問題解決能力やエンジニアリングスキルを育むように、AI時代も試行錯誤の機会が増えていると指摘。 / GitHubのOctoverseレポートでは、プルリクエストの40%がAIエージェントによって開始されていることが示され、AIとの協調開発の進展が語られています。 [実務示唆: AIが開発プロセスに深く関与する現代において、遊び心を持って新しい技術やツールを試行錯誤し、創造的な問題解決能力を養うことが、エンジニアとしての成長に不可欠であることを認識しましょう。] [GitHub: github/universe-badge] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

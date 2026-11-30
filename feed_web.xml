@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
     <item>
       <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
       <link>https://www.publickey1.jp/blog/26/post_310.html</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
       <description>[Score: 90] ゼロからレンダリングエンジン「LibWeb」とJavaScriptエンジン「LibJS」を開発しているWebブラウザ「Ladybird」がアルファ版に到達しました。 / 元GitHub創業者らが設立した「Ladybird Browser Initiative」が開発を主導しており、既存エンジンのフォークではない点が特徴です。 / MacとLinuxで利用可能で、今後Windows版も計画されていますが、まだクラッシュする可能性があり、セキュリティ検証も呼びかけられています。 [実務示唆: 新しいWebブラウザ「Ladybird」のアルファ版をMacまたはLinux環境で試用し、そのレンダリングやJavaScript実行の互換性、パフォーマンス、潜在的な脆弱性を検証し、フィードバックを提供することを検討すべきです。] [GitHub: LadybirdBrowser/ladybird] (Source: Publickey)</description>
       <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する</title>
+      <link>https://zenn.dev/jay_gatsby/articles/c237e520809158</link>
+      <guid isPermaLink="false">https://zenn.dev/jay_gatsby/articles/c237e520809158</guid>
+      <description>[Score: 90] DDD（ドメイン駆動設計）において、複数の集約を更新する際にPrismaのトランザクションを引数で引き回す問題に対する解決策を提示しています。 / @nestjs-cls/transactionalライブラリを使用することで、ユースケースメソッドに@Transactional()を付与するだけでトランザクション管理が可能になります。 / これにより、Prismaの型がドメイン層に漏れ出すことなく、クリーンなアーキテクチャを維持しつつ複数の集約を安全に更新する方法が解説されています。 [実務示唆: NestJSとPrismaを使用し、DDDで複数の集約を更新する際は、@nestjs-cls/transactionalの導入を検討し、トランザクションの引き回し問題を解決してください。] [GitHub: gatsby-j/nestjs-prisma-transactional-sample] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 16:08:10 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -42,6 +49,20 @@
       <pubDate>Sun, 29 Nov 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
+      <title>作って学ぶ Void のしくみ</title>
+      <link>https://zenn.dev/morinokami/books/how-void-works</link>
+      <guid isPermaLink="false">https://zenn.dev/morinokami/books/how-void-works</guid>
+      <description>[Score: 85] 本書は、Vite、Cloudflare Workers、Honoを組み合わせたフレームワーク「Void」の仕組みを解説する技術書です。 / 開発サーバー、ルーティング、SSR、ハイドレーション、型安全性、ビルド・デプロイまで、Voidの主要な要素を網羅的に学べます。 / Cloudflare Workersを活用したモダンなWeb開発に興味があるエンジニアにとって実践的な内容となっています。 [実務示唆: Cloudflare WorkersとViteを使ったモダンなWeb開発に興味があるエンジニアは、本書を参考に独自のフレームワーク構築や既存プロジェクトへの応用を検討してください。] (Source: Zenn)</description>
+      <pubDate>Sun, 29 Nov 2026 23:51:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chrome MV3でロスレスなインプレイスAIチャット -&gt; Obsidian同期を構築する方法（ゼロクラウド、なし）</title>
+      <link>https://dev.to/jackieboomboomboom/how-i-built-lossless-in-place-ai-chat-obsidian-sync-in-chrome-mv3-zero-cloud-no--b6g</link>
+      <guid isPermaLink="false">https://dev.to/jackieboomboomboom/how-i-built-lossless-in-place-ai-chat-obsidian-sync-in-chrome-mv3-zero-cloud-no--b6g</guid>
+      <description>[Score: 80] ChatGPT、ClaudeなどのAIチャットの会話を、Obsidianにローカルでロスレス同期する方法が解説されている。 / Chrome MV3拡張機能「KeepThread」を使用し、File System Access APIを活用することで、クラウドやバックエンドサーバーなしで実現。 / 既存のMarkdownファイルを上書きせず、HTMLコメント境界内にAIトランスクリプトをラップし、手書きブロックやYAMLキー、タグを保持する。 [実務示唆: Obsidianユーザーは、KeepThread拡張機能を利用することで、AIチャットの会話履歴をローカル環境で効率的に管理し、既存のノートと統合できるため、情報整理のワークフローを改善できる。] [GitHub: jackieboomboomboom/KeepThread] (Source: Dev.to)</description>
+      <pubDate>Mon, 30 Nov 2026 05:38:26 +0000</pubDate>
+    </item>
+    <item>
       <title>Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)</title>
       <link>https://zenn.dev/5x4x7/articles/d02753e9a6974d</link>
       <guid isPermaLink="false">https://zenn.dev/5x4x7/articles/d02753e9a6974d</guid>
@@ -54,6 +75,13 @@
       <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 75] ドラマ「VIVANT」をパロディし、1000万ドルを1億ドルと誤送金してしまうシステムをAWS（API Gateway, Lambda, DynamoDB）とTerraformで構築する手順を解説しています。 / 誤送金の原因は、コード自体は問題なく、IAMロールの環境変数UNITの値を変更することで金額を操作するという、コード外の仕込みにあると説明されています。 / 本記事は検証用AWS環境での実施であり、セキュリティ上の脆弱性を意図的に作り出すことで、システム設計における潜在的なリスクを学ぶことを目的としています。 [実務示唆: システム開発ではコードレビューだけでなく、環境変数やIAMポリシーといったコード外の設定が意図しない脆弱性や誤動作を引き起こす可能性があるため、包括的なセキュリティレビューを徹底しましょう。] (Source: Qiita)</description>
       <pubDate>Sun, 29 Nov 2026 04:40:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>セルフホスト型ソフトウェア開発ファクトリー</title>
+      <link>https://kudmitry.com/articles/self-hosted-software-development-factory/</link>
+      <guid isPermaLink="false">https://kudmitry.com/articles/self-hosted-software-development-factory/</guid>
+      <description>[Score: 75] 筆者は、自身のMacBookの負荷軽減とバッテリー問題解決のため、自宅にセルフホスト型のソフトウェア開発環境を構築しました。 / VPN経由でアクセスし、LLMエージェントを24時間稼働させることで、開発作業をオフロードしています。 / ハードウェア、ネットワーキング、仮想化、ソフトウェア、ハーネスの各層について詳細に解説されています。 [実務示唆: ローカル環境の負荷が高い開発者は、自宅サーバーやクラウドを活用したセルフホスト型開発環境を検討し、AIエージェントの導入による作業自動化の可能性を探るべきです。] (Source: Hacker News)</description>
+      <pubDate>Sun, 29 Nov 2026 23:36:19 +0000</pubDate>
     </item>
     <item>
       <title>プロパティレポートディスパッチ — 米国SMSサービス代替案の添付ファイル予算</title>
