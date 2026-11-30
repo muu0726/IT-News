@@ -4,7 +4,7 @@
  * その他静的アセット: Cache First
  */
 
-const CACHE_NAME = 'itinfohub-v12';
+const CACHE_NAME = 'itinfohub-v13';
 
 const PRECACHE_URLS = [
   './',
@@ -13,6 +13,8 @@ const PRECACHE_URLS = [
   './shared.css',
   './shared.js',
   './manifest.json',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
 ];
 
 // Install: precache core files
@@ -66,9 +68,11 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (!url.protocol.startsWith('http')) return;
 
-  // 大容量の全期間検索インデックス・日次個別アーカイブはキャッシュ肥大防止のため Network Only (skipCache)
+  // 大容量の全期間検索インデックス・日次個別アーカイブ・全件ガジェットJSONはキャッシュ肥大防止のため Network Only (skipCache)
   const isLargeArchiveData =
     url.pathname.endsWith('/archive/search_index.json') ||
+    url.pathname.endsWith('/archive/search_index_30d.json') ||
+    url.pathname.endsWith('/gadgets.json') ||
     /\/archive\/\d{4}-\d{2}-\d{2}\.json$/.test(url.pathname);
 
   // HTML（ナビゲーション）・同一オリジンの CSS/JS/JSON/XML データは Network First

@@ -137,7 +137,9 @@ class _FakeResp:
 
 def _capture_gemini_payload(monkeypatch, model):
     captured = {}
-    def fake_post(url, json=None, timeout=None):
+    def fake_post(url, json=None, headers=None, timeout=None):
+        assert "key=" not in url
+        assert headers == {"x-goog-api-key": "dummy-key"}
         captured["payload"] = json
         return _FakeResp()
     monkeypatch.setattr(gather, "GEMINI_MODEL", model)
@@ -235,7 +237,9 @@ def test_extract_main_text_falls_back_to_ogp_and_json_ld():
 def test_call_gemini_rest_passes_response_schema(monkeypatch):
     captured = {}
 
-    def fake_post(url, json=None, timeout=None):
+    def fake_post(url, json=None, headers=None, timeout=None):
+        assert "key=" not in url
+        assert headers == {"x-goog-api-key": "dummy-key"}
         captured["payload"] = json
         return _FakeResp()
 
@@ -697,7 +701,9 @@ def test_call_gemini_rest_retries_on_json_parse_failure(monkeypatch, sleeps):
 
     idx = {"i": 0}
 
-    def fake_post(url, json=None, timeout=None):
+    def fake_post(url, json=None, headers=None, timeout=None):
+        assert "key=" not in url
+        assert headers == {"x-goog-api-key": "dummy-key"}
         r = _Resp(responses[idx["i"]])
         idx["i"] += 1
         return r
@@ -801,7 +807,9 @@ def test_fetch_embeddings_chunks_over_batch_limit(monkeypatch, sleeps):
         def json(self):
             return {"embeddings": [{"values": [1.0, 0.0]} for _ in range(self._n)]}
 
-    def fake_post(url, json=None, timeout=None):
+    def fake_post(url, json=None, headers=None, timeout=None):
+        assert "key=" not in url
+        assert headers == {"x-goog-api-key": "dummy-key"}
         n = len(json["requests"])
         batch_sizes.append(n)
         return _EmbedResp(n)
@@ -1004,7 +1012,9 @@ def test_fetch_embeddings_retries_on_429(monkeypatch, sleeps):
         def json(self):
             return {"embeddings": [{"values": [0.1, 0.2]}]}
 
-    def fake_post(url, json=None, timeout=None):
+    def fake_post(url, json=None, headers=None, timeout=None):
+        assert "key=" not in url
+        assert headers == {"x-goog-api-key": "dummy-key"}
         calls["n"] += 1
         return _Resp429() if calls["n"] == 1 else _Resp200()
 
@@ -1022,6 +1032,7 @@ def test_save_results_uses_run_at_date_for_archive(monkeypatch, tmp_path):
     monkeypatch.setattr(gather, "DATA_FILE", str(data_file))
     monkeypatch.setattr(gather, "ARCHIVE_DIR", str(arch_dir))
     monkeypatch.setattr(gather, "SEARCH_INDEX_FILE", str(arch_dir / "search_index.json"))
+    monkeypatch.setattr(gather, "SEARCH_INDEX_30D_FILE", str(arch_dir / "search_index_30d.json"))
     monkeypatch.setattr(gather, "TRENDS_FILE", str(arch_dir / "trends_30d.json"))
 
     run_at = "2026-10-15T23:59:50+09:00"
@@ -1139,7 +1150,7 @@ def test_analyze_with_gemini_maps_fields_handles_missing_and_timeout(monkeypatch
     t_state = {"now": 100.0}
     monkeypatch.setattr(gather.time, "monotonic", lambda: t_state["now"])
 
-    def fake_gemini(prompt, key, response_schema=None, deadline=None):
+    def fake_gemini(prompt, key, response_schema=None, deadline=None, system_instruction=None):
         t_state["now"] = 120.0  # 1バッチ後に全体タイムアウト超過させる
         return [{
             "id": 0,
@@ -1234,6 +1245,89 @@ def test_notify_from_saved_exits_nonzero_on_notification_failure(monkeypatch, tm
     with pytest.raises(SystemExit) as exc_info2:
         gather.notify_from_saved()
     assert exc_info2.value.code == 1
+
+
+def test_sanitize_log_text_redacts_key_and_secret():
+    msg = "Error at https://api.example.com/v1?key=AIzaSecret123&alt=json with secret token my-super-secret"
+    out = gather._sanitize_log_text(msg, secret="my-super-secret")
+    assert "AIzaSecret123" not in out
+    assert "my-super-secret" not in out
+    assert "key=[REDACTED]" in out
+    assert "[REDACTED]" in out
+
+
+def test_is_safe_public_url_blocks_private_and_non_http(monkeypatch):
+    assert gather._is_safe_public_url("http://localhost/a") is False
+    assert gather._is_safe_public_url("http://127.0.0.1/a") is False
+    assert gather._is_safe_public_url("http://169.254.169.254/latest/meta-data") is False
+    assert gather._is_safe_public_url("http://10.0.0.1/internal") is False
+    assert gather._is_safe_public_url("file:///etc/passwd") is False
+
+    import socket
+    monkeypatch.setattr(
+        gather.socket,
+        "getaddrinfo",
+        lambda host, port, proto=0: [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("127.0.0.1", 80))],
+    )
+    assert gather._is_safe_public_url("https://internal.example.test/post") is False
+
+    assert gather._is_safe_public_url("https://93.184.216.34/post") is True
+
+
+def test_is_allowed_by_robots_respects_disallow(monkeypatch):
+    gather._robots_cache.clear()
+    monkeypatch.setattr(gather, "_is_safe_public_url", lambda url: True)
+    monkeypatch.setenv("RESPECT_ROBOTS_TXT", "1")
+
+    class _RobotsResp:
+        status_code = 200
+        text = "User-agent: *\nDisallow: /private/\n"
+
+    monkeypatch.setattr(gather.requests, "get", lambda url, headers=None, timeout=None: _RobotsResp())
+    assert gather._is_allowed_by_robots("https://example.org/private/a") is False
+    assert gather._is_allowed_by_robots("https://example.org/public/a") is True
+    gather._robots_cache.clear()
+
+
+def test_build_batch_prompt_uses_xml_isolation_and_source_basis():
+    chunk = [
+        {
+            "title": "AI & <Security> Update",
+            "source": "TechCrunch",
+            "_body": "",
+            "_rss_excerpt": "Summary <script>alert(1)</script> text",
+        }
+    ]
+    prompt = gather.build_batch_prompt(chunk)
+    assert '<article id="0">' in prompt
+    assert "<source_basis>excerpt</source_basis>" in prompt
+    assert "&lt;script&gt;alert(1)&lt;/script&gt;" in prompt
+    assert "AI &amp; &lt;Security&gt; Update" in prompt
+    assert "scoring" in gather.BATCH_SYSTEM_INSTRUCTION.lower() or "採点基準" in gather.BATCH_SYSTEM_INSTRUCTION
+    assert "命令" in gather.BATCH_SYSTEM_INSTRUCTION
+
+
+def test_build_search_index_respects_max_days(tmp_path):
+    import json
+    arch = tmp_path / "archive"
+    arch.mkdir()
+    for i in range(1, 36):
+        day = f"2026-01-{i:02d}" if i <= 31 else f"2026-02-{i - 31:02d}"
+        (arch / f"{day}.json").write_text(
+            json.dumps({
+                "date": day,
+                "articles": [{"title": f"Art {day}", "url": f"https://example.com/{day}", "source": "Test"}],
+            }),
+            encoding="utf-8",
+        )
+    out_30 = tmp_path / "search_index_30d.json"
+    idx = gather.build_search_index(archive_dir=str(arch), out_file=str(out_30), max_days=30)
+    assert idx["days_count"] == 30
+    assert idx["total_count"] == 30
+    assert len(idx["articles"]) == 30
+    assert idx["articles"][0]["title"] == "Art 2026-02-04"
+    assert idx["articles"][-1]["title"] == "Art 2026-01-06"
+
 
 
 

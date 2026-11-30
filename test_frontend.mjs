@@ -53,7 +53,7 @@ function makeElement(tag = 'div') {
   return el;
 }
 
-function loadShared({ matchesDark = false, clipboard = null } = {}) {
+function loadShared({ matchesDark = false, clipboard = null, throwStorage = false } = {}) {
   const storage = new Map();
   let mediaChangeHandler = null;
   const toggleBtn = makeElement('button');
@@ -80,9 +80,18 @@ function loadShared({ matchesDark = false, clipboard = null } = {}) {
     },
     localStorage: {
       getItem: (k) => (storage.has(k) ? storage.get(k) : null),
-      setItem: (k, v) => storage.set(k, String(v)),
+      setItem: (k, v) => {
+        if (throwStorage) throw new Error('QuotaExceededError');
+        storage.set(k, String(v));
+      },
     },
     navigator: clipboard ? { clipboard } : {},
+    URL,
+    URLSearchParams,
+    TextEncoder,
+    TextDecoder,
+    btoa,
+    atob,
     console,
     setTimeout,
     clearTimeout,
@@ -250,3 +259,59 @@ test('index.html and gadget.html link shared assets, have valid inline JS, and h
   const indexHtml = fs.readFileSync('index.html', 'utf8');
   assert.ok(indexHtml.includes('name="memo"'), 'index.html memo input missing name attribute');
 });
+
+test('normalizeArticleUrl strips tracking params, trailing slashes, and lowercases host', () => {
+  const { api } = loadShared();
+  assert.equal(
+    api.normalizeArticleUrl('https://EXAMPLE.com/post/123/?utm_source=x&id=42&v=2&p=9&fbclid=abc#frag'),
+    'https://example.com/post/123?id=42&p=9&v=2'
+  );
+  assert.equal(
+    api.normalizeArticleUrl('https://example.com/news/?utm_medium=rss'),
+    'https://example.com/news'
+  );
+});
+
+test('parsePriceYen handles 万円台, kanji amounts, foreign currencies, and rejects subscriptions', () => {
+  const { api } = loadShared();
+  assert.equal(api.parsePriceYen('1万円台'), 10000);
+  assert.equal(api.parsePriceYen('3万6080円'), 36080);
+  assert.equal(api.parsePriceYen('$199'), 29850);
+  assert.equal(api.parsePriceYen('€100'), 16500);
+  assert.equal(api.parsePriceYen('月額980円'), null);
+  assert.equal(api.parsePriceYen('980円/月'), null);
+});
+
+test('store.set returns false and calls error handler when localStorage throws', () => {
+  const { api } = loadShared({ throwStorage: true });
+  let capturedKey = null;
+  let capturedErr = null;
+  api.store.setErrorHandler((err, key) => {
+    capturedErr = err;
+    capturedKey = key;
+  });
+  const ok = api.store.set('test_key', { a: 1 });
+  assert.equal(ok, false);
+  assert.equal(capturedKey, 'test_key');
+  assert.ok(capturedErr instanceof Error);
+});
+
+test('index.html and gadget.html have CSP meta, apple-touch-icon, and manifest/sw assets exist', () => {
+  for (const fn of ['index.html', 'gadget.html']) {
+    const html = fs.readFileSync(fn, 'utf8');
+    assert.ok(html.includes('http-equiv="Content-Security-Policy"'), `${fn} missing CSP`);
+    assert.ok(html.includes('rel="apple-touch-icon"'), `${fn} missing apple-touch-icon`);
+  }
+  const manifest = JSON.parse(fs.readFileSync('manifest.json', 'utf8'));
+  const iconSrcs = manifest.icons.map((i) => i.src);
+  assert.ok(iconSrcs.includes('icons/icon-192.png'));
+  assert.ok(iconSrcs.includes('icons/icon-512.png'));
+  for (const iconPath of ['icons/icon-192.png', 'icons/icon-512.png']) {
+    const buf = fs.readFileSync(iconPath);
+    assert.deepEqual([...buf.subarray(0, 8)], [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  }
+  const sw = fs.readFileSync('sw.js', 'utf8');
+  assert.ok(sw.includes('icons/icon-192.png'));
+  assert.ok(sw.includes('icons/icon-512.png'));
+});
+

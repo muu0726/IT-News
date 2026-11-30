@@ -259,8 +259,9 @@ def test_analyze_gadgets_handles_no_key_missing_item_and_timeout(monkeypatch):
     monkeypatch.setattr(gadget.time, "monotonic", lambda: t_state["now"])
     monkeypatch.setattr(gadget.time, "sleep", lambda s: None)
 
-    def fake_gemini(prompt, key, response_schema=None, deadline=None):
+    def fake_gemini(prompt, key, response_schema=None, deadline=None, system_instruction=None):
         assert deadline == 60.0
+        assert system_instruction == gadget.GADGET_SYSTEM_INSTRUCTION
         t_state["now"] = 70.0  # 1バッチ目でタイムアウト超過
         return [{
             "id": 0,
@@ -343,6 +344,72 @@ def test_send_gadget_notifications_returns_false_on_webhook_failure(monkeypatch)
 
     monkeypatch.setattr(gadget, "post_webhook", lambda *a, **k: True)
     assert gadget.send_gadget_notifications(fresh) is True
+
+
+def test_normalize_brand():
+    assert gadget.normalize_brand("ソニー") == "Sony"
+    assert gadget.normalize_brand("アップル") == "Apple"
+    assert gadget.normalize_brand("ＡＳＵＳ") == "ASUS"
+    assert gadget.normalize_brand("null") is None
+    assert gadget.normalize_brand("") is None
+    assert gadget.normalize_brand("  sony  ") == "Sony"
+
+
+def test_apply_gadget_analysis_normalizes_brand_and_price_yen():
+    art = {"title": "Test", "url": "https://example.com/1"}
+    gadget.apply_gadget_analysis(
+        art,
+        {
+            "is_gadget": True,
+            "is_new_product": True,
+            "brand": "ソニー",
+            "price_yen": 36080,
+            "category": "Audio",
+            "score": 82,
+        },
+        "2026-04-01T00:00:00+09:00",
+    )
+    assert art["brand"] == "Sony"
+    assert art["price_yen"] == 36080
+
+    art_bad = {"title": "Test2", "url": "https://example.com/2"}
+    gadget.apply_gadget_analysis(
+        art_bad,
+        {"is_gadget": True, "price_yen": -100},
+        "2026-04-01T00:00:00+09:00",
+    )
+    assert art_bad["price_yen"] is None
+
+    art_bool = {"title": "Test3", "url": "https://example.com/3"}
+    gadget.apply_gadget_analysis(
+        art_bool,
+        {"is_gadget": True, "price_yen": True},
+        "2026-04-01T00:00:00+09:00",
+    )
+    assert art_bool["price_yen"] is None
+
+    art_float = {"title": "Test4", "url": "https://example.com/4"}
+    gadget.apply_gadget_analysis(
+        art_float,
+        {"is_gadget": True, "price_yen": 19800.0},
+        "2026-04-01T00:00:00+09:00",
+    )
+    assert art_float["price_yen"] == 19800
+
+
+def test_save_new_gadgets_filters_only_ok_new_products(tmp_path):
+    out_file = tmp_path / "gadgets_new.json"
+    items = [
+        {"title": "New OK", "url": "https://example.com/1", "analysis_status": "ok", "is_new_product": True},
+        {"title": "Old OK", "url": "https://example.com/2", "analysis_status": "ok", "is_new_product": False},
+        {"title": "New Error", "url": "https://example.com/3", "analysis_status": "error", "is_new_product": True},
+    ]
+    gadget.save_new_gadgets(items, "2026-04-01T00:00:00+09:00", path=str(out_file))
+    import json
+    saved = json.loads(out_file.read_text(encoding="utf-8"))
+    assert saved["total_count"] == 1
+    assert [it["title"] for it in saved["items"]] == ["New OK"]
+
 
 
 

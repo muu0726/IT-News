@@ -1,34 +1,34 @@
 # IT Info Hub — 仕様書
 
-- **バージョン**: 3.1（2026-11-05 アップデート: 実務示唆・GitHub連携・モデル環境変数化・カテゴリ別RSS・CI待機時間削減）
+- **バージョン**: 3.2（2026-12-01 アップデート: セキュリティ強化・採点ルーブリック厳格化・軽量インデックス/データ分割・UX/オンボーディング刷新・CIスリム化）
 - **リポジトリ**: https://github.com/muu0726/IT-News
-- **ライセンス**: MIT
+- **ライセンス**: MIT（ソースコードのみ。[LICENSE](../LICENSE) 参照。収集・生成データは各著作権者に帰属）
 - **UIデザイン方針**: 絵文字不使用（SVGアイコン・タイポグラフィ・テキストバッジに統一）
 
 ---
 
 ## 1. 概要
 
-IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収集し、記事本文・OGP/JSON-LD・はてなブックマーク件数を取得したうえで **Gemini 2.5 Flash**（Structured Outputs対応、環境変数 `GEMINI_MODEL` で変更可）により要約・実務示唆・GitHub連携・翻訳・タグ付け・カテゴリ分類・重要度スコアリング・デイリーブリーフィング生成を行い、静的サイト（PWA）として GitHub Pages 上で閲覧できるシステム。高スコアの新着記事は Discord / Slack / LINE に自動通知され、収集結果は ITニュース総合 (`feed.xml`)、AI・機械学習 (`feed_ai.xml`)、セキュリティ (`feed_security.xml`)、Web & インフラ (`feed_web.xml`)、ガジェット新製品 (`gadget_feed.xml`) のマルチ系統 RSS フィードとして配信される。
+IT 技術ニュースを 8 ソースから1日2回（朝・昼）並列自動収集し、`robots.txt` 準拠・SSRF防御付きで記事本文・OGP/JSON-LD・RSS抜粋・はてなブックマーク件数を取得したうえで **Gemini 2.5 Flash**（Structured Outputs対応、環境変数 `GEMINI_MODEL` で変更可、`x-goog-api-key` ヘッダー認証）により要約・実務示唆・GitHub連携・翻訳・タグ付け・カテゴリ分類・厳格ルーブリックによる重要度スコアリング・デイリーブリーフィング生成を行い、静的サイト（PWA）として GitHub Pages 上で閲覧できるシステム。高スコアの新着記事は Discord / Slack / LINE に自動通知され、収集結果は ITニュース総合 (`feed.xml`)、AI・機械学習 (`feed_ai.xml`)、セキュリティ (`feed_security.xml`)、Web & インフラ (`feed_web.xml`)、ガジェット新製品 (`gadget_feed.xml`) のマルチ系統 RSS フィードとして配信される。
 
 ## 2. システム構成
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
 │ GitHub Actions (.github/workflows/update.yml)                 │
-│   毎日2回（前日22:37/当日06:37起動 → 06:45/14:45収集 →       │
-│            07:00/15:00通知）+ workflow_dispatch              │
+│   毎日2回（06:45/14:45 収集開始 → 07:00/15:00 通知）         │
+│   + workflow_dispatch                                         │
 │                                                               │
 │  gather.py                                                    │
-│   1. 並列収集   Hacker News API + RSS×8 (ThreadPoolExecutor)  │
+│   1. 並列収集   Hacker News API + RSS×7 (ThreadPoolExecutor)  │
 │   2. 重複除去   URL正規化（トラッキング除去・IDクエリ保持）     │
 │   3. 差分再利用 当日分 + 過去3日分の解析済み記事を再利用（当日失敗分は再解析） │
-│   4. 本文取得   並列8ワーカーでHTML・OGP・読了時間を抽出        │
-│   5. AI解析     Gemini バッチ解析（要約・実務示唆・GitHub連携） │
+│   4. 本文取得   SSRF/robots.txt検証付き並列8ワーカー抽出      │
+│   5. AI解析     Gemini バッチ解析（systemInstruction・XML隔離）│
 │   6. 指標付加   複数ソースHOT加点 + はてなブックマーク一括取得  │
 │   7. 関連記事   埋め込みベクトルで同一話題をグルーピング        │
 │   8. 総括生成   朝刊/夕刊 AIデイリーブリーフィング生成          │
-│   9. 保存       data.json / archive/ / search_index / trends_30d / 各種RSS │
+│   9. 保存       data.json / archive/ / search_index(_30d) / trends_30d / 各種RSS │
 │  10. 通知       Discord / Slack / LINE（新規かつ score>=80）   │
 └──────────────────────────────────────────────────────────────┘
 ```
@@ -52,6 +52,9 @@ IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収
 | `gadget.py` | 最新ガジェット情報の収集・解析・保存・通知（§4.12） |
 | `gadget.html` | 最新ガジェット情報ページ（§5.5） |
 | `gadgets.json` | ガジェット情報（直近30日分を蓄積、自動生成・コミット） |
+| `gadgets_new.json` | 新製品のみの軽量ガジェット情報（初期表示用、自動生成・コミット） |
+| `icons/` | PWA 用 PNG アイコン（192x192 / 512x512 / apple-touch-icon） |
+| `archive/search_index_30d.json` | 直近30日間の高速検索インデックス |
 | `wait_until.py` | JST 指定時刻までの共通待機モジュール（日またぎ・2段階分割・ドリフト補正） |
 | `.github/workflows/update.yml` | 定期実行ワークフロー |
 | `.github/workflows/deploy.yml` | `main` プッシュ時・手動実行時の GitHub Pages デプロイワークフロー |
@@ -69,7 +72,6 @@ IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収
 | Hacker News | Firebase API（topstories → item） | 上位 8 件 |
 | Zenn | `https://zenn.dev/feed` | 5 件 |
 | Qiita | 人気記事 Atom フィード | 5 件 |
-| Reddit | `r/technology` RSS | 5 件 |
 | はてなブックマーク | ホットエントリー（IT）RSS | 5 件 |
 | Publickey | `https://www.publickey1.jp/atom.xml` | 5 件 |
 | Dev.to | `https://dev.to/feed` | 5 件 |
@@ -87,13 +89,15 @@ IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収
 ### 4.3 記事本文の取得
 
 - `ThreadPoolExecutor`（8 ワーカー）で全記事の URL を並列取得（タイムアウト 10 秒）。
+- SSRF 防御（`_is_safe_public_url` により `localhost` / プライベートIP / メタデータIP等を拒否、リダイレクト先も検証）および `robots.txt` 確認（`_is_allowed_by_robots`、`RESPECT_ROBOTS_TXT=0` で無効化可）を実施。
 - HTML から `<script>/<style>/<nav>` 等を除去し、`<p>` ブロックを優先して本文テキストを抽出（依存パッケージなしの簡易抽出）。先頭 1,500 文字を解析に使用。
-- 取得失敗時はタイトルベース解析にフォールバック（処理は止まらない）。
+- 取得失敗時は RSS 抜粋（`source_basis: "excerpt"`）またはタイトル（`source_basis: "title"`）ベース解析にフォールバックし、UI へ根拠種別を表示する。
 
 ### 4.4 Gemini バッチ解析
 
-- **モデル**: `gemini-2.5-flash`（REST API、`responseMimeType: application/json`、temperature 0.2、`thinkingConfig.thinkingBudget: 0` で thinking 無効。flash 系モデルのときのみ付与）
-- **6 記事を 1 リクエストにまとめて解析**。約 45 記事でもリクエスト数は 8 回程度となり、無料枠 15 RPM と衝突しない（v1.0 では 1 記事 1 リクエストでエラー率 54% に達していた）。
+- **モデル**: `gemini-2.5-flash`（REST API、認証は `x-goog-api-key` ヘッダー、ログ出力時は機密情報を自動マスク、`responseMimeType: application/json`、temperature 0.2、`thinkingConfig.thinkingBudget: 0` で thinking 無効。flash 系モデルのときのみ付与）
+- **プロンプトインジェクション対策 & 採点基準**: `systemInstruction` と `<article>` XML タグで外部テキストを隔離し、記事内の指示文を無視。重要度スコアは高得点インフレを防ぐ厳格ルーブリック（通常記事 55〜75 点、80+ は主要トピックのみ）を採用し、根拠不足時の推測生成を禁止。
+- **6 記事を 1 リクエストにまとめて解析**。約 45 記事でもリクエスト数は 8 回程度となり、無料枠 15 RPM と衝突しない。
 - 出力（記事ごと）: `id` / `title`（英語なら日本語訳）/ `summary`（3 行）/ `tags`（3 個）/ `category`（固定リストから 1 つ）/ `score`（0–100、クランプ済み）/ `score_reason`
 - カテゴリ固定リスト: AI・機械学習 / Web・フロントエンド / バックエンド・インフラ / セキュリティ / プログラミング言語 / モバイル / ハードウェア・ガジェット / ビジネス・業界動向 / その他
 - **解析状態は `analysis_status` フィールド**（`ok` / `error` / `skipped`）で管理（文字列マッチによる判定は廃止）。
@@ -196,17 +200,18 @@ IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収
 | GIZMODO Japan | `www.gizmodo.jp/index.xml` |
 
 1. **収集**: 各フィード先頭 10 件のうち公開 48 時間以内のもの。
-2. **新着抽出・再解析**: `gadgets.json` で解析済み（`analysis_status: ok`）の URL は除外。前回失敗した記事（直近 3 日以内）は 48 時間窓から外れた分も含め残余枠（最大 18 件）で再解析。1 回あたり合計最大 48 件。
-3. **解析**: 6 件/リクエストのバッチで `title` / `summary` / `product_name` / `brand` / `category`（スマートフォン・PC・タブレット・ウェアラブル・オーディオ・カメラ・ゲーム・スマートホーム・その他）/ `is_new_product`（新製品の発表・発売・予約開始なら true。レビュー・セール・アップデート等は false）/ `price` / `release_date` / `score`（注目度）/ `score_reason` を生成。解析に初めて成功した記事に `new_at`（その実行の `generated_at`）を付与。
-4. **保存**: `gadgets.json`（`schema_version: 1`、`generated_at`、`items` 新着順）。`analysis_status == "ok"` の記事は `first_seen` から 30 日、未解析失敗記事（`error` / `skipped`）は 3 日を超えたものを削除。
+2. **新着抽出・再解析**: `gadgets.json` で解析済み（`analysis_status: ok`）の URL は除外。前回失敗した記事（直近 3 日以内）は 48 時間窓から外れた分も含め残余枠（最大 12 件）で再解析。1 回あたり合計最大 30 件。
+3. **解析**: 6 件/リクエストのバッチ（`GADGET_SYSTEM_INSTRUCTION` ＋ `<article>` XML 隔離）で `title` / `summary` / `product_name` / `brand`（主要メーカー表記ゆれを `normalize_brand` で正規化） / `category`（スマートフォン・PC・タブレット・ウェアラブル・オーディオ・カメラ・ゲーム・スマートホーム・その他）/ `is_new_product`（新製品の発表・発売・予約開始なら true。レビュー・セール・アップデート等は false）/ `price` / `price_yen`（本体一括価格の日本円整数、月額・不明は null）/ `release_date` / `score`（注目度）/ `score_reason` を生成。解析に初めて成功した記事に `new_at`（その実行の `generated_at`）を付与。
+4. **保存**: `gadgets.json`（`schema_version: 1`、`generated_at`、`items` 新着順）および新製品のみの軽量版 `gadgets_new.json` を保存。`analysis_status == "ok"` の記事は `first_seen` から 30 日、未解析失敗記事（`error` / `skipped`）は 3 日を超えたものを削除。
 5. **通知**: `new_at == generated_at` かつ `is_new_product` かつ `score >= 60` の記事を注目度順に最大 **3 件**（`product_name` を正規化して同一製品は 1 件に集約）。IT ニュースとは別メッセージで Discord / Slack / LINE に送信し、該当 0 件なら送らない。同日に再実行しても新着が無いため二重通知にならない。`generated_at` が今日（JST）でない `gadgets.json`（収集失敗日にリポジトリに残る前日分）からは通知しない。
 
 ## 5. フロントエンド仕様（index.html）
 
 依存フレームワークなしの Vanilla JS SPA。Google Fonts のみ外部依存。
 
-### 5.1 セキュリティ（XSS 対策）
+### 5.1 セキュリティ（XSS / CSP 対策）
 
+- Content-Security-Policy (CSP) メタタグによりスクリプト/スタイル/接続先を制限（`default-src 'self'`、`object-src 'none'`、`connect-src 'self'`）。
 - 記事データ由来の全テキスト（タイトル・要約・タグ・カテゴリ・スコア理由・ソース名）は `esc()` で HTML エスケープしてから挿入。
 - URL は `safeUrl()` で `http(s)://` 以外を `#` に置換。
 - イベントハンドラは URL 等を DOM 属性に埋め込まず、描画済み配列のインデックス（`data-idx`）参照で解決。
@@ -216,21 +221,23 @@ IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収
 
 | 機能 | 実装 |
 |---|---|
-| 記事カード | スコアバッジ、金/銀ボーダー、HOT・NEW・既出・FOR YOU・解析エラー・未解析・KW・関連 バッジ、カテゴリ、読了時間、B!数、3行要約、一言メモ、タグ、ソース、公開日、スコア理由 |
+| 初回オンボーディング | 初回訪問時に関心タグ選択バナーを表示し、即座にキーワード登録＆おすすめ順を有効化 |
+| 記事カード | スコアバッジ、金/銀ボーダー、HOT・NEW・既出・FOR YOU・抜粋要約/タイトル推測・解析エラー・未解析・KW・関連 バッジ、カテゴリ、読了時間、B!数、3行要約、一言メモ、タグ、ソース、公開日、スコア理由 |
 | AIブリーフィング | `data.briefing`（朝刊/夕刊・3行要約・注目トピックタグ）を折りたたみバナーで表示 |
 | ソースタブ | **データから動的生成**（件数順、件数バッジ付き）。ソース追加は gather.py の 1 行変更で反映 |
 | 並び替え | スコア順 / おすすめ順（ローカル親和性スコア加算）/ 新着順 / はてブ数順 / HN注目度順 / ソース順 |
 | カテゴリフィルタ | プルダウン（件数付き、データから動的生成） |
 | テキスト検索 | タイトル・要約・タグ・カテゴリ・ドメイン・個人メモの AND / 除外（`-word`）検索 |
-| 全期間検索 | `archive/search_index.json` を 1 リクエストで読み込み（フォールバック時は日次ファイル並列取得） |
+| 全期間検索 | `archive/search_index_30d.json` を優先読込し、必要時に `archive/search_index.json`（180日分）へ拡張 |
+| URL状態同期 | 検索・ソース・カテゴリ・タグ・ソート・アーカイブ日付等を `URLSearchParams` で URL に同期・復元 |
 | タグ / 関連グループ絞り込み | クリックで絞り込み、ツールバーのチップから解除。トピック集約モード対応 |
-| お気に入り & 一言メモ | ブックマーク登録 + インライン一言メモ（`n` キー対応、Markdown出力・設定エクスポート対応） |
+| お気に入り & 一言メモ | 正規化URLで統一管理しお気に入りスナップショットを保存 + インライン一言メモ（`n` キー対応、局所DOM更新） |
 | 既読・既出管理 | 既読記録（上限3,000件）、「未読のみ」フィルタ、「既出を隠す」フィルタ |
 | キーワード購読 & ミュート | 最大20語のキーワード購読（KWバッジ・絞り込み）、最大30件のNGワード・ドメイン・タグミュート |
 | トレンド統計 | 直近30日のアーカイブから日別記事数・頻出タグ TOP10・ソース別平均スコア・カテゴリ別記事数を SVG 描画 |
 | 週間ダイジェスト | digest.json（8日以内のもの）をバナー表示。総括・トレンドチップ・ハイライト5件 |
 | 新着通知 | オプトイン（Notification API）。ページ表示時に未通知の高スコア記事（80+）をブラウザ通知 |
-| 設定の書き出し/読み込み | お気に入り・キーワード・ミュート・一言メモ・既読を Base64 コードでエクスポート/インポート |
+| 設定の書き出し/読み込み | IT News / Gadget Hub 両方の設定・お気に入り・メモ・既読を検証付き Base64 コードでエクスポート/インポート |
 | テーマ | OS 連動 + 手動トグル、チャートも追随 |
 | アーカイブ切替 | プルダウンで過去日データ読み込み（旧スキーマ互換） |
 
@@ -238,48 +245,49 @@ IT 技術ニュースを 9 ソースから1日2回（朝・昼）並列自動収
 
 | キー | 内容 |
 |---|---|
-| `itinfohub_favorites` | お気に入り URL の配列 |
-| `itinfohub_memos` | URL ごとの一言メモ連想配列（各最大300文字） |
+| `itinfohub_favorites` | お気に入り正規化 URL の配列 |
+| `itinfohub_favorite_items` | お気に入り記事のスナップショット辞書（最大 1,000 件） |
+| `itinfohub_memos` | 正規化 URL ごとの一言メモ連想配列（各最大300文字、最大500件） |
 | `itinfohub_theme` | `"light"` / `"dark"` |
-| `itinfohub_read` | 既読 URL の配列（上限 3,000） |
+| `itinfohub_read` | 既読正規化 URL の配列（上限 3,000） |
 | `itinfohub_keywords` | 購読キーワードの配列（上限 20） |
 | `itinfohub_muted` | ミュート語の配列（上限 30） |
 | `itinfohub_hide_seen` | 既出記事非表示フラグ（bool） |
 | `itinfohub_topic_collapse` | トピック集約表示フラグ（bool） |
 | `itinfohub_briefing_open` | デイリーブリーフィング展開状態（bool） |
+| `itinfohub_onboarded` | 初回オンボーディング完了フラグ（bool） |
 | `itinfohub_notify` | 通知オプトイン（bool） |
 | `itinfohub_notified` | 通知済み URL の配列（上限 500） |
 | `itinfohub_density` | 表示密度（`"standard"` / `"compact"`） |
-| `itinfohub_gadget_favorites` | ガジェットお気に入り URL の配列 |
-| `itinfohub_gadget_read` | ガジェット既読 URL の配列（上限 3,000） |
+| `itinfohub_gadget_favorites` | ガジェットお気に入り正規化 URL の配列 |
+| `itinfohub_gadget_favorite_items` | ガジェットお気に入りスナップショット辞書（最大 1,000 件） |
+| `itinfohub_gadget_read` | ガジェット既読正規化 URL の配列（上限 3,000） |
 | `itinfohub_gadget_group` | ガジェット製品名寄せ表示フラグ（bool） |
-| `itinfohub_gadget_compare` | ガジェット比較選択 URL の配列（最大 4） |
+| `itinfohub_gadget_compare` | ガジェット比較選択正規化 URL の配列（最大 4） |
 
 ### 5.4 PWA / Service Worker
 
-- キャッシュ名 `itinfohub-v12`。
-- **HTML（ナビゲーション）・CSS・JS・JSON・XML**: Network First（クエリ文字列を除いた正規化 URL キーでキャッシュ管理、オフラインかつ未キャッシュ時は 503 応答。大容量の `archive/search_index.json` および個別 `archive/YYYY-MM-DD.json` はキャッシュ肥大防止のためキャッシュ対象外） — フロント更新・データ更新が即時反映され、オフライン時のみキャッシュを返す。
+- キャッシュ名 `itinfohub-v13`。PNG アイコン（`icons/icon-192.png`, `icons/icon-512.png`, `icons/apple-touch-icon.png`）を同梱。
+- **HTML（ナビゲーション）・CSS・JS・JSON・XML**: Network First（クエリ文字列を除いた正規化 URL キーでキャッシュ管理、オフラインかつ未キャッシュ時は 503 応答。大容量の `archive/search_index.json` / `archive/search_index_30d.json` / `gadgets.json` および個別 `archive/YYYY-MM-DD.json` はキャッシュ肥大防止のためキャッシュ対象外、軽量 `gadgets_new.json` はキャッシュ対象） — フロント更新・データ更新が即時反映され、オフライン時のみキャッシュを返す。
 - その他静的アセット: Cache First（オフライン時 503 フォールバック）。非 `GET` や非 `http(s)` リクエストは素通り。
 
 ### 5.5 最新ガジェット情報ページ（gadget.html）
 
-- `gadgets.json` を読み込む Vanilla JS ページ。`shared.css` / `shared.js`（`window.ITInfoHub`）およびテーマ `itinfohub_theme` を `index.html` と共有。
-- カード: 注目度バッジ、製品名（記事リンク）、新製品 / 関連記事 バッジ、今回の新着に NEW、カテゴリ・ブランド・価格・発売日、3 行要約、複数メディア記事の名寄せ表示。
+- 初期表示では軽量な `gadgets_new.json` を読み込み、「新製品のみ」を解除した場合のみ全量 `gadgets.json` を遅延取得する Vanilla JS ページ。`shared.css` / `shared.js`（`window.ITInfoHub`）およびテーマ `itinfohub_theme` を `index.html` と共有。
+- カード: 注目度バッジ、製品名（記事リンク）、新製品 / 関連記事 バッジ、今回の新着に NEW、抜粋要約/タイトル推測バッジ、カテゴリ・ブランド・価格・発売日、3 行要約、複数メディア記事の名寄せ表示。
 - 横並びスペック比較: 最大 4 製品を選択し、メーカー・分類・価格・発売日・注目度・メディア・要約をモーダル表で比較＆Markdownテーブルとしてコピー可能。
-- 絞り込み・ソート: カテゴリタブ、「新製品のみ」、「製品名寄せ」、ブランド・価格帯・メディアフィルタ、新着順 / 注目度順 / ブランド順 / 価格順ソート。専用 RSS (`gadget_feed.xml`) 配信対応。
+- 絞り込み・ソート: カテゴリタブ、「新製品のみ」、「製品名寄せ」、検索対応ブランドコンボボックス（datalist）・価格帯・メディアフィルタ、新着順 / 注目度順 / ブランド順 / 価格順ソート、URL 状態同期。専用 RSS (`gadget_feed.xml`) 配信対応。
 - index.html ヘッダーのナビゲーションスイッチから遷移。SW のプリキャッシュ対象。
 
 ## 6. CI/CD（.github/workflows/update.yml）
 
-- トリガー: cron `37 13 * * *`（前日 JST 22:37 起動 → `06:45` 収集 → `07:00` 通知）および `37 21 * * *`（当日 JST 06:37 起動 → `14:45` 収集 → `15:00` 通知）の 1 日 2 回 + `workflow_dispatch`（任意入力 `notify_at_jst`）
-  - GitHub Actions `schedule` の実測遅延（3〜9 時間）を吸収するため約 8 時間 23 分前倒しし、混雑帯（`:00/:15/:30/:45`）を避けた奇数分に設定している。
-- Python 3.12、pip キャッシュあり、全公式アクションは Node 24 対応版を使用。6 ジョブ構成:
-  - **wait_1**（`schedule` 時のみ、timeout 270 分）: `wait_until.py` で収集目標時刻（`06:45` / `14:45` JST）まで最大 250 分（15,000 秒）待機（`max-wait: 30600` 秒超過の大幅遅延時は即時完了）。`collect_at` と `notify_at` をジョブ出力として引き渡す。
-  - **wait_2**（`wait_1` の `done != 'true'` 時のみ、timeout 280 分）: 残りの待機時間を最大 260 分（15,600 秒）待機して `06:45` / `14:45` JST に収束させる。
-  - **collect**（timeout 30 分、concurrency `collect`、`ref: main` 明示チェックアウト）: `./.github/actions/setup-python-env` → `pytest` → `gather.py --no-notify`（本文取得 512KB 上限・日本語文字コード補正・埋め込み 80 件チャンク分割・当日失敗記事の再解析回収・`trends_30d.json` 生成）→ `gadget.py --no-notify`（timeout 8 分・continue-on-error）→ 通知用データを artifact 保存 → `git commit` 後に `git pull --rebase -X theirs origin main` & `git push` → `./.github/actions/upload-pages-site` で静的配信ファイルのみ `_site/` にステージングして Pages artifact をアップロード
+- トリガー: cron `45 21 * * *`（JST 06:45 収集開始 → `07:00` 通知）および `45 5 * * *`（JST 14:45 収集開始 → `15:00` 通知）の 1 日 2 回 + `workflow_dispatch`（任意入力 `notify_at_jst`）
+  - 長時間スリープによるランナー占有（旧 `wait_1` / `wait_2`）を廃止し、収集時刻に直接スケジュール。
+- Python 3.12、pip キャッシュあり、全公式アクションは Node 24 対応版を使用。4 ジョブ構成:
+  - **collect**（timeout 30 分、concurrency `collect`、`ref: main` 明示チェックアウト）: `./.github/actions/setup-python-env` → `pytest` & `node --test test_frontend.mjs` → `gather.py --no-notify` → `gadget.py --no-notify`（`continue-on-error: true` かつ `gadget_outcome` を出力）→ 通知用データを artifact 保存 → `git commit` 後に `git pull --rebase --autostash origin main` & `git push` → `./.github/actions/upload-pages-site` で静的配信ファイルのみ `_site/` にステージングして Pages artifact をアップロード
   - **deploy**（`needs: collect`、`.github/workflows/deploy-pages.yml` を呼び出し、timeout 15 分、concurrency `pages`）: `github-pages` artifact の反映を待機後、`actions/deploy-pages` で GitHub Pages へデプロイ
-  - **notify**（`needs: [wait_1, collect, deploy]`、timeout 45 分、`ref: main` 明示チェックアウト）: artifact を取得 → `gather.py --notify-only`（`schedule` 時は `wait_1` が出力した枠ごとの `notify_at` を `NOTIFY_AT_JST` に指定、`NOTIFY_MAX_WAIT_SEC=1800` 秒で大幅遅延時は即時送信）→ `gadget.py --notify-only`（二重待機なし即時送信・continue-on-error）
-  - **alert**: `wait_1` / `wait_2` / `collect` / `deploy` / `notify` のいずれかが失敗またはキャンセルされた場合に確実に Discord アラート送信
+  - **notify**（`needs: [collect, deploy]`、timeout 45 分、`ref: main` 明示チェックアウト）: artifact を取得 → `gather.py --notify-only`（`NOTIFY_MAX_WAIT_SEC=1800` 秒）→ `gadget.py --notify-only`（`continue-on-error: true` かつ `gadget_notify_outcome` を出力）
+  - **alert**: `collect` / `deploy` / `notify` が `success` 以外、またはガジェット収集/通知の `outcome == 'failure'` 時に確実に Discord アラート送信
 - Secrets: `GEMINI_API_KEY`（必須）, `DISCORD_WEBHOOK_URL` / `SLACK_WEBHOOK_URL` / `LINE_CHANNEL_ACCESS_TOKEN`（任意）
 - **外部スケジューラとの併用（任意）**: より厳密な定時配信を行いたい場合は、任意の外部 cron サービスから `POST https://api.github.com/repos/muu0726/IT-News/actions/workflows/update.yml/dispatches` へ `{"ref": "main", "inputs": {"notify_at_jst": "07:00"}}`（または `"15:00"`）を 06:50 / 14:50 JST 等に送信できる。
 

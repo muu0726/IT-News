@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="description" content="IT技術情報を自動収集・AI分析し、重要度スコア付きで一覧表示するインテリジェントニュースダッシュボード">
   <meta property="og:type" content="website">
   <meta property="og:title" content="IT Info Hub — AI技術ニュースダッシュボード">
@@ -11,6 +12,7 @@
   <meta name="twitter:card" content="summary">
   <title>IT Info Hub — AI技術ニュースダッシュボード</title>
   <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="theme-color" content="#141413">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%23141413'/%3E%3Crect x='14' y='14' width='14' height='14' rx='3' fill='%232eaadc'/%3E%3Crect x='34' y='14' width='16' height='6' rx='2' fill='%23f7f7f5'/%3E%3Crect x='34' y='24' width='10' height='4' rx='2' fill='%238e8e93'/%3E%3Crect x='14' y='34' width='36' height='6' rx='2' fill='%23f7f7f5' opacity='0.85'/%3E%3Crect x='14' y='44' width='26' height='6' rx='2' fill='%232eaadc' opacity='0.75'/%3E%3C/svg%3E">
   <link rel="alternate" type="application/rss+xml" title="IT Info Hub (総合)" href="feed.xml">
@@ -1311,40 +1313,50 @@
 
     <span class="toolbar-spacer"></span>
 
-    <button type="button" class="btn" id="topicCollapseBtn" title="同一トピックの関連記事を代表カードに集約表示">
-      <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3" y="4" width="18" height="6" rx="1"/><path d="M6 14h12M8 18h8"/>
-      </svg>
-      <span>トピック集約</span>
-    </button>
+    <div class="dropdown-wrap" id="moreActionsWrap">
+      <button type="button" class="btn" id="moreActionsBtn" aria-expanded="false" aria-controls="moreActionsMenu" title="表示設定・一括操作">
+        <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+        </svg>
+        <span>表示・操作</span>
+      </button>
+      <div class="dropdown-menu" id="moreActionsMenu" role="menu">
+        <button type="button" class="btn" id="topicCollapseBtn" title="同一トピックの関連記事を代表カードに集約表示">
+          <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="6" rx="1"/><path d="M6 14h12M8 18h8"/>
+          </svg>
+          <span>トピック集約</span>
+        </button>
 
-    <button type="button" class="btn" id="hidePrevSeenBtn" title="過去数日間にすでに掲載された既出記事を非表示にする">
-      <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/>
-      </svg>
-      <span>既出を隠す</span>
-    </button>
+        <button type="button" class="btn" id="hidePrevSeenBtn" title="過去数日間にすでに掲載された既出記事を非表示にする">
+          <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/>
+          </svg>
+          <span>既出を隠す</span>
+        </button>
 
-    <button type="button" class="btn" id="densityBtn" title="表示密度切替: 標準 / コンパクト (v)">
-      <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
-        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
-      </svg>
-      <span id="densityLabel">コンパクト</span>
-    </button>
+        <button type="button" class="btn" id="densityBtn" title="表示密度切替: 標準 / コンパクト (v)">
+          <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <span id="densityLabel">コンパクト</span>
+        </button>
 
-    <button type="button" class="btn" id="markVisibleReadBtn" title="現在表示中の記事をすべて既読にする">
-      <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
-        <polyline points="20 6 9 17 4 12"/>
-      </svg>
-      <span>表示中を既読</span>
-    </button>
+        <button type="button" class="btn" id="markVisibleReadBtn" title="現在表示中の記事をすべて既読にする">
+          <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          <span>表示中を既読</span>
+        </button>
 
-    <button type="button" class="btn" id="exportMdBtn" title="現在表示中の記事一覧をMarkdown形式でクリップボードにコピー">
-      <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/>
-      </svg>
-      <span>MD出力</span>
-    </button>
+        <button type="button" class="btn" id="exportMdBtn" title="現在表示中の記事一覧をMarkdown形式でクリップボードにコピー">
+          <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/>
+          </svg>
+          <span>MD出力</span>
+        </button>
+      </div>
+    </div>
 
     <button type="button" class="btn" id="trendBtn" title="トレンド統計を表示">
       <svg class="icon-svg sm" viewBox="0 0 24 24" aria-hidden="true">
@@ -1407,6 +1419,24 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- First-time Onboarding Banner -->
+  <div class="onboarding-banner" id="onboardingBanner">
+    <div class="onboarding-inner">
+      <div class="onboarding-head">
+        <span class="onboarding-title">IT Info Hub へようこそ — 毎日 7:00 / 15:00 に最新技術ニュースをAI要約</span>
+        <button type="button" class="btn icon-only" id="onboardingCloseBtn" title="閉じる" aria-label="閉じる">×</button>
+      </div>
+      <div class="onboarding-desc">
+        関心のある技術キーワードを選ぶと、該当記事がハイライトされ「おすすめ順」で優先表示されます（設定はいつでも変更できます）。
+      </div>
+      <div class="onboarding-chips" id="onboardingChips"></div>
+      <div class="onboarding-actions">
+        <button type="button" class="btn active" id="onboardingStartBtn">おすすめ表示で始める</button>
+        <button type="button" class="btn" id="onboardingSettingsBtn">RSS・通知・詳細設定を開く</button>
       </div>
     </div>
   </div>
@@ -1521,6 +1551,7 @@
     </button>
     <span class="stat-pill" id="statScopeWrap" style="display:none;cursor:default;">
       <strong id="statScope"></strong>
+      <button type="button" class="toast-action" id="loadFullIndexBtn" style="display:none;color:var(--accent);border-color:var(--accent-border);">全180日を読込</button>
     </span>
     <div class="stat-meta">
       <span>最終更新: <span id="statTime">—</span></span>
@@ -1567,6 +1598,27 @@
     </div>
   </div>
 
+  <!-- About & Disclaimer Modal -->
+  <div class="modal-backdrop" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="aboutModalTitle">このサイトについて・免責事項</h2>
+        <button type="button" class="btn icon-only" id="closeAboutModalBtn" aria-label="閉じる">×</button>
+      </div>
+      <div class="about-list">
+        <div class="disclaimer-note">
+          <strong>AI要約の正確性に関する免責:</strong> 表示される要約・実務示唆・重要度スコアは Gemini により自動生成されており、誤りや解釈違いを含む可能性があります。必ず元記事の一次情報をご確認ください（「タイトル推測」「抜粋要約」バッジは本文未取得時の解析を示します）。
+        </div>
+        <div>
+          <strong>著作権・出典帰属:</strong> 掲載記事のタイトル・リンク・本文に関する著作権は各配信メディアおよび著者に帰属します。公開記事インデックスは情報整理・参照目的で生成されており、掲載削除のご要望はリポジトリの Issues よりご連絡ください。
+        </div>
+        <div>
+          <strong>プライバシー・データ保存:</strong> お気に入り・メモ・既読・キーワード設定はお使いのブラウザ（localStorage）にのみ保存され、外部サーバーへ送信・収集されることはありません。
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="footer">
     IT Info Hub — Powered by Gemini &amp; GitHub Actions ·
@@ -1574,7 +1626,8 @@
     <a href="feed.xml">RSS (総合)</a> ·
     <a href="feed_ai.xml">AI</a> ·
     <a href="feed_security.xml">セキュリティ</a> ·
-    <a href="feed_web.xml">Web/インフラ</a>
+    <a href="feed_web.xml">Web/インフラ</a> ·
+    <button type="button" class="footer-link-btn" id="openAboutBtn">免責・このサイトについて</button>
   </footer>
 
   <script src="shared.js"></script>
@@ -1586,6 +1639,9 @@
         store,
         esc,
         safeUrl,
+        normalizeArticleUrl,
+        toBase64Utf8,
+        fromBase64Utf8,
         createToaster,
         createThemeController,
         parseSearchQuery,
@@ -1614,6 +1670,8 @@
       let unreadFilterActive = false;
       let keywordFilterActive = false;
       let globalSearchActive = false;
+      let isFullGlobalLoaded = false;
+      let currentArchiveDate = '';
       let focusedCardIdx = -1;
       let archiveIndex = [];
       const archiveCache = new Map();
@@ -1621,13 +1679,24 @@
       const PAGE_SIZE = 100;
       let renderLimit = PAGE_SIZE;
 
-      // ── localStorage ──
-      let favorites = store.get('itinfohub_favorites', []);
-      let readUrls = new Set(store.get('itinfohub_read', []));
+      // ── localStorage (normalized URL keys) ──
+      const normUrlKey = (u) => normalizeArticleUrl(u) || '';
+      const rawFavs = store.get('itinfohub_favorites', []);
+      let favorites = [...new Set((Array.isArray(rawFavs) ? rawFavs : []).map(normUrlKey).filter(Boolean))].slice(-1000);
+      let favoriteItems = store.get('itinfohub_favorite_items', {});
+      if (!favoriteItems || typeof favoriteItems !== 'object' || Array.isArray(favoriteItems)) favoriteItems = {};
+      let readUrls = new Set((Array.isArray(store.get('itinfohub_read', [])) ? store.get('itinfohub_read', []) : []).map(normUrlKey).filter(Boolean));
       let keywords = store.get('itinfohub_keywords', []);
       let mutedTerms = store.get('itinfohub_muted', []);
-      let memoMap = store.get('itinfohub_memos', {});
-      let notifiedUrls = new Set(store.get('itinfohub_notified', []));
+      const rawMemos = store.get('itinfohub_memos', {});
+      let memoMap = {};
+      if (rawMemos && typeof rawMemos === 'object' && !Array.isArray(rawMemos)) {
+        Object.entries(rawMemos).forEach(([u, txt]) => {
+          const nu = normUrlKey(u);
+          if (nu && typeof txt === 'string' && txt.trim()) memoMap[nu] = txt.trim().slice(0, 300);
+        });
+      }
+      let notifiedUrls = new Set((Array.isArray(store.get('itinfohub_notified', [])) ? store.get('itinfohub_notified', []) : []).map(normUrlKey).filter(Boolean));
       let viewDensity = store.get('itinfohub_density', 'standard');
       let topicCollapse = store.get('itinfohub_topic_collapse', false);
       let hidePrevSeen = store.get('itinfohub_hide_seen', false);
@@ -1669,6 +1738,9 @@
       }
 
       const showToast = createToaster(toastWrap);
+      store.setErrorHandler(() => {
+        showToast('ブラウザの保存容量が上限に達しました。不要なお気に入りや既読履歴を整理してください');
+      });
       const copyToClipboard = (text, successMsg) =>
         window.ITInfoHub.copyToClipboard(text, successMsg, showToast);
 
@@ -1720,16 +1792,22 @@
 
       // ── Personal Memo Helpers (A-3) ──
       function getMemo(url) {
-        return (url && memoMap && typeof memoMap[url] === 'string') ? memoMap[url] : '';
+        const nu = normUrlKey(url);
+        return (nu && memoMap && typeof memoMap[nu] === 'string') ? memoMap[nu] : '';
       }
 
       function setMemo(url, text) {
-        if (!url) return;
+        const nu = normUrlKey(url);
+        if (!nu) return;
         const cleaned = String(text || '').trim().slice(0, 300);
         if (cleaned) {
-          memoMap[url] = cleaned;
+          if (!(nu in memoMap) && Object.keys(memoMap).length >= 500) {
+            const oldestKey = Object.keys(memoMap)[0];
+            delete memoMap[oldestKey];
+          }
+          memoMap[nu] = cleaned;
         } else {
-          delete memoMap[url];
+          delete memoMap[nu];
         }
         store.set('itinfohub_memos', memoMap);
       }
@@ -1744,10 +1822,11 @@
         let signalCount = 0;
 
         pool.forEach((a) => {
-          if (!a || !a.url) return;
+          const nu = normUrlKey(a?.url);
+          if (!nu) return;
           let w = 0;
-          if (favSet.has(a.url)) w += 3;
-          if (readUrls.has(a.url)) w += 1;
+          if (favSet.has(nu)) w += 3;
+          if (readUrls.has(nu)) w += 1;
           if (!w) return;
           signalCount += w;
           (a.tags || []).forEach((t) => {
@@ -1840,20 +1919,71 @@
       }
 
       // ── Favorites / Read / Keywords ──
-      const isFavorited = (url) => favorites.includes(url);
+      const isFavorited = (url) => {
+        const nu = normUrlKey(url);
+        return Boolean(nu && favorites.includes(nu));
+      };
+      const isReadUrl = (url) => {
+        const nu = normUrlKey(url);
+        return Boolean(nu && readUrls.has(nu));
+      };
 
-      function toggleFavorite(url) {
-        if (!url) return;
-        const idx = favorites.indexOf(url);
+      function snapshotArticle(art) {
+        if (!art || !art.url) return null;
+        return {
+          title: art.title || '',
+          url: art.url,
+          source: art.source || '',
+          published: art.published || '',
+          summary: art.summary || '',
+          actionable_takeaway: art.actionable_takeaway || '',
+          github_repo: art.github_repo || '',
+          tags: Array.isArray(art.tags) ? art.tags.slice(0, 5) : [],
+          category: art.category || 'その他',
+          score: art.score || 0,
+          score_reason: art.score_reason || '',
+          hatena_count: art.hatena_count || 0,
+          reading_min: art.reading_min || 0,
+          source_basis: art.source_basis || '',
+          analysis_status: art.analysis_status || 'ok',
+        };
+      }
+
+      function saveFavoriteItems() {
+        const keys = Object.keys(favoriteItems);
+        if (keys.length > 1000) {
+          const favSet = new Set(favorites);
+          keys.forEach((k) => {
+            if (!favSet.has(k)) delete favoriteItems[k];
+          });
+        }
+        store.set('itinfohub_favorite_items', favoriteItems);
+      }
+
+      function toggleFavorite(artOrUrl) {
+        const rawUrl = typeof artOrUrl === 'string' ? artOrUrl : artOrUrl?.url;
+        const nu = normUrlKey(rawUrl);
+        if (!nu) return false;
+        const idx = favorites.indexOf(nu);
+        let added = false;
         if (idx === -1) {
-          favorites.push(url);
+          favorites.push(nu);
+          if (favorites.length > 1000) favorites = favorites.slice(-1000);
+          if (typeof artOrUrl === 'object' && artOrUrl) {
+            const snap = snapshotArticle(artOrUrl);
+            if (snap) favoriteItems[nu] = snap;
+          }
+          added = true;
           showToast('お気に入りに追加しました');
         } else {
           favorites.splice(idx, 1);
+          delete favoriteItems[nu];
           showToast('お気に入りを解除しました');
         }
         store.set('itinfohub_favorites', favorites);
+        saveFavoriteItems();
         updateFilterBadges();
+        return added;
       }
 
       function saveReadSet() {
@@ -1861,25 +1991,30 @@
       }
 
       function markRead(url) {
-        if (!url || readUrls.has(url)) return;
-        readUrls.add(url);
+        const nu = normUrlKey(url);
+        if (!nu || readUrls.has(nu)) return;
+        readUrls.add(nu);
         saveReadSet();
         updateFilterBadges();
       }
 
       function toggleReadState(url) {
-        if (!url) return;
-        if (readUrls.has(url)) {
-          readUrls.delete(url);
+        const nu = normUrlKey(url);
+        if (!nu) return false;
+        let nowRead = false;
+        if (readUrls.has(nu)) {
+          readUrls.delete(nu);
         } else {
-          readUrls.add(url);
+          readUrls.add(nu);
+          nowRead = true;
         }
         saveReadSet();
         updateFilterBadges();
+        return nowRead;
       }
 
       function markVisibleAsRead() {
-        const unreadInView = visibleRendered().filter((a) => a.url && !readUrls.has(a.url)).map((a) => a.url);
+        const unreadInView = visibleRendered().map((a) => normUrlKey(a.url)).filter((nu) => nu && !readUrls.has(nu));
         if (!unreadInView.length) {
           showToast('表示中の未読記事はありません');
           return;
@@ -2058,53 +2193,33 @@
         return sorted;
       }
 
-      function normalizeArticleUrl(url) {
-        if (!url) return '';
-        try {
-          const u = new URL(url);
-          const base = `${u.protocol}//${u.host}${u.pathname}`.replace(/\/+$/, '').toLowerCase();
-          const keep = ['id', 'v', 'p'];
-          const kept = [];
-          u.searchParams.forEach((val, key) => {
-            const lk = key.toLowerCase();
-            if (keep.includes(lk) && val) kept.push([lk, val]);
-          });
-          if (kept.length) {
-            kept.sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
-            return `${base}?${new URLSearchParams(kept).toString()}`;
-          }
-          return base;
-        } catch {
-          return String(url).trim().toLowerCase();
-        }
-      }
-
-      function toBase64Utf8(str) {
-        const bytes = new TextEncoder().encode(str);
-        let bin = '';
-        for (let i = 0; i < bytes.length; i += 0x8000) {
-          bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
-        }
-        return btoa(bin);
-      }
-
-      function fromBase64Utf8(b64) {
-        const bin = atob(b64);
-        const bytes = new Uint8Array(bin.length);
-        for (let i = 0; i < bin.length; i++) {
-          bytes[i] = bin.charCodeAt(i);
-        }
-        return new TextDecoder().decode(bytes);
-      }
-
       // ── Badge Counts & Reset State ──
       function currentDataset() {
-        return ((globalSearchActive || favFilterActive) && globalArticles) ? globalArticles : allArticles;
+        if (globalSearchActive && globalArticles) return globalArticles;
+        if (favFilterActive) {
+          const seen = new Set();
+          const merged = [];
+          allArticles.forEach((a) => {
+            const nu = normUrlKey(a?.url);
+            if (nu && !seen.has(nu)) {
+              seen.add(nu);
+              merged.push(a);
+            }
+          });
+          Object.entries(favoriteItems).forEach(([nu, snap]) => {
+            if (nu && !seen.has(nu) && snap && typeof snap === 'object') {
+              seen.add(nu);
+              merged.push(snap);
+            }
+          });
+          return merged;
+        }
+        return allArticles;
       }
 
       function updateFilterBadges() {
         const ds = currentDataset();
-        const unreadCount = ds.filter((a) => !readUrls.has(a.url)).length;
+        const unreadCount = ds.filter((a) => !isReadUrl(a.url)).length;
         $('#unreadCountBadge').textContent = unreadCount;
         $('#favCountBadge').textContent = favorites.length;
         const kwCount = keywords.length ? ds.filter((a) => matchesKeywords(a)).length : 0;
@@ -2212,7 +2327,7 @@
           filtered = filtered.filter((a) => isFavorited(a.url));
         }
         if (unreadFilterActive) {
-          filtered = filtered.filter((a) => !readUrls.has(a.url));
+          filtered = filtered.filter((a) => !isReadUrl(a.url));
         }
         if (keywordFilterActive) {
           filtered = filtered.filter((a) => matchesKeywords(a));
@@ -2253,9 +2368,10 @@
         $('#statTotal').textContent = filtered.length;
         $('#statHot').textContent = filtered.filter((a) => a.is_hot).length;
         $('#statHighScore').textContent = filtered.filter((a) => (a.score || 0) >= 80).length;
-        const errCount = dataset.filter((a) => analysisStatus(a) !== 'ok').length;
-        $('#statErrors').textContent = errCount;
-        $('#statPillErrors').style.display = errCount > 0 ? '' : 'none';
+        const datasetErrCount = dataset.filter((a) => analysisStatus(a) !== 'ok').length;
+        const viewErrCount = filtered.filter((a) => analysisStatus(a) !== 'ok').length;
+        $('#statErrors').textContent = viewErrCount;
+        $('#statPillErrors').style.display = (datasetErrCount > 0 || errorFilterActive) ? '' : 'none';
 
         $('#statPillAll').classList.toggle('active', !hasAnyActiveFilter());
         $('#statPillHot').classList.toggle('active', hotFilterActive);
@@ -2283,7 +2399,7 @@
         const hotClass = art.is_hot ? ' is-hot' : '';
         const status = analysisStatus(art);
         const errorClass = status === 'error' ? ' has-error' : '';
-        const isRead = readUrls.has(art.url);
+        const isRead = isReadUrl(art.url);
         const readClass = isRead ? ' is-read' : '';
         const matchedKw = getMatchedKeyword(art);
         const kwClass = matchedKw ? ' keyword-match' : '';
@@ -2292,6 +2408,11 @@
         const srcColor = SOURCE_COLORS[art.source] || '#878681';
         const domain = extractDomain(art.url);
         const isNewRun = Boolean(art.new_at && latestGeneratedAt && art.new_at === latestGeneratedAt);
+        const basisBadge = art.source_basis === 'title'
+          ? '<span class="badge badge-basis" title="記事本文を取得できなかったためタイトル範囲内で要約しています">タイトル推測</span>'
+          : art.source_basis === 'excerpt'
+          ? '<span class="badge badge-basis" title="RSS抜粋をもとに要約しています">抜粋要約</span>'
+          : '';
 
         const cardHlTerms = matchedKw ? [...new Set([...hlTerms, matchedKw])] : hlTerms;
         const titleHtml = highlightText(art.title || 'No Title', cardHlTerms);
@@ -2362,7 +2483,7 @@
           : '';
 
         const memoText = getMemo(art.url);
-        const isEditingMemo = Boolean(editingMemoUrl && art.url && editingMemoUrl === art.url);
+        const isEditingMemo = Boolean(editingMemoUrl && normUrlKey(art.url) && editingMemoUrl === normUrlKey(art.url));
         const memoBoxHtml = memoText && !isEditingMemo
           ? `<div class="card-memo-box">
               <div><span class="card-memo-label">MEMO</span>${highlightText(memoText, cardHlTerms)}</div>
@@ -2430,6 +2551,7 @@
                 ${forYouBadge}
                 ${status === 'error' ? '<span class="badge badge-error">解析エラー</span>' : ''}
                 ${status === 'skipped' ? '<span class="badge badge-skip">未解析</span>' : ''}
+                ${basisBadge}
                 ${matchedKw ? `<span class="badge badge-kw">KW: ${esc(matchedKw)}</span>` : ''}
                 ${groupBadge}
                 <a href="${esc(safeUrl(art.url))}" target="_blank" rel="noopener noreferrer" data-idx="${i}" class="card-title article-link">${titleHtml}</a>
@@ -2464,6 +2586,13 @@
           </article>`;
       }
 
+      function syncCardReadDom(cardEl, isNowRead) {
+        if (!cardEl) return;
+        cardEl.classList.toggle('is-read', isNowRead);
+        const btn = cardEl.querySelector('.toggle-read-btn');
+        if (btn) btn.textContent = isNowRead ? '未読に戻す' : '既読にする';
+      }
+
       function setupCardEventDelegation() {
         cardList.addEventListener('click', (e) => {
           const loadMoreBtn = e.target.closest('.load-more-btn');
@@ -2493,8 +2622,12 @@
             e.stopPropagation();
             const art = lastRendered[+favEl.dataset.idx];
             if (!art) return;
-            toggleFavorite(art.url);
-            renderArticles({ resetLimit: false });
+            const added = toggleFavorite(art);
+            if (favFilterActive) {
+              renderArticles({ resetLimit: false });
+            } else {
+              favEl.classList.toggle('favorited', added);
+            }
             return;
           }
 
@@ -2526,7 +2659,11 @@
             const art = lastRendered[+articleLink.dataset.idx];
             if (!art) return;
             markRead(art.url);
-            setTimeout(() => renderArticles({ resetLimit: false }), 250);
+            if (unreadFilterActive) {
+              setTimeout(() => renderArticles({ resetLimit: false }), 250);
+            } else {
+              syncCardReadDom(articleLink.closest('.card'), true);
+            }
             return;
           }
 
@@ -2535,8 +2672,12 @@
             e.stopPropagation();
             const art = lastRendered[+readBtn.dataset.idx];
             if (!art) return;
-            toggleReadState(art.url);
-            renderArticles({ resetLimit: false });
+            const nowRead = toggleReadState(art.url);
+            if (unreadFilterActive) {
+              renderArticles({ resetLimit: false });
+            } else {
+              syncCardReadDom(readBtn.closest('.card'), nowRead);
+            }
             return;
           }
 
@@ -2564,8 +2705,9 @@
           if (editMemoBtn) {
             e.stopPropagation();
             const art = lastRendered[+editMemoBtn.dataset.idx];
-            if (!art?.url) return;
-            editingMemoUrl = editingMemoUrl === art.url ? null : art.url;
+            const nu = normUrlKey(art?.url);
+            if (!nu) return;
+            editingMemoUrl = editingMemoUrl === nu ? null : nu;
             renderArticles({ resetLimit: false });
             if (editingMemoUrl) {
               const inp = cardList.querySelector(`[data-memo-input="${editMemoBtn.dataset.idx}"]`);
@@ -2634,9 +2776,31 @@
         });
       }
 
+      let suppressUrlSync = false;
+      function syncUrlParams() {
+        if (suppressUrlSync) return;
+        try {
+          const params = new URLSearchParams();
+          if (currentSearch) params.set('q', currentSearch);
+          if (currentSourceFilter) params.set('src', currentSourceFilter);
+          if (currentCategoryFilter) params.set('cat', currentCategoryFilter);
+          if (currentTagFilter) params.set('tag', currentTagFilter);
+          if (currentSort && currentSort !== 'score') params.set('sort', currentSort);
+          if (currentScoreThreshold > 0) params.set('score', String(currentScoreThreshold));
+          if (currentArchiveDate) params.set('date', currentArchiveDate);
+          if (unreadFilterActive) params.set('unread', '1');
+          if (favFilterActive) params.set('fav', '1');
+          if (hotFilterActive) params.set('hot', '1');
+          const qs = params.toString();
+          const target = window.location.pathname + (qs ? `?${qs}` : '') + window.location.hash;
+          history.replaceState(null, '', target);
+        } catch { /* ignore */ }
+      }
+
       // ── Render ──
       function renderArticles({ resetLimit = true } = {}) {
         if (resetLimit) renderLimit = PAGE_SIZE;
+        syncUrlParams();
         const dataset = currentDataset();
         let filtered = applyFilters(dataset);
 
@@ -2814,8 +2978,10 @@
       function notifyNewHighScore(articles) {
         if (!store.get('itinfohub_notify', false)) return;
         if (!('Notification' in window) || Notification.permission !== 'granted') return;
-        const fresh = articles.filter((a) =>
-          (a.score || 0) >= 80 && a.url && !notifiedUrls.has(a.url));
+        const fresh = articles.filter((a) => {
+          const nu = normUrlKey(a.url);
+          return (a.score || 0) >= 80 && nu && !notifiedUrls.has(nu);
+        });
         if (!fresh.length) return;
         const top = fresh[0];
         const body = fresh.length > 1
@@ -2824,14 +2990,30 @@
         try {
           new Notification('IT Info Hub — 新着高スコア記事', { body });
         } catch { /* ignore on mobile where SW is required */ }
-        fresh.forEach((a) => notifiedUrls.add(a.url));
+        fresh.forEach((a) => {
+          const nu = normUrlKey(a.url);
+          if (nu) notifiedUrls.add(nu);
+        });
         store.set('itinfohub_notified', [...notifiedUrls].slice(-500));
       }
 
       // ── Export / Import ──
+      function isSafeHttpUrl(u) {
+        return typeof u === 'string' && /^https?:\/\//i.test(u.trim());
+      }
+
       function exportSettings() {
         const payload = {
-          favorites, keywords, muted: mutedTerms, memos: memoMap, read: [...readUrls],
+          favorites,
+          favorite_items: favoriteItems,
+          keywords,
+          muted: mutedTerms,
+          memos: memoMap,
+          read: [...readUrls],
+          gadget_favorites: store.get('itinfohub_gadget_favorites', []),
+          gadget_favorite_items: store.get('itinfohub_gadget_favorite_items', {}),
+          gadget_read: store.get('itinfohub_gadget_read', []),
+          gadget_compare: store.get('itinfohub_gadget_compare', []),
           exported_at: new Date().toISOString(),
         };
         const encoded = toBase64Utf8(JSON.stringify(payload));
@@ -2855,29 +3037,72 @@
         if (!code) return;
         try {
           const payload = JSON.parse(fromBase64Utf8(code));
+          if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+            throw new Error('Invalid payload');
+          }
           if (Array.isArray(payload.favorites)) {
-            favorites = [...new Set([...favorites, ...payload.favorites])];
+            const validFavs = payload.favorites.filter(isSafeHttpUrl).map(normUrlKey).filter(Boolean);
+            favorites = [...new Set([...favorites, ...validFavs])].slice(-1000);
             store.set('itinfohub_favorites', favorites);
           }
+          if (payload.favorite_items && typeof payload.favorite_items === 'object' && !Array.isArray(payload.favorite_items)) {
+            Object.entries(payload.favorite_items).forEach(([u, snap]) => {
+              const nu = normUrlKey(u);
+              if (nu && snap && typeof snap === 'object' && isSafeHttpUrl(snap.url || nu)) {
+                favoriteItems[nu] = snapshotArticle({ ...snap, url: snap.url || nu });
+              }
+            });
+            saveFavoriteItems();
+          }
           if (Array.isArray(payload.keywords)) {
-            keywords = [...new Set([...keywords, ...payload.keywords])].slice(0, 20);
+            const validKws = payload.keywords.filter((k) => typeof k === 'string' && k.trim()).map((k) => k.trim().slice(0, 60));
+            keywords = [...new Set([...keywords, ...validKws])].slice(0, 20);
             store.set('itinfohub_keywords', keywords);
           }
           if (Array.isArray(payload.muted)) {
-            mutedTerms = [...new Set([...mutedTerms, ...payload.muted])].slice(0, 30);
+            const validMuted = payload.muted.filter((m) => typeof m === 'string' && m.trim()).map((m) => m.trim().slice(0, 80));
+            mutedTerms = [...new Set([...mutedTerms, ...validMuted])].slice(0, 30);
             store.set('itinfohub_muted', mutedTerms);
           }
           if (payload.memos && typeof payload.memos === 'object' && !Array.isArray(payload.memos)) {
             Object.entries(payload.memos).forEach(([u, txt]) => {
-              if (u && typeof txt === 'string' && txt.trim()) {
-                memoMap[u] = txt.trim().slice(0, 300);
+              const nu = normUrlKey(u);
+              if (nu && typeof txt === 'string' && txt.trim()) {
+                if (!(nu in memoMap) && Object.keys(memoMap).length >= 500) return;
+                memoMap[nu] = txt.trim().slice(0, 300);
               }
             });
             store.set('itinfohub_memos', memoMap);
           }
           if (Array.isArray(payload.read)) {
-            readUrls = new Set([...readUrls, ...payload.read].slice(-3000));
+            const validRead = payload.read.filter(isSafeHttpUrl).map(normUrlKey).filter(Boolean);
+            readUrls = new Set([...readUrls, ...validRead].slice(-3000));
             store.set('itinfohub_read', [...readUrls]);
+          }
+          if (Array.isArray(payload.gadget_favorites)) {
+            const curGF = store.get('itinfohub_gadget_favorites', []);
+            const nextGF = [...new Set([...(Array.isArray(curGF) ? curGF : []), ...payload.gadget_favorites.filter(isSafeHttpUrl)].map(normUrlKey).filter(Boolean))].slice(-1000);
+            store.set('itinfohub_gadget_favorites', nextGF);
+          }
+          if (payload.gadget_favorite_items && typeof payload.gadget_favorite_items === 'object' && !Array.isArray(payload.gadget_favorite_items)) {
+            const curGFI = store.get('itinfohub_gadget_favorite_items', {});
+            const mergedGFI = (curGFI && typeof curGFI === 'object' && !Array.isArray(curGFI)) ? { ...curGFI } : {};
+            Object.entries(payload.gadget_favorite_items).forEach(([u, snap]) => {
+              const nu = normUrlKey(u);
+              if (nu && snap && typeof snap === 'object' && isSafeHttpUrl(snap.url || nu) && Object.keys(mergedGFI).length < 1000) {
+                mergedGFI[nu] = snap;
+              }
+            });
+            store.set('itinfohub_gadget_favorite_items', mergedGFI);
+          }
+          if (Array.isArray(payload.gadget_read)) {
+            const curGR = store.get('itinfohub_gadget_read', []);
+            const nextGR = [...new Set([...(Array.isArray(curGR) ? curGR : []), ...payload.gadget_read.filter(isSafeHttpUrl)].map(normUrlKey).filter(Boolean))].slice(-3000);
+            store.set('itinfohub_gadget_read', nextGR);
+          }
+          if (Array.isArray(payload.gadget_compare)) {
+            const validCmp = [...new Set(payload.gadget_compare.filter(isSafeHttpUrl).map(normUrlKey).filter(Boolean))].slice(0, 4);
+            store.set('itinfohub_gadget_compare', validCmp);
           }
           $('#importCodeInput').value = '';
           $('#importBox').classList.remove('visible');
@@ -3037,16 +3262,26 @@
         return copy;
       }
 
-      async function ensureGlobalArticles() {
+      async function ensureGlobalArticles(loadFull = false) {
         $('#statScopeWrap').style.display = '';
-        if (globalArticles) return;
-        $('#statScope').textContent = '全期間インデックスを読み込み中…';
+        const fullBtn = $('#loadFullIndexBtn');
+        if (globalArticles && (!loadFull || isFullGlobalLoaded)) return;
+        $('#statScope').textContent = loadFull
+          ? '全期間 (180日) インデックスを読み込み中…'
+          : '直近30日インデックスを読み込み中…';
+        if (fullBtn) fullBtn.style.display = 'none';
         const todayDate = /^\d{4}-\d{2}-\d{2}/.test(latestGeneratedAt || '')
           ? latestGeneratedAt.slice(0, 10)
           : 'today';
 
-        // Try unified lightweight index first (1 request instead of N archive requests)
-        const idxData = await fetchData('archive/search_index.json');
+        const primaryPath = loadFull ? 'archive/search_index.json' : 'archive/search_index_30d.json';
+        let idxData = await fetchData(primaryPath);
+        let usedFull = loadFull;
+        if (!idxData && !loadFull) {
+          idxData = await fetchData('archive/search_index.json');
+          usedFull = Boolean(idxData);
+        }
+
         if (idxData && Array.isArray(idxData.articles)) {
           const seen = new Set();
           const merged = [];
@@ -3065,19 +3300,24 @@
             }
           });
           globalArticles = merged;
+          isFullGlobalLoaded = usedFull;
           const daysCount = idxData.days_count || idxData.days || archiveIndex.length;
-          $('#statScope').textContent = `全期間 ${daysCount} 日分 (${merged.length}件)`;
+          $('#statScope').textContent = usedFull
+            ? `全期間 ${daysCount} 日分 (${merged.length}件)`
+            : `直近 ${daysCount} 日分 (${merged.length}件)`;
+          if (fullBtn) fullBtn.style.display = (!usedFull && archiveIndex.length > 30) ? '' : 'none';
           return;
         }
 
         // Fallback: fetch each archive file
-        const results = await Promise.all(archiveIndex.map((fn) => fetchArchive(fn)));
+        const targetFiles = loadFull ? archiveIndex : archiveIndex.slice(0, 30);
+        const results = await Promise.all(targetFiles.map((fn) => fetchArchive(fn)));
         const seen = new Set();
         const merged = [];
         const buckets = [
           { date: todayDate, articles: allArticles },
           ...results.map((data, idx) => ({
-            date: archiveIndex[idx].replace('.json', ''),
+            date: targetFiles[idx].replace('.json', ''),
             articles: data?.articles || [],
           })),
         ];
@@ -3091,24 +3331,26 @@
           });
         });
         globalArticles = merged;
-        $('#statScope').textContent = `全期間 ${archiveIndex.length} 日分 (${merged.length}件)`;
+        isFullGlobalLoaded = loadFull || archiveIndex.length <= 30;
+        $('#statScope').textContent = isFullGlobalLoaded
+          ? `全期間 ${archiveIndex.length} 日分 (${merged.length}件)`
+          : `直近 ${targetFiles.length} 日分 (${merged.length}件)`;
+        if (fullBtn) fullBtn.style.display = !isFullGlobalLoaded ? '' : 'none';
       }
 
       async function toggleGlobalSearch() {
         globalSearchActive = !globalSearchActive;
         globalSearchBtn.classList.toggle('active', globalSearchActive);
         if (globalSearchActive) {
-          await ensureGlobalArticles();
+          await ensureGlobalArticles(false);
           buildSourceTabs(currentDataset());
           buildCategorySelect(currentDataset());
         } else {
           currentGroupFilter = null;
           activeGroupFilter.classList.remove('visible');
-          if (!favFilterActive) {
-            $('#statScopeWrap').style.display = 'none';
-            buildSourceTabs(allArticles);
-            buildCategorySelect(allArticles);
-          }
+          $('#statScopeWrap').style.display = 'none';
+          buildSourceTabs(currentDataset());
+          buildCategorySelect(currentDataset());
         }
         renderArticles();
       }
@@ -3417,6 +3659,17 @@
         const inInput = activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT';
 
         if (e.key === 'Escape') {
+          const aboutModalEl = $('#aboutModal');
+          if (aboutModalEl && aboutModalEl.classList.contains('visible')) {
+            aboutModalEl.classList.remove('visible');
+            return;
+          }
+          const moreMenu = $('#moreActionsMenu');
+          if (moreMenu && moreMenu.classList.contains('visible')) {
+            moreMenu.classList.remove('visible');
+            $('#moreActionsBtn')?.setAttribute('aria-expanded', 'false');
+            return;
+          }
           if (shortcutModal.classList.contains('visible')) {
             shortcutModal.classList.remove('visible');
             return;
@@ -3464,26 +3717,38 @@
             const keepIdx = focusedCardIdx;
             markRead(art.url);
             window.open(safeUrl(art.url), '_blank', 'noopener,noreferrer');
-            renderArticles({ resetLimit: false });
-            updateCardFocus(keepIdx);
+            if (unreadFilterActive) {
+              renderArticles({ resetLimit: false });
+              updateCardFocus(keepIdx);
+            } else {
+              syncCardReadDom(cardList.querySelectorAll('.card')[keepIdx], true);
+            }
           }
         } else if (e.key === 'f' && focusedCardIdx >= 0) {
           e.preventDefault();
           const art = lastRendered[focusedCardIdx];
           if (art) {
             const keepIdx = focusedCardIdx;
-            toggleFavorite(art.url);
-            renderArticles({ resetLimit: false });
-            updateCardFocus(keepIdx);
+            const added = toggleFavorite(art);
+            if (favFilterActive) {
+              renderArticles({ resetLimit: false });
+              updateCardFocus(keepIdx);
+            } else {
+              cardList.querySelectorAll('.card')[keepIdx]?.querySelector('.card-fav')?.classList.toggle('favorited', added);
+            }
           }
         } else if (e.key === 'm' && focusedCardIdx >= 0) {
           e.preventDefault();
           const art = lastRendered[focusedCardIdx];
           if (art) {
             const keepIdx = focusedCardIdx;
-            toggleReadState(art.url);
-            renderArticles({ resetLimit: false });
-            updateCardFocus(keepIdx);
+            const nowRead = toggleReadState(art.url);
+            if (unreadFilterActive) {
+              renderArticles({ resetLimit: false });
+              updateCardFocus(keepIdx);
+            } else {
+              syncCardReadDom(cardList.querySelectorAll('.card')[keepIdx], nowRead);
+            }
           }
         } else if (e.key === 'c' && focusedCardIdx >= 0) {
           e.preventDefault();
@@ -3500,9 +3765,10 @@
         } else if (e.key === 'n' && focusedCardIdx >= 0) {
           e.preventDefault();
           const art = lastRendered[focusedCardIdx];
-          if (art?.url) {
+          const nu = normUrlKey(art?.url);
+          if (nu) {
             const keepIdx = focusedCardIdx;
-            editingMemoUrl = art.url;
+            editingMemoUrl = nu;
             if (cardList.classList.contains('compact')) {
               viewDensity = 'standard';
               applyDensityUI();
@@ -3528,6 +3794,113 @@
         }
       });
 
+      // ── Onboarding ──
+      const ONBOARDING_SUGGESTIONS = [
+        'AI', 'LLM', 'TypeScript', 'Rust', 'Python',
+        'Kubernetes', 'セキュリティ', 'AWS', 'フロントエンド', 'データベース',
+      ];
+
+      function initOnboarding() {
+        const banner = $('#onboardingBanner');
+        const chipsWrap = $('#onboardingChips');
+        if (!banner || !chipsWrap) return;
+        const onboarded = store.get('itinfohub_onboarded', false);
+        if (onboarded || keywords.length > 0 || favorites.length > 0) return;
+
+        chipsWrap.textContent = '';
+        ONBOARDING_SUGGESTIONS.forEach((kw) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'onboarding-chip' + (keywords.includes(kw) ? ' selected' : '');
+          btn.textContent = kw;
+          btn.addEventListener('click', () => {
+            const idx = keywords.indexOf(kw);
+            if (idx === -1) {
+              if (keywords.length >= 20) return;
+              keywords.push(kw);
+              btn.classList.add('selected');
+            } else {
+              keywords.splice(idx, 1);
+              btn.classList.remove('selected');
+            }
+            store.set('itinfohub_keywords', keywords);
+            renderKeywordChips();
+            updateKeywordFilterBtn();
+            renderArticles();
+          });
+          chipsWrap.appendChild(btn);
+        });
+        banner.classList.add('visible');
+
+        const dismiss = () => {
+          store.set('itinfohub_onboarded', true);
+          banner.classList.remove('visible');
+        };
+        $('#onboardingCloseBtn')?.addEventListener('click', dismiss);
+        $('#onboardingStartBtn')?.addEventListener('click', () => {
+          dismiss();
+          if (keywords.length > 0) {
+            currentSort = 'foryou';
+            sortSelect.value = 'foryou';
+            renderArticles();
+            showToast('選んだキーワードに基づき「おすすめ順」で表示します');
+          }
+        });
+        $('#onboardingSettingsBtn')?.addEventListener('click', () => {
+          dismiss();
+          settingsPanel.classList.add('visible');
+          $('#settingsBtn').classList.add('active');
+        });
+      }
+
+      // ── URL Restore ──
+      function restoreUrlParams() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          if (params.get('q')) {
+            currentSearch = params.get('q').trim();
+            searchInput.value = currentSearch;
+            searchClearBtn.classList.add('visible');
+            searchKbd.style.display = 'none';
+          }
+          if (params.get('src')) currentSourceFilter = params.get('src');
+          if (params.get('cat')) currentCategoryFilter = params.get('cat');
+          if (params.get('tag')) {
+            currentTagFilter = params.get('tag');
+            activeTagName.textContent = currentTagFilter;
+            activeTagFilter.classList.add('visible');
+          }
+          const sortParam = params.get('sort');
+          if (sortParam && [...sortSelect.options].some((o) => o.value === sortParam)) {
+            currentSort = sortParam;
+            sortSelect.value = sortParam;
+          }
+          const scoreParam = Number(params.get('score'));
+          if ([60, 80].includes(scoreParam)) {
+            currentScoreThreshold = scoreParam;
+            scoreFilterSelect.value = String(scoreParam);
+          }
+          if (params.get('unread') === '1') {
+            unreadFilterActive = true;
+            unreadFilterBtn.classList.add('active');
+          }
+          if (params.get('fav') === '1') {
+            favFilterActive = true;
+            favFilterBtn.classList.add('active');
+          }
+          if (params.get('hot') === '1') hotFilterActive = true;
+          const dateParam = params.get('date');
+          if (dateParam && /^\d{4}-\d{2}-\d{2}$/.test(dateParam) && archiveIndex.includes(`${dateParam}.json`)) {
+            currentArchiveDate = dateParam;
+            archiveSelect.value = `archive/${dateParam}.json`;
+          }
+          if (window.location.hash === '#settings') {
+            settingsPanel.classList.add('visible');
+            $('#settingsBtn').classList.add('active');
+          }
+        } catch { /* ignore */ }
+      }
+
       // ── Data application ──
       function applyData(data) {
         allArticles = data.articles || [];
@@ -3536,9 +3909,22 @@
           ? new Date(data.generated_at).toLocaleString('ja-JP')
           : '—';
         renderBriefing(data);
-        buildSourceTabs(allArticles);
-        buildCategorySelect(allArticles);
+        buildSourceTabs(currentDataset());
+        buildCategorySelect(currentDataset());
         renderArticles();
+      }
+
+      function renderLoadErrorState() {
+        cardList.innerHTML = `
+          <div class="state-msg">
+            <div class="state-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <div class="title">ニュースデータを読み込めませんでした</div>
+            <div class="desc">通信状況をご確認のうえ、再読み込みしてください。</div>
+            <div style="margin-top:14px;"><button type="button" class="btn active" id="retryFetchBtn">再読み込み</button></div>
+          </div>`;
+        $('#retryFetchBtn')?.addEventListener('click', () => init());
       }
 
       // ── Init ──
@@ -3553,16 +3939,15 @@
         updateNotifyBtn();
         await loadArchiveIndex();
 
-        const data = await fetchData();
+        suppressUrlSync = true;
+        restoreUrlParams();
+        initOnboarding();
+
+        const targetFile = currentArchiveDate ? `archive/${currentArchiveDate}.json` : 'data.json';
+        const data = await fetchData(targetFile);
+        suppressUrlSync = false;
         if (!data) {
-          cardList.innerHTML = `
-            <div class="state-msg">
-              <div class="state-icon">
-                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-              </div>
-              <div class="title">データの読み込みに失敗しました</div>
-              <div class="desc">data.json が見つかりません。GitHub Actionsが正常に実行されていることを確認してください。</div>
-            </div>`;
+          renderLoadErrorState();
           return;
         }
         applyData(data);
@@ -3571,12 +3956,33 @@
       }
 
       // ── Event Listeners ──
+      const moreActionsBtn = $('#moreActionsBtn');
+      const moreActionsMenu = $('#moreActionsMenu');
+      moreActionsBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = moreActionsMenu.classList.toggle('visible');
+        moreActionsBtn.setAttribute('aria-expanded', String(open));
+      });
+      document.addEventListener('click', (e) => {
+        if (moreActionsMenu?.classList.contains('visible') && !e.target.closest('#moreActionsWrap')) {
+          moreActionsMenu.classList.remove('visible');
+          moreActionsBtn?.setAttribute('aria-expanded', 'false');
+        }
+      });
+
       $('#topicCollapseBtn').addEventListener('click', toggleTopicCollapse);
       $('#hidePrevSeenBtn').addEventListener('click', toggleHidePrevSeen);
       $('#densityBtn').addEventListener('click', toggleDensity);
       $('#markVisibleReadBtn').addEventListener('click', markVisibleAsRead);
       $('#exportMdBtn').addEventListener('click', exportVisibleToMarkdown);
       resetAllFiltersBtn.addEventListener('click', resetAllFilters);
+
+      $('#loadFullIndexBtn')?.addEventListener('click', async () => {
+        await ensureGlobalArticles(true);
+        buildSourceTabs(currentDataset());
+        buildCategorySelect(currentDataset());
+        renderArticles();
+      });
 
       const debouncedRenderArticles = debounce(() => renderArticles(), 150);
 
@@ -3605,10 +4011,11 @@
 
       archiveSelect.addEventListener('change', async (e) => {
         const file = e.target.value || 'data.json';
+        currentArchiveDate = file.startsWith('archive/') ? file.replace('archive/', '').replace('.json', '') : '';
         if (globalSearchActive) {
           globalSearchActive = false;
           globalSearchBtn.classList.remove('active');
-          if (!favFilterActive) $('#statScopeWrap').style.display = 'none';
+          $('#statScopeWrap').style.display = 'none';
         }
         currentGroupFilter = null;
         activeGroupFilter.classList.remove('visible');
@@ -3625,7 +4032,7 @@
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
               </div>
               <div class="title">データの読み込みに失敗しました</div>
-              <div class="desc">${esc(file)} を読み込めませんでした</div>
+              <div class="desc">指定された日付のアーカイブを取得できませんでした。</div>
             </div>`;
           showToast('アーカイブの読み込みに失敗しました');
           return;
@@ -3633,25 +4040,11 @@
         applyData(data);
       });
 
-      favFilterBtn.addEventListener('click', async () => {
+      favFilterBtn.addEventListener('click', () => {
         favFilterActive = !favFilterActive;
         favFilterBtn.classList.toggle('active', favFilterActive);
-        if (favFilterActive) {
-          const todayNorms = new Set(allArticles.map((a) => normalizeArticleUrl(a.url)).filter(Boolean));
-          const needsArchive = favorites.some((u) => {
-            const nu = normalizeArticleUrl(u);
-            return nu && !todayNorms.has(nu);
-          });
-          if (needsArchive) {
-            await ensureGlobalArticles();
-            buildSourceTabs(currentDataset());
-            buildCategorySelect(currentDataset());
-          }
-        } else if (!globalSearchActive) {
-          $('#statScopeWrap').style.display = 'none';
-          buildSourceTabs(allArticles);
-          buildCategorySelect(allArticles);
-        }
+        buildSourceTabs(currentDataset());
+        buildCategorySelect(currentDataset());
         renderArticles();
       });
 
@@ -3671,6 +4064,12 @@
 
       sortSelect.addEventListener('change', (e) => {
         currentSort = e.target.value;
+        if (currentSort === 'foryou') {
+          const prof = buildAffinityProfile();
+          if (prof.signalCount === 0 && keywords.length === 0) {
+            showToast('お気に入り・閲覧履歴または注目ワードを登録すると、好みに合わせて上位表示されます');
+          }
+        }
         renderArticles();
       });
 
@@ -3745,6 +4144,11 @@
         modal: shortcutModal,
         openBtn: $('#shortcutHelpBtn'),
         closeBtn: $('#closeShortcutModalBtn'),
+      });
+      bindModal({
+        modal: $('#aboutModal'),
+        openBtn: $('#openAboutBtn'),
+        closeBtn: $('#closeAboutModalBtn'),
       });
 
       setupCardEventDelegation();

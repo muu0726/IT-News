@@ -11,10 +11,11 @@ runs:
       run: |
         rm -rf _site
         mkdir -p _site
-        for f in index.html gadget.html shared.css shared.js sw.js manifest.json .nojekyll data.json gadgets.json digest.json feed.xml gadget_feed.xml feed_*.xml; do
+        for f in index.html gadget.html shared.css shared.js sw.js manifest.json .nojekyll data.json gadgets.json gadgets_new.json digest.json feed.xml gadget_feed.xml feed_*.xml; do
           if [ -f "$f" ]; then cp "$f" _site/; fi
         done
         if [ -d archive ]; then cp -r archive _site/; fi
+        if [ -d icons ]; then cp -r icons _site/; fi
 
     - name: Upload artifact
       uses: actions/upload-pages-artifact@v5

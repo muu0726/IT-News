@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="description" content="国内ガジェットメディアから新製品情報を自動収集・AI分析した最新ガジェット情報">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gadget Hub — 最新ガジェット情報">
@@ -11,6 +12,7 @@
   <meta name="twitter:card" content="summary">
   <title>Gadget Hub — 最新ガジェット情報</title>
   <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="theme-color" content="#141413">
   <link rel="alternate" type="application/rss+xml" title="Gadget Hub RSS" href="gadget_feed.xml">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%23141413'/%3E%3Crect x='18' y='10' width='28' height='44' rx='6' stroke='%2314b8a6' stroke-width='4'/%3E%3Ccircle cx='32' cy='46' r='2.5' fill='%23f7f7f5'/%3E%3C/svg%3E">
@@ -537,10 +539,10 @@
       </select>
     </div>
 
-    <div class="select-wrap">
-      <select id="brandSelect" title="ブランドで絞り込み" aria-label="ブランドで絞り込み">
-        <option value="">全ブランド</option>
-      </select>
+    <div class="brand-filter-wrap">
+      <input type="text" id="brandInput" list="brandDatalist" placeholder="全ブランド（検索）" title="ブランドで絞り込み" aria-label="ブランドで絞り込み" autocomplete="off">
+      <datalist id="brandDatalist"></datalist>
+      <button type="button" class="brand-clear-btn" id="brandClearBtn" title="ブランド絞り込みをクリア" aria-label="ブランドクリア">×</button>
     </div>
 
     <div class="select-wrap">
@@ -619,6 +621,10 @@
       </svg>
       <span>RSS</span>
     </a>
+
+    <a class="btn" href="index.html#settings" title="設定・データの書き出し/読み込みへ">
+      <span>設定・移行</span>
+    </a>
   </div>
 
   <nav class="tabs" id="categoryTabs" aria-label="カテゴリ"></nav>
@@ -679,10 +685,32 @@
     </div>
   </div>
 
+  <!-- About & Disclaimer Modal -->
+  <div class="modal-backdrop" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="aboutModalTitle">このサイトについて・免責事項</h2>
+        <button type="button" class="btn icon-only" id="closeAboutModalBtn" aria-label="閉じる">×</button>
+      </div>
+      <div class="about-list">
+        <div class="disclaimer-note">
+          <strong>AI抽出情報の正確性に関する免責:</strong> 製品名・価格・発売日・要約は Gemini により自動抽出されており、記事時点の表記や誤認識を含む場合があります。購入前には必ず元記事・メーカー公式情報をご確認ください（「タイトル推測」「抜粋要約」バッジは本文未取得時の解析を示します）。
+        </div>
+        <div>
+          <strong>著作権・出典帰属:</strong> 掲載記事のタイトル・リンク・本文に関する著作権は各配信メディアおよび著者に帰属します。
+        </div>
+        <div>
+          <strong>プライバシー・データ保存:</strong> お気に入り・既読・比較リストはお使いのブラウザ（localStorage）にのみ保存され、外部へ送信されません。
+        </div>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     ITmedia / Impress Watch / GIZMODO Japan の RSS を AI で分析（直近30日分） ·
     <a href="index.html">IT Info Hub</a> ·
-    <a href="gadget_feed.xml">Gadget RSS Feed</a>
+    <a href="gadget_feed.xml">Gadget RSS Feed</a> ·
+    <button type="button" class="footer-link-btn" id="openAboutBtn">免責・このサイトについて</button>
   </footer>
 
   <script src="shared.js"></script>
@@ -694,6 +722,8 @@
         store,
         esc,
         safeUrl,
+        normalizeArticleUrl,
+        parsePriceYen,
         createToaster,
         createThemeController,
         parseSearchQuery,
@@ -712,7 +742,9 @@
       const searchKbd = $('#searchKbd');
       const searchClearBtn = $('#searchClearBtn');
       const sortSelect = $('#sortSelect');
-      const brandSelect = $('#brandSelect');
+      const brandInput = $('#brandInput');
+      const brandDatalist = $('#brandDatalist');
+      const brandClearBtn = $('#brandClearBtn');
       const priceSelect = $('#priceSelect');
       const sourceSelect = $('#sourceSelect');
       const newOnlyBtn = $('#newOnlyBtn');
@@ -726,10 +758,17 @@
       const compareBar = $('#compareBar');
       const compareModal = $('#compareModal');
 
-      let favorites = store.get('itinfohub_gadget_favorites', []);
-      let readUrls = new Set(store.get('itinfohub_gadget_read', []));
+      const normUrlKey = (u) => normalizeArticleUrl(u) || '';
+      const rawFavs = store.get('itinfohub_gadget_favorites', []);
+      let favorites = [...new Set((Array.isArray(rawFavs) ? rawFavs : []).map(normUrlKey).filter(Boolean))].slice(-1000);
+      let favoriteItems = store.get('itinfohub_gadget_favorite_items', {});
+      if (!favoriteItems || typeof favoriteItems !== 'object' || Array.isArray(favoriteItems)) favoriteItems = {};
+      let readUrls = new Set((Array.isArray(store.get('itinfohub_gadget_read', [])) ? store.get('itinfohub_gadget_read', []) : []).map(normUrlKey).filter(Boolean));
       let viewDensity = store.get('itinfohub_density', 'standard');
-      let compareUrls = store.get('itinfohub_gadget_compare', []);
+      let compareUrls = [...new Set((Array.isArray(store.get('itinfohub_gadget_compare', [])) ? store.get('itinfohub_gadget_compare', []) : []).map(normUrlKey).filter(Boolean))].slice(0, 4);
+      let fullLoaded = false;
+      let fullLoadingPromise = null;
+      let suppressUrlSync = false;
       let lastRendered = [];
       let focusedIdx = -1;
       const PAGE_SIZE = 100;
@@ -753,6 +792,9 @@
       };
 
       const showToast = createToaster(toastWrap);
+      store.setErrorHandler(() => {
+        showToast('ブラウザの保存容量が上限に達しました。不要なお気に入りや既読履歴を整理してください');
+      });
       const copyToClipboard = (text, successMsg) =>
         window.ITInfoHub.copyToClipboard(text, successMsg, showToast);
 
@@ -773,40 +815,101 @@
       }
 
       // ── Favorites & Read ──
-      const isFavorited = (url) => favorites.includes(url);
-      function toggleFavorite(url) {
-        if (!url) return;
-        const idx = favorites.indexOf(url);
+      const isFavorited = (url) => {
+        const nu = normUrlKey(url);
+        return Boolean(nu && favorites.includes(nu));
+      };
+      const isReadUrl = (url) => {
+        const nu = normUrlKey(url);
+        return Boolean(nu && readUrls.has(nu));
+      };
+
+      function snapshotGadget(it) {
+        if (!it || !it.url) return null;
+        return {
+          title: it.title || '',
+          url: it.url,
+          source: it.source || '',
+          published: it.published || '',
+          first_seen: it.first_seen || '',
+          summary: it.summary || '',
+          product_name: it.product_name || null,
+          brand: it.brand || null,
+          category: it.category || 'その他',
+          is_new_product: Boolean(it.is_new_product),
+          price: it.price || null,
+          price_yen: typeof it.price_yen === 'number' ? it.price_yen : null,
+          release_date: it.release_date || null,
+          score: it.score || 0,
+          score_reason: it.score_reason || '',
+          source_basis: it.source_basis || '',
+          analysis_status: it.analysis_status || 'ok',
+        };
+      }
+
+      function saveFavoriteItems() {
+        const keys = Object.keys(favoriteItems);
+        if (keys.length > 1000) {
+          const favSet = new Set(favorites);
+          keys.forEach((k) => {
+            if (!favSet.has(k)) delete favoriteItems[k];
+          });
+        }
+        store.set('itinfohub_gadget_favorite_items', favoriteItems);
+      }
+
+      function toggleFavorite(itemOrUrl) {
+        const rawUrl = typeof itemOrUrl === 'string' ? itemOrUrl : itemOrUrl?.url;
+        const nu = normUrlKey(rawUrl);
+        if (!nu) return false;
+        const idx = favorites.indexOf(nu);
+        let added = false;
         if (idx === -1) {
-          favorites.push(url);
+          favorites.push(nu);
+          if (favorites.length > 1000) favorites = favorites.slice(-1000);
+          if (typeof itemOrUrl === 'object' && itemOrUrl) {
+            const snap = snapshotGadget(itemOrUrl);
+            if (snap) favoriteItems[nu] = snap;
+          }
+          added = true;
           showToast('お気に入りに追加しました');
         } else {
           favorites.splice(idx, 1);
+          delete favoriteItems[nu];
           showToast('お気に入りを解除しました');
         }
         store.set('itinfohub_gadget_favorites', favorites);
+        saveFavoriteItems();
+        return added;
       }
 
       function saveReadSet() {
         readUrls = trimAndSaveSet(readUrls, 'itinfohub_gadget_read');
       }
       function markRead(url) {
-        if (!url || readUrls.has(url)) return;
-        readUrls.add(url);
+        const nu = normUrlKey(url);
+        if (!nu || readUrls.has(nu)) return;
+        readUrls.add(nu);
         saveReadSet();
       }
       function toggleReadState(url) {
-        if (!url) return;
-        if (readUrls.has(url)) readUrls.delete(url);
-        else readUrls.add(url);
+        const nu = normUrlKey(url);
+        if (!nu) return false;
+        let nowRead = false;
+        if (readUrls.has(nu)) readUrls.delete(nu);
+        else {
+          readUrls.add(nu);
+          nowRead = true;
+        }
         saveReadSet();
+        return nowRead;
       }
       function visibleRendered() {
         return lastRendered.slice(0, renderLimit);
       }
 
       function markVisibleAsRead() {
-        const unreadInView = visibleRendered().filter((it) => it.url && !readUrls.has(it.url)).map((it) => it.url);
+        const unreadInView = visibleRendered().map((it) => normUrlKey(it.url)).filter((nu) => nu && !readUrls.has(nu));
         if (!unreadInView.length) {
           showToast('表示中の未読記事はありません');
           return;
@@ -831,40 +934,16 @@
         return t ? new Date(t).toLocaleString('ja-JP', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
       };
 
-      function parsePriceYen(priceStr) {
-        if (!priceStr) return null;
-        const s = String(priceStr)
-          .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
-          .replace(/[,、]/g, '');
-        const manMatch = s.match(/(\d+(?:\.\d+)?)\s*万\s*(?:(\d+)\s*千)?\s*(\d+)?\s*円/);
-        if (manMatch) {
-          const man = parseFloat(manMatch[1]) * 10000;
-          const sen = manMatch[2] ? parseInt(manMatch[2], 10) * 1000 : 0;
-          const rest = manMatch[3] ? parseInt(manMatch[3], 10) : 0;
-          return Math.round(man + sen + rest);
+      function getPriceYen(it) {
+        if (typeof it?.price_yen === 'number' && !Number.isNaN(it.price_yen) && it.price_yen >= 0) {
+          return it.price_yen;
         }
-        const yenMatch = s.match(/(?:¥|￥)\s*(\d{2,8})|(\d{2,8})\s*円/);
-        if (yenMatch) {
-          return parseInt(yenMatch[1] || yenMatch[2], 10);
-        }
-        const usdSymbolMatch = s.match(/(?:US\$|\$|USD\s*)\s*(\d+(?:\.\d+)?)/i);
-        if (usdSymbolMatch) {
-          return Math.round(parseFloat(usdSymbolMatch[1]) * 150);
-        }
-        const usdManMatch = s.match(/(\d+(?:\.\d+)?)\s*万\s*(?:米|US)?ドル/i);
-        if (usdManMatch) {
-          return Math.round(parseFloat(usdManMatch[1]) * 10000 * 150);
-        }
-        const usdWordMatch = s.match(/(\d+(?:\.\d+)?)\s*(?:米|US)?ドル/i);
-        if (usdWordMatch) {
-          return Math.round(parseFloat(usdWordMatch[1]) * 150);
-        }
-        return null;
+        return parsePriceYen(it?.price);
       }
 
       function matchesPriceRange(it, rangeKey) {
         if (!rangeKey) return true;
-        const yen = parsePriceYen(it.price);
+        const yen = getPriceYen(it);
         if (rangeKey === 'has_price') return yen !== null;
         if (yen === null) return false;
         if (rangeKey === 'under10k') return yen <= 10000;
@@ -917,18 +996,31 @@
       }
 
       // ── Side-by-Side Spec Comparison (A-4) ──
-      const isCompared = (url) => Boolean(url && compareUrls.includes(url));
+      const isCompared = (url) => {
+        const nu = normUrlKey(url);
+        return Boolean(nu && compareUrls.includes(nu));
+      };
 
       function getCompareItems() {
         const byUrl = new Map();
-        state.items.forEach((it) => { if (it.url) byUrl.set(it.url, it); });
-        lastRendered.forEach((it) => { if (it.url) byUrl.set(it.url, it); });
-        return compareUrls.map((u) => byUrl.get(u)).filter(Boolean);
+        Object.entries(favoriteItems).forEach(([nu, snap]) => {
+          if (nu && snap) byUrl.set(nu, snap);
+        });
+        state.items.forEach((it) => {
+          const nu = normUrlKey(it.url);
+          if (nu) byUrl.set(nu, it);
+        });
+        lastRendered.forEach((it) => {
+          const nu = normUrlKey(it.url);
+          if (nu) byUrl.set(nu, it);
+        });
+        return compareUrls.map((u) => byUrl.get(normUrlKey(u))).filter(Boolean);
       }
 
       function toggleCompare(url) {
-        if (!url) return;
-        const idx = compareUrls.indexOf(url);
+        const nu = normUrlKey(url);
+        if (!nu) return;
+        const idx = compareUrls.indexOf(nu);
         if (idx !== -1) {
           compareUrls.splice(idx, 1);
           showToast('比較リストから外しました');
@@ -937,7 +1029,7 @@
             showToast('スペック比較は最大4製品まで選択できます');
             return;
           }
-          compareUrls.push(url);
+          compareUrls.push(nu);
           showToast(`比較リストに追加しました (${compareUrls.length}/4)`);
         }
         store.set('itinfohub_gadget_compare', compareUrls);
@@ -946,8 +1038,8 @@
 
       function updateCompareBar() {
         const items = getCompareItems();
-        if (items.length !== compareUrls.length && state.items.length > 0) {
-          compareUrls = items.map((it) => it.url);
+        if (items.length !== compareUrls.length && state.items.length > 0 && fullLoaded) {
+          compareUrls = items.map((it) => normUrlKey(it.url)).filter(Boolean);
           store.set('itinfohub_gadget_compare', compareUrls);
         }
         if (!items.length) {
@@ -1051,7 +1143,26 @@
       }
 
       function baseItems() {
-        return state.items.filter((it) => it.analysis_status === 'ok' && (!state.newOnly || it.is_new_product));
+        let pool = state.items;
+        if (state.favOnly) {
+          const seen = new Set();
+          const merged = [];
+          state.items.forEach((it) => {
+            const nu = normUrlKey(it.url);
+            if (nu && !seen.has(nu)) {
+              seen.add(nu);
+              merged.push(it);
+            }
+          });
+          Object.entries(favoriteItems).forEach(([nu, snap]) => {
+            if (nu && !seen.has(nu) && snap && typeof snap === 'object') {
+              seen.add(nu);
+              merged.push(snap);
+            }
+          });
+          pool = merged;
+        }
+        return pool.filter((it) => it.analysis_status === 'ok' && (!state.newOnly || it.is_new_product));
       }
 
       function buildDropdowns() {
@@ -1063,15 +1174,15 @@
           if (it.source) sourceCounts.set(it.source, (sourceCounts.get(it.source) || 0) + 1);
         });
 
-        while (brandSelect.options.length > 1) brandSelect.remove(1);
+        brandDatalist.textContent = '';
         [...brandCounts.keys()].sort((a, b) => brandCounts.get(b) - brandCounts.get(a)).forEach((b) => {
           const opt = document.createElement('option');
           opt.value = b;
-          opt.textContent = `${b} (${brandCounts.get(b)})`;
-          brandSelect.appendChild(opt);
+          opt.label = `${b} (${brandCounts.get(b)})`;
+          brandDatalist.appendChild(opt);
         });
-        if (state.brand && !brandCounts.has(state.brand)) state.brand = '';
-        brandSelect.value = state.brand;
+        if (brandInput.value !== state.brand) brandInput.value = state.brand;
+        brandClearBtn.classList.toggle('visible', Boolean(state.brand));
         priceSelect.value = state.priceRange;
 
         while (sourceSelect.options.length > 1) sourceSelect.remove(1);
@@ -1113,14 +1224,15 @@
 
       function filteredItems() {
         const { include, exclude } = parseSearchQuery(state.query);
+        const brandFilterLower = state.brand.trim().toLowerCase();
         const list = baseItems().filter((it) => {
           if (state.category !== 'all' && (it.category || 'その他') !== state.category) return false;
-          if (state.brand && it.brand !== state.brand) return false;
+          if (brandFilterLower && !String(it.brand || '').toLowerCase().includes(brandFilterLower)) return false;
           if (state.priceRange && !matchesPriceRange(it, state.priceRange)) return false;
           if (state.source && it.source !== state.source) return false;
           if (state.todayOnly && !(it.new_at && it.new_at === state.generatedAt)) return false;
           if (state.highScoreOnly && (it.score || 0) < 80) return false;
-          if (state.unreadOnly && readUrls.has(it.url)) return false;
+          if (state.unreadOnly && isReadUrl(it.url)) return false;
           if (state.favOnly && !isFavorited(it.url)) return false;
           if (!include.length && !exclude.length) return true;
           const haystack = [it.product_name, it.brand, it.title, it.summary, it.category, it.price]
@@ -1138,13 +1250,13 @@
             return String(a.brand || 'ん').localeCompare(String(b.brand || 'ん'), 'ja') || timeOf(b) - timeOf(a);
           }
           if (state.sort === 'price_asc') {
-            const pa = parsePriceYen(a.price) ?? Number.MAX_SAFE_INTEGER;
-            const pb = parsePriceYen(b.price) ?? Number.MAX_SAFE_INTEGER;
+            const pa = getPriceYen(a) ?? Number.MAX_SAFE_INTEGER;
+            const pb = getPriceYen(b) ?? Number.MAX_SAFE_INTEGER;
             return pa - pb || (b.score || 0) - (a.score || 0);
           }
           if (state.sort === 'price_desc') {
-            const pa = parsePriceYen(a.price) ?? -1;
-            const pb = parsePriceYen(b.price) ?? -1;
+            const pa = getPriceYen(a) ?? -1;
+            const pb = getPriceYen(b) ?? -1;
             return pb - pa || (b.score || 0) - (a.score || 0);
           }
           return timeOf(b) - timeOf(a);
@@ -1204,6 +1316,8 @@
         state.favOnly = false;
         state.query = '';
         searchInput.value = '';
+        brandInput.value = '';
+        brandClearBtn.classList.remove('visible');
         priceSelect.value = '';
         searchClearBtn.classList.remove('visible');
         searchKbd.style.display = '';
@@ -1217,7 +1331,7 @@
         focusedIdx = -1;
 
         const base = baseItems();
-        $('#unreadCountBadge').textContent = base.filter((it) => !readUrls.has(it.url)).length;
+        $('#unreadCountBadge').textContent = base.filter((it) => !isReadUrl(it.url)).length;
         $('#favCountBadge').textContent = favorites.length;
         resetAllBtn.classList.toggle('visible', hasActiveFilters());
 
@@ -1245,12 +1359,17 @@
           const score = Number(it.score) || 0;
           const scoreCls = score >= 80 ? 'high' : score >= 60 ? 'mid' : '';
           const isToday = it.new_at && it.new_at === state.generatedAt;
-          const isRead = readUrls.has(it.url);
+          const isRead = isReadUrl(it.url);
           const fav = isFavorited(it.url);
           const name = it.product_name || it.title || '';
           const nameHtml = highlightText(name, include);
           const titleHtml = it.product_name ? highlightText(it.title || '', include) : '';
           const otherArts = it._otherArticles || [];
+          const basisBadge = it.source_basis === 'title'
+            ? '<span class="badge badge-basis" title="本文を取得できなかったためタイトル範囲内で要約しています">タイトル推測</span>'
+            : it.source_basis === 'excerpt'
+            ? '<span class="badge badge-basis" title="RSS抜粋をもとに要約しています">抜粋要約</span>'
+            : '';
 
           const summaryLines = String(it.summary || '')
             .replace(/\\n/g, '\n')
@@ -1300,6 +1419,7 @@
                 <div class="card-product">
                   ${it.is_new_product ? '<span class="badge badge-new">新製品</span>' : '<span class="badge badge-muted">関連記事</span>'}
                   ${isToday ? '<span class="badge badge-today">NEW</span>' : ''}
+                  ${basisBadge}
                   ${otherArts.length > 0 ? `<span class="badge badge-muted">${otherArts.length + 1}記事集約</span>` : ''}
                   <a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener noreferrer" data-idx="${i}" class="gadget-link">${nameHtml}</a>
                 </div>
@@ -1332,6 +1452,19 @@
 
       }
 
+      function syncCardReadDom(cardEl, isNowRead) {
+        if (!cardEl) return;
+        cardEl.classList.toggle('is-read', isNowRead);
+        const btn = cardEl.querySelector('.toggle-read-btn');
+        if (btn) btn.textContent = isNowRead ? '未読に戻す' : '既読にする';
+      }
+
+      function refreshHeaderCounts() {
+        const base = baseItems();
+        $('#unreadCountBadge').textContent = base.filter((it) => !isReadUrl(it.url)).length;
+        $('#favCountBadge').textContent = favorites.length;
+      }
+
       function setupCardEventDelegation() {
         cardList.addEventListener('click', (e) => {
           const loadMoreBtn = e.target.closest('.load-more-btn');
@@ -1352,8 +1485,13 @@
             e.stopPropagation();
             const it = lastRendered[+favBtn.dataset.idx];
             if (!it) return;
-            toggleFavorite(it.url);
-            render({ resetLimit: false });
+            const added = toggleFavorite(it);
+            refreshHeaderCounts();
+            if (state.favOnly) {
+              render({ resetLimit: false });
+            } else {
+              favBtn.classList.toggle('favorited', added);
+            }
             return;
           }
 
@@ -1363,14 +1501,22 @@
             const it = lastRendered[+gLink.dataset.idx];
             if (!it) return;
             markRead(it.url);
-            setTimeout(() => render({ resetLimit: false }), 250);
+            refreshHeaderCounts();
+            if (state.unreadOnly) {
+              setTimeout(() => render({ resetLimit: false }), 250);
+            } else {
+              syncCardReadDom(gLink.closest('.card'), true);
+            }
             return;
           }
 
           const covLink = e.target.closest('.coverage-link');
           if (covLink) {
             e.stopPropagation();
-            if (covLink.dataset.url) markRead(covLink.dataset.url);
+            if (covLink.dataset.url) {
+              markRead(covLink.dataset.url);
+              refreshHeaderCounts();
+            }
             return;
           }
 
@@ -1389,8 +1535,13 @@
             e.stopPropagation();
             const it = lastRendered[+readBtn.dataset.idx];
             if (!it) return;
-            toggleReadState(it.url);
-            render({ resetLimit: false });
+            const nowRead = toggleReadState(it.url);
+            refreshHeaderCounts();
+            if (state.unreadOnly) {
+              render({ resetLimit: false });
+            } else {
+              syncCardReadDom(readBtn.closest('.card'), nowRead);
+            }
             return;
           }
 
@@ -1415,6 +1566,8 @@
             e.stopPropagation();
             const b = brandSpec.dataset.brand;
             state.brand = state.brand === b ? '' : b;
+            brandInput.value = state.brand;
+            brandClearBtn.classList.toggle('visible', Boolean(state.brand));
             render();
             return;
           }
@@ -1458,8 +1611,26 @@
         });
       }
 
+      function syncUrlParams() {
+        if (suppressUrlSync) return;
+        try {
+          const params = new URLSearchParams();
+          if (state.query) params.set('q', state.query);
+          if (state.category && state.category !== 'all') params.set('cat', state.category);
+          if (state.brand) params.set('brand', state.brand);
+          if (state.priceRange) params.set('price', state.priceRange);
+          if (state.source) params.set('src', state.source);
+          if (state.sort && state.sort !== 'date') params.set('sort', state.sort);
+          if (!state.newOnly) params.set('all', '1');
+          const qs = params.toString();
+          const target = window.location.pathname + (qs ? `?${qs}` : '') + window.location.hash;
+          history.replaceState(null, '', target);
+        } catch { /* ignore */ }
+      }
+
       function render({ resetLimit = true } = {}) {
         if (resetLimit) renderLimit = PAGE_SIZE;
+        syncUrlParams();
         buildDropdowns();
         renderTabs();
         const list = filteredItems();
@@ -1482,6 +1653,11 @@
         const inInput = activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT';
 
         if (e.key === 'Escape') {
+          const aboutModalEl = $('#aboutModal');
+          if (aboutModalEl && aboutModalEl.classList.contains('visible')) {
+            aboutModalEl.classList.remove('visible');
+            return;
+          }
           if (compareModal.classList.contains('visible')) {
             compareModal.classList.remove('visible');
             return;
@@ -1521,18 +1697,28 @@
           if (it?.url) {
             const keep = focusedIdx;
             markRead(it.url);
+            refreshHeaderCounts();
             window.open(safeUrl(it.url), '_blank', 'noopener,noreferrer');
-            render({ resetLimit: false });
-            updateCardFocus(keep);
+            if (state.unreadOnly) {
+              render({ resetLimit: false });
+              updateCardFocus(keep);
+            } else {
+              syncCardReadDom(cardList.querySelectorAll('.card')[keep], true);
+            }
           }
         } else if (e.key === 'f' && focusedIdx >= 0) {
           e.preventDefault();
           const it = lastRendered[focusedIdx];
           if (it) {
             const keep = focusedIdx;
-            toggleFavorite(it.url);
-            render({ resetLimit: false });
-            updateCardFocus(keep);
+            const added = toggleFavorite(it);
+            refreshHeaderCounts();
+            if (state.favOnly) {
+              render({ resetLimit: false });
+              updateCardFocus(keep);
+            } else {
+              cardList.querySelectorAll('.card')[keep]?.querySelector('.card-fav')?.classList.toggle('favorited', added);
+            }
           }
         } else if (e.key === 'b' && focusedIdx >= 0) {
           e.preventDefault();
@@ -1548,9 +1734,14 @@
           const it = lastRendered[focusedIdx];
           if (it) {
             const keep = focusedIdx;
-            toggleReadState(it.url);
-            render({ resetLimit: false });
-            updateCardFocus(keep);
+            const nowRead = toggleReadState(it.url);
+            refreshHeaderCounts();
+            if (state.unreadOnly) {
+              render({ resetLimit: false });
+              updateCardFocus(keep);
+            } else {
+              syncCardReadDom(cardList.querySelectorAll('.card')[keep], nowRead);
+            }
           }
         } else if (e.key === 'c' && focusedIdx >= 0) {
           e.preventDefault();
@@ -1603,13 +1794,89 @@
         searchInput.focus();
         render();
       });
+      async function ensureFullGadgets() {
+        if (fullLoaded) return;
+        if (fullLoadingPromise) return fullLoadingPromise;
+        fullLoadingPromise = (async () => {
+          try {
+            const resp = await fetch('gadgets.json', { cache: 'no-cache' });
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            const data = await resp.json();
+            if (Array.isArray(data.items)) {
+              state.items = data.items;
+              state.generatedAt = data.generated_at || state.generatedAt;
+              fullLoaded = true;
+            }
+          } catch {
+            showToast('全件データの読み込みに失敗しました');
+          } finally {
+            fullLoadingPromise = null;
+          }
+        })();
+        return fullLoadingPromise;
+      }
+
+      function restoreUrlParams() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          if (params.get('q')) {
+            state.query = params.get('q').trim();
+            searchInput.value = state.query;
+            searchClearBtn.classList.add('visible');
+            searchKbd.style.display = 'none';
+          }
+          if (params.get('cat')) state.category = params.get('cat');
+          if (params.get('brand')) {
+            state.brand = params.get('brand').trim();
+            brandInput.value = state.brand;
+            brandClearBtn.classList.add('visible');
+          }
+          if (params.get('price')) {
+            state.priceRange = params.get('price');
+            priceSelect.value = state.priceRange;
+          }
+          if (params.get('src')) state.source = params.get('src');
+          const sortParam = params.get('sort');
+          if (sortParam && [...sortSelect.options].some((o) => o.value === sortParam)) {
+            state.sort = sortParam;
+            sortSelect.value = sortParam;
+          }
+          if (params.get('all') === '1') {
+            state.newOnly = false;
+            newOnlyBtn.classList.remove('active');
+          }
+        } catch { /* ignore */ }
+      }
+
       sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; render(); });
-      brandSelect.addEventListener('change', () => { state.brand = brandSelect.value; render(); });
+      const debouncedBrandRender = debounce(() => render(), 150);
+      brandInput.addEventListener('input', () => {
+        state.brand = brandInput.value.trim();
+        brandClearBtn.classList.toggle('visible', state.brand.length > 0);
+        debouncedBrandRender();
+      });
+      brandInput.addEventListener('change', () => {
+        debouncedBrandRender.cancel();
+        state.brand = brandInput.value.trim();
+        brandClearBtn.classList.toggle('visible', state.brand.length > 0);
+        render();
+      });
+      brandClearBtn.addEventListener('click', () => {
+        debouncedBrandRender.cancel();
+        state.brand = '';
+        brandInput.value = '';
+        brandClearBtn.classList.remove('visible');
+        render();
+      });
       priceSelect.addEventListener('change', () => { state.priceRange = priceSelect.value; render(); });
       sourceSelect.addEventListener('change', () => { state.source = sourceSelect.value; render(); });
-      newOnlyBtn.addEventListener('click', () => {
+      newOnlyBtn.addEventListener('click', async () => {
         state.newOnly = !state.newOnly;
         newOnlyBtn.classList.toggle('active', state.newOnly);
+        if (!state.newOnly && !fullLoaded) {
+          showToast('関連記事を含む全件データを読み込み中…');
+          await ensureFullGadgets();
+        }
         render();
       });
       groupProductBtn.addEventListener('click', () => {
@@ -1651,26 +1918,45 @@
         openBtn: $('#shortcutHelpBtn'),
         closeBtn: $('#closeShortcutModalBtn'),
       });
+      bindModal({
+        modal: $('#aboutModal'),
+        openBtn: $('#openAboutBtn'),
+        closeBtn: $('#closeAboutModalBtn'),
+      });
+
+      function renderLoadErrorState() {
+        cardList.innerHTML = `<div class="state-msg">
+          <div class="state-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="title">ガジェット情報を読み込めませんでした</div>
+          <div class="desc">通信状況をご確認のうえ、再読み込みしてください。</div>
+          <div style="margin-top:14px;"><button type="button" class="btn active" id="retryFetchBtn">再読み込み</button></div>
+        </div>`;
+        $('#retryFetchBtn')?.addEventListener('click', () => init());
+      }
 
       async function init() {
         theme.init();
         applyDensityUI();
         groupProductBtn.classList.toggle('active', Boolean(state.groupByProduct));
+        suppressUrlSync = true;
+        restoreUrlParams();
         try {
-          const resp = await fetch('gadgets.json', { cache: 'no-cache' });
+          let resp = state.newOnly ? await fetch('gadgets_new.json', { cache: 'no-cache' }) : null;
+          if (!resp || !resp.ok) {
+            resp = await fetch('gadgets.json', { cache: 'no-cache' });
+            if (resp.ok) fullLoaded = true;
+          }
           if (!resp.ok) throw new Error('HTTP ' + resp.status);
           const data = await resp.json();
           state.items = Array.isArray(data.items) ? data.items : [];
           state.generatedAt = data.generated_at || '';
+          suppressUrlSync = false;
           render();
-        } catch (err) {
-          cardList.innerHTML = `<div class="state-msg">
-            <div class="state-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            </div>
-            <div class="title">ガジェット情報を読み込めませんでした</div>
-            <div>${esc(err.message)}</div>
-          </div>`;
+        } catch {
+          suppressUrlSync = false;
+          renderLoadErrorState();
         }
       }
 

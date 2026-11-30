@@ -9,7 +9,11 @@
   const SUN_SVG = `<svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>`;
   const MOON_SVG = `<svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
 
+  let storageErrorHandler = null;
   const store = {
+    setErrorHandler(fn) {
+      storageErrorHandler = typeof fn === 'function' ? fn : null;
+    },
     get(key, fallback) {
       try {
         return JSON.parse(localStorage.getItem(key)) ?? fallback;
@@ -20,11 +24,101 @@
     set(key, value) {
       try {
         localStorage.setItem(key, JSON.stringify(value));
-      } catch {
-        /* storage unavailable */
+        return true;
+      } catch (err) {
+        if (storageErrorHandler) {
+          try { storageErrorHandler(err, key); } catch { /* ignore */ }
+        }
+        return false;
       }
     },
   };
+
+  function normalizeArticleUrl(url) {
+    if (!url) return '';
+    try {
+      const u = new URL(String(url));
+      const base = `${u.protocol}//${u.host}${u.pathname}`.replace(/\/+$/, '').toLowerCase();
+      const keep = ['id', 'v', 'p'];
+      const kept = [];
+      u.searchParams.forEach((val, key) => {
+        const lk = key.toLowerCase();
+        if (keep.includes(lk) && val) kept.push([lk, val]);
+      });
+      if (kept.length) {
+        kept.sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
+        return `${base}?${new URLSearchParams(kept).toString()}`;
+      }
+      return base;
+    } catch {
+      return String(url).trim().toLowerCase();
+    }
+  }
+
+  function parsePriceYen(priceStr) {
+    if (!priceStr) return null;
+    const raw = String(priceStr);
+    if (/(?:月額|年額|\/月|\/年|毎月|年間)/.test(raw)) {
+      return null;
+    }
+    const s = raw
+      .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+      .replace(/[,、]/g, '');
+    const manDaiMatch = s.match(/(\d+(?:\.\d+)?)\s*万\s*円台/);
+    if (manDaiMatch) {
+      return Math.round(parseFloat(manDaiMatch[1]) * 10000);
+    }
+    const manMatch = s.match(/(\d+(?:\.\d+)?)\s*万\s*(?:(\d+)\s*千)?\s*(\d+)?\s*円/);
+    if (manMatch) {
+      const man = parseFloat(manMatch[1]) * 10000;
+      const sen = manMatch[2] ? parseInt(manMatch[2], 10) * 1000 : 0;
+      const rest = manMatch[3] ? parseInt(manMatch[3], 10) : 0;
+      return Math.round(man + sen + rest);
+    }
+    const yenMatch = s.match(/(?:¥|￥)\s*(\d{2,8})|(\d{2,8})\s*円/);
+    if (yenMatch) {
+      return parseInt(yenMatch[1] || yenMatch[2], 10);
+    }
+    const usdSymbolMatch = s.match(/(?:US\$|\$|USD\s*)\s*(\d+(?:\.\d+)?)/i);
+    if (usdSymbolMatch) {
+      return Math.round(parseFloat(usdSymbolMatch[1]) * 150);
+    }
+    const usdManMatch = s.match(/(\d+(?:\.\d+)?)\s*万\s*(?:米|US)?ドル/i);
+    if (usdManMatch) {
+      return Math.round(parseFloat(usdManMatch[1]) * 10000 * 150);
+    }
+    const usdWordMatch = s.match(/(\d+(?:\.\d+)?)\s*(?:米|US)?ドル/i);
+    if (usdWordMatch) {
+      return Math.round(parseFloat(usdWordMatch[1]) * 150);
+    }
+    const eurMatch = s.match(/(?:€|EUR\s*)\s*(\d+(?:\.\d+)?)/i);
+    if (eurMatch) {
+      return Math.round(parseFloat(eurMatch[1]) * 165);
+    }
+    const gbpMatch = s.match(/(?:£|GBP\s*)\s*(\d+(?:\.\d+)?)/i);
+    if (gbpMatch) {
+      return Math.round(parseFloat(gbpMatch[1]) * 195);
+    }
+    return null;
+  }
+
+  function toBase64Utf8(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 0x8000) {
+      bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    }
+    return btoa(bin);
+  }
+
+  function fromBase64Utf8(b64) {
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) {
+      bytes[i] = bin.charCodeAt(i);
+    }
+    return new TextDecoder().decode(bytes);
+  }
 
   const esc = (s) =>
     String(s ?? '').replace(
@@ -207,6 +301,10 @@
     store,
     esc,
     safeUrl,
+    normalizeArticleUrl,
+    parsePriceYen,
+    toBase64Utf8,
+    fromBase64Utf8,
     createToaster,
     createThemeController,
     parseSearchQuery,
