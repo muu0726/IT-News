@@ -5,90 +5,55 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
     <item>
-      <title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定</title>
-      <link>https://www.publickey1.jp/blog/26/aiai_1.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiai_1.html</guid>
-      <description>[Score: 100] さくらインターネットが、月額固定料金でAIを提供する新サービス「シンプルAI」を発表しました。 / このサービスは、システムやサービスへのAI組み込み用途を想定しており、長期安定したAIモデルの提供を重視しています。 / ISMAP登録申請や国産LLMの提供も視野に入れ、2026年12月10日に提供開始予定です。 [実務示唆: システムにAIを組み込む開発者は、月額固定料金で安定したAIモデルを利用できる「シンプルAI」の導入を検討し、コストと運用安定性を評価すべきです。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:45:31 +0000</pubDate>
+      <title>Gemini 4が初期重みをコードとして書いたLLMを構築（バイトの97%）</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <guid isPermaLink="false">https://weights-as-code.pages.dev/</guid>
+      <description>[Score: 90] 本記事は、勾配降下法なしで言語モデルの重みの97%をコーパス統計で埋めるプログラムをLLMが書くという、Weight-space programming (WSP)の新しいアプローチを紹介しています。 / この手法では、LLMがコンパイラを書き、31.8Bトークンのコーパス統計を7.96 GiBの疎なテーブルに変換し、モデルの初期重みを形成します。 / その後、103Mパラメータのネットワークが勾配降下法で学習され、外部編集レイヤーにより学習なしで継続的な知識更新が可能になります。 [実務示唆: 既存のLLMの学習済み重みに依存せず、初期重みをコードで生成するWSPの可能性を探り、新しい知識を継続的に追加できるモデル構築手法を検討すべきです。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 13:00:19 +0000</pubDate>
     </item>
     <item>
-      <title>TrojanMaxxing: 重み空間プログラミングによるVLMバックドアのワンショット</title>
-      <link>https://arxiv.org/abs/2611.27425</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27425</guid>
-      <description>[Score: 90] この論文は、視覚言語モデル（VLM）にバックドアを仕込む新しい手法「TrojanMaxxing」について述べています。 / 重み空間プログラミングを利用することで、一度の操作でVLMに悪意のある機能を埋め込むことが可能です。 / これにより、VLMのセキュリティリスクがさらに高まる可能性を示唆しています。 [実務示唆: VLMを利用する際は、モデルの信頼性を慎重に評価し、サプライチェーン全体でのセキュリティ対策を強化する必要があります。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 17:12:02 +0000</pubDate>
+      <title>Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています</title>
+      <link>https://zenn.dev/layerx/articles/20261126-haro-clm-automation</link>
+      <guid isPermaLink="false">https://zenn.dev/layerx/articles/20261126-haro-clm-automation</guid>
+      <description>[Score: 90] LayerXのバクラク事業部で内製されているBackground Coding Agent「haro」の活用事例が紹介されています。 / haroは朝会ノート作成、リリースノート下書き、リリース検査、Slack議論の起票など、開発チームの定型業務を自動化しています。 / 指示された内容を元に自身の手順書を修正し、継続的に学習・改善することで、人間の判断に集中できる環境を提供しています。 [実務示唆: 開発チームは、AIエージェントを活用して定型業務を自動化し、人間は判断や創造的な作業に集中することで、生産性向上と開発体験の改善を図るべきです。] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 09:39:43 +0000</pubDate>
     </item>
     <item>
-      <title>Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる</title>
-      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</link>
-      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</guid>
-      <description>[Score: 90] KiroとAWS Lambda MicroVMsを活用し、Issue登録からプルリクエスト作成までを自動化する「Software Factory」の実践例が紹介されています。 / バグのIssueを登録後、19分でレビュー可能なプルリクエストが自動生成されるなど、開発プロセスの大幅な効率化が実証されました。 / triage、design、implementなどのワーカーがLLMベースのエージェントとして機能し、人の判断はspec承認とPRレビューに限定されます。 [実務示唆: AIを活用した開発自動化に興味がある場合、KiroとLambda MicroVMsを組み合わせたSoftware Factoryの概念と実装を参考に、自身の開発ワークフローへの導入可能性を検討してください。] [GitHub: kirodotdev-labs/sample-kiro-factory-manual] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 01:20:29 +0000</pubDate>
+      <title>AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」を発表</title>
+      <link>https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</guid>
+      <description>[Score: 90] AWSがAIネイティブなOffice製品群「Quick Docs」（ワードプロセッサ）、「Quick Sheets」（スプレッドシート）、「Quick Slides」（プレゼンテーション）を発表しました。 / これらは既存の企業向けAIエージェント「AWS Quick」の新機能として提供され、AIエージェントと人間が協力してWebブラウザ上で作業を行います。 / AIエージェントはメールやチャットなどの情報源を参照し、ドキュメント情報を最新に保つことが可能です。プレビュー版は2026年12月から2027年1月にかけて順次提供予定です。 [実務示唆: AWSのAIネイティブOffice製品は、将来的な業務効率化の可能性を秘めるため、今後のプレビュー版提供開始時には積極的に検証し、自社の業務プロセスへの適用可能性を評価しましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 30 Nov 2026 15:38:48 +0000</pubDate>
     </item>
     <item>
-      <title>エッジAIボードが遅いわけではない。エクスポートパスが問題だ：1つのモデルを実行する6つの方法、27倍の差</title>
-      <link>https://dev.to/anguoyang/your-edge-ai-board-isnt-slow-your-export-path-is-6-ways-to-run-1-model-27x-apart-255l</link>
-      <guid isPermaLink="false">https://dev.to/anguoyang/your-edge-ai-board-isnt-slow-your-export-path-is-6-ways-to-run-1-model-27x-apart-255l</guid>
-      <description>[Score: 90] 新しいエッジAIボードでモデルを実行する際、デフォルトのエクスポートパスでは性能が著しく低く、ハードウェアの性能を誤解する可能性があります。 / 同じYOLOv11-NモデルをQualcomm QCS6490ボードで6つの異なるエクスポートパスでテストした結果、最速と最遅で27倍もの性能差があることが判明しました。 / モデルをTFLiteに変換して汎用ランタイムで実行するのではなく、特定のDSP向けにプリコンパイル・量子化することで、フレームレートが大幅に向上し、ハードウェアの真の性能を引き出せます。 [実務示唆: エッジAIデバイスでモデルをデプロイする際は、デフォルトの変換パスに頼らず、ターゲットハードウェアに最適化されたエクスポートパス（例: DSP向けコンパイル、量子化）を積極的に検討し、性能を最大化すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 21:38:52 +0000</pubDate>
+      <title>エージェントと画面の間に AG-UI を推す理由</title>
+      <link>https://zenn.dev/chot/articles/agui-between-agent-and-ui</link>
+      <guid isPermaLink="false">https://zenn.dev/chot/articles/agui-between-agent-and-ui</guid>
+      <description>[Score: 88] AIエージェントとUI間の通信を標準化するオープンな仕様「AG-UI（Agent-User Interaction Protocol）」が紹介されています。 / AG-UIは、エージェントの実行基盤と画面の間で「何を、どの形で送るか」を定義し、ツールの呼び出しや回答、承認待ちなどの情報を扱います。 / TanStack AIがAG-UI対応クライアントを安定版として公開し、複数のランタイムにまたがるエージェントと画面の連携を容易にします。 [実務示唆: AIエージェントをUIに統合する開発者は、AG-UIプロトコルを検討し、異なるエージェントフレームワークやランタイム間での連携を標準化することで、開発効率と保守性を向上させるべきです。] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 06:47:29 +0000</pubDate>
     </item>
     <item>
-      <title>LangGraph、OpenAI Agents SDK、CrewAIにDBコミット後の502エラーを注入してみた — 何が壊れたか</title>
-      <link>https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</link>
-      <guid isPermaLink="false">https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</guid>
-      <description>[Score: 90] AIエージェントフレームワーク（LangGraph, OpenAI Agents SDK, CrewAI）が、データベースコミット後のHTTP 502エラー発生時にどのように振る舞うかを検証した記事です。 / LangGraphとOpenAI Agents SDKは冪等性キーがないため、502エラー時に二重注文が発生する可能性があることが示されました。 / CrewAIはループガードとキャッシュにより二重注文を防ぎましたが、APIが何も書き込む前に503エラーを返した場合の挙動に課題があることが指摘されています。 [実務示唆: AIエージェントを本番環境で利用する際は、分散システム障害時の冪等性確保が重要です。ツール呼び出しにIdempotency-Keyを付与するなどの対策を検討しましょう。] [GitHub: evhu/agent-fault-check] (Source: Dev.to)</description>
-      <pubDate>Mon, 30 Nov 2026 05:37:02 +0000</pubDate>
+      <title>Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」</title>
+      <link>https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 85] ClaudeなどのLLMにおいて、プロンプトに古い指示や矛盾した指示が蓄積し、応答の質が低下する現象を「太っている」と表現しています。 / この問題に対し、公式機能のみを使ってプロンプトを最適化する「AIZAP」というダイエットプログラムを提案。 / 起動時に読み込む内容と必要な時だけ読み込む内容を分けることで、トークン数を大幅に削減し、Claudeの応答精度を向上させる方法を紹介しています。 [実務示唆: LLMのプロンプトは定期的に見直し、不要な指示や矛盾する指示を削除・整理することで、応答の精度と効率を維持・向上させましょう。] (Source: Qiita)</description>
+      <pubDate>Mon, 30 Nov 2026 03:50:34 +0000</pubDate>
     </item>
     <item>
-      <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
-      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
-      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
-      <description>[Score: 88] KiroとAWS Lambda MicroVMsを用いて、ソフトウェア開発プロセスを自動化する「Software Factory」の構築準備について解説されています。 / このシステムは、エージェントがコードを書く速度に人のレビューが追いつかないという課題を解決するために考案されました。 / AWSアカウントへのデプロイ手順や、discover、triage、design、implementなどのワーカーの役割が詳細に説明されています。 [実務示唆: AIを活用した開発自動化に興味があるエンジニアは、Kiro CLIとLambda MicroVMsを用いたSoftware Factoryのデプロイ手順を参考に、自身のAWS環境で試用し、その効果を検証することをお勧めします。] [GitHub: kirodotdev-labs/sample-kiro-factory-manual] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 01:20:16 +0000</pubDate>
+      <title>Trident: 動的エージェントAIシステムを保護するためのTri-LLMアーキテクチャ</title>
+      <link>https://arxiv.org/abs/2611.35150</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35150</guid>
+      <description>[Score: 85] 本記事は、動的なエージェントAIシステムのセキュリティを強化する「Trident」というTri-LLMアーキテクチャを提案しています。 / 複数の大規模言語モデル（LLM）を連携させることで、AIシステムの脆弱性に対処します。 / AIの安全性と信頼性を向上させるための重要なアプローチです。 [実務示唆: AIシステムを開発・運用するエンジニアは、Tridentのような多層的なセキュリティアーキテクチャを参考に、AIエージェントの安全対策を強化することを検討すべきです。] (Source: arXiv cs.AI)</description>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ソフトウェアファクトリーを構築する Mastra Factory を試してみた</title>
-      <link>https://azukiazusa.dev/blog/mastra-factory-software-factory/</link>
-      <guid isPermaLink="false">https://azukiazusa.dev/blog/mastra-factory-software-factory/</guid>
-      <description>[Score: 88] AIエージェントとワークフローを組み合わせた「ソフトウェアファクトリー」の概念が注目されています。 / Mastra Factoryは、このソフトウェアファクトリーを構築するためのオープンソース環境です。 / GitHub IssueからPRマージまでをエージェントが自律的に進める様子が紹介されており、ベータ版として公開されています。 [実務示唆: Mastra Factoryのようなオープンソースのソフトウェアファクトリー環境を試用し、AIエージェントによる開発プロセスの自動化が自社のワークフローにどう適用できるか検証することを推奨します。] [GitHub: mastra-ai/factory] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 29 Nov 2026 10:58:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI にデータを丸ごと読ませてない？</title>
-      <link>https://zenn.dev/motimotinotch/articles/afa2b7300c7680</link>
-      <guid isPermaLink="false">https://zenn.dev/motimotinotch/articles/afa2b7300c7680</guid>
-      <description>[Score: 88] AIに大量のデータを丸ごと読ませるのではなく、「Just In Time (JIT)」の考え方で必要な情報だけを読ませる効率的な方法を提案しています。 / リポジトリの情報をAIに分析させる際、README全体ではなく、スクリプトで生成した要約やタグ付きの目次を利用することで、トークン量と精度を改善。 / Anthropicの「effective context engineering for AI agents」の概念に基づき、AIがツールを使って必要な時に必要な情報を取得するアプローチを実践しています。 [実務示唆: AIエージェントに大量のデータを処理させる際は、JITの原則に基づき、事前に情報を整理・要約するスクリプトやツールを導入し、AIが最小限のコンテキストで判断できるよう工夫してください。] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 10:32:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
-      <link>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</link>
-      <guid isPermaLink="false">https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</guid>
-      <description>[Score: 85] AIに仕事を任せる際、確認作業の多さが問題となる「承認疲れ」を解決するための仕組みが提案されています。 / AIの確認には必ず「私ならこうする」という推奨を付けさせ、後でその推奨が適切だったかを答え合わせすることで、AIの判断精度を向上させます。 / この仕組みにより、AIが「聞くべきこと」と「自分で進めるべきこと」をより適切に判断できるようになり、確認の数を減らすことが可能になります。 [実務示唆: AIアシスタントの利用において、確認作業の効率化とAIの判断精度向上を図るため、推奨付き確認と後からの答え合わせを導入し、AIのプロンプトや設定を改善することを検討しましょう。] (Source: Zenn)</description>
-      <pubDate>Sat, 28 Nov 2026 12:38:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>ソフトウェアファクトリーと信頼 - every Tech Blog</title>
-      <link>https://tech.every.tv/entry/2026/11/28/090000</link>
-      <guid isPermaLink="false">https://tech.every.tv/entry/2026/11/28/090000</guid>
-      <description>[Score: 85] エブリー社がAI活用を個人から組織レベルへ引き上げるため、「ソフトウェアファクトリー」の導入を進めています。 / これはAIエージェントがissueの整理からPR作成までを担い、開発プロセスを効率化する仕組みです。 / CTOは、開発時間の短縮、品質の均一化、人の役割の変化（What/Whyに注力）をその重要性として挙げています。 [実務示唆: AIエージェントによるソフトウェアファクトリー導入を検討し、開発プロセスの自動化と効率化、および人の役割の変化に対応する準備を進めるべきです。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 28 Nov 2026 12:44:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>LLMのファインチューニングとは何か、そしていつ必要か？</title>
-      <link>https://dev.to/viswaretas_kotra/what-is-fine-tuning-an-llm-and-when-do-you-need-it-4nb4</link>
-      <guid isPermaLink="false">https://dev.to/viswaretas_kotra/what-is-fine-tuning-an-llm-and-when-do-you-need-it-4nb4</guid>
-      <description>[Score: 85] LLMのファインチューニングとは、事前に学習済みのモデルを少量の独自のデータで追加学習させ、モデルの振る舞いを特定のタスクに合わせるプロセスです。 / モデルが十分な知識を持っているにもかかわらず、プロンプトだけでは修正できない振る舞いの問題がある場合にファインチューニングが必要となります。 / ファインチューニングはモデルの重みを変更し、特定の形式、トーン、判断を学習させますが、頻繁に変わる事実を教えるのには適しておらず、その場合はRAGが推奨されます。 [実務示唆: LLMの挙動が期待と異なる場合、プロンプトエンジニアリングで解決できない場合は、少量のデータでファインチューニングを検討し、コストと効果を評価すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 21:39:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claudeと私で準惑星候補を発見</title>
-      <link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
-      <guid isPermaLink="false">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</guid>
-      <description>[Score: 85] AIアシスタントClaudeの助けを借りて、太陽系で50番目に大きい準惑星候補が発見されました。 / Rubin天文台の2025年のデータから痕跡が見つかり、Claudeが軌道コードのバグを発見したことで、過去のアーカイブ画像からも存在が確認されました。 / この天体は12年間も公開アーカイブに存在しており、その大きさから準惑星の地位にある可能性が高いとされています。 [実務示唆: AIは科学的発見のプロセスを加速させる強力なツールであり、データ分析やコードデバッグにおいてAIを活用することで、新たな発見や効率化が期待できます。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 23:39:37 +0000</pubDate>
+      <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
+      <link>https://www.publickey1.jp/blog/26/mcp39.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid>
+      <description>[Score: 80] AIエージェントと外部ツールを接続するプロトコルMCP（Model Context Protocol）の仕様アップデートが、今後は毎年3月と9月の半年ごとに定期的に行われると発表されました。 / これにより、MCPを利用するAIエージェント開発者やSDK開発者は、より計画的にアップデートに対応できるようになります。 / ロードマップも公開され、開発計画の透明性が向上します。 [実務示唆: MCPを利用するAIエージェントやツール開発者は、今後の3月と9月の定期アップデートに備え、開発計画に組み込み、安定版SDKのリリースに合わせて対応を進めるべきです。] (Source: Publickey)</description>
+      <pubDate>Sun, 29 Nov 2026 15:08:08 +0000</pubDate>
     </item>
     <item>
       <title>AI時代の遊びの芸術</title>
@@ -98,18 +63,53 @@
       <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</title>
-      <link>https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</link>
-      <guid isPermaLink="false">https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero</guid>
-      <description>[Score: 80] 筆者がパーソナルエージェント「Muse」をメインに活用し、調べ物から開発作業まで生活の全てを任せた経験と、その活用事例・Tips・注意点をまとめています。 / パーソナルエージェントは、文脈や記憶を持ち続け、ツール連携や自動化により先回りして動く「自分専用のAI秘書」であると説明されています。 / 通常のチャットAIとの違いとして、1つのチャットで完結できる点や、言ったことを覚えて裏で動いてくれる点が挙げられています。 [実務示唆: パーソナルエージェント（Museなど）を導入し、日常のタスク管理や開発作業、情報収集を自動化・効率化することで、生産性向上と作業負荷軽減を図りましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 29 Nov 2026 11:16:35 +0000</pubDate>
+      <title>ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2160294.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2160294.html</guid>
+      <description>[Score: 80] ノートアプリ「Obsidian」が「Obsidian Connectors」を発表し、ClaudeやChatGPTなどのAIエージェントとの連携を可能にしました。 / これにより、Obsidianに蓄積されたノートをAIの知識データベースとして利用できるようになります。 / Obsidian本体はAI非搭載を貫き、ユーザーデータの完全な所有権とプライバシーを保護する方針を維持しています。 [実務示唆: Obsidianユーザーは、AIエージェントと連携させることで、自身の知識ベースをAIに活用させ、より高度な情報整理やコンテンツ生成に役立てることができます。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 30 Nov 2026 05:41:26 +0000</pubDate>
     </item>
     <item>
-      <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
-      <link>https://www.publickey1.jp/blog/26/mcp39.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid>
-      <description>[Score: 80] AIエージェントと外部ツールを接続するプロトコルMCP（Model Context Protocol）の仕様アップデートが、今後は毎年3月と9月の半年ごとに定期的に行われると発表されました。 / これにより、MCPを利用するAIエージェント開発者やSDK開発者は、より計画的にアップデートに対応できるようになります。 / ロードマップも公開され、開発計画の透明性が向上します。 [実務示唆: MCPを利用するAIエージェントやツール開発者は、今後の3月と9月の定期アップデートに備え、開発計画に組み込み、安定版SDKのリリースに合わせて対応を進めるべきです。] (Source: Publickey)</description>
-      <pubDate>Sun, 29 Nov 2026 15:08:08 +0000</pubDate>
+      <title>ソーシャルワールドモデルに向けて：創発的な物語とプレイ可能なシネマティックワールド</title>
+      <link>https://arxiv.org/abs/2611.35062</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35062</guid>
+      <description>[Score: 78] 本記事は、ソーシャルワールドモデルの構築に関する研究です。 / 創発的な物語生成と、プレイ可能なシネマティックワールドの実現を目指しています。 / AIによるインタラクティブな仮想世界創造の可能性を探るものです。 [実務示唆: ゲーム開発者やコンテンツクリエイターは、AIを活用した物語生成や仮想世界構築の最新動向を注視し、新たなエンターテイメント体験創出に役立てるべきです。] (Source: arXiv cs.AI)</description>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>大規模言語モデルにおけるアルファベットシーケンスの類推的推論</title>
+      <link>https://arxiv.org/abs/2611.35158</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35158</guid>
+      <description>[Score: 72] 本記事は、大規模言語モデル（LLM）がアルファベットシーケンスの類推的推論をどの程度行えるかを調査しています。 / LLMの推論能力の限界と可能性を評価するものです。 / モデルの理解度や汎用的な学習能力に関する知見を提供します。 [実務示唆: LLMの応用開発者は、モデルが単純なパターン認識だけでなく、類推的推論能力を持つことを理解し、より複雑な問題解決タスクへの適用可能性を探るべきです。] (Source: arXiv cs.AI)</description>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft 365 CopilotでSkillが使えない環境でも無理やりSkillを使う方法</title>
+      <link>https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] Microsoft 365 CopilotでSkill機能が使えない環境でも、カスタム指示とOneDriveを組み合わせることで、疑似的なSkill機能を実現する方法が解説されています。 / OneDriveにSkill本体を格納し、カスタム指示にはSkillを探して読み込むための指示だけを記述することで、Skillの管理と拡張が容易になります。 / 本記事は2026年11月時点の構成案であり、公式機能ではないため注意が必要です。 [実務示唆: Microsoft 365 CopilotのSkill機能が制限されている場合でも、カスタム指示とOneDriveを活用して独自のナレッジベースを構築し、AIの応答精度を向上させましょう。] (Source: Qiita)</description>
+      <pubDate>Sat, 28 Nov 2026 13:06:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>AlexNotは純粋なシンボルベースのARC-AGI-1/2ソルバーである</title>
+      <link>https://ncase.me/alexnot-paper/AlexNot2026.pdf</link>
+      <guid isPermaLink="false">https://ncase.me/alexnot-paper/AlexNot2026.pdf</guid>
+      <description>[Score: 70] AlexNotは、純粋にシンボルベースのアプローチを用いてARC-AGI-1/2チャレンジを解決するシステムです。 / ARC-AGIは、人間のような汎用人工知能を目指すためのタスクセットであり、AlexNotはシンボリック推論とパターン認識に特化しています。 / この研究は、ニューラルネットワークに依存しないAIの可能性を探り、より解釈可能でロバストなAIシステムの構築に貢献する可能性があります。 [実務示唆: ニューラルネットワーク以外のAIアプローチ、特にシンボルベースの推論に注目し、ARC-AGIのような汎用AIタスクへの適用可能性を評価することで、AIの多様な解決策を模索すべきです。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 12:41:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
+      <link>https://zenn.dev/watany/articles/c71f53f8c99002</link>
+      <guid isPermaLink="false">https://zenn.dev/watany/articles/c71f53f8c99002</guid>
+      <description>[Score: 70] AIによるアウトプットが容易になった現代において、その質に関する議論が不足している現状を指摘しています。 / 特に登壇やプレゼンにおけるAI利用について、初心者がAI生成コンテンツをそのまま発表することの是非を問いかけています。 / 「ミート・プロキシ」という言葉を引用し、AIの出力をそのまま利用する行為への批判的視点と、適切なフィードバックの難しさを考察しています。 [実務示唆: AI生成コンテンツを実務で利用する際は、その内容を深く理解し、自身の言葉で再構築する意識を持つことで「ミート・プロキシ」状態を回避し、質の高いアウトプットを目指すべきです。] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 02:52:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2160456.html</link>
+      <guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2160456.html</guid>
+      <description>[Score: 70] Googleは、コーディングエージェント「Google Antigravity」や「Gemini」の利用によってGoogleアカウントが停止されることはないと公式に発表しました。 / これは、Antigravity利用後にアカウントが停止されたという報告がSNSで拡散されたことを受けたものです。 / Googleは、誤検知による停止については改善に取り組み、AIサービス利用ポリシー違反の場合でも、アカウント全体ではなく対象サービスへのアクセスのみを制限すると説明しています。 [実務示唆: GoogleのAIサービス利用時にアカウント停止の不安を感じる必要はありませんが、不正利用ポリシーは遵守し、万一の誤検知に備えてSMS認証などの対策を確認しておきましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 30 Nov 2026 05:09:38 +0000</pubDate>
     </item>
   </channel>
 </rss>

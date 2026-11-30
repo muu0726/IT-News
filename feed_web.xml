@@ -5,14 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
-    <item>
-      <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
-      <link>https://www.publickey1.jp/blog/26/post_310.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_310.html</guid>
-      <description>[Score: 90] さくらインターネットは「SAKURA DEKIRU Conference 2026」で、さくらのクラウドの強化を発表しました。 / 東京リージョンに第三ゾーンを新設し、石狩・東京ともに3ゾーン体制となります。 / 物理機器を意識しない抽象化された「ネットワークスイート」や、証明書管理サービス、L7ロードバランサー、新データベーススイートなどが投入されます。 [実務示唆: さくらのクラウド利用者は、新設された東京リージョン第三ゾーンやネットワークスイートを活用し、より可用性の高いシステム構築やネットワーク管理の効率化を図りましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
     <item>
       <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
@@ -21,11 +14,11 @@
       <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
     </item>
     <item>
-      <title>Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する</title>
-      <link>https://zenn.dev/jay_gatsby/articles/c237e520809158</link>
-      <guid isPermaLink="false">https://zenn.dev/jay_gatsby/articles/c237e520809158</guid>
-      <description>[Score: 90] DDD（ドメイン駆動設計）において、複数の集約を更新する際にPrismaのトランザクションを引数で引き回す問題に対する解決策を提示しています。 / @nestjs-cls/transactionalライブラリを使用することで、ユースケースメソッドに@Transactional()を付与するだけでトランザクション管理が可能になります。 / これにより、Prismaの型がドメイン層に漏れ出すことなく、クリーンなアーキテクチャを維持しつつ複数の集約を安全に更新する方法が解説されています。 [実務示唆: NestJSとPrismaを使用し、DDDで複数の集約を更新する際は、@nestjs-cls/transactionalの導入を検討し、トランザクションの引き回し問題を解決してください。] [GitHub: gatsby-j/nestjs-prisma-transactional-sample] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 16:08:10 +0000</pubDate>
+      <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
+      <link>https://www.publickey1.jp/blog/26/post_310.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_310.html</guid>
+      <description>[Score: 90] さくらインターネットは「SAKURA DEKIRU Conference 2026」で、さくらのクラウドの強化を発表しました。 / 東京リージョンに第三ゾーンを新設し、石狩・東京ともに3ゾーン体制となります。 / 物理機器を意識しない抽象化された「ネットワークスイート」や、証明書管理サービス、L7ロードバランサー、新データベーススイートなどが投入されます。 [実務示唆: さくらのクラウド利用者は、新設された東京リージョン第三ゾーンやネットワークスイートを活用し、より可用性の高いシステム構築やネットワーク管理の効率化を図りましょう。] (Source: Publickey)</description>
+      <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -35,60 +28,25 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>フェイルオーバーをうまく機能させたいなら、頻繁に利用すること</title>
-      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
-      <guid isPermaLink="false">https://bencane.com/posts/2026-11-25-failover-often/</guid>
-      <description>[Score: 85] バックアップと同様に、フェイルオーバーも頻繁にテストしないと、いざという時に機能しない可能性があります。 / アイドル状態の環境では、データベース接続の陳腐化やファイアウォールルールの変更など、問題が undetected のまま蓄積されることがあります。 / 本番トラフィックを切り替える前に、定期的にフェイルオーバーを実践し、潜在的な問題を早期に発見することが重要です。 [実務示唆: ウォームスタンバイ環境を持つシステムでは、定期的にフェイルオーバーテストを実施し、接続や設定の陳腐化がないか確認することを推奨します。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
+      <title>Linuxカーネルにおける隠れたTCPスロットリングの発見</title>
+      <link>https://www.cdn77.com/blog/debugging-nginx-linux-contribution</link>
+      <guid isPermaLink="false">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</guid>
+      <description>[Score: 78] CDN77の顧客がダウンロード速度の低下を訴え、原因不明のTCPスロットリングがLinuxカーネル内で発生していることが判明しました。 / この問題は、特定の接続で速度が低下し、数時間継続した後に自然に回復するというランダムな挙動を示し、Nginxが重要な役割を果たすことが示唆されました。 / 調査の結果、LinuxカーネルのTCPスタックにおける特定の条件が、意図しない帯域制限を引き起こしていることが明らかになりました。 [実務示唆: LinuxカーネルのTCP設定、特にtcp_rmem、tcp_wmem、tcp_memだけでなく、隠れたスロットリングの可能性も考慮し、ネットワークパフォーマンス問題のデバッグ時にはカーネルレベルの挙動を深く調査するツールや手法を導入すべきです。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 13:15:32 +0000</pubDate>
     </item>
     <item>
-      <title>ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道</title>
-      <link>https://zenn.dev/yoss_k3/articles/138243d2bea924</link>
-      <guid isPermaLink="false">https://zenn.dev/yoss_k3/articles/138243d2bea924</guid>
-      <description>[Score: 85] オンプレミスのレガシーアプリをコンテナ化・クラウド移行する際、Fargateではホスト名固定の要件を満たせないケースがあることが判明しました。 / ライセンス認証がホスト名に紐づくアプリの場合、Fargateではタスク入れ替え時に認証が求められる問題が発生します。 / ECS on EC2のbridgeモードを利用することで、ホスト名を固定しつつコンテナ管理のメリットを享受できることが示されました。 [実務示唆: レガシーアプリをコンテナ化する際、ホスト名固定などの特殊要件がある場合は、FargateだけでなくECS on EC2のbridgeモードも選択肢として検討し、要件に合った構成を選定してください。] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 03:00:05 +0000</pubDate>
+      <title>自動更新をオンにするか、リリースごとにテストするか？あなたはどちらの陣営にいますか？</title>
+      <link>https://dev.to/wbcomdesigns/auto-updates-on-or-hold-every-release-until-youve-tested-it-which-camp-are-you-in-2jdi</link>
+      <guid isPermaLink="false">https://dev.to/wbcomdesigns/auto-updates-on-or-hold-every-release-until-youve-tested-it-which-camp-are-you-in-2jdi</guid>
+      <description>[Score: 75] WordPressコミュニティで、プラグインの自動更新を有効にするか、各リリースをテストしてから更新するかという議論が再燃しています。 / 小規模サイトは更新を怠ることで既知の脆弱性に晒されやすい一方、更新がサイトを破損させるリスクも存在します。 / 記事では、自動更新のメリット（セキュリティパッチの迅速な適用）とデメリット（互換性問題によるサイト破損）の両面を提示し、それぞれの立場からの意見を紹介しています。 [実務示唆: 小規模サイトの運用者は、セキュリティリスクと運用コストを考慮し、重要なプラグインは自動更新を有効にしつつ、定期的なバックアップとステージング環境でのテストを組み合わせる運用を検討しましょう。] (Source: Dev.to)</description>
+      <pubDate>Mon, 30 Nov 2026 15:46:24 +0000</pubDate>
     </item>
     <item>
-      <title>作って学ぶ Void のしくみ</title>
-      <link>https://zenn.dev/morinokami/books/how-void-works</link>
-      <guid isPermaLink="false">https://zenn.dev/morinokami/books/how-void-works</guid>
-      <description>[Score: 85] 本書は、Vite、Cloudflare Workers、Honoを組み合わせたフレームワーク「Void」の仕組みを解説する技術書です。 / 開発サーバー、ルーティング、SSR、ハイドレーション、型安全性、ビルド・デプロイまで、Voidの主要な要素を網羅的に学べます。 / Cloudflare Workersを活用したモダンなWeb開発に興味があるエンジニアにとって実践的な内容となっています。 [実務示唆: Cloudflare WorkersとViteを使ったモダンなWeb開発に興味があるエンジニアは、本書を参考に独自のフレームワーク構築や既存プロジェクトへの応用を検討してください。] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 23:51:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chrome MV3でロスレスなインプレイスAIチャット -&gt; Obsidian同期を構築する方法（ゼロクラウド、なし）</title>
-      <link>https://dev.to/jackieboomboomboom/how-i-built-lossless-in-place-ai-chat-obsidian-sync-in-chrome-mv3-zero-cloud-no--b6g</link>
-      <guid isPermaLink="false">https://dev.to/jackieboomboomboom/how-i-built-lossless-in-place-ai-chat-obsidian-sync-in-chrome-mv3-zero-cloud-no--b6g</guid>
-      <description>[Score: 80] ChatGPT、ClaudeなどのAIチャットの会話を、Obsidianにローカルでロスレス同期する方法が解説されている。 / Chrome MV3拡張機能「KeepThread」を使用し、File System Access APIを活用することで、クラウドやバックエンドサーバーなしで実現。 / 既存のMarkdownファイルを上書きせず、HTMLコメント境界内にAIトランスクリプトをラップし、手書きブロックやYAMLキー、タグを保持する。 [実務示唆: Obsidianユーザーは、KeepThread拡張機能を利用することで、AIチャットの会話履歴をローカル環境で効率的に管理し、既存のノートと統合できるため、情報整理のワークフローを改善できる。] [GitHub: jackieboomboomboom/KeepThread] (Source: Dev.to)</description>
-      <pubDate>Mon, 30 Nov 2026 05:38:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)</title>
-      <link>https://zenn.dev/5x4x7/articles/d02753e9a6974d</link>
-      <guid isPermaLink="false">https://zenn.dev/5x4x7/articles/d02753e9a6974d</guid>
-      <description>[Score: 75] Proxmox VE上でCisco Modeling Labs (CML) とWindows VMを連携させ、802.1X認証の検証環境を構築する方法が解説されています。 / Open vSwitch (OVS) のデフォルト設定ではEAPoLフレームが転送されないため、`other-config:forward-bpdu=true`を設定して透過させる必要があります。 / CMLのインターフェースでも同様に、Linux Bridgeの`group_fwd_mask`を調整してEAPoLを透過させる設定が求められます。 [実務示唆: Proxmox上で802.1X検証環境を構築する際は、OVSとCMLのLinux Bridge設定でEAPoLフレームが透過するように`forward-bpdu=true`や`group_fwd_mask`を適切に設定してください。] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 02:14:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
-      <link>https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] ドラマ「VIVANT」をパロディし、1000万ドルを1億ドルと誤送金してしまうシステムをAWS（API Gateway, Lambda, DynamoDB）とTerraformで構築する手順を解説しています。 / 誤送金の原因は、コード自体は問題なく、IAMロールの環境変数UNITの値を変更することで金額を操作するという、コード外の仕込みにあると説明されています。 / 本記事は検証用AWS環境での実施であり、セキュリティ上の脆弱性を意図的に作り出すことで、システム設計における潜在的なリスクを学ぶことを目的としています。 [実務示唆: システム開発ではコードレビューだけでなく、環境変数やIAMポリシーといったコード外の設定が意図しない脆弱性や誤動作を引き起こす可能性があるため、包括的なセキュリティレビューを徹底しましょう。] (Source: Qiita)</description>
-      <pubDate>Sun, 29 Nov 2026 04:40:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>セルフホスト型ソフトウェア開発ファクトリー</title>
-      <link>https://kudmitry.com/articles/self-hosted-software-development-factory/</link>
-      <guid isPermaLink="false">https://kudmitry.com/articles/self-hosted-software-development-factory/</guid>
-      <description>[Score: 75] 筆者は、自身のMacBookの負荷軽減とバッテリー問題解決のため、自宅にセルフホスト型のソフトウェア開発環境を構築しました。 / VPN経由でアクセスし、LLMエージェントを24時間稼働させることで、開発作業をオフロードしています。 / ハードウェア、ネットワーキング、仮想化、ソフトウェア、ハーネスの各層について詳細に解説されています。 [実務示唆: ローカル環境の負荷が高い開発者は、自宅サーバーやクラウドを活用したセルフホスト型開発環境を検討し、AIエージェントの導入による作業自動化の可能性を探るべきです。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 23:36:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>プロパティレポートディスパッチ — 米国SMSサービス代替案の添付ファイル予算</title>
-      <link>https://dev.to/titanj53/property-report-dispatch-attachment-budgets-for-us-sms-service-alternatives-5ejm</link>
-      <guid isPermaLink="false">https://dev.to/titanj53/property-report-dispatch-attachment-budgets-for-us-sms-service-alternatives-5ejm</guid>
-      <description>[Score: 65] SMSアラートサービスを選択する前に、レポートの配信契約を決定することが重要です。 / 特に、生成されたレポートをメール添付として送信する場合、受信者が正しいドキュメントを受け取り、配信が滞った際に監査可能な回復パスがあるかが決定的な問題となります。 / レポート添付はメールパスに維持し、完全なエンコードメッセージの予算を確保し、オプションの米国SMSアラートは独自の許可と配信状態を持つ別の通知として扱うべきです。 [実務示唆: レポート配信システムを設計する際は、メール添付とSMS通知を分離し、各メッセージのエンコードサイズを考慮した予算設定と、配信失敗時の回復パスを確保すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 21:39:19 +0000</pubDate>
+      <title>Flutter Webの入力補助を、もう少し快適にした話</title>
+      <link>https://zenn.dev/simplex/articles/45024f35486ac4</link>
+      <guid isPermaLink="false">https://zenn.dev/simplex/articles/45024f35486ac4</guid>
+      <description>[Score: 70] Flutter Webアプリ開発において、Safari（WebKit系ブラウザ）での日本語入力補助（下線、ハイライト）の表示ずれ問題が解説されています。 / Flutter Webの描画とDOM上のtextareaの同期ずれが原因で、入力補助の位置がずれてしまう事象が発生します。 / Flutter側とDOM側の座標や文字スタイルのわずかな差異が原因であり、その対処方法が紹介されています。 [実務示唆: Flutter Webで日本語入力を含むWebアプリを開発する際は、特にSafariでの入力補助表示に注意し、DOM要素とFlutterの描画の同期に関する潜在的な問題を検証し、必要に応じて調整を行うべきです。] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 05:23:51 +0000</pubDate>
     </item>
   </channel>
 </rss>

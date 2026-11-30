@@ -5,20 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
     <item>
       <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
       <link>https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
       <guid isPermaLink="false">https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</guid>
       <description>[Score: 95] AIは脆弱性の発見を高速化しましたが、修正には人間の判断が必要です。 / オープンソースのメンテナーは、AI生成のセキュリティレポート（重複や誤報を含む）に既に圧倒されています。 / GitHubとMicrosoftは、AIが修正を支援するパイロットプログラム「Codename MDASH」を実施し、検証済みの重要な発見のみをメンテナーに提供しました。 [実務示唆: AIツールで脆弱性を報告する際は、単なる発見だけでなく、具体的な修正案やプルリクエストを添えることで、オープンソースプロジェクトのメンテナーの負担を軽減し、より建設的な貢献を心がけましょう。] (Source: GitHub Blog)</description>
       <pubDate>Tue, 17 Nov 2026 18:29:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>公開データベースで約20億件の認証情報が流出</title>
-      <link>https://www.expressvpn.com/research/2billion-credentials-exposed</link>
-      <guid isPermaLink="false">https://www.expressvpn.com/research/2billion-credentials-exposed</guid>
-      <description>[Score: 95] パスワード保護も暗号化もされていない公開データベースから、約20億件の認証情報が流出したことが判明しました。 / 流出したデータには、メールアドレス、ログイン名、パスワードに加え、セッショントークン、クッキー、デバイス情報なども含まれています。 / これは過去に発見された中で最大規模の流出であり、マルウェアによる脅威の増大を浮き彫りにしています。 [実務示唆: ユーザーはパスワードマネージャーの利用、多要素認証の有効化、不審なリンクやファイルの開封を避けるなど、個人情報保護の対策を徹底すべきです。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 17:26:09 +0000</pubDate>
     </item>
     <item>
       <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title>
@@ -28,32 +21,11 @@
       <pubDate>Sun, 29 Nov 2026 19:05:48 +0000</pubDate>
     </item>
     <item>
-      <title>ポスト量子暗号の採用</title>
-      <link>https://radar.cloudflare.com/post-quantum</link>
-      <guid isPermaLink="false">https://radar.cloudflare.com/post-quantum</guid>
-      <description>[Score: 90] ポスト量子暗号は、量子コンピュータによる既存暗号の解読リスクに対処するための次世代暗号技術です。 / Cloudflareがその採用状況について分析しており、セキュリティの未来を形作る重要な動きとなっています。 / 企業や組織は、将来的なセキュリティ脅威に備え、ポスト量子暗号への移行計画を検討する必要があります。 [実務示唆: 量子コンピュータの進化を見据え、既存システムの暗号化方式が将来的に安全であるか評価し、ポスト量子暗号への移行計画を早期に策定・検証を開始することを推奨します。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 23:31:48 +0000</pubDate>
-    </item>
-    <item>
       <title>RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請</title>
       <link>https://japan.cnet.com/article/35255575/</link>
       <guid isPermaLink="false">https://japan.cnet.com/article/35255575/</guid>
       <description>[Score: 90] 元デジタル相の平将明氏が、AIがRSAなどの公開鍵暗号を破る方法を見つけたとの未確認情報を受け、日本政府に対応準備を要請した。 / 科学誌Natureが複数の研究者の発言を報じたもので、詳細は不明だが、米国などの同盟国との連携強化も求めている。 / 日本政府は量子コンピューター対策として、2035年までに耐量子計算機暗号（PQC）への移行を目指す方針を既に示している。 [実務示唆: 現行の暗号技術に依存するシステムを持つ企業は、最新の暗号技術動向を注視し、耐量子計算機暗号（PQC）への移行計画を早期に検討・策定することが推奨される。] (Source: はてなブックマーク)</description>
       <pubDate>Mon, 30 Nov 2026 01:56:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>情報セキュリティマネジメント試験で押さえる「脆弱性関連情報の届出」：IPAとJPCERT/CCの役割、公表日の目安、発見者・開発者・運営者の対応をガイドラインで整理</title>
-      <link>https://dev.to/ukamiru/qing-bao-sekiyuriteimanezimentoshi-yan-deya-saerucui-ruo-xing-guan-lian-qing-bao-nojie-chu-ipatojpcertccnoyi-ge-gong-biao-ri-nomu-an-fa-jian-zhe-kai-fa-zhe-yun-ying-zhe-nodui-ying-wogaidoraindezheng-li-1bl6</link>
-      <guid isPermaLink="false">https://dev.to/ukamiru/qing-bao-sekiyuriteimanezimentoshi-yan-deya-saerucui-ruo-xing-guan-lian-qing-bao-nojie-chu-ipatojpcertccnoyi-ge-gong-biao-ri-nomu-an-fa-jian-zhe-kai-fa-zhe-yun-ying-zhe-nodui-ying-wogaidoraindezheng-li-1bl6</guid>
-      <description>[Score: 85] 情報セキュリティマネジメント試験で重要な「脆弱性関連情報の届出」について、IPAとJPCERT/CCの役割、公表日の目安、各当事者の対応がガイドラインに基づいて整理されています。 / 日本には「情報セキュリティ早期警戒パートナーシップ」という枠組みがあり、IPAが受付機関、JPCERT/CCが調整機関として機能します。 / 発見者はIPAに届け出て、JPCERT/CCが開発者と公表日を調整し、JVNで公表される流れが詳細に解説されています。 [実務示唆: 自社製品やWebサイトで脆弱性を発見した場合、IPAの「情報セキュリティ早期警戒パートナーシップガイドライン」に基づき、速やかにIPAへ届け出て適切な対応を検討しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 30 Nov 2026 05:37:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>アンチフィッシングChrome拡張機能：検出の仕組み</title>
-      <link>https://dev.to/extensionbooster/anti-phishing-chrome-extensions-how-detection-works-112b</link>
-      <guid isPermaLink="false">https://dev.to/extensionbooster/anti-phishing-chrome-extensions-how-detection-works-112b</guid>
-      <description>[Score: 70] アンチフィッシングChrome拡張機能がどのように脅威を検出するのか、その仕組みと限界について解説しています。 / Google Safe Browsingだけでは防ぎきれないフィッシング攻撃に対し、拡張機能が用いる3つの主要な検出技術が紹介されています。 / 偽装ドメインやホモグリフ攻撃への対策、そして拡張機能を信頼する前に確認すべき点について具体的な示唆が提供されています。 [実務示唆: アンチフィッシング拡張機能の導入を検討する際は、ブロックリスト、視覚分析、トラフィックルーティングの各検出方法の特性を理解し、信頼できる開発元か確認しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 30 Nov 2026 05:37:49 +0000</pubDate>
     </item>
   </channel>
 </rss>

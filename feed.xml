@@ -5,14 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:46:35 +0000</lastBuildDate>
-    <item>
-      <title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定</title>
-      <link>https://www.publickey1.jp/blog/26/aiai_1.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiai_1.html</guid>
-      <description>[Score: 100] さくらインターネットが、月額固定料金でAIを提供する新サービス「シンプルAI」を発表しました。 / このサービスは、システムやサービスへのAI組み込み用途を想定しており、長期安定したAIモデルの提供を重視しています。 / ISMAP登録申請や国産LLMの提供も視野に入れ、2026年12月10日に提供開始予定です。 [実務示唆: システムにAIを組み込む開発者は、月額固定料金で安定したAIモデルを利用できる「シンプルAI」の導入を検討し、コストと運用安定性を評価すべきです。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:45:31 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
     <item>
       <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
       <link>https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
@@ -21,32 +14,11 @@
       <pubDate>Tue, 17 Nov 2026 18:29:29 +0000</pubDate>
     </item>
     <item>
-      <title>公開データベースで約20億件の認証情報が流出</title>
-      <link>https://www.expressvpn.com/research/2billion-credentials-exposed</link>
-      <guid isPermaLink="false">https://www.expressvpn.com/research/2billion-credentials-exposed</guid>
-      <description>[Score: 95] パスワード保護も暗号化もされていない公開データベースから、約20億件の認証情報が流出したことが判明しました。 / 流出したデータには、メールアドレス、ログイン名、パスワードに加え、セッショントークン、クッキー、デバイス情報なども含まれています。 / これは過去に発見された中で最大規模の流出であり、マルウェアによる脅威の増大を浮き彫りにしています。 [実務示唆: ユーザーはパスワードマネージャーの利用、多要素認証の有効化、不審なリンクやファイルの開封を避けるなど、個人情報保護の対策を徹底すべきです。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 17:26:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
-      <link>https://www.publickey1.jp/blog/26/post_310.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_310.html</guid>
-      <description>[Score: 90] さくらインターネットは「SAKURA DEKIRU Conference 2026」で、さくらのクラウドの強化を発表しました。 / 東京リージョンに第三ゾーンを新設し、石狩・東京ともに3ゾーン体制となります。 / 物理機器を意識しない抽象化された「ネットワークスイート」や、証明書管理サービス、L7ロードバランサー、新データベーススイートなどが投入されます。 [実務示唆: さくらのクラウド利用者は、新設された東京リージョン第三ゾーンやネットワークスイートを活用し、より可用性の高いシステム構築やネットワーク管理の効率化を図りましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>TrojanMaxxing: 重み空間プログラミングによるVLMバックドアのワンショット</title>
-      <link>https://arxiv.org/abs/2611.27425</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27425</guid>
-      <description>[Score: 90] この論文は、視覚言語モデル（VLM）にバックドアを仕込む新しい手法「TrojanMaxxing」について述べています。 / 重み空間プログラミングを利用することで、一度の操作でVLMに悪意のある機能を埋め込むことが可能です。 / これにより、VLMのセキュリティリスクがさらに高まる可能性を示唆しています。 [実務示唆: VLMを利用する際は、モデルの信頼性を慎重に評価し、サプライチェーン全体でのセキュリティ対策を強化する必要があります。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 17:12:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる</title>
-      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</link>
-      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try</guid>
-      <description>[Score: 90] KiroとAWS Lambda MicroVMsを活用し、Issue登録からプルリクエスト作成までを自動化する「Software Factory」の実践例が紹介されています。 / バグのIssueを登録後、19分でレビュー可能なプルリクエストが自動生成されるなど、開発プロセスの大幅な効率化が実証されました。 / triage、design、implementなどのワーカーがLLMベースのエージェントとして機能し、人の判断はspec承認とPRレビューに限定されます。 [実務示唆: AIを活用した開発自動化に興味がある場合、KiroとLambda MicroVMsを組み合わせたSoftware Factoryの概念と実装を参考に、自身の開発ワークフローへの導入可能性を検討してください。] [GitHub: kirodotdev-labs/sample-kiro-factory-manual] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 01:20:29 +0000</pubDate>
+      <title>NvdriverはNvidia GPU用のクリーンルーム、オープンソースRust Linuxカーネルドライバー</title>
+      <link>https://github.com/QuixiAI/nvdriver</link>
+      <guid isPermaLink="false">https://github.com/QuixiAI/nvdriver</guid>
+      <description>[Score: 95] Nvdriverは、NVIDIA GPU向けのクリーンルーム設計されたオープンソースのRust製Linuxカーネルドライバーです。 / NVIDIAのプロプライエタリドライバーのドロップイン代替を目指し、CUDA、PyTorch、cuDNNなどの既存のNVIDIAユーザー空間ツールと互換性があります。 / このドライバーは、NVIDIAが課す人工的なソフトウェアロックを解除し、PCIe P2P、Resizable BAR1、GPUDirect RDMA、NVENCセッションのアンロック、vGPU/ハイパーバイザー/CSPの許可リスト解除などを実現します。 [実務示唆: NVIDIA GPUを使用するLinux環境のエンジニアは、Nvdriverを検証し、プロプライエタリドライバーの制約から解放される可能性を探るべきです。特に、HBM2メモリクロックのアンロックやP2P機能の活用は、パフォーマンス向上に直結する可能性があります。] [GitHub: QuixiAI/nvdriver] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 12:24:47 +0000</pubDate>
     </item>
     <item>
       <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title>
@@ -56,34 +28,6 @@
       <pubDate>Sun, 29 Nov 2026 19:05:48 +0000</pubDate>
     </item>
     <item>
-      <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
-      <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
-      <description>[Score: 90] ゼロからレンダリングエンジン「LibWeb」とJavaScriptエンジン「LibJS」を開発しているWebブラウザ「Ladybird」がアルファ版に到達しました。 / 元GitHub創業者らが設立した「Ladybird Browser Initiative」が開発を主導しており、既存エンジンのフォークではない点が特徴です。 / MacとLinuxで利用可能で、今後Windows版も計画されていますが、まだクラッシュする可能性があり、セキュリティ検証も呼びかけられています。 [実務示唆: 新しいWebブラウザ「Ladybird」のアルファ版をMacまたはLinux環境で試用し、そのレンダリングやJavaScript実行の互換性、パフォーマンス、潜在的な脆弱性を検証し、フィードバックを提供することを検討すべきです。] [GitHub: LadybirdBrowser/ladybird] (Source: Publickey)</description>
-      <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>エッジAIボードが遅いわけではない。エクスポートパスが問題だ：1つのモデルを実行する6つの方法、27倍の差</title>
-      <link>https://dev.to/anguoyang/your-edge-ai-board-isnt-slow-your-export-path-is-6-ways-to-run-1-model-27x-apart-255l</link>
-      <guid isPermaLink="false">https://dev.to/anguoyang/your-edge-ai-board-isnt-slow-your-export-path-is-6-ways-to-run-1-model-27x-apart-255l</guid>
-      <description>[Score: 90] 新しいエッジAIボードでモデルを実行する際、デフォルトのエクスポートパスでは性能が著しく低く、ハードウェアの性能を誤解する可能性があります。 / 同じYOLOv11-NモデルをQualcomm QCS6490ボードで6つの異なるエクスポートパスでテストした結果、最速と最遅で27倍もの性能差があることが判明しました。 / モデルをTFLiteに変換して汎用ランタイムで実行するのではなく、特定のDSP向けにプリコンパイル・量子化することで、フレームレートが大幅に向上し、ハードウェアの真の性能を引き出せます。 [実務示唆: エッジAIデバイスでモデルをデプロイする際は、デフォルトの変換パスに頼らず、ターゲットハードウェアに最適化されたエクスポートパス（例: DSP向けコンパイル、量子化）を積極的に検討し、性能を最大化すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 29 Nov 2026 21:38:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>ポスト量子暗号の採用</title>
-      <link>https://radar.cloudflare.com/post-quantum</link>
-      <guid isPermaLink="false">https://radar.cloudflare.com/post-quantum</guid>
-      <description>[Score: 90] ポスト量子暗号は、量子コンピュータによる既存暗号の解読リスクに対処するための次世代暗号技術です。 / Cloudflareがその採用状況について分析しており、セキュリティの未来を形作る重要な動きとなっています。 / 企業や組織は、将来的なセキュリティ脅威に備え、ポスト量子暗号への移行計画を検討する必要があります。 [実務示唆: 量子コンピュータの進化を見据え、既存システムの暗号化方式が将来的に安全であるか評価し、ポスト量子暗号への移行計画を早期に策定・検証を開始することを推奨します。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 23:31:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する</title>
-      <link>https://zenn.dev/jay_gatsby/articles/c237e520809158</link>
-      <guid isPermaLink="false">https://zenn.dev/jay_gatsby/articles/c237e520809158</guid>
-      <description>[Score: 90] DDD（ドメイン駆動設計）において、複数の集約を更新する際にPrismaのトランザクションを引数で引き回す問題に対する解決策を提示しています。 / @nestjs-cls/transactionalライブラリを使用することで、ユースケースメソッドに@Transactional()を付与するだけでトランザクション管理が可能になります。 / これにより、Prismaの型がドメイン層に漏れ出すことなく、クリーンなアーキテクチャを維持しつつ複数の集約を安全に更新する方法が解説されています。 [実務示唆: NestJSとPrismaを使用し、DDDで複数の集約を更新する際は、@nestjs-cls/transactionalの導入を検討し、トランザクションの引き回し問題を解決してください。] [GitHub: gatsby-j/nestjs-prisma-transactional-sample] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 16:08:10 +0000</pubDate>
-    </item>
-    <item>
       <title>RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請</title>
       <link>https://japan.cnet.com/article/35255575/</link>
       <guid isPermaLink="false">https://japan.cnet.com/article/35255575/</guid>
@@ -91,39 +35,53 @@
       <pubDate>Mon, 30 Nov 2026 01:56:48 +0000</pubDate>
     </item>
     <item>
-      <title>LangGraph、OpenAI Agents SDK、CrewAIにDBコミット後の502エラーを注入してみた — 何が壊れたか</title>
-      <link>https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</link>
-      <guid isPermaLink="false">https://dev.to/evhu_6db20d656bbc55bf2b3e/i-injected-a-502-after-db-commit-into-3-popular-ai-agent-frameworks-heres-which-ones-hlc</guid>
-      <description>[Score: 90] AIエージェントフレームワーク（LangGraph, OpenAI Agents SDK, CrewAI）が、データベースコミット後のHTTP 502エラー発生時にどのように振る舞うかを検証した記事です。 / LangGraphとOpenAI Agents SDKは冪等性キーがないため、502エラー時に二重注文が発生する可能性があることが示されました。 / CrewAIはループガードとキャッシュにより二重注文を防ぎましたが、APIが何も書き込む前に503エラーを返した場合の挙動に課題があることが指摘されています。 [実務示唆: AIエージェントを本番環境で利用する際は、分散システム障害時の冪等性確保が重要です。ツール呼び出しにIdempotency-Keyを付与するなどの対策を検討しましょう。] [GitHub: evhu/agent-fault-check] (Source: Dev.to)</description>
-      <pubDate>Mon, 30 Nov 2026 05:37:02 +0000</pubDate>
+      <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
+      <description>[Score: 90] ゼロからレンダリングエンジン「LibWeb」とJavaScriptエンジン「LibJS」を開発しているWebブラウザ「Ladybird」がアルファ版に到達しました。 / 元GitHub創業者らが設立した「Ladybird Browser Initiative」が開発を主導しており、既存エンジンのフォークではない点が特徴です。 / MacとLinuxで利用可能で、今後Windows版も計画されていますが、まだクラッシュする可能性があり、セキュリティ検証も呼びかけられています。 [実務示唆: 新しいWebブラウザ「Ladybird」のアルファ版をMacまたはLinux環境で試用し、そのレンダリングやJavaScript実行の互換性、パフォーマンス、潜在的な脆弱性を検証し、フィードバックを提供することを検討すべきです。] [GitHub: LadybirdBrowser/ladybird] (Source: Publickey)</description>
+      <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
     </item>
     <item>
-      <title>Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ</title>
-      <link>https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</link>
-      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup</guid>
-      <description>[Score: 88] KiroとAWS Lambda MicroVMsを用いて、ソフトウェア開発プロセスを自動化する「Software Factory」の構築準備について解説されています。 / このシステムは、エージェントがコードを書く速度に人のレビューが追いつかないという課題を解決するために考案されました。 / AWSアカウントへのデプロイ手順や、discover、triage、design、implementなどのワーカーの役割が詳細に説明されています。 [実務示唆: AIを活用した開発自動化に興味があるエンジニアは、Kiro CLIとLambda MicroVMsを用いたSoftware Factoryのデプロイ手順を参考に、自身のAWS環境で試用し、その効果を検証することをお勧めします。] [GitHub: kirodotdev-labs/sample-kiro-factory-manual] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 01:20:16 +0000</pubDate>
+      <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
+      <link>https://www.publickey1.jp/blog/26/post_310.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_310.html</guid>
+      <description>[Score: 90] さくらインターネットは「SAKURA DEKIRU Conference 2026」で、さくらのクラウドの強化を発表しました。 / 東京リージョンに第三ゾーンを新設し、石狩・東京ともに3ゾーン体制となります。 / 物理機器を意識しない抽象化された「ネットワークスイート」や、証明書管理サービス、L7ロードバランサー、新データベーススイートなどが投入されます。 [実務示唆: さくらのクラウド利用者は、新設された東京リージョン第三ゾーンやネットワークスイートを活用し、より可用性の高いシステム構築やネットワーク管理の効率化を図りましょう。] (Source: Publickey)</description>
+      <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
     </item>
     <item>
-      <title>ソフトウェアファクトリーを構築する Mastra Factory を試してみた</title>
-      <link>https://azukiazusa.dev/blog/mastra-factory-software-factory/</link>
-      <guid isPermaLink="false">https://azukiazusa.dev/blog/mastra-factory-software-factory/</guid>
-      <description>[Score: 88] AIエージェントとワークフローを組み合わせた「ソフトウェアファクトリー」の概念が注目されています。 / Mastra Factoryは、このソフトウェアファクトリーを構築するためのオープンソース環境です。 / GitHub IssueからPRマージまでをエージェントが自律的に進める様子が紹介されており、ベータ版として公開されています。 [実務示唆: Mastra Factoryのようなオープンソースのソフトウェアファクトリー環境を試用し、AIエージェントによる開発プロセスの自動化が自社のワークフローにどう適用できるか検証することを推奨します。] [GitHub: mastra-ai/factory] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 29 Nov 2026 10:58:29 +0000</pubDate>
+      <title>Gemini 4が初期重みをコードとして書いたLLMを構築（バイトの97%）</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <guid isPermaLink="false">https://weights-as-code.pages.dev/</guid>
+      <description>[Score: 90] 本記事は、勾配降下法なしで言語モデルの重みの97%をコーパス統計で埋めるプログラムをLLMが書くという、Weight-space programming (WSP)の新しいアプローチを紹介しています。 / この手法では、LLMがコンパイラを書き、31.8Bトークンのコーパス統計を7.96 GiBの疎なテーブルに変換し、モデルの初期重みを形成します。 / その後、103Mパラメータのネットワークが勾配降下法で学習され、外部編集レイヤーにより学習なしで継続的な知識更新が可能になります。 [実務示唆: 既存のLLMの学習済み重みに依存せず、初期重みをコードで生成するWSPの可能性を探り、新しい知識を継続的に追加できるモデル構築手法を検討すべきです。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 13:00:19 +0000</pubDate>
     </item>
     <item>
-      <title>AI にデータを丸ごと読ませてない？</title>
-      <link>https://zenn.dev/motimotinotch/articles/afa2b7300c7680</link>
-      <guid isPermaLink="false">https://zenn.dev/motimotinotch/articles/afa2b7300c7680</guid>
-      <description>[Score: 88] AIに大量のデータを丸ごと読ませるのではなく、「Just In Time (JIT)」の考え方で必要な情報だけを読ませる効率的な方法を提案しています。 / リポジトリの情報をAIに分析させる際、README全体ではなく、スクリプトで生成した要約やタグ付きの目次を利用することで、トークン量と精度を改善。 / Anthropicの「effective context engineering for AI agents」の概念に基づき、AIがツールを使って必要な時に必要な情報を取得するアプローチを実践しています。 [実務示唆: AIエージェントに大量のデータを処理させる際は、JITの原則に基づき、事前に情報を整理・要約するスクリプトやツールを導入し、AIが最小限のコンテキストで判断できるよう工夫してください。] (Source: Zenn)</description>
-      <pubDate>Sun, 29 Nov 2026 10:32:36 +0000</pubDate>
+      <title>Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています</title>
+      <link>https://zenn.dev/layerx/articles/20261126-haro-clm-automation</link>
+      <guid isPermaLink="false">https://zenn.dev/layerx/articles/20261126-haro-clm-automation</guid>
+      <description>[Score: 90] LayerXのバクラク事業部で内製されているBackground Coding Agent「haro」の活用事例が紹介されています。 / haroは朝会ノート作成、リリースノート下書き、リリース検査、Slack議論の起票など、開発チームの定型業務を自動化しています。 / 指示された内容を元に自身の手順書を修正し、継続的に学習・改善することで、人間の判断に集中できる環境を提供しています。 [実務示唆: 開発チームは、AIエージェントを活用して定型業務を自動化し、人間は判断や創造的な作業に集中することで、生産性向上と開発体験の改善を図るべきです。] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 09:39:43 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
-      <link>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</link>
-      <guid isPermaLink="false">https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</guid>
-      <description>[Score: 85] AIに仕事を任せる際、確認作業の多さが問題となる「承認疲れ」を解決するための仕組みが提案されています。 / AIの確認には必ず「私ならこうする」という推奨を付けさせ、後でその推奨が適切だったかを答え合わせすることで、AIの判断精度を向上させます。 / この仕組みにより、AIが「聞くべきこと」と「自分で進めるべきこと」をより適切に判断できるようになり、確認の数を減らすことが可能になります。 [実務示唆: AIアシスタントの利用において、確認作業の効率化とAIの判断精度向上を図るため、推奨付き確認と後からの答え合わせを導入し、AIのプロンプトや設定を改善することを検討しましょう。] (Source: Zenn)</description>
-      <pubDate>Sat, 28 Nov 2026 12:38:14 +0000</pubDate>
+      <title>AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」を発表</title>
+      <link>https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</guid>
+      <description>[Score: 90] AWSがAIネイティブなOffice製品群「Quick Docs」（ワードプロセッサ）、「Quick Sheets」（スプレッドシート）、「Quick Slides」（プレゼンテーション）を発表しました。 / これらは既存の企業向けAIエージェント「AWS Quick」の新機能として提供され、AIエージェントと人間が協力してWebブラウザ上で作業を行います。 / AIエージェントはメールやチャットなどの情報源を参照し、ドキュメント情報を最新に保つことが可能です。プレビュー版は2026年12月から2027年1月にかけて順次提供予定です。 [実務示唆: AWSのAIネイティブOffice製品は、将来的な業務効率化の可能性を秘めるため、今後のプレビュー版提供開始時には積極的に検証し、自社の業務プロセスへの適用可能性を評価しましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 30 Nov 2026 15:38:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>エージェントと画面の間に AG-UI を推す理由</title>
+      <link>https://zenn.dev/chot/articles/agui-between-agent-and-ui</link>
+      <guid isPermaLink="false">https://zenn.dev/chot/articles/agui-between-agent-and-ui</guid>
+      <description>[Score: 88] AIエージェントとUI間の通信を標準化するオープンな仕様「AG-UI（Agent-User Interaction Protocol）」が紹介されています。 / AG-UIは、エージェントの実行基盤と画面の間で「何を、どの形で送るか」を定義し、ツールの呼び出しや回答、承認待ちなどの情報を扱います。 / TanStack AIがAG-UI対応クライアントを安定版として公開し、複数のランタイムにまたがるエージェントと画面の連携を容易にします。 [実務示唆: AIエージェントをUIに統合する開発者は、AG-UIプロトコルを検討し、異なるエージェントフレームワークやランタイム間での連携を標準化することで、開発効率と保守性を向上させるべきです。] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 06:47:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title>
+      <link>https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 85] 学生エンジニアがReactやNext.jsなどの特定の技術スタックに偏りがちな現状に対し、筆者は警鐘を鳴らしています。 / Spring Bootのような企業向けシステムで広く利用される技術の重要性を説き、技術選定の際には「なぜその技術を選ぶのか」を深く考えるべきだと主張しています。 / 世の中のITシステムは多様であり、流行りの技術だけでなく、幅広い知識と深い思考力がエンジニアには求められることを示唆しています。 [実務示唆: 流行りの技術だけでなく、Spring Bootのようなエンタープライズ分野で広く使われる技術にも目を向け、技術選定の背景や役割を理解するよう努めましょう。] (Source: Qiita)</description>
+      <pubDate>Sun, 29 Nov 2026 07:48:28 +0000</pubDate>
     </item>
     <item>
       <title>さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」</title>
@@ -140,11 +98,53 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>フェイルオーバーをうまく機能させたいなら、頻繁に利用すること</title>
-      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
-      <guid isPermaLink="false">https://bencane.com/posts/2026-11-25-failover-often/</guid>
-      <description>[Score: 85] バックアップと同様に、フェイルオーバーも頻繁にテストしないと、いざという時に機能しない可能性があります。 / アイドル状態の環境では、データベース接続の陳腐化やファイアウォールルールの変更など、問題が undetected のまま蓄積されることがあります。 / 本番トラフィックを切り替える前に、定期的にフェイルオーバーを実践し、潜在的な問題を早期に発見することが重要です。 [実務示唆: ウォームスタンバイ環境を持つシステムでは、定期的にフェイルオーバーテストを実施し、接続や設定の陳腐化がないか確認することを推奨します。] (Source: Hacker News)</description>
-      <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
+      <title>Rocバージョン0.1.0、8年の歳月を経てリリース</title>
+      <link>https://rtfeldman.com/roc-0.1.0</link>
+      <guid isPermaLink="false">https://rtfeldman.com/roc-0.1.0</guid>
+      <description>[Score: 85] 8年間の開発を経て、Rocプログラミング言語が初のバージョン0.1.0をリリースしました。 / Rocは「高速、フレンドリー、関数型」を掲げ、Goよりも高速なビルドとRustに近い実行速度、優れたセキュリティと信頼性を提供することを目指しています。 / 0.1.0では、スタンドアロンバイナリへのコンパイル（ホットリロード対応）、WebAssemblyへのコンパイル、Hindley-Milner型推論と純粋性推論、静的ディスパッチ、そしてプラットフォームとアプリケーションの新しいシステムが導入されています。 [実務示唆: Roc言語の0.1.0リリースは、GoやRustの代替となりうる可能性を秘めているため、その性能と機能、特にホットリロードやWebAssembly対応を評価し、新規プロジェクトでの採用を検討すべきです。] [GitHub: roc-lang/roc] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 12:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>KiCad向けオープンソースGPU優先EMシミュレーションと自動メッシュ生成</title>
+      <link>https://github.com/0xSufi/fieldforge</link>
+      <guid isPermaLink="false">https://github.com/0xSufi/fieldforge</guid>
+      <description>[Score: 85] KiCad向けにGPUを優先したオープンソースのEMシミュレーションツール「FieldForge」が開発されました。 / PCBの信号完全性（SI）解析を目的とし、KiCadから直接基板ジオメトリとスタックアップを抽出し、自動でメッシュ生成を行います。 / Touchstone Sパラメータを生成し、KiCadプラグイン内で結果をプロットできるため、手動作業が不要になります。 [実務示唆: KiCadユーザーはFieldForgeを試用し、PCB設計におけるEMシミュレーションの効率化と精度向上を図ることで、設計サイクルを短縮できます。] [GitHub: 0xSufi/fieldforge] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 12:05:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」</title>
+      <link>https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 85] ClaudeなどのLLMにおいて、プロンプトに古い指示や矛盾した指示が蓄積し、応答の質が低下する現象を「太っている」と表現しています。 / この問題に対し、公式機能のみを使ってプロンプトを最適化する「AIZAP」というダイエットプログラムを提案。 / 起動時に読み込む内容と必要な時だけ読み込む内容を分けることで、トークン数を大幅に削減し、Claudeの応答精度を向上させる方法を紹介しています。 [実務示唆: LLMのプロンプトは定期的に見直し、不要な指示や矛盾する指示を削除・整理することで、応答の精度と効率を維持・向上させましょう。] (Source: Qiita)</description>
+      <pubDate>Mon, 30 Nov 2026 03:50:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trident: 動的エージェントAIシステムを保護するためのTri-LLMアーキテクチャ</title>
+      <link>https://arxiv.org/abs/2611.35150</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35150</guid>
+      <description>[Score: 85] 本記事は、動的なエージェントAIシステムのセキュリティを強化する「Trident」というTri-LLMアーキテクチャを提案しています。 / 複数の大規模言語モデル（LLM）を連携させることで、AIシステムの脆弱性に対処します。 / AIの安全性と信頼性を向上させるための重要なアプローチです。 [実務示唆: AIシステムを開発・運用するエンジニアは、Tridentのような多層的なセキュリティアーキテクチャを参考に、AIエージェントの安全対策を強化することを検討すべきです。] (Source: arXiv cs.AI)</description>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
+      <link>https://www.publickey1.jp/blog/26/mcp39.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid>
+      <description>[Score: 80] AIエージェントと外部ツールを接続するプロトコルMCP（Model Context Protocol）の仕様アップデートが、今後は毎年3月と9月の半年ごとに定期的に行われると発表されました。 / これにより、MCPを利用するAIエージェント開発者やSDK開発者は、より計画的にアップデートに対応できるようになります。 / ロードマップも公開され、開発計画の透明性が向上します。 [実務示唆: MCPを利用するAIエージェントやツール開発者は、今後の3月と9月の定期アップデートに備え、開発計画に組み込み、安定版SDKのリリースに合わせて対応を進めるべきです。] (Source: Publickey)</description>
+      <pubDate>Sun, 29 Nov 2026 15:08:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI時代の遊びの芸術</title>
+      <link>https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
+      <guid isPermaLink="false">https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
+      <description>[Score: 80] AI時代における「遊び」の重要性、特にGitHub Universeのハッカブルなカンファレンスバッジを例に挙げています。 / 子供の頃の遊びが問題解決能力やエンジニアリングスキルを育むように、AI時代も試行錯誤の機会が増えていると指摘。 / GitHubのOctoverseレポートでは、プルリクエストの40%がAIエージェントによって開始されていることが示され、AIとの協調開発の進展が語られています。 [実務示唆: AIが開発プロセスに深く関与する現代において、遊び心を持って新しい技術やツールを試行錯誤し、創造的な問題解決能力を養うことが、エンジニアとしての成長に不可欠であることを認識しましょう。] [GitHub: github/universe-badge] (Source: GitHub Blog)</description>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>オープンソースにおける最高のものは共に築かれる</title>
+      <link>https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/</link>
+      <guid isPermaLink="false">https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/</guid>
+      <description>[Score: 80] 2026年にはGitHubでの公開貢献が25億に達し、オープンソースが開発者にとってコミュニティを構築し、共有し、成長させる強力なメカニズムであることを示しています。 / GitHubは、オープンソースがビジネスだけでなく、開発者自身のアイデンティティにとっても重要であると強調しています。 / 最近、オープンソースのデザインハーネス「Replica」と「Open Source Accessibility Framework」という2つの新しいプロジェクトを公開しました。 [実務示唆: オープンソースへの貢献は個人のスキルアップだけでなく、コミュニティ全体のイノベーションを加速させるため、積極的に参加し、新しいプロジェクトやアクセシビリティへの取り組みに注目すべきです。] [GitHub: github/replica] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
