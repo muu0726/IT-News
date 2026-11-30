@@ -1,13 +1,13 @@
 # IT Info Hub — AI技術ニュース & ガジェット情報ダッシュボード
 
-IT技術情報を 9 つの主要ソースから自動収集し、**Gemini 2.5 Flash**（thinking 無効・Structured Outputs対応）で本文解析・スコアリング・自動要約を行い、絵文字を排したミニマルな PWA ダッシュボードで閲覧できるサーバーレスシステムです。
+IT技術情報を 8 つの主要ソースから自動収集し、**Gemini 2.5 Flash**（thinking 無効・Structured Outputs対応）で本文解析・スコアリング・自動要約を行い、絵文字を排したミニマルな PWA ダッシュボードで閲覧できるサーバーレスシステムです。
 
 ## 主な機能
 
 ### 収集・解析（バックエンド）
 | 機能 | 説明 |
 |------|------|
-| **マルチソース並列収集** | Hacker News, Zenn, Qiita, Reddit, はてなブックマーク, Publickey, Dev.to, GitHub Blog, arXiv cs.AI を `ThreadPoolExecutor` で高速並列取得 |
+| **マルチソース並列収集** | Hacker News, Zenn, Qiita, はてなブックマーク, Publickey, Dev.to, GitHub Blog, arXiv cs.AI を `ThreadPoolExecutor` で高速並列取得 |
 | **本文ベースのAI解析 & 読了時間算出** | 記事本文（`<article>/<main>` + OGP / JSON-LD フォールバック）を取得し、推定読了時間（`reading_min`）の算出と Gemini による3行要約・実務示唆（`actionable_takeaway`）・GitHub連携（`github_repo`）・タグ・カテゴリ・重要度スコア（0〜100）を生成（環境変数 `GEMINI_MODEL` でモデル変更可能） |
 | **AIデイリーブリーフィング** | 朝刊・夕刊ごとに上位記事から3行のトレンド総括と注目トピックタグ（`briefing`）を自動生成 |
 | **はてなブックマーク数連携** | はてなブックマーク件数取得APIで最大50件ずつ一括取得（`hatena_count`）し、社会的注目度を可視化 |

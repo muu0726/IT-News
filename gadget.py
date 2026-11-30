@@ -32,7 +32,6 @@ import feedparser
 from gather import (
     ANALYSIS_BATCH_SIZE,
     GEMINI_MODEL,
-    GEMINI_SLEEP_SEC,
     JST,
     SITE_URL,
     build_rss_feed_xml,
@@ -62,11 +61,12 @@ GADGET_FEEDS = {
 }
 GADGET_FETCH_PER_FEED = 10    # フィードごとの取得上限（ケータイ Watch は 300 件返る）
 GADGET_MAX_AGE_HOURS = 48     # この時間より古い記事は収集しない
-GADGET_MAX_ANALYZE = 48       # 1回の実行で解析する最大件数（超過分は次回）
-GADGET_TIMEOUT_SEC = 360      # 解析の全体タイムアウト
+GADGET_MAX_ANALYZE = 30       # 1回の実行で解析する最大件数（429対策、超過分は次回）
+GADGET_TIMEOUT_SEC = 420      # 解析の全体タイムアウト
+GADGET_SLEEP_SEC = 8          # バッチ間の待機秒数（429レート制限緩和）
 GADGET_KEEP_DAYS = 30         # gadgets.json の保持日数（成功記事）
 GADGET_ERROR_KEEP_DAYS = 3    # 解析失敗記事の保持日数（再解析猶予）
-GADGET_RETRY_MAX = 18         # 1回の実行で再解析する過去の失敗記事上限
+GADGET_RETRY_MAX = 12         # 1回の実行で再解析する過去の失敗記事上限
 
 GADGET_NOTIFY_MAX = 3
 GADGET_NOTIFY_SCORE = 60
@@ -369,8 +369,8 @@ def analyze_gadgets(articles: list[dict], run_at: str) -> list[dict]:
             for art in chunk:
                 _mark_failed(art, f"解析エラー: {detail}")
 
-        if ci < len(chunks) - 1 and time.monotonic() + GEMINI_SLEEP_SEC < deadline:
-            time.sleep(GEMINI_SLEEP_SEC)
+        if ci < len(chunks) - 1 and time.monotonic() + GADGET_SLEEP_SEC < deadline:
+            time.sleep(GADGET_SLEEP_SEC)
 
     ok = sum(1 for a in articles if a.get("analysis_status") == "ok")
     print(f"[INFO] Gadget analysis complete: {ok}/{len(articles)} succeeded "
@@ -514,11 +514,11 @@ def _detail_line(it: dict) -> str:
     return " / ".join(parts)
 
 
-def send_gadget_discord(items: list[dict]) -> None:
+def send_gadget_discord(items: list[dict]) -> bool | None:
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL", "")
     if not webhook_url:
         print("[INFO] DISCORD_WEBHOOK_URL not set -- skipping Discord")
-        return
+        return None
 
     embeds = []
     for it in items:
@@ -548,14 +548,14 @@ def send_gadget_discord(items: list[dict]) -> None:
         "content": f"## 最新ガジェット情報 {len(items)}件\n{GADGET_PAGE_URL}",
         "embeds": embeds,
     }
-    post_webhook(webhook_url, payload, f"Gadget Discord notification ({len(items)} items)")
+    return post_webhook(webhook_url, payload, f"Gadget Discord notification ({len(items)} items)")
 
 
-def send_gadget_slack(items: list[dict]) -> None:
+def send_gadget_slack(items: list[dict]) -> bool | None:
     webhook_url = os.environ.get("SLACK_WEBHOOK_URL", "")
     if not webhook_url:
         print("[INFO] SLACK_WEBHOOK_URL not set -- skipping Slack")
-        return
+        return None
 
     blocks = [{
         "type": "header",
@@ -578,14 +578,14 @@ def send_gadget_slack(items: list[dict]) -> None:
         "type": "context",
         "elements": [{"type": "mrkdwn", "text": f"<{GADGET_PAGE_URL}|ガジェット情報ページを開く>"}],
     })
-    post_webhook(webhook_url, {"blocks": blocks}, f"Gadget Slack notification ({len(items)} items)")
+    return post_webhook(webhook_url, {"blocks": blocks}, f"Gadget Slack notification ({len(items)} items)")
 
 
-def send_gadget_line(items: list[dict]) -> None:
+def send_gadget_line(items: list[dict]) -> bool | None:
     token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "")
     if not token:
         print("[INFO] LINE_CHANNEL_ACCESS_TOKEN not set -- skipping LINE")
-        return
+        return None
 
     lines = [f"最新ガジェット情報 {len(items)}件", ""]
     for it in items:
@@ -596,7 +596,7 @@ def send_gadget_line(items: list[dict]) -> None:
         lines.append(it.get("url", ""))
         lines.append("")
     lines.append(GADGET_PAGE_URL)
-    post_webhook(
+    return post_webhook(
         "https://api.line.me/v2/bot/message/broadcast",
         {"messages": [{"type": "text", "text": "\n".join(lines)[:4900]}]},
         f"Gadget LINE notification ({len(items)} items)",
@@ -604,18 +604,21 @@ def send_gadget_line(items: list[dict]) -> None:
     )
 
 
-def send_gadget_notifications(data: dict) -> None:
+def send_gadget_notifications(data: dict) -> bool:
     if not is_generated_today(data):
         print(f"[WARN] {GADGET_FILE} is not from today "
               f"(generated_at: {data.get('generated_at', '?')}) -- skipping gadget notifications")
-        return
+        return True
     items = pick_gadget_notifications(data)
     if not items:
         print("[INFO] No new gadget products to notify")
-        return
-    send_gadget_discord(items)
-    send_gadget_slack(items)
-    send_gadget_line(items)
+        return True
+    results = [
+        send_gadget_discord(items),
+        send_gadget_slack(items),
+        send_gadget_line(items),
+    ]
+    return not any(r is False for r in results)
 
 
 # ---------------------------------------------------------------------------
@@ -667,7 +670,9 @@ def main() -> None:
             sys.exit(1)
         data = load_gadgets()
         wait_until_notify_time()
-        send_gadget_notifications(data)
+        if send_gadget_notifications(data) is False:
+            print("[ERROR] One or more gadget notifications failed")
+            sys.exit(1)
         return
 
     print("=" * 60)
@@ -678,7 +683,9 @@ def main() -> None:
         print("[INFO] --no-notify: skipping notifications")
         return
     wait_until_notify_time()
-    send_gadget_notifications(data)
+    if send_gadget_notifications(data) is False:
+        print("[ERROR] One or more gadget notifications failed")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

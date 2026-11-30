@@ -129,11 +129,11 @@ jobs:
       - name: gadget.py 実行（通知なし）
         # ガジェット側の失敗で IT ニュースの更新・通知を止めない
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          sleep 10
+          sleep 30
           python gadget.py --no-notify
 
       - name: 通知用データを保存
@@ -166,7 +166,8 @@ jobs:
 
   deploy:
     needs: collect
-    if: needs.collect.result == 'success'
+    # wait_1 / wait_2 が skipped の場合に暗黙の success() で連鎖スキップされないよう always() を明示
+    if: always() && !cancelled() && needs.collect.result == 'success'
     uses: ./.github/workflows/deploy-pages.yml
     permissions:
       actions: read
@@ -218,8 +219,8 @@ jobs:
 
   alert:
     needs: [wait_1, wait_2, collect, deploy, notify]
-    # wait_1 / wait_2 / collect / deploy / notify が失敗・キャンセル（タイムアウト含む）された場合に確実に実行
-    if: always() && (needs.wait_1.result == 'failure' || needs.wait_1.result == 'cancelled' || needs.wait_2.result == 'failure' || needs.wait_2.result == 'cancelled' || needs.collect.result == 'failure' || needs.collect.result == 'cancelled' || needs.deploy.result == 'failure' || needs.deploy.result == 'cancelled' || needs.notify.result == 'failure' || needs.notify.result == 'cancelled')
+    # wait_1 / wait_2 の失敗・キャンセル、または必須ジョブ (collect / deploy / notify) が success 以外（失敗・キャンセル・意図しないスキップ）の場合に実行
+    if: always() && (needs.wait_1.result == 'failure' || needs.wait_1.result == 'cancelled' || needs.wait_2.result == 'failure' || needs.wait_2.result == 'cancelled' || needs.collect.result != 'success' || needs.deploy.result != 'success' || needs.notify.result != 'success')
     runs-on: ubuntu-latest
     permissions: {}
 
@@ -235,6 +236,6 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -n "$DISCORD_WEBHOOK_URL" ]; then
-            python3 -c 'import json, os; w1, w2, col, dep, ntf, url = (os.environ[k] for k in ("WAIT1_RESULT", "WAIT2_RESULT", "COLLECT_RESULT", "DEPLOY_RESULT", "NOTIFY_RESULT", "RUN_URL")); print(json.dumps({"username": "GitHub Actions Alert", "content": f"**[ERROR] IT Info Collector** のワークフローが失敗しました（wait_1: {w1} / wait_2: {w2} / collect: {col} / deploy: {dep} / notify: {ntf}）。\n[ログを確認]({url})"}, ensure_ascii=False))' \
+            python3 -c 'import json, os; w1, w2, col, dep, ntf, url = (os.environ[k] for k in ("WAIT1_RESULT", "WAIT2_RESULT", "COLLECT_RESULT", "DEPLOY_RESULT", "NOTIFY_RESULT", "RUN_URL")); print(json.dumps({"username": "GitHub Actions Alert", "content": f"**[ERROR] IT Info Collector** のワークフローが正常に完了しませんでした（失敗・キャンセル・意図しないスキップ: wait_1: {w1} / wait_2: {w2} / collect: {col} / deploy: {dep} / notify: {ntf}）。\n[ログを確認]({url})"}, ensure_ascii=False))' \
               | curl --fail-with-body -sS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"
           fi

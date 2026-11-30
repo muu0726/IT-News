@@ -329,4 +329,20 @@ def test_send_gadget_channels_and_env_guards(monkeypatch):
     assert posted[2][3] == {"Authorization": "Bearer line-tok"}
 
 
+def test_send_gadget_notifications_returns_false_on_webhook_failure(monkeypatch):
+    today = datetime.now(JST).isoformat()
+    fresh = {"generated_at": today, "items": [_item("a", score=90, new_at=today)]}
+
+    for env_key in ("DISCORD_WEBHOOK_URL", "SLACK_WEBHOOK_URL", "LINE_CHANNEL_ACCESS_TOKEN"):
+        monkeypatch.delenv(env_key, raising=False)
+    assert gadget.send_gadget_notifications(fresh) is True
+
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://discord.example/hook")
+    monkeypatch.setattr(gadget, "post_webhook", lambda *a, **k: False)
+    assert gadget.send_gadget_notifications(fresh) is False
+
+    monkeypatch.setattr(gadget, "post_webhook", lambda *a, **k: True)
+    assert gadget.send_gadget_notifications(fresh) is True
+
+
 

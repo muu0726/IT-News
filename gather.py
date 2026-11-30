@@ -4,7 +4,7 @@ IT情報収集・分析・通知システム - バックエンドエンジン
 Hacker News API / RSS / Gemini REST API / Discord・Slack・LINE 通知
 
 処理フロー:
-  1. 収集   (Hacker News + RSS 8ソース)
+  1. 収集   (Hacker News + RSS 7ソース)
   2. 重複除去 (URL正規化)
   3. 本文取得 (並列フェッチ + テキスト抽出)
   4. Gemini バッチ解析 (要約・翻訳・タグ・カテゴリ・スコア)
@@ -65,7 +65,6 @@ HN_FETCH_COUNT = 8
 RSS_FEEDS = {
     "Zenn": "https://zenn.dev/feed",
     "Qiita": "https://qiita.com/popular-items/feed.atom",
-    "Reddit": "https://www.reddit.com/r/technology/.rss",
     "はてなブックマーク": "https://b.hatena.ne.jp/hotentry/it.rss",
     "Publickey": "https://www.publickey1.jp/atom.xml",
     "Dev.to": "https://dev.to/feed",
@@ -1495,17 +1494,17 @@ def _embed_char_count(embed: dict) -> int:
     return total
 
 
-def send_discord_notification(articles: list[dict]) -> None:
+def send_discord_notification(articles: list[dict]) -> bool | None:
     """スコア上位の重要記事を Discord Webhook で通知"""
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL", "")
     if not webhook_url:
         print("[INFO] DISCORD_WEBHOOK_URL not set -- skipping Discord")
-        return
+        return None
 
     top_articles = pick_top_articles(articles)
     if not top_articles:
         print("[INFO] No articles above score threshold -- skipping Discord")
-        return
+        return None
 
     embeds = []
     total_chars = 0
@@ -1549,19 +1548,19 @@ def send_discord_notification(articles: list[dict]) -> None:
         "content": f"## 本日の最重要IT記事 TOP {len(top_articles)}",
         "embeds": embeds,
     }
-    post_webhook(webhook_url, payload, f"Discord notification ({len(top_articles)} articles)")
+    return post_webhook(webhook_url, payload, f"Discord notification ({len(top_articles)} articles)")
 
 
-def send_slack_notification(articles: list[dict]) -> None:
+def send_slack_notification(articles: list[dict]) -> bool | None:
     """スコア上位の重要記事を Slack Incoming Webhook で通知"""
     webhook_url = os.environ.get("SLACK_WEBHOOK_URL", "")
     if not webhook_url:
         print("[INFO] SLACK_WEBHOOK_URL not set -- skipping Slack")
-        return
+        return None
 
     top_articles = pick_top_articles(articles)
     if not top_articles:
-        return
+        return None
 
     blocks = [{
         "type": "header",
@@ -1584,10 +1583,10 @@ def send_slack_notification(articles: list[dict]) -> None:
             },
         })
 
-    post_webhook(webhook_url, {"blocks": blocks[:50]}, f"Slack notification ({len(top_articles)} articles)")
+    return post_webhook(webhook_url, {"blocks": blocks[:50]}, f"Slack notification ({len(top_articles)} articles)")
 
 
-def send_line_notification(articles: list[dict]) -> None:
+def send_line_notification(articles: list[dict]) -> bool | None:
     """スコア上位の重要記事を LINE Messaging API (broadcast) で通知
 
     ※ LINE Notify は 2025 年 3 月に終了したため Messaging API を使用。
@@ -1596,11 +1595,11 @@ def send_line_notification(articles: list[dict]) -> None:
     token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "")
     if not token:
         print("[INFO] LINE_CHANNEL_ACCESS_TOKEN not set -- skipping LINE")
-        return
+        return None
 
     top_articles = pick_top_articles(articles)[:5]
     if not top_articles:
-        return
+        return None
 
     lines = [f"本日の最重要IT記事 TOP {len(top_articles)}", ""]
     for art in top_articles:
@@ -1614,7 +1613,7 @@ def send_line_notification(articles: list[dict]) -> None:
         lines.append("")
     text = "\n".join(lines)[:4900]
 
-    post_webhook(
+    return post_webhook(
         "https://api.line.me/v2/bot/message/broadcast",
         {"messages": [{"type": "text", "text": text}]},
         f"LINE notification ({len(top_articles)} articles)",
@@ -1653,11 +1652,14 @@ def wait_until_notify_time(
     return slept
 
 
-def send_notifications(articles: list[dict]) -> None:
-    """全通知チャネルへ送信"""
-    send_discord_notification(articles)
-    send_slack_notification(articles)
-    send_line_notification(articles)
+def send_notifications(articles: list[dict]) -> bool:
+    """全通知チャネルへ送信し、試行したチャネルがすべて成功したかを返す"""
+    results = [
+        send_discord_notification(articles),
+        send_slack_notification(articles),
+        send_line_notification(articles),
+    ]
+    return not any(r is False for r in results)
 
 
 # ---------------------------------------------------------------------------
@@ -1774,29 +1776,30 @@ def load_today_digest(run_at: str | None = None) -> dict | None:
     return digest
 
 
-def send_digest_notification(digest: dict) -> None:
+def send_digest_notification(digest: dict) -> bool | None:
     """週間ダイジェストを Discord に通知"""
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL", "")
-    if webhook_url:
-        # digest.json から読み込む場合もあるため欠損キーに備えて get を使う
-        trends_str = "\n".join(f"・{t}" for t in digest.get("trends", []))
-        highlights_str = "\n".join(
-            f"[{h.get('title', '')}]({h.get('url', '')})\n└ {h.get('comment', '')}"
-            for h in digest.get("highlights", [])
-        )
-        payload = {
-            "username": "IT Info Collector",
-            "embeds": [{
-                "title": f"週間ダイジェスト ({digest.get('week_start', '')} 〜 {digest.get('week_end', '')})",
-                "color": 0x2EAADC,
-                "description": str(digest.get("overview", ""))[:2000] or "-",
-                "fields": [
-                    {"name": "今週のトレンド", "value": trends_str[:1024] or "-"},
-                    {"name": "ハイライト", "value": highlights_str[:1024] or "-"},
-                ],
-            }],
-        }
-        post_webhook(webhook_url, payload, "Weekly digest Discord")
+    if not webhook_url:
+        return None
+    # digest.json から読み込む場合もあるため欠損キーに備えて get を使う
+    trends_str = "\n".join(f"・{t}" for t in digest.get("trends", []))
+    highlights_str = "\n".join(
+        f"[{h.get('title', '')}]({h.get('url', '')})\n└ {h.get('comment', '')}"
+        for h in digest.get("highlights", [])
+    )
+    payload = {
+        "username": "IT Info Collector",
+        "embeds": [{
+            "title": f"週間ダイジェスト ({digest.get('week_start', '')} 〜 {digest.get('week_end', '')})",
+            "color": 0x2EAADC,
+            "description": str(digest.get("overview", ""))[:2000] or "-",
+            "fields": [
+                {"name": "今週のトレンド", "value": trends_str[:1024] or "-"},
+                {"name": "ハイライト", "value": highlights_str[:1024] or "-"},
+            ],
+        }],
+    }
+    return post_webhook(webhook_url, payload, "Weekly digest Discord")
 
 
 # ---------------------------------------------------------------------------
@@ -2213,10 +2216,12 @@ def notify_from_saved(now: datetime | None = None) -> None:
           f"generated_at: {run_at or '?'})")
 
     wait_until_notify_time()
-    send_notifications(fresh_articles)
+    ok = send_notifications(fresh_articles)
     digest = load_today_digest(run_at=run_at or None)
-    if digest:
-        send_digest_notification(digest)
+    digest_ok = send_digest_notification(digest) if digest else None
+    if ok is False or digest_ok is False:
+        print("[ERROR] One or more notifications failed")
+        sys.exit(1)
 
 
 def main() -> None:
@@ -2311,9 +2316,11 @@ def main() -> None:
             a for a in all_articles
             if a.get("new_at") == run_at and a.get("analysis_status", "ok") == "ok"
         ]
-        send_notifications(fresh)
-        if digest:
-            send_digest_notification(digest)
+        ok = send_notifications(fresh)
+        digest_ok = send_digest_notification(digest) if digest else None
+        if ok is False or digest_ok is False:
+            print("[ERROR] One or more notifications failed")
+            sys.exit(1)
 
     elapsed = time.monotonic() - start_time
     error_count = sum(

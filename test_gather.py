@@ -1193,5 +1193,48 @@ def test_build_rss_feed_xml_empty_and_category():
     assert "https://example.com/a?x=1&amp;y=2" in xml_with_cat
 
 
+def test_rss_feeds_excludes_broken_reddit():
+    assert "Reddit" not in gather.RSS_FEEDS
+
+
+def test_send_notifications_reports_webhook_failures(monkeypatch):
+    arts = [{"title": "Hot Art", "url": "https://example.com/1", "score": 90, "tags": ["AI"], "source": "Zenn"}]
+    for env_key in ("DISCORD_WEBHOOK_URL", "SLACK_WEBHOOK_URL", "LINE_CHANNEL_ACCESS_TOKEN"):
+        monkeypatch.delenv(env_key, raising=False)
+    assert gather.send_notifications(arts) is True
+
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://discord.example/hook")
+    monkeypatch.setenv("SLACK_WEBHOOK_URL", "https://slack.example/hook")
+    monkeypatch.setattr(
+        gather,
+        "post_webhook",
+        lambda url, payload, name, headers=None, timeout=15: "Discord" in name,
+    )
+    assert gather.send_notifications(arts) is False
+
+    monkeypatch.setattr(gather, "post_webhook", lambda url, payload, name, headers=None, timeout=15: True)
+    assert gather.send_notifications(arts) is True
+
+
+def test_notify_from_saved_exits_nonzero_on_notification_failure(monkeypatch, tmp_path, sleeps):
+    run_at = datetime.now(JST).isoformat()
+    _setup_notify_env(
+        monkeypatch,
+        tmp_path,
+        {"generated_at": run_at, "articles": [{"title": "A", "score": 90}]},
+        digest_obj={"generated_at": run_at},
+    )
+    monkeypatch.setattr(gather, "send_notifications", lambda arts: False)
+    with pytest.raises(SystemExit) as exc_info:
+        gather.notify_from_saved()
+    assert exc_info.value.code == 1
+
+    monkeypatch.setattr(gather, "send_notifications", lambda arts: True)
+    monkeypatch.setattr(gather, "send_digest_notification", lambda d: False)
+    with pytest.raises(SystemExit) as exc_info2:
+        gather.notify_from_saved()
+    assert exc_info2.value.code == 1
+
+
 
 
