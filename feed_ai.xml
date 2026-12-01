@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:17:16 +0000</lastBuildDate>
     <item>
       <title>Gemini 4が初期重みをコードとして書いたLLMを構築（バイトの97%）</title>
       <link>https://weights-as-code.pages.dev/</link>
@@ -46,7 +46,14 @@
       <link>https://arxiv.org/abs/2611.35150</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.35150</guid>
       <description>[Score: 85] 本記事は、動的なエージェントAIシステムのセキュリティを強化する「Trident」というTri-LLMアーキテクチャを提案しています。 / 複数の大規模言語モデル（LLM）を連携させることで、AIシステムの脆弱性に対処します。 / AIの安全性と信頼性を向上させるための重要なアプローチです。 [実務示唆: AIシステムを開発・運用するエンジニアは、Tridentのような多層的なセキュリティアーキテクチャを参考に、AIエージェントの安全対策を強化することを検討すべきです。] (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</title>
+      <link>https://www.publickey1.jp/blog/26/awsproject_c2ailean.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsproject_c2ailean.html</guid>
+      <description>[Score: 85] AWSは「AWS re:Invent 2026」で、AIエージェントと数学的な論理検証を組み合わせた「Project C2」（Project Code Confidence）を発表しました。 / これは、AIエージェントがコード、ドキュメント、顧客の期待からコードの本来の動作を割り出し、数学的証明言語Leanで形式的に定義したプログラムを生成します。 / その後、境界付きモデル検査を用いてLeanプログラムと実際のコードの挙動が一致するかを証明し、バグを発見・修正するものです。 [実務示唆: 将来的に、AIと形式手法を組み合わせたデバッグツールが普及する可能性があり、複雑な分散システムやマルチスレッドコードの品質保証に役立つだろう。] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 06:09:38 +0000</pubDate>
     </item>
     <item>
       <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
@@ -74,42 +81,35 @@
       <link>https://arxiv.org/abs/2611.35062</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.35062</guid>
       <description>[Score: 78] 本記事は、ソーシャルワールドモデルの構築に関する研究です。 / 創発的な物語生成と、プレイ可能なシネマティックワールドの実現を目指しています。 / AIによるインタラクティブな仮想世界創造の可能性を探るものです。 [実務示唆: ゲーム開発者やコンテンツクリエイターは、AIを活用した物語生成や仮想世界構築の最新動向を注視し、新たなエンターテイメント体験創出に役立てるべきです。] (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>大規模言語モデルにおけるアルファベットシーケンスの類推的推論</title>
-      <link>https://arxiv.org/abs/2611.35158</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.35158</guid>
-      <description>[Score: 72] 本記事は、大規模言語モデル（LLM）がアルファベットシーケンスの類推的推論をどの程度行えるかを調査しています。 / LLMの推論能力の限界と可能性を評価するものです。 / モデルの理解度や汎用的な学習能力に関する知見を提供します。 [実務示唆: LLMの応用開発者は、モデルが単純なパターン認識だけでなく、類推的推論能力を持つことを理解し、より複雑な問題解決タスクへの適用可能性を探るべきです。] (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+      <title>CrowdGPT – 共同で訓練されたAI</title>
+      <link>https://www.crowdgpt.net/</link>
+      <guid isPermaLink="false">https://www.crowdgpt.net/</guid>
+      <description>[Score: 78] CrowdGPTは、世界初のデータセンターレスで100%オープンなAIを構築することを目指しています。 / ユーザーの既存のコンピュータを活用し、分散型でAIモデルを訓練するコミュニティ主導のプロジェクトです。 / クライアントアプリはWindows、Linux、macOSで動作し、GPUやCPUを利用してモデル訓練に貢献でき、モデルウェイトはHuggingFaceで無料で公開されています。 [実務示唆: 分散型AI訓練に興味のある開発者は、CrowdGPTに参加して自身の計算リソースを提供することで、オープンなAIモデルの発展に貢献できます。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 19:48:01 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft 365 CopilotでSkillが使えない環境でも無理やりSkillを使う方法</title>
-      <link>https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] Microsoft 365 CopilotでSkill機能が使えない環境でも、カスタム指示とOneDriveを組み合わせることで、疑似的なSkill機能を実現する方法が解説されています。 / OneDriveにSkill本体を格納し、カスタム指示にはSkillを探して読み込むための指示だけを記述することで、Skillの管理と拡張が容易になります。 / 本記事は2026年11月時点の構成案であり、公式機能ではないため注意が必要です。 [実務示唆: Microsoft 365 CopilotのSkill機能が制限されている場合でも、カスタム指示とOneDriveを活用して独自のナレッジベースを構築し、AIの応答精度を向上させましょう。] (Source: Qiita)</description>
-      <pubDate>Sat, 28 Nov 2026 13:06:20 +0000</pubDate>
+      <title>なぜAIエージェントにはデータベースのバージョン管理が必要なのか</title>
+      <link>https://dev.to/forgeflows/why-your-ai-agents-need-database-version-control-16jb</link>
+      <guid isPermaLink="false">https://dev.to/forgeflows/why-your-ai-agents-need-database-version-control-16jb</guid>
+      <description>[Score: 78] AIシステムにおいて、モデルだけでなくデータの再現性が重要であり、データベースのバージョン管理が不可欠であると指摘されています。 / データベースがサイレントに更新されることで、AIパイプラインの出力が再現不能になる問題が発生します。 / Gnomonは、PostgresにGitのようなバージョン管理を導入し、データベースの状態をピン留め、ブランチ、差分比較できるようにすることで、この問題を解決します。 [実務示唆: AIシステムの再現性と信頼性を確保するため、データベースのスキーマだけでなくデータ自体のバージョン管理も検討し、Gnomonのようなツール導入を検討すべきである。] (Source: Dev.to)</description>
+      <pubDate>Tue, 01 Dec 2026 06:06:11 +0000</pubDate>
     </item>
     <item>
-      <title>AlexNotは純粋なシンボルベースのARC-AGI-1/2ソルバーである</title>
-      <link>https://ncase.me/alexnot-paper/AlexNot2026.pdf</link>
-      <guid isPermaLink="false">https://ncase.me/alexnot-paper/AlexNot2026.pdf</guid>
-      <description>[Score: 70] AlexNotは、純粋にシンボルベースのアプローチを用いてARC-AGI-1/2チャレンジを解決するシステムです。 / ARC-AGIは、人間のような汎用人工知能を目指すためのタスクセットであり、AlexNotはシンボリック推論とパターン認識に特化しています。 / この研究は、ニューラルネットワークに依存しないAIの可能性を探り、より解釈可能でロバストなAIシステムの構築に貢献する可能性があります。 [実務示唆: ニューラルネットワーク以外のAIアプローチ、特にシンボルベースの推論に注目し、ARC-AGIのような汎用AIタスクへの適用可能性を評価することで、AIの多様な解決策を模索すべきです。] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 12:41:57 +0000</pubDate>
+      <title>より多くのエージェント、より少ない死角：GitHub Copilotのコードレビューの内側</title>
+      <link>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
+      <guid isPermaLink="false">https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+      <description>[Score: 78] GitHub Copilotのコードレビュー機能は、複数の小規模な独立したレビューエージェントを組み合わせることで、単一の強力なモデルよりも優れた性能を発揮します。 / これにより、バグ検出率を高めつつ、誤検知を低く抑え、レイテンシとコストを管理しています。 / CopilotコードレビューのLite、Balanced、および新しいMaxティアがこのアプローチに基づいて再構築されました。 [実務示唆: GitHub Copilotのコードレビュー機能は複数のAIエージェントの組み合わせにより精度が向上しており、開発者はより信頼性の高いAI支援コードレビューを期待できます。] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
-      <link>https://zenn.dev/watany/articles/c71f53f8c99002</link>
-      <guid isPermaLink="false">https://zenn.dev/watany/articles/c71f53f8c99002</guid>
-      <description>[Score: 70] AIによるアウトプットが容易になった現代において、その質に関する議論が不足している現状を指摘しています。 / 特に登壇やプレゼンにおけるAI利用について、初心者がAI生成コンテンツをそのまま発表することの是非を問いかけています。 / 「ミート・プロキシ」という言葉を引用し、AIの出力をそのまま利用する行為への批判的視点と、適切なフィードバックの難しさを考察しています。 [実務示唆: AI生成コンテンツを実務で利用する際は、その内容を深く理解し、自身の言葉で再構築する意識を持つことで「ミート・プロキシ」状態を回避し、質の高いアウトプットを目指すべきです。] (Source: Zenn)</description>
-      <pubDate>Mon, 30 Nov 2026 02:52:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明</title>
-      <link>https://www.watch.impress.co.jp/docs/news/2160456.html</link>
-      <guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2160456.html</guid>
-      <description>[Score: 70] Googleは、コーディングエージェント「Google Antigravity」や「Gemini」の利用によってGoogleアカウントが停止されることはないと公式に発表しました。 / これは、Antigravity利用後にアカウントが停止されたという報告がSNSで拡散されたことを受けたものです。 / Googleは、誤検知による停止については改善に取り組み、AIサービス利用ポリシー違反の場合でも、アカウント全体ではなく対象サービスへのアクセスのみを制限すると説明しています。 [実務示唆: GoogleのAIサービス利用時にアカウント停止の不安を感じる必要はありませんが、不正利用ポリシーは遵守し、万一の誤検知に備えてSMS認証などの対策を確認しておきましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 30 Nov 2026 05:09:38 +0000</pubDate>
+      <title>Cloudflare Clairic System One抽出モデルがオープンウェイト化</title>
+      <link>https://blog.cloudflare.com/open-clairic/</link>
+      <guid isPermaLink="false">https://blog.cloudflare.com/open-clairic/</guid>
+      <description>[Score: 75] Cloudflareは、自社のClairic System One抽出モデルをオープンウェイトとして公開しました。 / これらのモデルはWorkers AI上でホストされ、完全なオープンウェイトはHugging Faceで利用可能です。 / Cloudflareは、このモデルがレシートからのデータ抽出やサポートチケットからの値の読み取りなど、非構造化データからの抽出に優れるように再設計したと述べています。 [実務示唆: Cloudflareのオープンウェイト抽出モデルを活用することで、開発者は非構造化データからの情報抽出機能をアプリケーションに容易に組み込むことが可能になります。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 03:08:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

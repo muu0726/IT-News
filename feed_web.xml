@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:17:16 +0000</lastBuildDate>
     <item>
       <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
@@ -42,11 +42,53 @@
       <pubDate>Mon, 30 Nov 2026 15:46:24 +0000</pubDate>
     </item>
     <item>
+      <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
+      <link>https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] ドラマ「VIVANT」をパロディし、1000万ドルを1億ドルと誤送金してしまうシステムをAWS（API Gateway, Lambda, DynamoDB）とTerraformで構築する手順を解説しています。 / 誤送金の原因は、コード自体は問題なく、IAMロールの環境変数UNITの値を変更することで金額を操作するという、コード外の仕込みにあると説明されています。 / 本記事は検証用AWS環境での実施であり、セキュリティ上の脆弱性を意図的に作り出すことで、システム設計における潜在的なリスクを学ぶことを目的としています。 [実務示唆: システム開発ではコードレビューだけでなく、環境変数やIAMポリシーといったコード外の設定が意図しない脆弱性や誤動作を引き起こす可能性があるため、包括的なセキュリティレビューを徹底しましょう。] (Source: Qiita)</description>
+      <pubDate>Sun, 29 Nov 2026 04:40:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました</title>
+      <link>https://zenn.dev/bishi/articles/20261130a_article</link>
+      <guid isPermaLink="false">https://zenn.dev/bishi/articles/20261130a_article</guid>
+      <description>[Score: 72] ESP32（ESP-IDF / FreeRTOS）向けの小さなタスクフレームワーク「eava RTOS Framework for ESP32」（略称 erf）が公開されました。 / このフレームワークは、FreeRTOSのタスク・キュー・タイマの「正しい使い方」をコードと文書で示し、安定したファームウェア開発を支援します。 / タスク定義の簡素化、メッセージングの一本化、キューの確実な処理により、複雑なRTOS開発の課題を解決することを目指しています。 [実務示唆: ESP32でFreeRTOSを使用する際、このフレームワークを導入することで、タスク管理やメッセージングの複雑さを軽減し、より堅牢なファームウェア開発が可能になる。] [GitHub: bishi-eava/eava-rtos-framework] (Source: Zenn)</description>
+      <pubDate>Mon, 30 Nov 2026 11:32:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>シングルSaaSのSQLite前方移行：バージョン番号、バックアップ、自動ロールバック</title>
+      <link>https://dev.to/whjin/dan-ji-saasde-sqliteqian-xiang-qian-yi-ban-ben-hao-bei-fen-yu-zi-dong-hui-gun-3o19</link>
+      <guid isPermaLink="false">https://dev.to/whjin/dan-ji-saasde-sqliteqian-xiang-qian-yi-ban-ben-hao-bei-fen-yu-zi-dong-hui-gun-3o19</guid>
+      <description>[Score: 72] 小規模なシングルSaaSアプリケーションにおけるSQLiteのデータベースマイグレーションについて、バージョン管理、バックアップ、自動ロールバックの重要性を解説しています。 / マイグレーションは単なるSQLではなく、前置条件、原子性、ロールバックパスを持つデプロイメントアクションであると強調されています。 / SQLiteのuser_versionを使ってデータベースのバージョンを管理し、コード内のマイグレーションリストと比較して不足分のみを実行する自作のマイグレーション手法が紹介されています。 [実務示唆: SQLiteを使用する小規模アプリケーションでは、PRAGMA user_versionを活用し、各マイグレーションが冪等であることを保証することで、安全かつ自動的なデータベーススキーマ更新を実現できる。] (Source: Dev.to)</description>
+      <pubDate>Tue, 01 Dec 2026 06:05:11 +0000</pubDate>
+    </item>
+    <item>
       <title>Flutter Webの入力補助を、もう少し快適にした話</title>
       <link>https://zenn.dev/simplex/articles/45024f35486ac4</link>
       <guid isPermaLink="false">https://zenn.dev/simplex/articles/45024f35486ac4</guid>
       <description>[Score: 70] Flutter Webアプリ開発において、Safari（WebKit系ブラウザ）での日本語入力補助（下線、ハイライト）の表示ずれ問題が解説されています。 / Flutter Webの描画とDOM上のtextareaの同期ずれが原因で、入力補助の位置がずれてしまう事象が発生します。 / Flutter側とDOM側の座標や文字スタイルのわずかな差異が原因であり、その対処方法が紹介されています。 [実務示唆: Flutter Webで日本語入力を含むWebアプリを開発する際は、特にSafariでの入力補助表示に注意し、DOM要素とFlutterの描画の同期に関する潜在的な問題を検証し、必要に応じて調整を行うべきです。] (Source: Zenn)</description>
       <pubDate>Mon, 30 Nov 2026 05:23:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>SendGrid Event Webhook で 届かなかったメールを拾う</title>
+      <link>https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd</link>
+      <guid isPermaLink="false">https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd</guid>
+      <description>[Score: 70] SendGridの送信APIが202 Acceptedを返しても、実際にメールが届かないケースがあるため、Event Webhookを利用して未達イベントを検知する仕組みが重要です。 / 記事では、AWSを利用した受信基盤の構成や、イベントの取りこぼし対策、冪等性の確保など、実際の開発で得られた知見が紹介されています。 / バウンスやDroppedなどのイベントを適切に処理し、配信履歴への反映と送信対象からの除外を行うことで、メール配信の信頼性を向上させます。 [実務示唆: SendGrid利用者はEvent Webhookを導入し、未達メールの検知と処理を自動化して配信信頼性を向上させるべきです。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 01:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>公開データソースからファンドの実際の保有銘柄を読み取る</title>
+      <link>https://dev.to/whjin/cong-gong-kai-shu-ju-yuan-du-chu-ji-jin-de-zhen-shi-chi-cang-2l08</link>
+      <guid isPermaLink="false">https://dev.to/whjin/cong-gong-kai-shu-ju-yuan-du-chu-ji-jin-de-zhen-shi-chi-cang-2l08</guid>
+      <description>[Score: 69] ファンドの実際の保有銘柄、比率、増減といった重要な情報を公開データソースから取得し、可視化する「FundScope」というツールについて解説しています。 / このツールは、Node.jsプロキシを介して公開された、匿名アクセス可能なデータソースから情報を取得し、安定したJSON形式に変換します。 / JSONPやHTML、GBKエンコーディングなど、多様なデータ形式に対応するための具体的な解析手法や、Refererヘッダーの重要性などの技術的詳細が説明されています。 [実務示唆: 公開されているが扱いにくいデータソースから情報を取得する際は、Node.jsプロキシを介してデータ形式の正規化、デコード、キャッシュを行うことで、安定したデータ取得と利用が可能になる。] (Source: Dev.to)</description>
+      <pubDate>Tue, 01 Dec 2026 06:04:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>サブドメインかサブパスか：製品とブログが同じドメインに共存する際のトレードオフ</title>
+      <link>https://dev.to/whjin/zi-yu-ming-huan-shi-zi-lu-jing-ge-chan-pin-yu-bo-ke-tong-yu-bing-cun-de-qu-she-1kmn</link>
+      <guid isPermaLink="false">https://dev.to/whjin/zi-yu-ming-huan-shi-zi-lu-jing-ge-chan-pin-yu-bo-ke-tong-yu-bing-cun-de-qu-she-1kmn</guid>
+      <description>[Score: 68] 製品とブログを同じドメインで運用する際に、サブドメイン（app.example.com）とサブパス（example.com/app）のどちらを選ぶべきか、そのメリットとデメリットを比較しています。 / サブドメインは設定が容易でアプリケーションが独立しやすい一方、SEOの評価が分散するデメリットがあります。 / サブパスはSEOの恩恵を受けやすいものの、リバースプロキシの設定やアプリケーションコードのパス対応が必要で、設定ミスによる問題が発生しやすいと解説されています。 [実務示唆: 製品とブログを同ドメインで運用する際は、SEOの統合を重視するならサブパス、独立性を重視するならサブドメインを選び、それぞれの設定とコード修正の複雑さを考慮して選択すべきである。] (Source: Dev.to)</description>
+      <pubDate>Tue, 01 Dec 2026 06:06:09 +0000</pubDate>
     </item>
   </channel>
 </rss>

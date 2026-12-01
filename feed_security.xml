@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:17:16 +0000</lastBuildDate>
     <item>
       <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
       <link>https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
@@ -26,6 +26,48 @@
       <guid isPermaLink="false">https://japan.cnet.com/article/35255575/</guid>
       <description>[Score: 90] 元デジタル相の平将明氏が、AIがRSAなどの公開鍵暗号を破る方法を見つけたとの未確認情報を受け、日本政府に対応準備を要請した。 / 科学誌Natureが複数の研究者の発言を報じたもので、詳細は不明だが、米国などの同盟国との連携強化も求めている。 / 日本政府は量子コンピューター対策として、2035年までに耐量子計算機暗号（PQC）への移行を目指す方針を既に示している。 [実務示唆: 現行の暗号技術に依存するシステムを持つ企業は、最新の暗号技術動向を注視し、耐量子計算機暗号（PQC）への移行計画を早期に検討・策定することが推奨される。] (Source: はてなブックマーク)</description>
       <pubDate>Mon, 30 Nov 2026 01:56:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropicの格子暗号に関する発見の初期評価</title>
+      <link>https://cirg.org/statements/1/</link>
+      <guid isPermaLink="false">https://cirg.org/statements/1/</guid>
+      <description>[Score: 85] Anthropicは、将来の量子コンピュータによる攻撃に耐えることを目的とした「ポスト量子暗号（PQC）」の主要カテゴリである格子暗号に関する数学的結果を共有しました。 / Anthropicの最も注目すべき主張は、特定のモジュール格子問題（Ring-LWEおよびModule-LWEの一部バージョンを含む）を攻撃するための量子準多項式時間アルゴリズムです。 / しかし、NISTの構造化格子標準（ML-KEMおよびML-DSA）に適用した場合、Anthropicの攻撃アルゴリズムは現在、非常に多くの計算量を必要とします。 [実務示唆: Anthropicの発見は、構造化格子暗号に対する量子攻撃の可能性を示唆するものの、実用化にはまだ課題があり、非構造化格子暗号のセキュリティを強化する証拠も提示されています。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Usb2shell: USBプラグインからLinuxでroot権限を取得</title>
+      <link>https://usb2shell.com/</link>
+      <guid isPermaLink="false">https://usb2shell.com/</guid>
+      <description>[Score: 85] usb2shellは、細工されたUSBデバイスを物理的に接続することでLinuxシステム上でroot権限を奪取する脆弱性です。 / 車載インフォテインメント、EV充電器、POS端末、キオスクなど、見知らぬ人がUSBポートにアクセスできる多くのLinuxシステムが影響を受けます。 / ユーザー操作やマウントなしに、デバイススキャン中に脆弱性が発動し、Android 6.6以降のカーネルも影響を受けますが、一部ビルドでは書き込みがバッファ内に制限されます。 [実務示唆: CVE-2026-98232の修正パッチを適用するか、カーネルを更新して物理的なUSB攻撃からシステムを保護してください。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 21:26:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>RSA暗号、破られていませんでした</title>
+      <link>https://japan.cnet.com/article/35255620/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35255620/</guid>
+      <description>[Score: 85] 最先端AIモデルがRSA暗号などの公開鍵暗号を破ったという噂が広まりましたが、これは誤報であったことが判明しました。 / Anthropicの研究成果は、既存の暗号ではなく、将来の量子コンピューターに耐える「耐量子計算機暗号」（格子暗号）に関するものでした。 / 暗号研究者グループも、この手法で耐量子計算機暗号を破ることは極めて困難であるとの見解を示しています。 [実務示唆: AIによる既存暗号の即時解読の懸念は払拭されたが、量子コンピューター時代に向けた耐量子計算機暗号への移行は引き続き重要であり、その動向を注視する必要がある。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 30 Nov 2026 23:38:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している</title>
+      <link>https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
+      <guid isPermaLink="false">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
+      <description>[Score: 75] GitHubのプライベート脆弱性報告（PVR）機能は、2022年のベータ版公開以来、採用が加速し、セキュリティ研究者とメンテナー間の脆弱性開示・修正を促進しています。 / 2026年までに85,000件以上のプライベート脆弱性報告が提出され、オープンソースプロジェクトのセキュリティ向上に貢献しています。 / 報告量の急増は、メンテナーが重要な脆弱性を見落とさずに評価するという運用上の課題も提示しています。 [実務示唆: オープンソースプロジェクトのメンテナーは、増え続けるプライベート脆弱性報告への対応計画を立て、セキュリティ研究者はPVRを活用して責任ある開示を行うべきです。] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>整数およびモジュール格子に対する銀河準多項式量子アルゴリズム [pdf]</title>
+      <link>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</link>
+      <guid isPermaLink="false">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</guid>
+      <description>[Score: 70] このPDFは、整数およびモジュール格子に対する量子アルゴリズムに関する研究論文です。 / 具体的な内容については、PDFファイル自体を閲覧する必要があります。 / GitHubリポジトリで公開されており、研究コミュニティがアクセスできるようになっています。 [GitHub: anthropics/formal-math] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 23:00:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Googleアカウントがバンされた時に取るべき行動をまとめた「bannedfromgoogle」</title>
+      <link>https://gigazine.net/news/20261201-bannedfromgoogle/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261201-bannedfromgoogle/</guid>
+      <description>[Score: 70] Googleアカウントが無効化（バン）された際に、Googleサービスからの移行を支援するウェブサイト「bannedfromgoogle」が紹介されています。 / このサイトは、GmailなどのGoogleサービスから代替サービスへの移行手順や、データのエクスポート方法についてアドバイスを提供します。 / 将来的なバンに備えるための計画立案にも活用できるツールとして紹介されています。 [実務示唆: Googleアカウントのバンに備え、またはバンされた際に、bannedfromgoogle.comを活用して代替サービスへの移行計画を立て、重要なデータのバックアップを検討する。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 30 Nov 2026 23:05:51 +0000</pubDate>
     </item>
   </channel>
 </rss>

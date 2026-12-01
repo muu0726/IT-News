@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:17:16 +0000</lastBuildDate>
     <item>
       <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
       <link>https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
@@ -123,28 +123,28 @@
       <link>https://arxiv.org/abs/2611.35150</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.35150</guid>
       <description>[Score: 85] 本記事は、動的なエージェントAIシステムのセキュリティを強化する「Trident」というTri-LLMアーキテクチャを提案しています。 / 複数の大規模言語モデル（LLM）を連携させることで、AIシステムの脆弱性に対処します。 / AIの安全性と信頼性を向上させるための重要なアプローチです。 [実務示唆: AIシステムを開発・運用するエンジニアは、Tridentのような多層的なセキュリティアーキテクチャを参考に、AIエージェントの安全対策を強化することを検討すべきです。] (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
-      <link>https://www.publickey1.jp/blog/26/mcp39.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/mcp39.html</guid>
-      <description>[Score: 80] AIエージェントと外部ツールを接続するプロトコルMCP（Model Context Protocol）の仕様アップデートが、今後は毎年3月と9月の半年ごとに定期的に行われると発表されました。 / これにより、MCPを利用するAIエージェント開発者やSDK開発者は、より計画的にアップデートに対応できるようになります。 / ロードマップも公開され、開発計画の透明性が向上します。 [実務示唆: MCPを利用するAIエージェントやツール開発者は、今後の3月と9月の定期アップデートに備え、開発計画に組み込み、安定版SDKのリリースに合わせて対応を進めるべきです。] (Source: Publickey)</description>
-      <pubDate>Sun, 29 Nov 2026 15:08:08 +0000</pubDate>
+      <title>Anthropicの格子暗号に関する発見の初期評価</title>
+      <link>https://cirg.org/statements/1/</link>
+      <guid isPermaLink="false">https://cirg.org/statements/1/</guid>
+      <description>[Score: 85] Anthropicは、将来の量子コンピュータによる攻撃に耐えることを目的とした「ポスト量子暗号（PQC）」の主要カテゴリである格子暗号に関する数学的結果を共有しました。 / Anthropicの最も注目すべき主張は、特定のモジュール格子問題（Ring-LWEおよびModule-LWEの一部バージョンを含む）を攻撃するための量子準多項式時間アルゴリズムです。 / しかし、NISTの構造化格子標準（ML-KEMおよびML-DSA）に適用した場合、Anthropicの攻撃アルゴリズムは現在、非常に多くの計算量を必要とします。 [実務示唆: Anthropicの発見は、構造化格子暗号に対する量子攻撃の可能性を示唆するものの、実用化にはまだ課題があり、非構造化格子暗号のセキュリティを強化する証拠も提示されています。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
     </item>
     <item>
-      <title>AI時代の遊びの芸術</title>
-      <link>https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
-      <guid isPermaLink="false">https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
-      <description>[Score: 80] AI時代における「遊び」の重要性、特にGitHub Universeのハッカブルなカンファレンスバッジを例に挙げています。 / 子供の頃の遊びが問題解決能力やエンジニアリングスキルを育むように、AI時代も試行錯誤の機会が増えていると指摘。 / GitHubのOctoverseレポートでは、プルリクエストの40%がAIエージェントによって開始されていることが示され、AIとの協調開発の進展が語られています。 [実務示唆: AIが開発プロセスに深く関与する現代において、遊び心を持って新しい技術やツールを試行錯誤し、創造的な問題解決能力を養うことが、エンジニアとしての成長に不可欠であることを認識しましょう。] [GitHub: github/universe-badge] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
+      <title>Usb2shell: USBプラグインからLinuxでroot権限を取得</title>
+      <link>https://usb2shell.com/</link>
+      <guid isPermaLink="false">https://usb2shell.com/</guid>
+      <description>[Score: 85] usb2shellは、細工されたUSBデバイスを物理的に接続することでLinuxシステム上でroot権限を奪取する脆弱性です。 / 車載インフォテインメント、EV充電器、POS端末、キオスクなど、見知らぬ人がUSBポートにアクセスできる多くのLinuxシステムが影響を受けます。 / ユーザー操作やマウントなしに、デバイススキャン中に脆弱性が発動し、Android 6.6以降のカーネルも影響を受けますが、一部ビルドでは書き込みがバッファ内に制限されます。 [実務示唆: CVE-2026-98232の修正パッチを適用するか、カーネルを更新して物理的なUSB攻撃からシステムを保護してください。] (Source: Hacker News)</description>
+      <pubDate>Mon, 30 Nov 2026 21:26:04 +0000</pubDate>
     </item>
     <item>
-      <title>オープンソースにおける最高のものは共に築かれる</title>
-      <link>https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/</link>
-      <guid isPermaLink="false">https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/</guid>
-      <description>[Score: 80] 2026年にはGitHubでの公開貢献が25億に達し、オープンソースが開発者にとってコミュニティを構築し、共有し、成長させる強力なメカニズムであることを示しています。 / GitHubは、オープンソースがビジネスだけでなく、開発者自身のアイデンティティにとっても重要であると強調しています。 / 最近、オープンソースのデザインハーネス「Replica」と「Open Source Accessibility Framework」という2つの新しいプロジェクトを公開しました。 [実務示唆: オープンソースへの貢献は個人のスキルアップだけでなく、コミュニティ全体のイノベーションを加速させるため、積極的に参加し、新しいプロジェクトやアクセシビリティへの取り組みに注目すべきです。] [GitHub: github/replica] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 +0000</pubDate>
+      <title>RSA暗号、破られていませんでした</title>
+      <link>https://japan.cnet.com/article/35255620/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35255620/</guid>
+      <description>[Score: 85] 最先端AIモデルがRSA暗号などの公開鍵暗号を破ったという噂が広まりましたが、これは誤報であったことが判明しました。 / Anthropicの研究成果は、既存の暗号ではなく、将来の量子コンピューターに耐える「耐量子計算機暗号」（格子暗号）に関するものでした。 / 暗号研究者グループも、この手法で耐量子計算機暗号を破ることは極めて困難であるとの見解を示しています。 [実務示唆: AIによる既存暗号の即時解読の懸念は払拭されたが、量子コンピューター時代に向けた耐量子計算機暗号への移行は引き続き重要であり、その動向を注視する必要がある。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 30 Nov 2026 23:38:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T00:48:06.185154+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-01T15:15:59.088666+09:00",
+  "total_count": 70,
+  "success_count": 70,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -52,7 +52,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ",
@@ -97,8 +97,10 @@
       "new_at": "2026-11-30T14:45:27.539957+09:00",
       "first_seen": "2026-11-30T14:45:27.539957+09:00",
       "is_hot": false,
-      "hatena_count": 318,
-      "is_prev_seen": true
+      "hatena_count": 327,
+      "is_prev_seen": true,
+      "topic_group": 1,
+      "topic_size": 3
     },
     {
       "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
@@ -121,7 +123,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 32,
+      "hatena_count": 33,
       "is_prev_seen": true
     },
     {
@@ -145,7 +147,7 @@
       "first_seen": "2026-11-27T07:33:14.855920+09:00",
       "is_hot": false,
       "hatena_count": 11,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 2,
       "is_prev_seen": true
     },
@@ -171,7 +173,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
@@ -193,7 +195,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 4
     },
     {
       "title": "AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」を発表",
@@ -215,7 +217,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 95
     },
     {
       "title": "エージェントと画面の間に AG-UI を推す理由",
@@ -237,7 +239,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 7
     },
     {
       "title": "Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
@@ -283,7 +285,7 @@
       "first_seen": "2026-11-27T07:33:14.855920+09:00",
       "is_hot": false,
       "hatena_count": 2,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 2,
       "is_prev_seen": true
     },
@@ -386,7 +388,7 @@
       "title": "Trident: 動的エージェントAIシステムを保護するためのTri-LLMアーキテクチャ",
       "url": "https://arxiv.org/abs/2611.35150",
       "source": "arXiv cs.AI",
-      "published": "2026-11-30T05:00:00+00:00",
+      "published": "2026-12-01T05:00:00+00:00",
       "reading_min": 1,
       "summary": "本記事は、動的なエージェントAIシステムのセキュリティを強化する「Trident」というTri-LLMアーキテクチャを提案しています。\n複数の大規模言語モデル（LLM）を連携させることで、AIシステムの脆弱性に対処します。\nAIの安全性と信頼性を向上させるための重要なアプローチです。",
       "actionable_takeaway": "AIシステムを開発・運用するエンジニアは、Tridentのような多層的なセキュリティアーキテクチャを参考に、AIエージェントの安全対策を強化することを検討すべきです。",
@@ -401,6 +403,111 @@
       "analysis_status": "ok",
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Anthropicの格子暗号に関する発見の初期評価",
+      "url": "https://cirg.org/statements/1/",
+      "source": "Hacker News",
+      "published": "2026-11-30T22:55:32+00:00",
+      "hn_score": 488,
+      "hn_comments": 281,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Anthropicは、将来の量子コンピュータによる攻撃に耐えることを目的とした「ポスト量子暗号（PQC）」の主要カテゴリである格子暗号に関する数学的結果を共有しました。\nAnthropicの最も注目すべき主張は、特定のモジュール格子問題（Ring-LWEおよびModule-LWEの一部バージョンを含む）を攻撃するための量子準多項式時間アルゴリズムです。\nしかし、NISTの構造化格子標準（ML-KEMおよびML-DSA）に適用した場合、Anthropicの攻撃アルゴリズムは現在、非常に多くの計算量を必要とします。",
+      "actionable_takeaway": "Anthropicの発見は、構造化格子暗号に対する量子攻撃の可能性を示唆するものの、実用化にはまだ課題があり、非構造化格子暗号のセキュリティを強化する証拠も提示されています。",
+      "tags": [
+        "量子暗号",
+        "格子暗号",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "量子コンピュータによる暗号解読の可能性に関する研究は、将来のセキュリティ基盤に大きな影響を与えるため、非常に重要です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 26,
+      "topic_group": 1,
+      "topic_size": 3
+    },
+    {
+      "title": "Usb2shell: USBプラグインからLinuxでroot権限を取得",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "published": "2026-11-30T21:26:04+00:00",
+      "hn_score": 198,
+      "hn_comments": 81,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "usb2shellは、細工されたUSBデバイスを物理的に接続することでLinuxシステム上でroot権限を奪取する脆弱性です。\n車載インフォテインメント、EV充電器、POS端末、キオスクなど、見知らぬ人がUSBポートにアクセスできる多くのLinuxシステムが影響を受けます。\nユーザー操作やマウントなしに、デバイススキャン中に脆弱性が発動し、Android 6.6以降のカーネルも影響を受けますが、一部ビルドでは書き込みがバッファ内に制限されます。",
+      "actionable_takeaway": "CVE-2026-98232の修正パッチを適用するか、カーネルを更新して物理的なUSB攻撃からシステムを保護してください。",
+      "tags": [
+        "USB",
+        "Linux",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "物理的なアクセスによるroot権限奪取は重大な脆弱性であり、多くの組み込みLinuxシステムに影響を与える可能性があるため、高いスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "RSA暗号、破られていませんでした",
+      "url": "https://japan.cnet.com/article/35255620/",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T23:38:10+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "最先端AIモデルがRSA暗号などの公開鍵暗号を破ったという噂が広まりましたが、これは誤報であったことが判明しました。\nAnthropicの研究成果は、既存の暗号ではなく、将来の量子コンピューターに耐える「耐量子計算機暗号」（格子暗号）に関するものでした。\n暗号研究者グループも、この手法で耐量子計算機暗号を破ることは極めて困難であるとの見解を示しています。",
+      "actionable_takeaway": "AIによる既存暗号の即時解読の懸念は払拭されたが、量子コンピューター時代に向けた耐量子計算機暗号への移行は引き続き重要であり、その動向を注視する必要がある。",
+      "tags": [
+        "暗号",
+        "AI",
+        "量子コンピューター"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "RSA暗号の解読という、インターネットセキュリティの根幹を揺るがしかねない重大な誤報に対する公式な訂正であり、多くのシステムに影響を与える可能性があったため、その情報価値は非常に高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 177,
+      "topic_group": 1,
+      "topic_size": 3
+    },
+    {
+      "title": "AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+      "source": "Publickey",
+      "published": "2026-12-01T06:09:38+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "AWSは「AWS re:Invent 2026」で、AIエージェントと数学的な論理検証を組み合わせた「Project C2」（Project Code Confidence）を発表しました。\nこれは、AIエージェントがコード、ドキュメント、顧客の期待からコードの本来の動作を割り出し、数学的証明言語Leanで形式的に定義したプログラムを生成します。\nその後、境界付きモデル検査を用いてLeanプログラムと実際のコードの挙動が一致するかを証明し、バグを発見・修正するものです。",
+      "actionable_takeaway": "将来的に、AIと形式手法を組み合わせたデバッグツールが普及する可能性があり、複雑な分散システムやマルチスレッドコードの品質保証に役立つだろう。",
+      "tags": [
+        "AWS",
+        "AI",
+        "デバッグ",
+        "形式検証"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "AWS re:Inventでの発表であり、AIと形式検証を組み合わせた新しいデバッグ手法は、ソフトウェア開発の信頼性向上に大きな影響を与える可能性があるため、重要度が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -424,7 +531,7 @@
       "new_at": "2026-11-30T06:45:20.641614+09:00",
       "first_seen": "2026-11-30T06:45:20.641614+09:00",
       "is_hot": false,
-      "hatena_count": 25,
+      "hatena_count": 27,
       "is_prev_seen": true
     },
     {
@@ -517,7 +624,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 250
+      "hatena_count": 378
     },
     {
       "title": "t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog",
@@ -540,7 +647,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 137
+      "hatena_count": 183
     },
     {
       "title": "ゲートウェイ、マーチャント・オブ・レコード、またはマーケットプレイス：小規模販売者がお金の処理方法を選ぶには",
@@ -586,13 +693,13 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "ソーシャルワールドモデルに向けて：創発的な物語とプレイ可能なシネマティックワールド",
       "url": "https://arxiv.org/abs/2611.35062",
       "source": "arXiv cs.AI",
-      "published": "2026-11-30T05:00:00+00:00",
+      "published": "2026-12-01T05:00:00+00:00",
       "reading_min": 1,
       "summary": "本記事は、ソーシャルワールドモデルの構築に関する研究です。\n創発的な物語生成と、プレイ可能なシネマティックワールドの実現を目指しています。\nAIによるインタラクティブな仮想世界創造の可能性を探るものです。",
       "actionable_takeaway": "ゲーム開発者やコンテンツクリエイターは、AIを活用した物語生成や仮想世界構築の最新動向を注視し、新たなエンターテイメント体験創出に役立てるべきです。",
@@ -607,6 +714,81 @@
       "analysis_status": "ok",
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "CrowdGPT – 共同で訓練されたAI",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "published": "2026-11-30T19:48:01+00:00",
+      "hn_score": 390,
+      "hn_comments": 145,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "CrowdGPTは、世界初のデータセンターレスで100%オープンなAIを構築することを目指しています。\nユーザーの既存のコンピュータを活用し、分散型でAIモデルを訓練するコミュニティ主導のプロジェクトです。\nクライアントアプリはWindows、Linux、macOSで動作し、GPUやCPUを利用してモデル訓練に貢献でき、モデルウェイトはHuggingFaceで無料で公開されています。",
+      "actionable_takeaway": "分散型AI訓練に興味のある開発者は、CrowdGPTに参加して自身の計算リソースを提供することで、オープンなAIモデルの発展に貢献できます。",
+      "tags": [
+        "AI",
+        "分散学習",
+        "オープンソース"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "分散型・オープンソースのAI訓練という新しいアプローチは、AI開発の民主化とコスト削減に貢献する可能性があり、注目に値します。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "なぜAIエージェントにはデータベースのバージョン管理が必要なのか",
+      "url": "https://dev.to/forgeflows/why-your-ai-agents-need-database-version-control-16jb",
+      "source": "Dev.to",
+      "published": "2026-12-01T06:06:11+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "AIシステムにおいて、モデルだけでなくデータの再現性が重要であり、データベースのバージョン管理が不可欠であると指摘されています。\nデータベースがサイレントに更新されることで、AIパイプラインの出力が再現不能になる問題が発生します。\nGnomonは、PostgresにGitのようなバージョン管理を導入し、データベースの状態をピン留め、ブランチ、差分比較できるようにすることで、この問題を解決します。",
+      "actionable_takeaway": "AIシステムの再現性と信頼性を確保するため、データベースのスキーマだけでなくデータ自体のバージョン管理も検討し、Gnomonのようなツール導入を検討すべきである。",
+      "tags": [
+        "AI",
+        "データベース",
+        "バージョン管理",
+        "Postgres"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIシステムの再現性という重要な課題に対し、データベースのバージョン管理という具体的な解決策を提示しており、多くのAI開発者にとって実践的な示唆があるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "より多くのエージェント、より少ない死角：GitHub Copilotのコードレビューの内側",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "published": "2026-11-30T17:30:00+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "GitHub Copilotのコードレビュー機能は、複数の小規模な独立したレビューエージェントを組み合わせることで、単一の強力なモデルよりも優れた性能を発揮します。\nこれにより、バグ検出率を高めつつ、誤検知を低く抑え、レイテンシとコストを管理しています。\nCopilotコードレビューのLite、Balanced、および新しいMaxティアがこのアプローチに基づいて再構築されました。",
+      "actionable_takeaway": "GitHub Copilotのコードレビュー機能は複数のAIエージェントの組み合わせにより精度が向上しており、開発者はより信頼性の高いAI支援コードレビューを期待できます。",
+      "tags": [
+        "GitHub Copilot",
+        "AI",
+        "コードレビュー"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "GitHub Copilotのコードレビュー機能の内部アーキテクチャと改善点について具体的に解説しており、AIを活用した開発ワークフローに関心のあるエンジニアにとって実践的な価値が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -630,7 +812,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 118
+      "hatena_count": 134
     },
     {
       "title": "自動更新をオンにするか、リリースごとにテストするか？あなたはどちらの陣営にいますか？",
@@ -655,10 +837,133 @@
       "hatena_count": 0
     },
     {
+      "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
+      "url": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-11-29T04:40:01+00:00",
+      "reading_min": 4,
+      "summary": "ドラマ「VIVANT」をパロディし、1000万ドルを1億ドルと誤送金してしまうシステムをAWS（API Gateway, Lambda, DynamoDB）とTerraformで構築する手順を解説しています。\n誤送金の原因は、コード自体は問題なく、IAMロールの環境変数UNITの値を変更することで金額を操作するという、コード外の仕込みにあると説明されています。\n本記事は検証用AWS環境での実施であり、セキュリティ上の脆弱性を意図的に作り出すことで、システム設計における潜在的なリスクを学ぶことを目的としています。",
+      "actionable_takeaway": "システム開発ではコードレビューだけでなく、環境変数やIAMポリシーといったコード外の設定が意図しない脆弱性や誤動作を引き起こす可能性があるため、包括的なセキュリティレビューを徹底しましょう。",
+      "tags": [
+        "AWS",
+        "Terraform",
+        "セキュリティ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "エンターテイメント性がありながら、コード外の設定がシステムに与える影響という重要なセキュリティの視点を提供しており、実践的な学びがあるため高スコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-11-30T06:45:20.641614+09:00",
+      "first_seen": "2026-11-30T06:45:20.641614+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "is_prev_seen": true
+    },
+    {
+      "title": "Cloudflare Clairic System One抽出モデルがオープンウェイト化",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "source": "Hacker News",
+      "published": "2026-12-01T03:08:58+00:00",
+      "hn_score": 60,
+      "hn_comments": 13,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Cloudflareは、自社のClairic System One抽出モデルをオープンウェイトとして公開しました。\nこれらのモデルはWorkers AI上でホストされ、完全なオープンウェイトはHugging Faceで利用可能です。\nCloudflareは、このモデルがレシートからのデータ抽出やサポートチケットからの値の読み取りなど、非構造化データからの抽出に優れるように再設計したと述べています。",
+      "actionable_takeaway": "Cloudflareのオープンウェイト抽出モデルを活用することで、開発者は非構造化データからの情報抽出機能をアプリケーションに容易に組み込むことが可能になります。",
+      "tags": [
+        "AI",
+        "機械学習",
+        "オープンソース"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "Cloudflareが開発したAIモデルがオープンソース化され、Hugging Faceで利用可能になったことは、AIコミュニティにとって有用なリソース提供であり、実用的な応用が期待されます。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "source": "Zenn",
+      "published": "2026-11-30T15:00:08+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "M5Stack StopWatchをベースに、ファームウェアと3Dプリンター製アダプタを自作してスマートウォッチに改造した事例が紹介されています。\nM5Stack公式のM5StopWatch-PowerDemoをベースに省電力設計を行い、450mAhバッテリーで2日間持続させることを目指しています。\n手首を上げた際の画面点灯機能は、BMI270の標準機能ではなく、加速度センサーのデータから「見る姿勢」を判定する独自ロジックで実現されています。",
+      "actionable_takeaway": "M5Stackなどの組み込みデバイスでスマートウォッチを自作する際、省電力化とセンサーによる姿勢判定ロジックが参考になります。",
+      "github_repo": "take20m/M5StopWatch-Watch",
+      "tags": [
+        "M5Stack",
+        "スマートウォッチ",
+        "組み込み"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 75,
+      "score_reason": "M5Stackという具体的なハードウェアを用いた自作スマートウォッチの事例であり、ファームウェア開発、省電力化、3Dプリント、センサー活用といった多岐にわたる技術的挑戦が詳細に解説されており、実践的で興味深い内容であるため、高めのスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIを使って文章を書く入門",
+      "url": "https://cocolog-nifty.hatenablog.com/entry/2026/11/30/162400",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T14:01:12+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "筆者はEmacsを使い、AIを活用して文章作成を行うためのツールを自作・公開しています。\n具体的には、校正ツール「proofreader.el」や資料取得ツール「ndl-tools」、そして執筆前に資料を記憶し質問に答える「shosei」などを開発しています。\nこれらのツールを用いて、Kindle出版するほどの長文コンテンツを効率的に執筆している事例を紹介しています。",
+      "actionable_takeaway": "AIを文章作成の補助ツールとして活用することで、校正、資料収集、情報整理などのプロセスを効率化し、高品質なコンテンツを生産できる可能性を探る。",
+      "github_repo": "ichibeikatura/proofreader.el",
+      "tags": [
+        "AIライティング",
+        "Emacs",
+        "文章作成"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIを活用した文章作成の具体的な方法と、そのための自作ツールを紹介しており、実践的なノウハウが豊富に含まれているため、AIライティングに関心のあるエンジニアにとって非常に有益である。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 138
+    },
+    {
+      "title": "プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "published": "2026-11-30T16:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "GitHubのプライベート脆弱性報告（PVR）機能は、2022年のベータ版公開以来、採用が加速し、セキュリティ研究者とメンテナー間の脆弱性開示・修正を促進しています。\n2026年までに85,000件以上のプライベート脆弱性報告が提出され、オープンソースプロジェクトのセキュリティ向上に貢献しています。\n報告量の急増は、メンテナーが重要な脆弱性を見落とさずに評価するという運用上の課題も提示しています。",
+      "actionable_takeaway": "オープンソースプロジェクトのメンテナーは、増え続けるプライベート脆弱性報告への対応計画を立て、セキュリティ研究者はPVRを活用して責任ある開示を行うべきです。",
+      "tags": [
+        "セキュリティ",
+        "オープンソース",
+        "GitHub"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "GitHubにおけるプライベート脆弱性報告の現状と重要性を詳細に解説しており、オープンソースのセキュリティエコシステムに関わる開発者やメンテナーにとって非常に有益な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "大規模言語モデルにおけるアルファベットシーケンスの類推的推論",
       "url": "https://arxiv.org/abs/2611.35158",
       "source": "arXiv cs.AI",
-      "published": "2026-11-30T05:00:00+00:00",
+      "published": "2026-12-01T05:00:00+00:00",
       "reading_min": 1,
       "summary": "本記事は、大規模言語モデル（LLM）がアルファベットシーケンスの類推的推論をどの程度行えるかを調査しています。\nLLMの推論能力の限界と可能性を評価するものです。\nモデルの理解度や汎用的な学習能力に関する知見を提供します。",
       "actionable_takeaway": "LLMの応用開発者は、モデルが単純なパターン認識だけでなく、類推的推論能力を持つことを理解し、より複雑な問題解決タスクへの適用可能性を探るべきです。",
@@ -673,6 +978,81 @@
       "analysis_status": "ok",
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "並列開発していたら http.ServeMux の二重登録で panic した話",
+      "url": "https://zenn.dev/handy_inc/articles/5328a133042b68",
+      "source": "Zenn",
+      "published": "2026-11-30T21:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "Goのhttp.ServeMuxでハンドラーの二重登録が発生し、panicを引き起こした事例と、その原因および対策について解説されています。\n並列開発中に複数のPRをマージした際、自動テストでは検知されなかったサーバー起動時のpanicが発生しました。\nハンドラー定義をスライスリテラルで持つ構造が問題の原因であり、Goの標準パッケージの挙動と合わせて詳細が説明されています。",
+      "actionable_takeaway": "Goのhttp.ServeMuxを使用する際は、ハンドラーの登録ロジックを慎重に設計し、二重登録によるpanicを避けるためのテストを導入すべきです。",
+      "github_repo": "golang/go",
+      "tags": [
+        "Go",
+        "http.ServeMux",
+        "panic"
+      ],
+      "category": "プログラミング言語",
+      "score": 72,
+      "score_reason": "Go言語のhttp.ServeMuxにおける一般的な落とし穴と、並列開発における具体的な失敗事例が詳細に解説されており、多くのGo開発者にとって有益な教訓となるため、標準的な良記事として評価しました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+      "url": "https://zenn.dev/bishi/articles/20261130a_article",
+      "source": "Zenn",
+      "published": "2026-11-30T11:32:27+00:00",
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "ESP32（ESP-IDF / FreeRTOS）向けの小さなタスクフレームワーク「eava RTOS Framework for ESP32」（略称 erf）が公開されました。\nこのフレームワークは、FreeRTOSのタスク・キュー・タイマの「正しい使い方」をコードと文書で示し、安定したファームウェア開発を支援します。\nタスク定義の簡素化、メッセージングの一本化、キューの確実な処理により、複雑なRTOS開発の課題を解決することを目指しています。",
+      "actionable_takeaway": "ESP32でFreeRTOSを使用する際、このフレームワークを導入することで、タスク管理やメッセージングの複雑さを軽減し、より堅牢なファームウェア開発が可能になる。",
+      "github_repo": "bishi-eava/eava-rtos-framework",
+      "tags": [
+        "ESP32",
+        "FreeRTOS",
+        "組み込み開発"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "ESP32とFreeRTOSという特定の技術スタックに特化しているが、RTOS開発における一般的な課題解決に貢献する実践的なフレームワークであり、多くの組み込みエンジニアにとって有益な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "シングルSaaSのSQLite前方移行：バージョン番号、バックアップ、自動ロールバック",
+      "url": "https://dev.to/whjin/dan-ji-saasde-sqliteqian-xiang-qian-yi-ban-ben-hao-bei-fen-yu-zi-dong-hui-gun-3o19",
+      "source": "Dev.to",
+      "published": "2026-12-01T06:05:11+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "小規模なシングルSaaSアプリケーションにおけるSQLiteのデータベースマイグレーションについて、バージョン管理、バックアップ、自動ロールバックの重要性を解説しています。\nマイグレーションは単なるSQLではなく、前置条件、原子性、ロールバックパスを持つデプロイメントアクションであると強調されています。\nSQLiteのuser_versionを使ってデータベースのバージョンを管理し、コード内のマイグレーションリストと比較して不足分のみを実行する自作のマイグレーション手法が紹介されています。",
+      "actionable_takeaway": "SQLiteを使用する小規模アプリケーションでは、PRAGMA user_versionを活用し、各マイグレーションが冪等であることを保証することで、安全かつ自動的なデータベーススキーマ更新を実現できる。",
+      "tags": [
+        "SQLite",
+        "データベース",
+        "マイグレーション",
+        "SaaS"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "SQLiteという特定のデータベースに焦点を当てつつも、データベースマイグレーションにおける普遍的な課題と、それに対する実践的かつ堅牢な解決策を提示しており、有用性が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -764,7 +1144,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 116
+      "hatena_count": 131
     },
     {
       "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明",
@@ -786,7 +1166,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 135
+      "hatena_count": 162
     },
     {
       "title": "26秒の視覚的要約：9つのエージェント、1つのエンドポイント",
@@ -814,7 +1194,7 @@
       "title": "15年間の眠れる森の美女の後：GPUプランナーの活性化と拡張",
       "url": "https://arxiv.org/abs/2611.35069",
       "source": "arXiv cs.AI",
-      "published": "2026-11-30T05:00:00+00:00",
+      "published": "2026-12-01T05:00:00+00:00",
       "reading_min": 1,
       "summary": "本記事は、長らく停滞していたGPUプランナー技術の再活性化と拡張に関する研究です。\nGPUの並列処理能力を最大限に活用するためのプランニング手法を改善します。\n計算集約型タスクの効率向上に寄与する可能性を秘めています。",
       "actionable_takeaway": "GPUを活用した並列処理を行うエンジニアは、最新のGPUプランナー技術の動向を把握し、既存システムの性能改善や新規開発への応用を検討すべきです。",
@@ -829,6 +1209,178 @@
       "analysis_status": "ok",
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "整数およびモジュール格子に対する銀河準多項式量子アルゴリズム [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News",
+      "published": "2026-11-30T23:00:42+00:00",
+      "hn_score": 225,
+      "hn_comments": 113,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "このPDFは、整数およびモジュール格子に対する量子アルゴリズムに関する研究論文です。\n具体的な内容については、PDFファイル自体を閲覧する必要があります。\nGitHubリポジトリで公開されており、研究コミュニティがアクセスできるようになっています。",
+      "github_repo": "anthropics/formal-math",
+      "tags": [
+        "量子アルゴリズム",
+        "格子暗号",
+        "数学"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "量子アルゴリズムに関する学術論文であり、格子暗号のセキュリティ研究に直接関連するため、専門家にとっては重要ですが、一般のエンジニアへの直接的な影響は限定的です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "SendGrid Event Webhook で 届かなかったメールを拾う",
+      "url": "https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd",
+      "source": "Zenn",
+      "published": "2026-12-01T01:00:07+00:00",
+      "body_fetched": true,
+      "reading_min": 21,
+      "source_basis": "body",
+      "summary": "SendGridの送信APIが202 Acceptedを返しても、実際にメールが届かないケースがあるため、Event Webhookを利用して未達イベントを検知する仕組みが重要です。\n記事では、AWSを利用した受信基盤の構成や、イベントの取りこぼし対策、冪等性の確保など、実際の開発で得られた知見が紹介されています。\nバウンスやDroppedなどのイベントを適切に処理し、配信履歴への反映と送信対象からの除外を行うことで、メール配信の信頼性を向上させます。",
+      "actionable_takeaway": "SendGrid利用者はEvent Webhookを導入し、未達メールの検知と処理を自動化して配信信頼性を向上させるべきです。",
+      "tags": [
+        "SendGrid",
+        "Webhook",
+        "AWS"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "SendGridのEvent Webhookを活用したメール配信の信頼性向上は、多くのサービス開発者にとって実践的で有用な情報であるため、標準的な良記事として評価しました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Googleアカウントがバンされた時に取るべき行動をまとめた「bannedfromgoogle」",
+      "url": "https://gigazine.net/news/20261201-bannedfromgoogle/",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T23:05:51+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Googleアカウントが無効化（バン）された際に、Googleサービスからの移行を支援するウェブサイト「bannedfromgoogle」が紹介されています。\nこのサイトは、GmailなどのGoogleサービスから代替サービスへの移行手順や、データのエクスポート方法についてアドバイスを提供します。\n将来的なバンに備えるための計画立案にも活用できるツールとして紹介されています。",
+      "actionable_takeaway": "Googleアカウントのバンに備え、またはバンされた際に、bannedfromgoogle.comを活用して代替サービスへの移行計画を立て、重要なデータのバックアップを検討する。",
+      "tags": [
+        "Googleアカウント",
+        "アカウント停止",
+        "データ移行"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "Googleアカウントの停止という、多くのユーザーにとって深刻な問題に対する具体的な対処法と情報源を提供しており、実用性が高い記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 199
+    },
+    {
+      "title": "公開データソースからファンドの実際の保有銘柄を読み取る",
+      "url": "https://dev.to/whjin/cong-gong-kai-shu-ju-yuan-du-chu-ji-jin-de-zhen-shi-chi-cang-2l08",
+      "source": "Dev.to",
+      "published": "2026-12-01T06:04:45+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "ファンドの実際の保有銘柄、比率、増減といった重要な情報を公開データソースから取得し、可視化する「FundScope」というツールについて解説しています。\nこのツールは、Node.jsプロキシを介して公開された、匿名アクセス可能なデータソースから情報を取得し、安定したJSON形式に変換します。\nJSONPやHTML、GBKエンコーディングなど、多様なデータ形式に対応するための具体的な解析手法や、Refererヘッダーの重要性などの技術的詳細が説明されています。",
+      "actionable_takeaway": "公開されているが扱いにくいデータソースから情報を取得する際は、Node.jsプロキシを介してデータ形式の正規化、デコード、キャッシュを行うことで、安定したデータ取得と利用が可能になる。",
+      "tags": [
+        "データ取得",
+        "API",
+        "Node.js",
+        "スクレイピング"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 69,
+      "score_reason": "公開されているが非標準的なデータ形式のAPIから情報を取得する具体的な技術的アプローチを解説しており、データエンジニアリングの実務に役立つ知見を提供しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
+      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
+      "source": "Zenn",
+      "published": "2026-11-30T22:30:05+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "この記事では、SSH接続先のClaude Codeに手元のマイクで音声入力を行うための軽量な仕組みが紹介されています。\n.ssh/configに設定を追記することで、普段のSSH接続時に音声入力関連の処理を起動できるように工夫されています。\nClaude Codeのコーディング向けに調整された音声認識の恩恵を受けるため、ターミナルとClaudeアプリを行き来する手間を省くことを目指しています。",
+      "actionable_takeaway": "SSH経由でリモートのAIコーディングアシスタントに音声入力したい場合、紹介されたmicmuxのようなツールを検討すると良いでしょう。",
+      "tags": [
+        "SSH",
+        "Claude Code",
+        "音声入力"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "特定のAIツールとSSHを組み合わせたニッチな活用事例であり、実践的な工夫が紹介されているため、中程度のスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか",
+      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T23:49:04+00:00",
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "筆者はAI画像生成サービス「Muse」に深く傾倒し、その利用体験について語っています。\n特に、NovelAIなどのサービスを利用して、既存キャラクターの高品質なAI生成画像を容易に作成できることに驚きと懸念を表明しています。\nAIによる画像生成がもたらす倫理的・法的問題や、その手軽さからくる中毒性について言及しています。",
+      "actionable_takeaway": "AI画像生成ツールの進化は目覚ましく、倫理的・法的課題も伴うため、利用者はその影響を理解し、適切な利用を心がける必要がある。",
+      "tags": [
+        "AI画像生成",
+        "NovelAI",
+        "倫理"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AI画像生成の現状と個人的な体験談を面白く語っており、技術の進歩とそれに伴う社会的な影響について考えるきっかけを提供する記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 302
+    },
+    {
+      "title": "サブドメインかサブパスか：製品とブログが同じドメインに共存する際のトレードオフ",
+      "url": "https://dev.to/whjin/zi-yu-ming-huan-shi-zi-lu-jing-ge-chan-pin-yu-bo-ke-tong-yu-bing-cun-de-qu-she-1kmn",
+      "source": "Dev.to",
+      "published": "2026-12-01T06:06:09+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "製品とブログを同じドメインで運用する際に、サブドメイン（app.example.com）とサブパス（example.com/app）のどちらを選ぶべきか、そのメリットとデメリットを比較しています。\nサブドメインは設定が容易でアプリケーションが独立しやすい一方、SEOの評価が分散するデメリットがあります。\nサブパスはSEOの恩恵を受けやすいものの、リバースプロキシの設定やアプリケーションコードのパス対応が必要で、設定ミスによる問題が発生しやすいと解説されています。",
+      "actionable_takeaway": "製品とブログを同ドメインで運用する際は、SEOの統合を重視するならサブパス、独立性を重視するならサブドメインを選び、それぞれの設定とコード修正の複雑さを考慮して選択すべきである。",
+      "tags": [
+        "Web開発",
+        "SEO",
+        "ドメイン",
+        "リバースプロキシ"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "Webサイトのアーキテクチャ設計における一般的な課題について、具体的な設定例とトレードオフを詳細に解説しており、多くのWeb開発者にとって参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -853,7 +1405,7 @@
       "new_at": "2026-12-01T00:48:06.185154+09:00",
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "Appleが私の開発者アカウントを69日前に停止し、誰も対応してくれない",
@@ -905,7 +1457,7 @@
       "title": "Qwen3-4BにおけるTreeOPSDの事前登録済み再現",
       "url": "https://arxiv.org/abs/2611.35156",
       "source": "arXiv cs.AI",
-      "published": "2026-11-30T05:00:00+00:00",
+      "published": "2026-12-01T05:00:00+00:00",
       "reading_min": 1,
       "summary": "本記事は、Qwen3-4Bモデル上でのTreeOPSD手法の再現性検証に関する研究です。\n既存のAIモデルと手法の組み合わせが、どの程度再現可能であるかを評価します。\nAI研究の信頼性と透明性を高める上で重要な取り組みです。",
       "actionable_takeaway": "AI研究者は、既存手法の再現性検証の重要性を認識し、自身の研究においても再現可能な実験設計と結果公開を心がけるべきです。",
@@ -922,6 +1474,30 @@
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "「目的」って、そんなに重要ですか？",
+      "url": "https://blog.tinect.jp/?p=91634",
+      "source": "はてなブックマーク",
+      "published": "2026-11-30T01:16:00+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "仕事や現代社会において「目的」と「手段」を明確に分ける考え方が浸透している現状について考察しています。\nゲームやスポーツ、受験勉強などを例に挙げ、効率性や効果性を追求する現代人の傾向を指摘しています。\n一方で、合気道のような「目的と手段が一致する」遊びの価値についても触れ、目的を意識しすぎることへの問いかけをしています。",
+      "actionable_takeaway": "仕事やプロジェクトにおいて「目的」と「手段」を明確にすることは重要だが、時には純粋な活動そのものの価値も再認識し、バランスの取れた視点を持つことが求められる。",
+      "tags": [
+        "ビジネス",
+        "思考法",
+        "目的と手段"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "ビジネスや日常生活における「目的」の重要性について、多角的な視点から考察しており、読者に深い洞察を与える良質なコラムであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 207
     },
     {
       "title": "このサイバーマンデーで実際に購入したいMacアプリ10選",
@@ -944,6 +1520,108 @@
       "first_seen": "2026-12-01T00:48:06.185154+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "Best Buyが店舗での物理メディア販売を公式に再開",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "source": "Hacker News",
+      "published": "2026-11-30T22:58:26+00:00",
+      "hn_score": 335,
+      "hn_comments": 208,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Best Buyは2024年初めにDVDとBlu-rayの販売を終了しましたが、物理メディアへの継続的な需要を受け、方針を転換しました。\n同社は4K Ultra HD Blu-rayの販売を再開し、11月17日に『The Odyssey』の4K UHD版が店頭に並びました。\nこの動きは、主に新作のプレミアム4K UHDリリースに焦点を当てており、標準的なDVDは対象外のようです。",
+      "actionable_takeaway": "物理メディアのコレクターや高画質コンテンツを求めるユーザーにとって、Best Buyでの4K UHD Blu-rayの再販は朗報であり、購入選択肢が広がります。",
+      "tags": [
+        "物理メディア",
+        "4K UHD",
+        "小売"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "特定の小売店の販売戦略の変更であり、技術業界全体への影響は限定的ですが、物理メディア市場の動向を示すニュースです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "DigitalOcean Droplets vs. ENTRONYX Public Cloud: リスト価格比較 (2026年11月)",
+      "url": "https://dev.to/entronyx/digitalocean-droplets-vs-entronyx-public-cloud-a-list-price-comparison-november-2026-43k",
+      "source": "Dev.to",
+      "published": "2026-12-01T06:04:56+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "DigitalOcean DropletsとENTRONYX CLOUD Public Cloudインスタンスのリスト価格を、米国リージョンとフランクフルト・アム・マインに焦点を当てて比較しています。\nこの比較はベンチマークではなく、CPU、ディスク、ネットワークのパフォーマンスは測定していません。\nエントリーレベルの共有vCPUインスタンスではDigitalOceanが安価であり、より多くのローカルディスクが含まれる場合があることが示されています。",
+      "actionable_takeaway": "クラウドプロバイダー選定時には、単一のスペックだけでなく、リージョンごとの価格差、ディスク容量、CPUタイプ（共有/専用）など、詳細なリスト価格を比較検討することが重要である。",
+      "tags": [
+        "クラウド",
+        "価格比較",
+        "DigitalOcean",
+        "ENTRONYX"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "特定のクラウドプロバイダー間の価格比較であり、一般的な情報ではあるものの、特定の製品の価格動向や選定基準の一例として参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "赤毛は麻酔に抵抗力を持つ突然変異と関連している (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "source": "Hacker News",
+      "published": "2026-12-01T00:50:51+00:00",
+      "hn_score": 96,
+      "hn_comments": 66,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "自然な赤毛の人は、麻酔薬に対してより多くの量を必要とする傾向があることが長年疑われてきました。\n研究によると、赤毛の人は処置中に痛みをより多く報告し、局所麻酔薬や全身麻酔薬に対して抵抗力がある可能性があります。\nこれは、赤毛に関連する遺伝的要因によるものであり、MC1R遺伝子の変異が関与していると考えられています。",
+      "actionable_takeaway": "赤毛の患者を治療する医療従事者は、麻酔の必要量を調整する際に、この遺伝的特性を考慮に入れるべきです。",
+      "tags": [
+        "医療",
+        "遺伝学",
+        "麻酔"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "特定の身体的特徴と麻酔の関連性という興味深い医学的発見ですが、IT技術ニュースとしては直接的な関連性が低いため、スコアは低めです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "パズルのアドベントカレンダー – 25のロジックパズル",
+      "url": "https://adventofpuzzles.io/",
+      "source": "Hacker News",
+      "published": "2026-12-01T00:01:11+00:00",
+      "hn_score": 131,
+      "hn_comments": 43,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "「Advent of Puzzles」は、12月1日から25日まで毎日1つずつ公開されるインタラクティブなロジックパズルを提供するアドベントカレンダーです。\n各パズルは日ごとにロックが解除され、ユーザーは毎日新しい挑戦を楽しむことができます。\nパズルは「Connect Dots」のような形式で、思考力を試すエンターテイメントとして提供されます。",
+      "tags": [
+        "パズル",
+        "ロジック",
+        "エンターテイメント"
+      ],
+      "category": "その他",
+      "score": 45,
+      "score_reason": "技術的な内容ではなく、一般的なエンターテイメントコンテンツであるため、スコアは低めです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-01T15:15:59.088666+09:00",
+      "first_seen": "2026-12-01T15:15:59.088666+09:00",
+      "is_hot": false,
+      "hatena_count": 1
     },
     {
       "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
@@ -993,19 +1671,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-01T00:48:06.185154+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-01T15:15:59.088666+09:00",
     "summary_lines": [
-      "AI分野では、Gemini 4がコードベースのLLMを構築し、AWSがAIネイティブなOffice製品を発表。",
-      "NVIDIA GPU向けにRust製オープンソースLinuxカーネルドライバー「Nvdriver」が登場。",
-      "AIエージェントのセキュリティ強化や、プロンプトエンジニアリングによるLLM活用が進化。"
+      "AI分野では、Gemini 4がコードベースのLLMを構築し、AWSがAIネイティブなOffice製品を発表しました。",
+      "オープンソースでは、Nvidia GPU用RustドライバーNvdriverとプログラミング言語Rocが注目されます。",
+      "AIエージェントのセキュリティと効率化に関する進展も多く見られます。"
     ],
     "focus_tags": [
       "AI",
       "LLM",
+      "オープンソース",
       "AI Agent",
-      "NVIDIA",
-      "Rust"
+      "ハードウェア"
     ]
   }
 }
