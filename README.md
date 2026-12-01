@@ -131,16 +131,17 @@ python -m http.server 8000
 ```
 
 ## 自動実行スケジュール
-- **毎日 2回（JST 6:45 / 14:45 収集開始 → 7:00 / 15:00 通知）** に定期実行・通知を行います。
-  - 長時間のランナー占有（`wait` ジョブによるスリープ）を廃止し、収集目標時刻の `06:45` / `14:45` JST に直接 cron トリガーします。
+- **毎日 2回（JST 7:00 / 15:00 通知）** に定期実行・通知を行います。
+  - GitHub Actions の `schedule` トリガー実測遅延（4〜9時間）を吸収するため、奇数分（UTC 13:37 = 前日 JST 22:37 / UTC 21:37 = 当日 JST 06:37）に約 8 時間 23 分前倒し起動し、2 段階の待機ジョブ（`wait_1` / `wait_2`）で収集直前（`06:45` / `14:45` JST）まで待機します（遅延して到着した場合はその分だけ待機を短縮し、超過時は待機せず即実行）。
 - 実行フロー:
-  1. collect ジョブ: 最新 `main` をチェックアウトし `pytest` & `node --test test_frontend.mjs` → `gather.py --no-notify`（8 ソース並列収集・差分解析・当日失敗記事再解析・既出抑制・ブリーフィング生成・30日統計/30日検索インデックス生成・カテゴリ別RSS生成）→ `gadget.py --no-notify`（ガジェット収集・`gadgets_new.json`・専用RSS生成、失敗時は `alert` へ連携）
-  2. 生成データ (`data.json`, `archive/`, `feed.xml`, `feed_*.xml`, `gadgets.json`, `gadgets_new.json`, `gadget_feed.xml` 等) を Git コミット・`pull --rebase --autostash`・プッシュし、公開用静的ファイルのみ `_site/` にまとめて Pages artifact をアップロード（アクションは Node 24 対応版）
-  3. deploy ジョブ: `github-pages` artifact の反映待機後、GitHub Pages へデプロイ
-  4. notify ジョブ: 目標時刻（`07:00` または `15:00` JST）まで最大 30 分待機して今回新着の IT ニュース通知 → ガジェット通知（最大3件、別メッセージ）（目標超過時は即時送信）
-  5. collect / deploy / notify またはガジェット収集/通知の失敗・タイムアウト時は Discord Webhook へ失敗アラートを通知
+  1. wait_1 / wait_2 ジョブ（`schedule` 時のみ、`wait_until.py`）: `github.event.schedule` から枠別の収集/通知時刻（`06:45`/`07:00` または `14:45`/`15:00` JST）を解決し、目標時刻まで最大 2 段階で待機（`workflow_dispatch` 時は自動スキップ）
+  2. collect ジョブ: 最新 `main` をチェックアウトし `pytest` & `node --test test_frontend.mjs` → `gather.py --no-notify`（8 ソース並列収集・差分解析・当日失敗記事再解析・既出抑制・ブリーフィング生成・30日統計/30日検索インデックス生成・カテゴリ別RSS生成）→ `gadget.py --no-notify`（ガジェット収集・`gadgets_new.json`・専用RSS生成、失敗時は `alert` へ連携）
+  3. 生成データ (`data.json`, `archive/`, `feed.xml`, `feed_*.xml`, `gadgets.json`, `gadgets_new.json`, `gadget_feed.xml` 等) を Git コミット・`pull --rebase --autostash`・プッシュし、公開用静的ファイルのみ `_site/` にまとめて Pages artifact をアップロード（アクションは Node 24 対応版）
+  4. deploy ジョブ: `github-pages` artifact の反映待機後、GitHub Pages へデプロイ
+  5. notify ジョブ: `wait_1` が解決した枠別時刻（`07:00` または `15:00` JST）まで最大 30 分待機して今回新着の IT ニュース通知 → ガジェット通知（最大3件、別メッセージ）（目標超過時は即時送信）
+  6. wait_1 / wait_2 / collect / deploy / notify またはガジェット収集/通知の失敗・タイムアウト時は Discord Webhook へ失敗アラートを通知
 - **毎週日曜** は週間ダイジェスト (`digest.json`) を自動生成し、生成回に限り Discord へ 1 回投稿。
-- **手動実行・外部トリガー**: GitHub の Actions タブ → `IT Info Collector - 定期実行` → `Run workflow`（`notify_at_jst` 空欄なら即時通知）。GitHub Actions `schedule` の遅延を避け厳密な時刻に起動したい場合は、外部の cron サービスから GitHub REST API の `workflow_dispatch`（`POST /repos/muu0726/IT-News/actions/workflows/update.yml/dispatches` に `{"ref": "main", "inputs": {"notify_at_jst": "07:00"}}` 等）を 06:45 / 14:45 JST に呼び出すことで通知時刻を厳密に揃えることも可能です。
+- **手動実行・外部トリガー**: GitHub の Actions タブ → `IT Info Collector - 定期実行` → `Run workflow`（`notify_at_jst` 空欄なら即時通知）。外部の cron サービス等からさらに厳密な時刻に起動したい場合は、GitHub REST API の `workflow_dispatch`（`POST /repos/muu0726/IT-News/actions/workflows/update.yml/dispatches` に `{"ref": "main", "inputs": {"notify_at_jst": "07:00"}}` 等）を 06:45 / 14:45 JST に呼び出すことで通知時刻を厳密に揃えることも可能です。
 
 ## デプロイ互換性
 - **GitHub Pages**: GitHub Actions 連携による即時自動デプロイ（推奨）

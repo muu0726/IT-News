@@ -2,10 +2,13 @@ name: IT Info Collector - 定期実行
 
 on:
   schedule:
-    # 1日2回（JST 06:45 / 14:45 収集開始 → 07:00 / 15:00 通知）
-    # 長時間 wait ジョブによるランナー占有を廃止。厳密な時刻制御が必要な場合は外部スケジューラから workflow_dispatch を利用可能
-    - cron: '45 21 * * *'
-    - cron: '45 5 * * *'
+    # 1日2回（JST 07:00 / 15:00 通知）
+    # GitHub Actions schedule の実測遅延（4〜9時間）を吸収するため約8時間23分前倒しし、
+    # 混雑帯 (:00/:15/:30/:45) を避けた奇数分に起動 → 収集直前 (06:45 / 14:45 JST) まで2段階で待機する
+    # ① UTC 13:37 = 前日 JST 22:37 起動 → 06:45 収集 → JST 07:00 通知
+    - cron: '37 13 * * *'
+    # ② UTC 21:37 = 当日 JST 06:37 起動 → 14:45 収集 → JST 15:00 通知
+    - cron: '37 21 * * *'
   workflow_dispatch:
     inputs:
       notify_at_jst:
@@ -21,7 +24,74 @@ permissions:
   id-token: write
 
 jobs:
+  wait_1:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 270
+    permissions:
+      contents: read
+    outputs:
+      done: ${{ steps.wait.outputs.done }}
+      collect_at: ${{ steps.wait.outputs.collect_at }}
+      notify_at: ${{ steps.wait.outputs.notify_at }}
+
+    steps:
+      - name: チェックアウト
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: 第1段階待機（目標収集時刻または最大250分まで）
+        id: wait
+        env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT_SCHEDULE" = "37 13 * * *" ]; then
+            COLLECT_AT="06:45"
+            NOTIFY_AT="07:00"
+          elif [ "$EVENT_SCHEDULE" = "37 21 * * *" ]; then
+            COLLECT_AT="14:45"
+            NOTIFY_AT="15:00"
+          else
+            COLLECT_AT="06:45,14:45"
+            NOTIFY_AT="07:00,15:00"
+          fi
+          echo "collect_at=$COLLECT_AT" >> "$GITHUB_OUTPUT"
+          echo "notify_at=$NOTIFY_AT" >> "$GITHUB_OUTPUT"
+          python3 wait_until.py \
+            --target "$COLLECT_AT" \
+            --max-wait 30600 \
+            --max-sleep 15000 \
+            --heartbeat 600 \
+            --github-output "$GITHUB_OUTPUT"
+
+  wait_2:
+    needs: wait_1
+    if: github.event_name == 'schedule' && needs.wait_1.result == 'success' && needs.wait_1.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 280
+    permissions:
+      contents: read
+
+    steps:
+      - name: チェックアウト
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: 第2段階待機（目標収集時刻まで残り時間待機）
+        env:
+          COLLECT_AT: ${{ needs.wait_1.outputs.collect_at }}
+        run: |
+          python3 wait_until.py \
+            --target "$COLLECT_AT" \
+            --max-wait 30600 \
+            --max-sleep 15600 \
+            --heartbeat 600
+
   collect:
+    needs: [wait_1, wait_2]
+    if: always() && !cancelled() && (needs.wait_1.result == 'success' || needs.wait_1.result == 'skipped') && (needs.wait_2.result == 'success' || needs.wait_2.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -100,6 +170,7 @@ jobs:
 
   deploy:
     needs: collect
+    # wait_1 / wait_2 が skipped の場合に暗黙の success() で連鎖スキップされないよう always() を明示
     if: always() && !cancelled() && needs.collect.result == 'success'
     uses: ./.github/workflows/deploy-pages.yml
     permissions:
@@ -108,7 +179,7 @@ jobs:
       id-token: write
 
   notify:
-    needs: [collect, deploy]
+    needs: [wait_1, collect, deploy]
     if: always() && !cancelled() && needs.collect.result == 'success' && needs.deploy.result == 'success'
     runs-on: ubuntu-latest
     # 07:00 / 15:00 JST までの待機上限 30分 (1800秒) ＋ 通知送信バッファ
@@ -137,7 +208,8 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
-          NOTIFY_AT_JST: ${{ github.event_name == 'schedule' && '07:00,15:00' || inputs.notify_at_jst || '' }}
+          # スケジュール枠ごとに目標時刻を分離し、朝枠の大幅遅延時に 15:00 枠へ誤待機しないようにする
+          NOTIFY_AT_JST: ${{ github.event_name == 'schedule' && (needs.wait_1.outputs.notify_at || '07:00,15:00') || inputs.notify_at_jst || '' }}
           NOTIFY_MAX_WAIT_SEC: '1800'
         run: python gather.py --notify-only
 
@@ -153,8 +225,8 @@ jobs:
         run: python gadget.py --notify-only
 
   alert:
-    needs: [collect, deploy, notify]
-    if: always() && (needs.collect.result != 'success' || needs.deploy.result != 'success' || needs.notify.result != 'success' || needs.collect.outputs.gadget_outcome == 'failure' || needs.notify.outputs.gadget_notify_outcome == 'failure')
+    needs: [wait_1, wait_2, collect, deploy, notify]
+    if: always() && (needs.wait_1.result == 'failure' || needs.wait_1.result == 'cancelled' || needs.wait_2.result == 'failure' || needs.wait_2.result == 'cancelled' || needs.collect.result != 'success' || needs.deploy.result != 'success' || needs.notify.result != 'success' || needs.collect.outputs.gadget_outcome == 'failure' || needs.notify.outputs.gadget_notify_outcome == 'failure')
     runs-on: ubuntu-latest
     permissions: {}
 
@@ -162,6 +234,8 @@ jobs:
       - name: 失敗時 Discord アラート
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          WAIT1_RESULT: ${{ needs.wait_1.result }}
+          WAIT2_RESULT: ${{ needs.wait_2.result }}
           COLLECT_RESULT: ${{ needs.collect.result }}
           DEPLOY_RESULT: ${{ needs.deploy.result }}
           NOTIFY_RESULT: ${{ needs.notify.result }}
@@ -170,6 +244,6 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -n "$DISCORD_WEBHOOK_URL" ]; then
-            python3 -c 'import json, os; col, dep, ntf, gc, gn, url = (os.environ[k] for k in ("COLLECT_RESULT", "DEPLOY_RESULT", "NOTIFY_RESULT", "GADGET_COLLECT", "GADGET_NOTIFY", "RUN_URL")); print(json.dumps({"username": "GitHub Actions Alert", "content": f"**[ERROR] IT Info Collector** のワークフローで異常が検知されました（collect: {col} / deploy: {dep} / notify: {ntf} / gadget_collect: {gc} / gadget_notify: {gn}）。\n[ログを確認]({url})"}, ensure_ascii=False))' \
+            python3 -c 'import json, os; w1, w2, col, dep, ntf, gc, gn, url = (os.environ[k] for k in ("WAIT1_RESULT", "WAIT2_RESULT", "COLLECT_RESULT", "DEPLOY_RESULT", "NOTIFY_RESULT", "GADGET_COLLECT", "GADGET_NOTIFY", "RUN_URL")); print(json.dumps({"username": "GitHub Actions Alert", "content": f"**[ERROR] IT Info Collector** のワークフローで異常が検知されました（wait_1: {w1} / wait_2: {w2} / collect: {col} / deploy: {dep} / notify: {ntf} / gadget_collect: {gc} / gadget_notify: {gn}）。\n[ログを確認]({url})"}, ensure_ascii=False))' \
               | curl --fail-with-body -sS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"
           fi

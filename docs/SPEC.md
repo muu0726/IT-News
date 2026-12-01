@@ -281,13 +281,15 @@ IT 技術ニュースを 8 ソースから1日2回（朝・昼）並列自動収
 
 ## 6. CI/CD（.github/workflows/update.yml）
 
-- トリガー: cron `45 21 * * *`（JST 06:45 収集開始 → `07:00` 通知）および `45 5 * * *`（JST 14:45 収集開始 → `15:00` 通知）の 1 日 2 回 + `workflow_dispatch`（任意入力 `notify_at_jst`）
-  - 長時間スリープによるランナー占有（旧 `wait_1` / `wait_2`）を廃止し、収集時刻に直接スケジュール。
-- Python 3.12、pip キャッシュあり、全公式アクションは Node 24 対応版を使用。4 ジョブ構成:
-  - **collect**（timeout 30 分、concurrency `collect`、`ref: main` 明示チェックアウト）: `./.github/actions/setup-python-env` → `pytest` & `node --test test_frontend.mjs` → `gather.py --no-notify` → `gadget.py --no-notify`（`continue-on-error: true` かつ `gadget_outcome` を出力）→ 通知用データを artifact 保存 → `git commit` 後に `git pull --rebase --autostash origin main` & `git push` → `./.github/actions/upload-pages-site` で静的配信ファイルのみ `_site/` にステージングして Pages artifact をアップロード
+- トリガー: cron `37 13 * * *`（前日 JST 22:37 起動 → `06:45` 収集 → `07:00` 通知）および `37 21 * * *`（当日 JST 06:37 起動 → `14:45` 収集 → `15:00` 通知）の 1 日 2 回 + `workflow_dispatch`（任意入力 `notify_at_jst`）
+  - GitHub Actions の cron 遅延（4〜9時間）を吸収するため、奇数分に約 8 時間 23 分前倒し起動し、2 段階の待機ジョブ（`wait_1`: 最大 250 分 / `wait_2`: 最大 260 分）で収集開始時刻（`06:45` / `14:45` JST）まで待機する（`workflow_dispatch` 時は自動スキップ）。
+- Python 3.12、pip キャッシュあり、全公式アクションは Node 24 対応版を使用。6 ジョブ構成:
+  - **wait_1**（`schedule` 時のみ、timeout 270 分）: `github.event.schedule` から枠別の収集/通知時刻（`06:45`/`07:00` または `14:45`/`15:00`）を出力し、`wait_until.py` で最大 15,000 秒待機
+  - **wait_2**（`schedule` かつ `wait_1.outputs.done != 'true'` のときのみ、timeout 280 分）: `wait_until.py` で残り時間（最大 15,600 秒）を待機
+  - **collect**（`needs: [wait_1, wait_2]`、timeout 30 分、concurrency `collect`、`ref: main` 明示チェックアウト）: `./.github/actions/setup-python-env` → `pytest` & `node --test test_frontend.mjs` → `gather.py --no-notify` → `gadget.py --no-notify`（`continue-on-error: true` かつ `gadget_outcome` を出力）→ 通知用データを artifact 保存 → `git commit` 後に `git pull --rebase --autostash origin main` & `git push` → `./.github/actions/upload-pages-site` で静的配信ファイルのみ `_site/` にステージングして Pages artifact をアップロード
   - **deploy**（`needs: collect`、`.github/workflows/deploy-pages.yml` を呼び出し、timeout 15 分、concurrency `pages`）: `github-pages` artifact の反映を待機後、`actions/deploy-pages` で GitHub Pages へデプロイ
-  - **notify**（`needs: [collect, deploy]`、timeout 45 分、`ref: main` 明示チェックアウト）: artifact を取得 → `gather.py --notify-only`（`NOTIFY_MAX_WAIT_SEC=1800` 秒）→ `gadget.py --notify-only`（`continue-on-error: true` かつ `gadget_notify_outcome` を出力）
-  - **alert**: `collect` / `deploy` / `notify` が `success` 以外、またはガジェット収集/通知の `outcome == 'failure'` 時に確実に Discord アラート送信
+  - **notify**（`needs: [wait_1, collect, deploy]`、timeout 45 分、`ref: main` 明示チェックアウト）: artifact を取得 → `gather.py --notify-only`（`wait_1.outputs.notify_at` を優先、最大待機 1800 秒）→ `gadget.py --notify-only`（`continue-on-error: true` かつ `gadget_notify_outcome` を出力）
+  - **alert**: `wait_1` / `wait_2` の失敗・キャンセル、または `collect` / `deploy` / `notify` が `success` 以外、またはガジェット収集/通知の `outcome == 'failure'` 時に確実に Discord アラート送信
 - Secrets: `GEMINI_API_KEY`（必須）, `DISCORD_WEBHOOK_URL` / `SLACK_WEBHOOK_URL` / `LINE_CHANNEL_ACCESS_TOKEN`（任意）
 - **外部スケジューラとの併用（任意）**: より厳密な定時配信を行いたい場合は、任意の外部 cron サービスから `POST https://api.github.com/repos/muu0726/IT-News/actions/workflows/update.yml/dispatches` へ `{"ref": "main", "inputs": {"notify_at_jst": "07:00"}}`（または `"15:00"`）を 06:50 / 14:50 JST 等に送信できる。
 
