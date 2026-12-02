@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:58:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:02:42 +0000</lastBuildDate>
+    <item>
+      <title>Cisco製ファイアウォールの新しいゼロデイ脆弱性によりVPNがリモートで再起動される問題</title>
+      <link>https://dev.to/mango7777/ciscos-new-firewall-zero-day-can-reboot-your-vpn-remotely-check-these-three-things-3d4c</link>
+      <guid isPermaLink="false">https://dev.to/mango7777/ciscos-new-firewall-zero-day-can-reboot-your-vpn-remotely-check-these-three-things-3d4c</guid>
+      <description>[Score: 88] CiscoのASAおよびFTDソフトウェアのSSL VPNサービスにCVSSスコア8.6の深刻なゼロデイ脆弱性（CVE-2026-76418）が発見されました。 / 認証不要でリモートから悪用可能であり、細工されたリクエストによってデバイスが意図せず再起動しサービス拒否（DoS）を引き起こします。 / すでに悪用が確認されており、ワークアラウンドが存在しないため、今週中のパッチ適用が強く推奨されます。 [実務示唆: Cisco ASAおよびFTDのSSL VPNで対象製品を利用している場合は、速やかに公式のセキュリティアドバイザリを確認しパッチを適用してください。] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している</title>
       <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
@@ -14,25 +21,25 @@
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>セキュリティ研修【MIXI 26新卒技術研修】</title>
-      <link>https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27</link>
-      <guid isPermaLink="false">https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security?slide=27</guid>
-      <description>[Score: 68] MIXIが2026年度新卒向けに実施したセキュリティ研修の資料が公開されました。 / この資料は、勉強会や社内研修での利用が許可されています。 / ただし、金銭徴収を伴う場や出典を改変しての利用は禁止されています。 [実務示唆: 新卒向けのセキュリティ研修資料として、MIXIの公開資料を参考に自社の研修内容を検討できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 30 Jul 2026 04:13:47 +0000</pubDate>
+      <title>NSAがポスト量子暗号への即座の移行を勧告</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid isPermaLink="false">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+      <description>[Score: 82] NSAが米国内の組織に向けて、ポスト量子暗号への即座の移行を強く勧告するプレスリリースを発表した。 / 量子コンピューターの脅威から国家や重要インフラのセキュリティを守るための対策が求められている。 / 組織は暗号資産や通信プロトコルの将来的な脆弱性を見据えた移行計画を早急に策定する必要がある。 [実務示唆: 自社システムの暗号資産や利用プロトコルを棚卸しし、ポスト量子暗号への移行ロードマップを早期に検討する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 02 Dec 2026 15:52:27 +0000</pubDate>
     </item>
     <item>
-      <title>セキュリティトレーニングの試験合格率が真のセキュリティ意識と等しくない理由</title>
-      <link>https://dev.to/cyrus_470f9201d07f2e01484/why-security-training-exam-pass-rates-do-not-equal-real-security-awareness-55hm</link>
-      <guid isPermaLink="false">https://dev.to/cyrus_470f9201d07f2e01484/why-security-training-exam-pass-rates-do-not-equal-real-security-awareness-55hm</guid>
-      <description>[Score: 68] 多くの組織では、セキュリティ意識が年次トレーニングの合格率として報告されていますが、これは真のセキュリティ意識を反映していません。 / 試験合格は知識の有無を測るものであり、実際の多忙な状況下でフィッシング詐欺を見抜く能力とは異なります。 / 宣言的知識と運用的知識のギャップが、試験合格率がセキュリティ意識とイコールではない主な理由です。 [実務示唆: 組織はセキュリティトレーニングの合格率だけでなく、従業員が実際の脅威にどう対応するかを測る、より実践的な評価方法を検討すべきです。] (Source: Dev.to)</description>
-      <pubDate>Wed, 02 Dec 2026 00:40:29 +0000</pubDate>
+      <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
+      <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</guid>
+      <description>[Score: 80] AWSはマルチクラウド環境で稼働するAIエージェントを自動検出し把握する「AWS Continuum for agents」のプレビュー公開を発表した。 / 社内で稼働するAIエージェントや使用モデル、権限などを分析し、過剰な権限やセキュリティ課題を報告する機能を持つ。 / AIエージェントの普及に伴うガバナンスやセキュリティリスクに対処するためのツールとなっている。 [実務示唆: マルチクラウド環境で管理されていないAIエージェントのセキュリティリスク対策としてプレビュー機能を評価するとよい。] (Source: Publickey)</description>
+      <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
     </item>
     <item>
-      <title>ヘルスケアSMS OTPログインAPI — テンプレート管理、再送クールダウン、抑制監査</title>
-      <link>https://dev.to/wilhelmknight8435/healthcare-sms-otp-login-api-template-custody-resend-cooldown-and-suppression-audits-562c</link>
-      <guid isPermaLink="false">https://dev.to/wilhelmknight8435/healthcare-sms-otp-login-api-template-custody-resend-cooldown-and-suppression-audits-562c</guid>
-      <description>[Score: 67] ヘルスケアアプリケーションのSMS OTPログインAPIでは、テンプレートの所有権と受信者の適格性をアプリケーション側で管理することが重要です。 / サーバーサイドでの再送クールダウン、試行回数カウンター、有効期限、セッション状態が必要です。 / Infraiのようなサービスを利用することで、基盤となるベンダーが変わってもアプリケーションの統合を維持できる安定した機能インターフェースを提供します。 [実務示唆: SMS OTPログインAPIを実装する際は、セキュリティと信頼性を確保するため、テンプレート管理、再送クールダウン、抑制ポリシーをアプリケーション側で厳格に制御すべきです。] (Source: Dev.to)</description>
-      <pubDate>Wed, 02 Dec 2026 00:39:42 +0000</pubDate>
+      <title>カナダBC州の住宅、北朝鮮の「ノートPCファーム」の疑いでRCMPが家宅捜索</title>
+      <link>https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</guid>
+      <description>[Score: 74] カナダのRCMP（騎馬警察）が、北朝鮮の偽装リモートワーカースキームに関与している疑いのある住宅を家宅捜索した。 / 北朝鮮は外貨獲得のため、身元を偽った多数のIT技術者を世界中の企業のフルリモート職に不正に潜り込ませている。 / 専門家の警告によれば、正規のフリーランスを装った国営IT労働者が広範な業種でリモート開発業務に従事しているという。 [実務示唆: リモートワーカーや外部コントリビューターを採用する際は、身元確認や本人認証のプロセスを厳格化する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 02 Dec 2026 16:35:22 +0000</pubDate>
     </item>
     <item>
       <title>馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた</title>
