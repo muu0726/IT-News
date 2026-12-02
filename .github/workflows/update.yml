@@ -126,6 +126,7 @@ jobs:
       - name: gather.py 実行（通知なし）
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python gather.py --no-notify
 
       - name: gadget.py 実行（通知なし）
@@ -135,6 +136,7 @@ jobs:
         timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
           sleep 30
           python gadget.py --no-notify

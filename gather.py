@@ -96,6 +96,23 @@ GEMINI_MAX_RETRIES = 4        # リトライ上限
 GEMINI_BACKOFF_MAX_SEC = 60   # バックオフ上限秒数
 GLOBAL_TIMEOUT_SEC = 840      # 全体タイムアウト: 14分
 
+def _parse_int_env(name: str, default: int, minimum: int = 1) -> int:
+    """環境変数を整数として安全にパースする"""
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return default
+    try:
+        return max(minimum, int(raw))
+    except ValueError:
+        return default
+
+
+GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b")
+GROQ_SLEEP_SEC = 3            # Groq サブバッチ間の待機秒数
+GROQ_MAX_RETRIES = 3          # Groq リトライ上限
+GROQ_BATCH_SIZE = _parse_int_env("GROQ_BATCH_SIZE", 2, minimum=1)
+
 ANALYSIS_BATCH_SIZE = 6       # 1リクエストで解析する記事数
 
 BODY_FETCH_WORKERS = 8        # 本文取得の並列数
@@ -1151,6 +1168,9 @@ def call_gemini_rest(
                 return result
 
             elif resp.status_code == 429:
+                if os.environ.get("GROQ_API_KEY", "").strip():
+                    print("[WARN] Gemini 429 Rate limited -- fast-failing for Groq fallback")
+                    return {"error": "429 Rate limited"}
                 if attempt < GEMINI_MAX_RETRIES:
                     wait = _calc_gemini_retry_wait(resp, attempt)
                     if not _can_retry_before_deadline(wait, deadline):
@@ -1161,6 +1181,14 @@ def call_gemini_rest(
                 continue
 
             elif resp.status_code >= 500:
+                if os.environ.get("GROQ_API_KEY", "").strip():
+                    wait = _calc_gemini_retry_wait(resp, attempt)
+                    if attempt == 1 and wait <= 15.0 and _can_retry_before_deadline(wait, deadline):
+                        print(f"[WARN] {resp.status_code} Server error (attempt {attempt}/2 with Groq fallback), waiting {wait:.1f}s ...")
+                        time.sleep(wait)
+                        continue
+                    print(f"[WARN] Gemini {resp.status_code} Server error -- fast-failing for Groq fallback")
+                    return {"error": f"{resp.status_code} Server error"}
                 if attempt < GEMINI_MAX_RETRIES:
                     wait = _calc_gemini_retry_wait(resp, attempt)
                     if not _can_retry_before_deadline(wait, deadline):
@@ -1188,6 +1216,282 @@ def call_gemini_rest(
 
     print(f"[ERROR] Gemini API: all {GEMINI_MAX_RETRIES} retries exhausted")
     return {"error": "All retries exhausted"}
+
+
+_GEMINI_TO_JSON_SCHEMA_TYPES = {
+    "ARRAY": "array",
+    "OBJECT": "object",
+    "STRING": "string",
+    "INTEGER": "integer",
+    "NUMBER": "number",
+    "BOOLEAN": "boolean",
+}
+
+
+def _gemini_schema_to_openai_json_schema(schema: dict) -> tuple[dict, bool]:
+    """Gemini responseSchema を OpenAI/Groq Strict JSON Schema へ変換する。
+
+    ルートが array の場合は strict モード要件に従い {"items": [...]} でラップし、
+    (変換後スキーマ, ルート配列ラップ有無) を返す。
+    """
+    def _convert(node: dict) -> dict:
+        raw_type = str(node.get("type", "")).upper()
+        base_type = _GEMINI_TO_JSON_SCHEMA_TYPES.get(raw_type, raw_type.lower())
+        nullable = bool(node.get("nullable"))
+        out: dict = {}
+        if base_type:
+            out["type"] = [base_type, "null"] if nullable else base_type
+        if "enum" in node:
+            vals = list(node["enum"])
+            if nullable and None not in vals:
+                vals.append(None)
+            out["enum"] = vals
+        if isinstance(node.get("items"), dict):
+            out["items"] = _convert(node["items"])
+        if isinstance(node.get("properties"), dict):
+            props = {k: _convert(v) for k, v in node["properties"].items()}
+            out["properties"] = props
+            out["required"] = list(props.keys())
+            out["additionalProperties"] = False
+        return out
+
+    converted = _convert(schema)
+    if converted.get("type") == "array":
+        wrapped = {
+            "type": "object",
+            "properties": {"items": converted},
+            "required": ["items"],
+            "additionalProperties": False,
+        }
+        return wrapped, True
+    return converted, False
+
+
+def _parse_duration_seconds(raw: str | None) -> float | None:
+    """'8.5s' / '1m2.5s' 形式のレート制限リセット文字列を秒数へ変換する"""
+    if not raw:
+        return None
+    text = str(raw).strip().lower()
+    if not text:
+        return None
+    try:
+        val = float(text)
+        return val if val > 0 else None
+    except ValueError:
+        pass
+    parts = re.findall(r"(\d+(?:\.\d+)?)(ms|s|m|h)", text)
+    if not parts:
+        return None
+    scale = {"ms": 0.001, "s": 1.0, "m": 60.0, "h": 3600.0}
+    total = sum(float(num) * scale[unit] for num, unit in parts)
+    return total if total > 0 else None
+
+
+def _calc_groq_retry_wait(resp: requests.Response, attempt: int) -> float:
+    """Groq API の 429 / 5xx 応答に対する待機秒数を算出する"""
+    exp_wait = min(GROQ_SLEEP_SEC * (2 ** attempt), GEMINI_BACKOFF_MAX_SEC)
+    if resp.status_code == 429:
+        candidates: list[float] = []
+        ra = _parse_retry_after(resp)
+        if ra is not None:
+            candidates.append(ra)
+        headers = getattr(resp, "headers", None) or {}
+        for hname in ("x-ratelimit-reset-tokens", "x-ratelimit-reset-requests"):
+            for k, v in headers.items():
+                if str(k).lower() == hname:
+                    parsed = _parse_duration_seconds(v)
+                    if parsed is not None:
+                        candidates.append(parsed)
+        if candidates:
+            exp_wait = max(exp_wait, min(max(candidates) + 1.0, float(GEMINI_BACKOFF_MAX_SEC)))
+    return min(exp_wait, float(GEMINI_BACKOFF_MAX_SEC)) + random.uniform(0, 1.0)
+
+
+def call_groq_rest(
+    prompt: str,
+    api_key: str,
+    response_schema: dict | None = None,
+    deadline: float | None = None,
+    system_instruction: str | None = None,
+) -> list | dict | None:
+    """Groq OpenAI 互換 REST API を呼び出す（Strict JSON Schema・自動ダウングレード・リトライ対応）"""
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+    }
+    openai_schema, wrapped = (
+        _gemini_schema_to_openai_json_schema(response_schema)
+        if response_schema is not None
+        else (None, False)
+    )
+    user_content = (
+        f'{prompt}\n\n※出力は必ず {{"items": [...]}} 形式のJSONオブジェクトにしてください。'
+        if wrapped
+        else prompt
+    )
+    messages: list[dict] = []
+    if system_instruction:
+        messages.append({"role": "system", "content": system_instruction})
+    messages.append({"role": "user", "content": user_content})
+
+    use_json_schema = openai_schema is not None
+    downgraded_json_mode = False
+
+    for attempt in range(1, GROQ_MAX_RETRIES + 1):
+        # json_schema 非対応 400 の場合のみ、その試行内で json_object へ 1 回ダウングレード再送する
+        for _ in range(2):
+            req_timeout = 120
+            if deadline is not None:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    print("[WARN] Groq API deadline reached -- aborting retries")
+                    return {"error": "Retry deadline exceeded"}
+                req_timeout = min(120, max(10, remaining))
+
+            payload: dict = {
+                "model": GROQ_MODEL,
+                "messages": messages,
+                "temperature": 0.2,
+                "response_format": (
+                    {
+                        "type": "json_schema",
+                        "json_schema": {
+                            "name": "analysis_response",
+                            "strict": True,
+                            "schema": openai_schema,
+                        },
+                    }
+                    if use_json_schema
+                    else {"type": "json_object"}
+                ),
+            }
+            if "gpt-oss" in GROQ_MODEL.lower():
+                payload["reasoning_effort"] = "low"
+
+            try:
+                resp = requests.post(GROQ_API_URL, json=payload, headers=headers, timeout=req_timeout)
+            except requests.RequestException as e:
+                print(f"[ERROR] Groq API request failed: {_sanitize_log_text(str(e), api_key)}")
+                if attempt < GROQ_MAX_RETRIES:
+                    wait = min(GROQ_SLEEP_SEC * attempt, GEMINI_BACKOFF_MAX_SEC)
+                    if not _can_retry_before_deadline(wait, deadline):
+                        print(f"[WARN] Groq retry skipped (wait {wait}s would exceed deadline)")
+                        return {"error": "Retry deadline exceeded"}
+                    print(f"[WARN] Groq retrying in {wait}s (attempt {attempt}/{GROQ_MAX_RETRIES}) ...")
+                    time.sleep(wait)
+                break
+
+            if resp.status_code == 200:
+                try:
+                    data = resp.json()
+                    choices = data.get("choices") or []
+                    msg = choices[0].get("message") or {}
+                    text = msg.get("content")
+                except (ValueError, KeyError, IndexError, TypeError, AttributeError):
+                    text = None
+                if not text:
+                    if attempt < GROQ_MAX_RETRIES:
+                        if not _can_retry_before_deadline(GROQ_SLEEP_SEC, deadline):
+                            print(f"[WARN] Groq retry skipped (wait {GROQ_SLEEP_SEC}s would exceed deadline)")
+                            return {"error": "Retry deadline exceeded"}
+                        print(f"[WARN] Groq returned no usable text (attempt {attempt}/{GROQ_MAX_RETRIES}), retrying in {GROQ_SLEEP_SEC}s ...")
+                        time.sleep(GROQ_SLEEP_SEC)
+                        break
+                    return {"error": "Groq returned no usable text"}
+
+                result = parse_json_safely(text)
+                if result is None:
+                    if attempt < GROQ_MAX_RETRIES:
+                        if not _can_retry_before_deadline(GROQ_SLEEP_SEC, deadline):
+                            print(f"[WARN] Groq retry skipped (wait {GROQ_SLEEP_SEC}s would exceed deadline)")
+                            return {"error": "Retry deadline exceeded"}
+                        print(f"[WARN] Groq JSON parse failed (attempt {attempt}/{GROQ_MAX_RETRIES}), retrying in {GROQ_SLEEP_SEC}s ...")
+                        time.sleep(GROQ_SLEEP_SEC)
+                        break
+                    return {"error": f"JSON parse failed: {str(text)[:100]}"}
+
+                if wrapped and isinstance(result, dict):
+                    if isinstance(result.get("items"), list):
+                        return result["items"]
+                    list_values = [v for v in result.values() if isinstance(v, list)]
+                    if len(list_values) == 1:
+                        return list_values[0]
+                return result
+
+            if resp.status_code == 400 and use_json_schema and not downgraded_json_mode:
+                body_lower = (resp.text or "").lower()
+                if any(k in body_lower for k in ("json_schema", "response_format", "schema")):
+                    use_json_schema = False
+                    downgraded_json_mode = True
+                    print("[WARN] Groq json_schema unsupported -- falling back to json_object mode")
+                    continue
+
+            if resp.status_code == 429 or resp.status_code >= 500:
+                if attempt < GROQ_MAX_RETRIES:
+                    wait = _calc_groq_retry_wait(resp, attempt)
+                    if not _can_retry_before_deadline(wait, deadline):
+                        print(f"[WARN] Groq {resp.status_code} retry skipped (wait {wait:.1f}s would exceed deadline)")
+                        return {"error": "Retry deadline exceeded"}
+                    print(f"[WARN] Groq {resp.status_code} (attempt {attempt}/{GROQ_MAX_RETRIES}), waiting {wait:.1f}s ...")
+                    time.sleep(wait)
+                break
+
+            err_msg = _sanitize_log_text(f"{resp.status_code} {resp.text[:150]}", api_key)
+            print(f"[ERROR] Groq API returned {err_msg}")
+            return {"error": err_msg}
+
+    print(f"[ERROR] Groq API: all {GROQ_MAX_RETRIES} retries exhausted")
+    return {"error": "All retries exhausted"}
+
+
+def analyze_chunk_with_groq(
+    chunk: list[dict],
+    groq_api_key: str,
+    prompt_builder,
+    response_schema: dict,
+    system_instruction: str | None = None,
+    deadline: float | None = None,
+) -> list | dict:
+    """記事チャンクを GROQ_BATCH_SIZE 件ずつ小分けして Groq API で解析し、元チャンクの ID にリマップする"""
+    if not chunk:
+        return []
+    sub_size = max(1, int(GROQ_BATCH_SIZE))
+    sub_chunks = [chunk[i:i + sub_size] for i in range(0, len(chunk), sub_size)]
+    combined: list[dict] = []
+    last_error: str | None = None
+
+    for si, sub in enumerate(sub_chunks):
+        if deadline is not None and time.monotonic() >= deadline:
+            last_error = last_error or "Retry deadline exceeded"
+            break
+        offset = si * sub_size
+        sub_res = call_groq_rest(
+            prompt_builder(sub),
+            groq_api_key,
+            response_schema=response_schema,
+            deadline=deadline,
+            system_instruction=system_instruction,
+        )
+        if isinstance(sub_res, list):
+            for item in sub_res:
+                if (
+                    isinstance(item, dict)
+                    and isinstance(item.get("id"), int)
+                    and not isinstance(item["id"], bool)
+                    and 0 <= item["id"] < len(sub)
+                ):
+                    remapped = dict(item)
+                    remapped["id"] = offset + item["id"]
+                    combined.append(remapped)
+        else:
+            last_error = sub_res.get("error", "不明") if isinstance(sub_res, dict) else "不正な応答形式"
+
+        if si < len(sub_chunks) - 1 and _can_retry_before_deadline(GROQ_SLEEP_SEC, deadline):
+            time.sleep(GROQ_SLEEP_SEC)
+
+    if combined:
+        return combined
+    return {"error": last_error or "Groq fallback failed"}
 
 
 def _mark_analysis_failed(art: dict, reason: str, status: str = "error") -> None:
@@ -1403,15 +1707,20 @@ def analyze_with_gemini(
     if not articles:
         return articles
 
-    api_key = os.environ.get("GEMINI_API_KEY", "")
-    if not api_key:
-        print("[WARN] GEMINI_API_KEY not set -- skipping Gemini analysis")
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not api_key and not groq_api_key:
+        print("[WARN] GEMINI_API_KEY and GROQ_API_KEY not set -- skipping analysis")
         for art in articles:
             _mark_analysis_failed(art, "APIキー未設定のため解析未実施", status="skipped")
         return articles
 
-    print(f"[INFO] Using Gemini model: {GEMINI_MODEL} "
-          f"(batch size: {ANALYSIS_BATCH_SIZE})")
+    if api_key:
+        print(f"[INFO] Using Gemini model: {GEMINI_MODEL} "
+              f"(batch size: {ANALYSIS_BATCH_SIZE})")
+    else:
+        print(f"[INFO] Using Groq model: {GROQ_MODEL} "
+              f"(batch size: {GROQ_BATCH_SIZE})")
 
     chunks = [
         articles[i:i + ANALYSIS_BATCH_SIZE]
@@ -1434,13 +1743,36 @@ def analyze_with_gemini(
 
         print(f"[INFO] Analyzing batch {ci + 1}/{len(chunks)} "
               f"({len(chunk)} articles) ...")
-        result = call_gemini_rest(
-            build_batch_prompt(chunk),
-            api_key,
-            response_schema=BATCH_ANALYSIS_SCHEMA,
-            deadline=deadline,
-            system_instruction=BATCH_SYSTEM_INSTRUCTION,
-        )
+        used_groq = False
+        if api_key:
+            result = call_gemini_rest(
+                build_batch_prompt(chunk),
+                api_key,
+                response_schema=BATCH_ANALYSIS_SCHEMA,
+                deadline=deadline,
+                system_instruction=BATCH_SYSTEM_INSTRUCTION,
+            )
+            if not isinstance(result, list) and groq_api_key:
+                print(f"[INFO] Falling back to Groq ({GROQ_MODEL}) for batch {ci + 1}/{len(chunks)} ...")
+                used_groq = True
+                result = analyze_chunk_with_groq(
+                    chunk,
+                    groq_api_key,
+                    build_batch_prompt,
+                    BATCH_ANALYSIS_SCHEMA,
+                    system_instruction=BATCH_SYSTEM_INSTRUCTION,
+                    deadline=deadline,
+                )
+        else:
+            used_groq = True
+            result = analyze_chunk_with_groq(
+                chunk,
+                groq_api_key,
+                build_batch_prompt,
+                BATCH_ANALYSIS_SCHEMA,
+                system_instruction=BATCH_SYSTEM_INSTRUCTION,
+                deadline=deadline,
+            )
 
         if isinstance(result, list):
             by_id = {
@@ -1459,7 +1791,7 @@ def analyze_with_gemini(
                 _mark_analysis_failed(art, f"解析エラー: {err_detail}")
 
         if ci < len(chunks) - 1:
-            time.sleep(GEMINI_SLEEP_SEC)
+            time.sleep(GROQ_SLEEP_SEC if used_groq else GEMINI_SLEEP_SEC)
 
     ok = sum(1 for a in articles if a.get("analysis_status") == "ok")
     elapsed = time.monotonic() - start_time if start_time else 0
@@ -1893,8 +2225,9 @@ def generate_weekly_digest(
         print("[INFO] Weekly digest already generated today -- skipping")
         return None
 
-    api_key = os.environ.get("GEMINI_API_KEY", "")
-    if not api_key:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not api_key and not groq_api_key:
         print("[INFO] Weekly digest skipped (no API key)")
         return None
 
@@ -1919,8 +2252,13 @@ def generate_weekly_digest(
     ]
     prompt = DIGEST_PROMPT.format(articles_block="\n".join(blocks))
 
-    time.sleep(GEMINI_SLEEP_SEC)
-    result = call_gemini_rest(prompt, api_key, response_schema=DIGEST_RESPONSE_SCHEMA)
+    result = None
+    if api_key:
+        time.sleep(GEMINI_SLEEP_SEC)
+        result = call_gemini_rest(prompt, api_key, response_schema=DIGEST_RESPONSE_SCHEMA)
+    if (not isinstance(result, dict) or "overview" not in result) and groq_api_key:
+        print(f"[INFO] Falling back to Groq ({GROQ_MODEL}) for weekly digest ...")
+        result = call_groq_rest(prompt, groq_api_key, response_schema=DIGEST_RESPONSE_SCHEMA)
     if not isinstance(result, dict) or "overview" not in result:
         print("[WARN] Weekly digest generation failed")
         return None
@@ -2162,10 +2500,11 @@ def generate_daily_briefing(
         k for k, _ in sorted(tag_freq.items(), key=lambda kv: (-kv[1], kv[0]))[:5]
     ]
 
-    api_key = os.environ.get("GEMINI_API_KEY", "")
-    if api_key:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    if api_key or groq_api_key:
         if sleep_before:
-            time.sleep(GEMINI_SLEEP_SEC)
+            time.sleep(GEMINI_SLEEP_SEC if api_key else GROQ_SLEEP_SEC)
         blocks = [
             f"- [{a.get('score', 0)}点 / {a.get('category', '')}] {a.get('title', '')} "
             f"(タグ: {', '.join(str(t) for t in a.get('tags', []))})"
@@ -2180,7 +2519,12 @@ def generate_daily_briefing(
             f"- summary_lines: 今日の技術トレンド・注目動向を端的にまとめた日本語の箇条書き3文のリスト（各60文字前後、絵文字禁止）\n"
             f"- focus_tags: 注目キーワード・技術タグを3〜5個のリスト（絵文字禁止）"
         )
-        result = call_gemini_rest(prompt, api_key, response_schema=BRIEFING_SCHEMA)
+        result = None
+        if api_key:
+            result = call_gemini_rest(prompt, api_key, response_schema=BRIEFING_SCHEMA)
+        if (not isinstance(result, dict) or not isinstance(result.get("summary_lines"), list)) and groq_api_key:
+            print(f"[INFO] Falling back to Groq ({GROQ_MODEL}) for daily briefing ...")
+            result = call_groq_rest(prompt, groq_api_key, response_schema=BRIEFING_SCHEMA)
         if isinstance(result, dict) and isinstance(result.get("summary_lines"), list):
             lines = [_strip_emojis(str(s)) for s in result["summary_lines"] if str(s).strip()][:3]
             tags = [_strip_emojis(str(t)) for t in result.get("focus_tags", []) if str(t).strip()][:5]

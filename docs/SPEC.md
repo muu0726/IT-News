@@ -102,6 +102,7 @@ IT 技術ニュースを 8 ソースから1日2回（朝・昼）並列自動収
 - カテゴリ固定リスト: AI・機械学習 / Web・フロントエンド / バックエンド・インフラ / セキュリティ / プログラミング言語 / モバイル / ハードウェア・ガジェット / ビジネス・業界動向 / その他
 - **解析状態は `analysis_status` フィールド**（`ok` / `error` / `skipped`）で管理（文字列マッチによる判定は廃止）。
 - レート制限対策: リクエスト間 4 秒、429/5xx は指数バックオフ（上限 60 秒、429 の `Retry-After` / `retryDelay` は最大 90 秒まで尊重）で最大 4 回試行（初回 + リトライ 3 回）。
+- **Groq API フォールバック**: `GROQ_API_KEY` が設定されている場合、Gemini が 429 で即座にファストフェイル（5xx は短い 1 回リトライ後にファストフェイル）し、Groq OpenAI 互換 REST API（既定 `openai/gpt-oss-20b`、環境変数 `GROQ_MODEL` で変更可、Strict JSON Schema / `json_object` 自動ダウングレード対応）へ自動フォールバックする。バッチ解析は `GROQ_BATCH_SIZE`（既定 2 件）単位でサブ分割して TPM 制限を回避する（週間ダイジェスト・デイリーブリーフィング・ガジェット解析にも対応）。
 - 全体タイムアウト 840 秒。超過分は `analysis_status: "skipped"` で埋める。
 
 ### 4.5 HOT スコアリング
@@ -290,7 +291,7 @@ IT 技術ニュースを 8 ソースから1日2回（朝・昼）並列自動収
   - **deploy**（`needs: collect`、`.github/workflows/deploy-pages.yml` を呼び出し、timeout 15 分、concurrency `pages`）: `github-pages` artifact の反映を待機後、`actions/deploy-pages` で GitHub Pages へデプロイ
   - **notify**（`needs: [wait_1, collect, deploy]`、timeout 45 分、`ref: main` 明示チェックアウト）: artifact を取得 → `gather.py --notify-only`（`wait_1.outputs.notify_at` を優先、最大待機 1800 秒）→ `gadget.py --notify-only`（`continue-on-error: true` かつ `gadget_notify_outcome` を出力）
   - **alert**: `wait_1` / `wait_2` の失敗・キャンセル、または `collect` / `deploy` / `notify` が `success` 以外、またはガジェット収集/通知の `outcome == 'failure'` 時に確実に Discord アラート送信
-- Secrets: `GEMINI_API_KEY`（必須）, `DISCORD_WEBHOOK_URL` / `SLACK_WEBHOOK_URL` / `LINE_CHANNEL_ACCESS_TOKEN`（任意）
+- Secrets: `GEMINI_API_KEY`（必須）, `GROQ_API_KEY`（任意: Gemini 429/503 時のフォールバック用）, `DISCORD_WEBHOOK_URL` / `SLACK_WEBHOOK_URL` / `LINE_CHANNEL_ACCESS_TOKEN`（任意）
 - **外部スケジューラとの併用（任意）**: より厳密な定時配信を行いたい場合は、任意の外部 cron サービスから `POST https://api.github.com/repos/muu0726/IT-News/actions/workflows/update.yml/dispatches` へ `{"ref": "main", "inputs": {"notify_at_jst": "07:00"}}`（または `"15:00"`）を 06:50 / 14:50 JST 等に送信できる。
 
 ## 7. 残存する制約

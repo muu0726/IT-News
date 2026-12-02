@@ -451,6 +451,7 @@ def test_generate_daily_briefing_ai_and_fallback(monkeypatch):
 
     # 1. APIキー未設定時のフォールバック検証（朝刊）
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
     bf_fallback = gather.generate_daily_briefing(articles, run_at="2026-10-29T06:30:00+09:00")
     assert bf_fallback["edition"] == "朝刊"
     assert len(bf_fallback["summary_lines"]) == 3
@@ -716,6 +717,7 @@ def test_call_gemini_rest_retries_on_json_parse_failure(monkeypatch, sleeps):
 
 
 def test_call_gemini_rest_429_respects_retry_after_and_no_sleep_on_last(monkeypatch, sleeps):
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
     class _Resp429:
         status_code = 429
         headers = {"Retry-After": "42"}
@@ -1056,6 +1058,7 @@ def test_load_recent_archives_skips_missing_without_warn(monkeypatch, tmp_path, 
 
 
 def test_call_gemini_rest_stops_retry_when_deadline_exceeded(monkeypatch, sleeps):
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
     class _Resp429:
         status_code = 429
         headers = {"Retry-After": "30"}
@@ -1139,6 +1142,7 @@ def test_analyze_with_gemini_maps_fields_handles_missing_and_timeout(monkeypatch
 
     # 1. API キー未設定時は全件 skipped
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
     no_key_arts = [{"title": "A", "url": "https://example.com/a"}]
     gather.analyze_with_gemini(no_key_arts, run_at=run_at)
     assert no_key_arts[0]["analysis_status"] == "skipped"
@@ -1327,6 +1331,237 @@ def test_build_search_index_respects_max_days(tmp_path):
     assert len(idx["articles"]) == 30
     assert idx["articles"][0]["title"] == "Art 2026-02-04"
     assert idx["articles"][-1]["title"] == "Art 2026-01-06"
+
+
+def test_gemini_schema_to_openai_json_schema_conversion():
+    import gadget
+
+    batch_schema, batch_wrapped = gather._gemini_schema_to_openai_json_schema(gather.BATCH_ANALYSIS_SCHEMA)
+    assert batch_wrapped is True
+    assert batch_schema["type"] == "object"
+    assert batch_schema["required"] == ["items"]
+    assert batch_schema["additionalProperties"] is False
+    item_schema = batch_schema["properties"]["items"]["items"]
+    assert item_schema["type"] == "object"
+    assert item_schema["additionalProperties"] is False
+    assert set(item_schema["required"]) == set(item_schema["properties"].keys())
+    assert item_schema["properties"]["score"]["type"] == "integer"
+
+    gadget_schema, gadget_wrapped = gather._gemini_schema_to_openai_json_schema(gadget.GADGET_ANALYSIS_SCHEMA)
+    assert gadget_wrapped is True
+    g_item = gadget_schema["properties"]["items"]["items"]
+    assert g_item["properties"]["price"]["type"] == ["string", "null"]
+    assert g_item["properties"]["price_yen"]["type"] == ["integer", "null"]
+    assert "nullable" not in g_item["properties"]["price"]
+    assert set(g_item["required"]) == set(g_item["properties"].keys())
+
+    digest_schema, digest_wrapped = gather._gemini_schema_to_openai_json_schema(gather.DIGEST_RESPONSE_SCHEMA)
+    assert digest_wrapped is False
+    assert digest_schema["type"] == "object"
+    assert digest_schema["additionalProperties"] is False
+    assert digest_schema["properties"]["highlights"]["items"]["additionalProperties"] is False
+
+
+def test_call_groq_rest_success_downgrade_retry_and_masking(monkeypatch, sleeps, capsys):
+    captured = []
+
+    class _Resp:
+        def __init__(self, status_code, json_data=None, text="", headers=None):
+            self.status_code = status_code
+            self._json = json_data
+            self.text = text
+            self.headers = headers or {}
+
+        def json(self):
+            return self._json
+
+    # 1. 正常系: 配列ラップのアンラップ + Bearer + reasoning_effort
+    def fake_post_ok(url, json=None, headers=None, timeout=None):
+        captured.append((url, json, headers))
+        return _Resp(
+            200,
+            json_data={
+                "choices": [
+                    {"message": {"content": '{"items": [{"id": 0, "title": "T"}]}'}}
+                ]
+            },
+        )
+
+    monkeypatch.setattr(gather, "GROQ_MODEL", "openai/gpt-oss-20b")
+    monkeypatch.setattr(gather.requests, "post", fake_post_ok)
+    res = gather.call_groq_rest(
+        "analyze",
+        "gsk_secret_123",
+        response_schema=gather.BATCH_ANALYSIS_SCHEMA,
+        system_instruction="sys",
+    )
+    assert res == [{"id": 0, "title": "T"}]
+    url, payload, headers = captured[-1]
+    assert url == gather.GROQ_API_URL
+    assert headers["Authorization"] == "Bearer gsk_secret_123"
+    assert payload["reasoning_effort"] == "low"
+    assert payload["response_format"]["type"] == "json_schema"
+    assert payload["messages"][0]["role"] == "system"
+
+    # 2. json_schema 400 -> json_object へ自動ダウングレード
+    calls_downgrade = []
+
+    def fake_post_downgrade(url, json=None, headers=None, timeout=None):
+        calls_downgrade.append(json["response_format"]["type"])
+        if len(calls_downgrade) == 1:
+            return _Resp(400, text='{"error": "response_format json_schema is not supported"}')
+        return _Resp(200, json_data={"choices": [{"message": {"content": '{"items": [{"id": 0}]}'}}]})
+
+    monkeypatch.setattr(gather.requests, "post", fake_post_downgrade)
+    res_dg = gather.call_groq_rest("analyze", "gsk_secret_123", response_schema=gather.BATCH_ANALYSIS_SCHEMA)
+    assert calls_downgrade == ["json_schema", "json_object"]
+    assert res_dg == [{"id": 0}]
+
+    # 3. 429 リトライ (x-ratelimit-reset-tokens を尊重) + エラー時キーマスク
+    sleeps.clear()
+    monkeypatch.setattr(gather.random, "uniform", lambda a, b: 0.0)
+    attempts = {"n": 0}
+
+    def fake_post_429(url, json=None, headers=None, timeout=None):
+        attempts["n"] += 1
+        if attempts["n"] == 1:
+            return _Resp(429, text="rate limit", headers={"x-ratelimit-reset-tokens": "9.5s"})
+        return _Resp(401, text="invalid key gsk_secret_123")
+
+    monkeypatch.setattr(gather.requests, "post", fake_post_429)
+    res_err = gather.call_groq_rest("analyze", "gsk_secret_123", response_schema=gather.BRIEFING_SCHEMA)
+    assert sleeps == [10.5]
+    assert "gsk_secret_123" not in str(res_err)
+    out = capsys.readouterr().out
+    assert "gsk_secret_123" not in out
+
+
+def test_call_gemini_rest_fast_fails_when_groq_key_present(monkeypatch, sleeps):
+    monkeypatch.setenv("GROQ_API_KEY", "gsk_dummy")
+    monkeypatch.setattr(gather.random, "uniform", lambda a, b: 0.0)
+
+    class _Resp:
+        def __init__(self, status_code):
+            self.status_code = status_code
+            self.headers = {"Retry-After": "30"}
+            self.text = "error"
+
+    # 429 はリトライ待機せず即ファストフェイル
+    calls_429 = {"n": 0}
+
+    def post_429(*a, **kw):
+        calls_429["n"] += 1
+        return _Resp(429)
+
+    monkeypatch.setattr(gather.requests, "post", post_429)
+    res_429 = gather.call_gemini_rest("prompt", "gemini-key")
+    assert res_429 == {"error": "429 Rate limited"}
+    assert calls_429["n"] == 1
+    assert sleeps == []
+
+    # 503 は短い 1 回リトライ後にファストフェイル
+    calls_503 = {"n": 0}
+
+    def post_503(*a, **kw):
+        calls_503["n"] += 1
+        return _Resp(503)
+
+    monkeypatch.setattr(gather.requests, "post", post_503)
+    res_503 = gather.call_gemini_rest("prompt", "gemini-key")
+    assert res_503 == {"error": "503 Server error"}
+    assert calls_503["n"] == 2
+    assert len(sleeps) == 1
+
+
+def test_analyze_with_gemini_falls_back_to_groq_subbatches(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "gem-key")
+    monkeypatch.setenv("GROQ_API_KEY", "gsk-key")
+    monkeypatch.setattr(gather, "GROQ_BATCH_SIZE", 2)
+    monkeypatch.setattr(gather.time, "sleep", lambda s: None)
+
+    monkeypatch.setattr(
+        gather,
+        "call_gemini_rest",
+        lambda *a, **kw: {"error": "429 Rate limited"},
+    )
+
+    groq_calls = []
+
+    def fake_groq(prompt, key, response_schema=None, deadline=None, system_instruction=None):
+        idx = len(groq_calls)
+        groq_calls.append(prompt)
+        if idx == 0:
+            return [
+                {
+                    "id": 0, "title": "記事0", "summary": "s1\ns2\ns3",
+                    "actionable_takeaway": "t0", "github_repo": "",
+                    "tags": ["AI"], "category": "AI・機械学習", "score": 70, "score_reason": "r0",
+                },
+                {
+                    "id": 1, "title": "記事1", "summary": "s1\ns2\ns3",
+                    "actionable_takeaway": "t1", "github_repo": "",
+                    "tags": ["Web"], "category": "Web・フロントエンド", "score": 75, "score_reason": "r1",
+                },
+            ]
+        return [
+            {
+                "id": 0, "title": "記事2", "summary": "s1\ns2\ns3",
+                "actionable_takeaway": "t2", "github_repo": "",
+                "tags": ["Sec"], "category": "セキュリティ", "score": 82, "score_reason": "r2",
+            },
+        ]
+
+    monkeypatch.setattr(gather, "call_groq_rest", fake_groq)
+    arts = [
+        {"title": "Raw 0", "url": "https://example.com/0"},
+        {"title": "Raw 1", "url": "https://example.com/1"},
+        {"title": "Raw 2", "url": "https://example.com/2"},
+    ]
+    gather.analyze_with_gemini(arts, run_at="2026-12-02T07:00:00+09:00")
+    assert len(groq_calls) == 2
+    assert [a["analysis_status"] for a in arts] == ["ok", "ok", "ok"]
+    assert [a["title"] for a in arts] == ["記事0", "記事1", "記事2"]
+    assert [a["score"] for a in arts] == [70, 75, 82]
+
+
+def test_briefing_and_weekly_digest_fallback_to_groq(monkeypatch, tmp_path):
+    monkeypatch.setenv("GEMINI_API_KEY", "gem-key")
+    monkeypatch.setenv("GROQ_API_KEY", "gsk-key")
+    monkeypatch.setenv("FORCE_DIGEST", "1")
+    monkeypatch.setattr(gather.time, "sleep", lambda s: None)
+    monkeypatch.setattr(gather, "DIGEST_FILE", str(tmp_path / "digest.json"))
+    monkeypatch.setattr(gather, "ARCHIVE_DIR", str(tmp_path / "archive"))
+    (tmp_path / "archive").mkdir()
+
+    monkeypatch.setattr(gather, "call_gemini_rest", lambda *a, **kw: {"error": "429 Rate limited"})
+
+    def fake_groq(prompt, key, response_schema=None, deadline=None, system_instruction=None):
+        if response_schema == gather.BRIEFING_SCHEMA:
+            return {
+                "edition": "朝刊",
+                "summary_lines": ["Groq要約1", "Groq要約2", "Groq要約3"],
+                "focus_tags": ["Groq", "AI"],
+            }
+        return {
+            "overview": "週間総括テスト",
+            "trends": ["トレンド1"],
+            "highlights": [{"title": "記事A", "url": "https://example.com/a", "comment": "注目"}],
+        }
+
+    monkeypatch.setattr(gather, "call_groq_rest", fake_groq)
+    articles = [
+        {"title": f"Art {i}", "url": f"https://example.com/{i}", "source": "Zenn", "score": 85, "tags": ["AI"], "category": "AI・機械学習", "summary": "a\nb\nc", "analysis_status": "ok"}
+        for i in range(3)
+    ]
+
+    bf = gather.generate_daily_briefing(articles, run_at="2026-12-02T07:00:00+09:00", sleep_before=False)
+    assert bf["summary_lines"] == ["Groq要約1", "Groq要約2", "Groq要約3"]
+    assert bf["focus_tags"] == ["Groq", "AI"]
+
+    digest = gather.generate_weekly_digest(articles, run_at="2026-12-02T07:00:00+09:00")
+    assert digest is not None
+    assert digest["overview"] == "週間総括テスト"
+    assert digest["highlights"][0]["title"] == "記事A"
 
 
 

@@ -33,11 +33,15 @@ import feedparser
 from gather import (
     ANALYSIS_BATCH_SIZE,
     GEMINI_MODEL,
+    GROQ_BATCH_SIZE,
+    GROQ_MODEL,
+    GROQ_SLEEP_SEC,
     JST,
     SITE_URL,
     _article_source_basis,
     _escape_xml_text,
     _extract_rss_excerpt,
+    analyze_chunk_with_groq,
     build_rss_feed_xml,
     call_gemini_rest,
     deduplicate_articles,
@@ -452,10 +456,11 @@ def _mark_failed(art: dict, reason: str, status: str = "error") -> None:
 
 
 def analyze_gadgets(articles: list[dict], run_at: str) -> list[dict]:
-    """Gemini でガジェット記事をバッチ解析する"""
-    api_key = os.environ.get("GEMINI_API_KEY", "")
-    if not api_key:
-        print("[WARN] GEMINI_API_KEY not set -- skipping gadget analysis")
+    """Gemini / Groq フォールバックでガジェット記事をバッチ解析する"""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not api_key and not groq_api_key:
+        print("[WARN] GEMINI_API_KEY and GROQ_API_KEY not set -- skipping gadget analysis")
         for art in articles:
             _mark_failed(art, "APIキー未設定のため解析未実施", status="skipped")
         return articles
@@ -475,13 +480,37 @@ def analyze_gadgets(articles: list[dict], run_at: str) -> list[dict]:
             break
 
         print(f"[INFO] Analyzing gadget batch {ci + 1}/{len(chunks)} ({len(chunk)} articles) ...")
-        result = call_gemini_rest(
-            build_gadget_prompt(chunk),
-            api_key,
-            response_schema=GADGET_ANALYSIS_SCHEMA,
-            deadline=deadline,
-            system_instruction=GADGET_SYSTEM_INSTRUCTION,
-        )
+        used_groq = False
+        if api_key:
+            result = call_gemini_rest(
+                build_gadget_prompt(chunk),
+                api_key,
+                response_schema=GADGET_ANALYSIS_SCHEMA,
+                deadline=deadline,
+                system_instruction=GADGET_SYSTEM_INSTRUCTION,
+            )
+            if not isinstance(result, list) and groq_api_key:
+                print(f"[INFO] Falling back to Groq ({GROQ_MODEL}) for gadget batch {ci + 1}/{len(chunks)} ...")
+                used_groq = True
+                result = analyze_chunk_with_groq(
+                    chunk,
+                    groq_api_key,
+                    build_gadget_prompt,
+                    GADGET_ANALYSIS_SCHEMA,
+                    system_instruction=GADGET_SYSTEM_INSTRUCTION,
+                    deadline=deadline,
+                )
+        else:
+            used_groq = True
+            result = analyze_chunk_with_groq(
+                chunk,
+                groq_api_key,
+                build_gadget_prompt,
+                GADGET_ANALYSIS_SCHEMA,
+                system_instruction=GADGET_SYSTEM_INSTRUCTION,
+                deadline=deadline,
+            )
+
         if isinstance(result, list):
             by_id = {it["id"]: it for it in result if validate_gadget_item(it)}
             for i, art in enumerate(chunk):
@@ -494,8 +523,9 @@ def analyze_gadgets(articles: list[dict], run_at: str) -> list[dict]:
             for art in chunk:
                 _mark_failed(art, f"解析エラー: {detail}")
 
-        if ci < len(chunks) - 1 and time.monotonic() + GADGET_SLEEP_SEC < deadline:
-            time.sleep(GADGET_SLEEP_SEC)
+        sleep_sec = GROQ_SLEEP_SEC if used_groq else GADGET_SLEEP_SEC
+        if ci < len(chunks) - 1 and time.monotonic() + sleep_sec < deadline:
+            time.sleep(sleep_sec)
 
     ok = sum(1 for a in articles if a.get("analysis_status") == "ok")
     print(f"[INFO] Gadget analysis complete: {ok}/{len(articles)} succeeded "

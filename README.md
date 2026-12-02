@@ -59,6 +59,7 @@ git push -u origin main
 | Secret名 | 必須 | 説明 |
 |-----------|------|------|
 | `GEMINI_API_KEY` | 必須 | Google AI Studio で取得した Gemini API キー |
+| `GROQ_API_KEY` | 任意 | Groq Console で取得した API キー。Gemini の 429/503 発生時に自動フォールバック（既定モデル `openai/gpt-oss-20b`、環境変数 `GROQ_MODEL` / `GROQ_BATCH_SIZE` で調整可） |
 | `DISCORD_WEBHOOK_URL` | 任意 | Discord チャンネルの Webhook URL（高スコア通知・失敗時アラート用） |
 | `SLACK_WEBHOOK_URL` | 任意 | Slack Incoming Webhook URL |
 | `LINE_CHANNEL_ACCESS_TOKEN` | 任意 | LINE Messaging API のチャネルアクセストークン（broadcast 送信） |
@@ -77,6 +78,7 @@ pytest
 
 # データ収集 & 解析の実行
 export GEMINI_API_KEY="your-api-key"
+export GROQ_API_KEY="your-groq-api-key"  # 任意: Gemini 429/503 時のフォールバック用
 python gather.py                 # FORCE_DIGEST=1 を付けると週間ダイジェストも強制生成
 
 # ローカルWebサーバーでフロントエンド動作確認

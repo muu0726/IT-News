@@ -247,6 +247,7 @@ def test_collect_retry_gadgets_requeues_recent_errors_with_cap():
 def test_analyze_gadgets_handles_no_key_missing_item_and_timeout(monkeypatch):
     # 1. API キー未設定時は skipped
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
     no_key = [{"title": "G0", "url": "https://x.com/g0"}]
     gadget.analyze_gadgets(no_key, RUN_AT)
     assert no_key[0]["analysis_status"] == "skipped"
@@ -409,6 +410,58 @@ def test_save_new_gadgets_filters_only_ok_new_products(tmp_path):
     saved = json.loads(out_file.read_text(encoding="utf-8"))
     assert saved["total_count"] == 1
     assert [it["title"] for it in saved["items"]] == ["New OK"]
+
+
+def test_analyze_gadgets_falls_back_to_groq_subbatches(monkeypatch):
+    import gather
+
+    monkeypatch.setenv("GEMINI_API_KEY", "gem-key")
+    monkeypatch.setenv("GROQ_API_KEY", "gsk-key")
+    monkeypatch.setattr(gather, "GROQ_BATCH_SIZE", 2)
+    monkeypatch.setattr(gather.time, "sleep", lambda s: None)
+    monkeypatch.setattr(gadget.time, "sleep", lambda s: None)
+    monkeypatch.setattr(gadget, "call_gemini_rest", lambda *a, **kw: {"error": "429 Rate limited"})
+
+    groq_calls = []
+
+    def fake_groq(prompt, key, response_schema=None, deadline=None, system_instruction=None):
+        idx = len(groq_calls)
+        groq_calls.append(prompt)
+        if idx == 0:
+            return [
+                {
+                    "id": 0, "title": "製品0", "summary": "s1\ns2\ns3",
+                    "product_name": "Phone X", "brand": "Acme", "category": "スマートフォン",
+                    "is_new_product": True, "price": "10万円", "price_yen": 100000,
+                    "release_date": "2026年12月", "score": 80, "score_reason": "注目",
+                },
+                {
+                    "id": 1, "title": "製品1", "summary": "s1\ns2\ns3",
+                    "product_name": "Earbuds Y", "brand": "Sony", "category": "オーディオ",
+                    "is_new_product": True, "price": None, "price_yen": None,
+                    "release_date": None, "score": 72, "score_reason": "良",
+                },
+            ]
+        return [
+            {
+                "id": 0, "title": "製品2", "summary": "s1\ns2\ns3",
+                "product_name": "Mouse Z", "brand": "Logicool", "category": "周辺機器",
+                "is_new_product": False, "price": "1万円", "price_yen": 10000,
+                "release_date": None, "score": 60, "score_reason": "標準",
+            },
+        ]
+
+    monkeypatch.setattr(gather, "call_groq_rest", fake_groq)
+    items = [
+        {"title": "raw0", "url": "https://x.com/0"},
+        {"title": "raw1", "url": "https://x.com/1"},
+        {"title": "raw2", "url": "https://x.com/2"},
+    ]
+    gadget.analyze_gadgets(items, RUN_AT)
+    assert len(groq_calls) == 2
+    assert [it["analysis_status"] for it in items] == ["ok", "ok", "ok"]
+    assert [it["title"] for it in items] == ["製品0", "製品1", "製品2"]
+    assert items[0]["price_yen"] == 100000
 
 
 
