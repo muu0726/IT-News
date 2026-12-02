@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T09:42:21.422752+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-02T20:58:05.935170+09:00",
+  "total_count": 71,
+  "success_count": 71,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -29,8 +29,8 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 2,
-      "topic_group": 2,
+      "hatena_count": 15,
+      "topic_group": 1,
       "topic_size": 2
     },
     {
@@ -55,8 +55,8 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 2,
-      "topic_group": 1,
+      "hatena_count": 30,
+      "topic_group": 2,
       "topic_size": 2
     },
     {
@@ -81,6 +81,31 @@
       "is_hot": false,
       "hatena_count": 103,
       "is_prev_seen": true
+    },
+    {
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "source": "Zenn",
+      "published": "2026-12-01T22:42:35+00:00",
+      "body_fetched": true,
+      "reading_min": 27,
+      "source_basis": "body",
+      "summary": "NoCompilerツールに機能等価性の形式検証機能を追加し、AIエージェントに機械語レベルの直接最適化を行わせた実験の紹介です。\nコンパイラの-O3最適化と比較して約66%のCPUサイクル数削減を実現し、その正しさをLean 4で証明しています。\n組み込みシステム向けライブラリにおける応用例や機械語レベルでの最適化アプローチについて解説しています。",
+      "actionable_takeaway": "AIによるバイナリ最適化とLean 4による形式検証を組み合わせることで、高速化と安全性を両立できます。",
+      "github_repo": "h5i-dev/NoCompiler",
+      "tags": [
+        "AI",
+        "Rust",
+        "形式検証"
+      ],
+      "category": "AI・機械学習",
+      "score": 88,
+      "score_reason": "AIによるバイナリ最適化と形式検証を組み合わせた画期的な取り組みであり、エンジニアの注目度が高い重要ニュースです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 34
     },
     {
       "title": "Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
@@ -128,7 +153,7 @@
       "new_at": "2026-12-01T15:15:59.088666+09:00",
       "first_seen": "2026-12-01T15:15:59.088666+09:00",
       "is_hot": false,
-      "hatena_count": 115,
+      "hatena_count": 124,
       "is_prev_seen": true
     },
     {
@@ -155,7 +180,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 9
     },
     {
       "title": "AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
@@ -179,8 +204,8 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 2,
-      "topic_group": 2,
+      "hatena_count": 9,
+      "topic_group": 1,
       "topic_size": 2
     },
     {
@@ -188,8 +213,8 @@
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "source": "Hacker News",
       "published": "2026-12-01T17:52:30+00:00",
-      "hn_score": 884,
-      "hn_comments": 376,
+      "hn_score": 1538,
+      "hn_comments": 605,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -207,8 +232,8 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 1,
-      "topic_group": 1,
+      "hatena_count": 2,
+      "topic_group": 2,
       "topic_size": 2
     },
     {
@@ -286,6 +311,33 @@
       "hatena_count": 0
     },
     {
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "source": "Hacker News",
+      "published": "2026-12-02T03:49:59+00:00",
+      "hn_score": 194,
+      "hn_comments": 20,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "TinyGoの過去最大規模となるバージョン0.45.0がリリースされ、実行にはGo 1.26以降が必須となった。\nリフレクション機能の拡充やLinuxにおけるposix_spawnの採用、コンパイラの高速化など多くの改善が含まれる。\nESP32-P4への初期サポート追加や新ボードへの対応など、ハードウェア向けの機能も大幅に強化されている。",
+      "actionable_takeaway": "プロジェクトをTinyGo 0.45.0にアップデートする際はGo 1.26以上への移行と互換性の確認が必要。",
+      "github_repo": "tinygo-org/tinygo",
+      "tags": [
+        "Go",
+        "組み込み",
+        "OSS"
+      ],
+      "category": "プログラミング言語",
+      "score": 80,
+      "score_reason": "主要な言語処理系の大規模アップデートであり、組み込み開発者に直接影響を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "ATProtoのプライベートデータプロトコルがベータ版に",
       "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "source": "Hacker News",
@@ -333,7 +385,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 3
     },
     {
       "title": "「AIに仕事を奪われる？」｜今、求人が爆増中の言語TOP5",
@@ -385,12 +437,37 @@
       "hatena_count": 0
     },
     {
+      "title": "1つのLambdaに複数のルーティング：Honoを第一に選ぶ理由",
+      "url": "https://dev.to/sascha-ms/one-lambda-many-routes-why-i-reach-for-hono-first-2ggf",
+      "source": "Dev.to",
+      "published": "2026-12-02T11:47:34+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AWS Lambda上でHTTP APIを構築する際、単一の関数にすべてのルーティングを集約する構成について解説しています。\nTypeScript向けの軽量なWebフレームワークであるHonoを活用することで、コールドスタートを抑えた高速な動作を実現できます。\nすべてのルートがIAMロールやメモリ設定を共有するトレードオフはあるものの、効率的なサーバレス開発を可能にします。",
+      "actionable_takeaway": "AWS Lambdaでモノリス的なAPIを構築する際は、軽量でWeb標準に準拠したHonoの導入を検討するとよい。",
+      "github_repo": "honojs/hono",
+      "tags": [
+        "AWS",
+        "Lambda",
+        "TypeScript"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 78,
+      "score_reason": "サーバレス環境におけるHonoの実用的な利点を解説しており、多くの開発者の実務に直結するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "ゲーマーの協力で炎症性腸疾患に関連する細菌を特定",
       "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "source": "Hacker News",
       "published": "2026-12-01T20:39:45+00:00",
-      "hn_score": 108,
-      "hn_comments": 28,
+      "hn_score": 288,
+      "hn_comments": 103,
       "body_fetched": true,
       "reading_min": 4,
       "source_basis": "body",
@@ -432,7 +509,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
@@ -456,7 +533,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "Meltype",
@@ -480,7 +557,106 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 84
+      "hatena_count": 222
+    },
+    {
+      "title": "CellGemma – がん治療法の新発見を加速させるために構築されたモデル",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "published": "2026-12-02T08:41:23+00:00",
+      "hn_score": 193,
+      "hn_comments": 46,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Google DeepMindが発表した次世代生物学的基礎モデルCellGemmaは、ヒト細胞の薬物反応を仮想的に予測する。\n約2万個の人間遺伝子専用トークンを備えており、単一のワークステーションGPUで大規模な仮想スクリーニングを実行可能。\n治療特有の変化に焦点を当て、がん治療法の探索と研究を加速させることを目的として設計されている。",
+      "actionable_takeaway": "Gemma 4 E4BベースのCellGemmaを活用し、単一GPU上でがん治療薬の仮想スクリーニングを効率的に行える。",
+      "tags": [
+        "AI",
+        "医療",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "がん治療の探索を加速する新モデルの発表であり、バイオ分野におけるAI活用として注目されるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "source": "Zenn",
+      "published": "2026-12-01T22:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "LLMアプリケーションの評価が形骸化したり失敗したりしやすいアンチパターンを列挙して解説しています。\n評価を始める前にゴールや評価の目的を定義し、結果の読み手を意識したコミュニケーションの重要性を述べています。\n評価基盤の早期整備や期待値の事前調整など、実務で役立つ確認項目を提供しています。",
+      "actionable_takeaway": "LLMアプリ評価では事前のゴールと目的の定義、および読み手にとって意味のある成果に繋げることが重要です。",
+      "tags": [
+        "LLM",
+        "AI",
+        "評価"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "LLMアプリ開発の実務で直面しがちな課題に対する有益なノウハウがまとまった標準的な良記事です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 4
+    },
+    {
+      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
+      "url": "https://wirelesswire.jp/2026/12/95023/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-02T07:37:22+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "アプリケーションが一切入っておらず、必要に応じてAIがその場でプログラムを生成・実行する実験的OS「Zero-App OS」が紹介されています。\nOSの基本機能から推論エンジン、アセンブラまでがわずか113KBのx86-64アセンブリ言語で実装されており、GPUなしの通常のCPUで動作します。\nアプリケーションがクラッシュした際の処理など、従来のOSの前提を覆す斬新なアプローチが特徴です。",
+      "actionable_takeaway": "AIと低レイヤー技術を融合させた実験的OSの仕組みや、生成AIの新たな活用形態に注目してみましょう。",
+      "github_repo": "alesha-pro/llm.asm",
+      "tags": [
+        "OS",
+        "AI",
+        "アセンブリ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "AIを活用した極めて実験的かつユニークなOSの試みを取り上げており、技術的な新規性が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 57
+    },
+    {
+      "title": "AI推論の二極化：超高速応答とコスト効率に優れた大量処理",
+      "url": "https://dev.to/spaisee/ai-inference-is-becoming-two-different-businesses-fast-responses-and-cheap-scale-1nj5",
+      "source": "Dev.to",
+      "published": "2026-12-02T11:48:01+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "コーディングアシスタントなどのインタラクティブな用途では、数秒単位の応答遅延がユーザー体験を大きく左右します。\nこのため、AI推論市場は極めて低いレイテンシを追求する方向と、トークンあたりのコスト効率を重視する方向に分極化しつつあります。\n最新の高速プレビューモデルなどを活用し、リアルタイム性と大規模処理を適材適所で使い分けることが求められています。",
+      "actionable_takeaway": "AIエージェント導入時は、大規模なコスト効率だけでなくリアルタイムな応答速度も重要な選定基準になる。",
+      "tags": [
+        "AI",
+        "LLM",
+        "インフラ"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AI推論の市場動向とレイテンシの重要性について実務的な視点で論じており、エンジニアにとって有益な内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した",
@@ -552,7 +728,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 32
+      "hatena_count": 143
     },
     {
       "title": "アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法",
@@ -576,6 +752,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+      "source": "Zenn",
+      "published": "2026-12-02T00:30:05+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "データ設計において、UPDATEで1行を上書きするCRUDベースのモデリングと、操作を1件ずつ記録するモデリングの違いを解説している。\n見積もり機能を題材にし、要件の変更に伴って発生する経緯や証跡の保持におけるメリットとデメリットを比較している。\nデータの性質や業務要件に応じて適切なモデリング手法を選択する基準を紹介している。",
+      "actionable_takeaway": "業務システムのデータ設計では、状態の現在値だけでなく変更の経緯が必要かどうかに応じてCRUDと履歴モデルを選択する。",
+      "tags": [
+        "データベース",
+        "データモデリング",
+        "設計"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "実際の業務システムを想定したデータモデリングの選択基準を分かりやすく解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -628,6 +828,55 @@
       "hatena_count": 0
     },
     {
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "source": "Zenn",
+      "published": "2026-12-01T15:00:07+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Cloudflare WorkersのFreeプラン上でRust製のMinecraftサーバーを動かすための検証記事です。\nTCP接続制限があるFreeプランにおいて、クライアント側でブリッジを介してWebSocketで通信する構成をとっています。\nDurable Objectsを用いてセッション中のCPU時間制限を適切に更新する仕組みについて解説しています。",
+      "actionable_takeaway": "Cloudflare WorkersでTCPを直接扱えない環境では、WebSocketブリッジとDurable Objectsを組み合わせてサーバーを構築しよう。",
+      "github_repo": "yadokani389/rust-workers-minecraft",
+      "tags": [
+        "Cloudflare",
+        "Rust",
+        "Minecraft"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "Cloudflare Workersを活用したユニークな個人開発の試みであり、インフラエンジニアにとって興味深い内容です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "大量の調査レポート解析のための3つのAPI実装アプローチ",
+      "url": "https://dev.to/brtdfb/three-api-paths-for-bulk-research-report-analysis-3481",
+      "source": "Dev.to",
+      "published": "2026-12-02T11:47:49+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "大量の調査レポートを効率的に分析するための3つの実践的なAPIアプローチについて解説しています。\n外部キューを組み合わせた一般的なチャット補完APIや、プロバイダ管理のバッチAPIを活用する方法が挙げられています。\nレポートの独立性や結果の即時性に応じて、適切なアーキテクチャを選択することが重要です。",
+      "actionable_takeaway": "大量のドキュメントをAIで非同期処理する際は、要件に応じたバッチAPIや外部キューの導入を検討すること。",
+      "tags": [
+        "API",
+        "LLM",
+        "アーキテクチャ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "バルク処理の実装アプローチを整理した実用的な解説であり、バックエンド設計に役立つため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編",
       "url": "https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -673,7 +922,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 114
+      "hatena_count": 349
     },
     {
       "title": "セキュリティトレーニングの試験合格率が真のセキュリティ意識と等しくない理由",
@@ -721,6 +970,104 @@
       "analysis_status": "ok",
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "コード駆動型のAIイラストは画像モデルよりも実用的である",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News",
+      "published": "2026-12-02T01:56:11+00:00",
+      "hn_score": 264,
+      "hn_comments": 137,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "最近のフロンティアLLMは視覚的推論やデザイン能力が向上しており、コードで定義されたイラスト生成が得意になっている。\n画像出力モデルと異なり、コードベースであればテキスト指示による不自然さを回避して細かな修正が容易に行える。\n実際にAI Studioを利用したSVGポスターの作成において、正確なデータ検索と反復的な修正が効果的であると示されている。",
+      "actionable_takeaway": "画像生成だけでなくSVGなどのコードによる視覚表現を活用することで、後からの修正や編集が容易になる。",
+      "tags": [
+        "AI",
+        "LLM",
+        "デザイン"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "LLMのコード駆動型デザインにおける実践的なユースケースと利点を解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する",
+      "url": "https://zenn.dev/syarihu/articles/0fc1c752ced34b",
+      "source": "Zenn",
+      "published": "2026-12-02T00:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 22,
+      "source_basis": "body",
+      "summary": "Android Studioを起動せずにCompose Previewを画像化するandroid previewコマンドを活用する方法を紹介しています。\nテスト基盤やCIの追加が難しいプロジェクトでも、スクリーンショットテストなしでPR上の見た目差分を確認できます。\n個人の検証用リポジトリでコマンドの利用手順や実際に試した際の流れについて解説しています。",
+      "actionable_takeaway": "Android Studioを開かずにandroid previewコマンドでCompose Previewを画像化しPRで確認しよう。",
+      "tags": [
+        "Android",
+        "Jetpack Compose",
+        "CI/CD"
+      ],
+      "category": "モバイル",
+      "score": 68,
+      "score_reason": "Android開発におけるUI確認の手間を軽減する実用的な知見であり、標準的な良記事です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIハーネスエンジニアリングを実践してAI開発の品質を検証みました",
+      "url": "https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-01T22:08:04+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "AIエージェントの安定稼働と品質向上のため、CLAUDE.md、Skills、Hooksを組み合わせたハーネス環境を構築して開発フローを検証しました。\n比較検証の結果、開発時間や手戻りの改善といったメリットが示された一方で、初期設定コストやトークン消費量の増加という課題も明らかになりました。\nすべての案件にフル装備を導入するのではなく、手戻りの起きやすい工程から段階的に仕組み化していく現実的なアプローチが重要です。",
+      "actionable_takeaway": "AI開発の品質向上と手戻り防止のため、CLAUDE.mdやSkills、Hooksを活用したハーネス環境の段階的な導入を検討しましょう。",
+      "tags": [
+        "AI",
+        "開発手法",
+        "検証"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AI開発の品質管理における実用的な手法と検証結果をまとめた良記事であり、エンジニアの参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AI駆動型ビジュアルレイアウトレビューアの内部構造：コンポーネントツリーとスタイル規則の解析",
+      "url": "https://dev.to/mspk97/inside-ai-driven-visual-layout-reviewers-parsing-component-trees-and-style-rules-je3",
+      "source": "Dev.to",
+      "published": "2026-12-02T11:47:30+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AIを用いたUIのビジュアルレビューツールがどのようにレイアウトの不整合を検出しているのかを解説しています。\n単なる画像認識だけでなく、コンポーネントツリーの再構築とCSSスタイルの詳細な解析を組み合わせてモデルを構築しています。\nこれにより、UI要素階層やマージン、配置の矛盾を体系的に検出することが可能になっています。",
+      "actionable_takeaway": "AIによるUIレビューの仕組みを理解することで、ツールが指摘するレイアウト不整合の原因究明が容易になる。",
+      "tags": [
+        "UI",
+        "CSS",
+        "AI"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "AIを活用したUI検証の仕組みをわかりやすく解説した良記事であり、Webフロントエンド開発者に有益。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -773,6 +1120,102 @@
       "hatena_count": 0
     },
     {
+      "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
+      "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-01T13:08:43+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "開発においてAIを多用する中で、自らが深く考えなくなっているのではないかという懸念に対する筆者の振り返りです。\nAIの膨大なアウトプットに流されて「考えずに承認する」状態に陥りがちな問題点に焦点を当てています。\n自身の失敗や反省から得た知見をもとに、AI協働時代における開発者のあり方について問いかけています。",
+      "actionable_takeaway": "AIによる大量のアウトプットに流されず、内容を深く理解して主体的に判断する姿勢を保ちましょう。",
+      "tags": [
+        "AI",
+        "開発手法",
+        "エンジニアリング"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AI時代の開発におけるエンジニアの思考停止に対する警鐘として、多くの開発者に共感を呼ぶ有益なエッセイです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた",
+      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
+      "source": "はてなブックマーク",
+      "published": "2026-12-02T08:02:26+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "馬喰町駅で発生した痛ましい事件に便乗し、犯行の瞬間を捏造したAI生成画像がSNS上で拡散している実態が報告されています。\nTikTokへの誘導によるポイント稼ぎや、トレンドを装うアカウントなどによって偽情報が意図的に拡散される手口が指摘されています。\nまた、ホームドアの設置に関する議論に関連して、メディアの発言をねつ造したデマ情報も同時に拡散していることが注意喚起されています。",
+      "actionable_takeaway": "事件・事故の際にはSNS上でAI生成による偽画像や捏造情報が拡散しやすいため、情報の出所を冷静に確認しましょう。",
+      "tags": [
+        "フェイクニュース",
+        "AI画像",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 65,
+      "score_reason": "事件に便乗したAI偽画像の拡散事例を詳細に追った注意喚起記事として有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 42
+    },
+    {
+      "title": "「AIが大学を壊している」という話に、大学教員として答える",
+      "url": "https://note.com/profkoichirito/n/n9a424deffb7e",
+      "source": "はてなブックマーク",
+      "published": "2026-12-02T04:54:00+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "海外の議論を発端に、生成AIが大学教育や学生の学習に与える影響について大学教員が現場の視点から考察しています。\nAIによる課題の効率化は以前からのコピペの延長線上にあり、本質は「何のために大学に来ているのか」という目的意識の有無にあるとしています。\n大学は元々「人を変える場所」ではなく「振り分ける場所」であり、AIはその手間を大幅に削減して実態を露見させたに過ぎないと論じています。",
+      "actionable_takeaway": "AIによる効率化が進む中、ツールに依存せず学びの目的や本質を見失わない姿勢が求められます。",
+      "tags": [
+        "AI",
+        "教育",
+        "考察"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 62,
+      "score_reason": "教育現場におけるAIの影響を多角的に分析した読み応えのあるエッセイであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 103
+    },
+    {
+      "title": "ブラウザ上で完結、アップロード不要の90年代トイカメラ風加工ツール",
+      "url": "https://dev.to/sazerfenor/giving-a-photo-a-90s-disposable-camera-look-in-the-browser-no-upload-needed-437e",
+      "source": "Dev.to",
+      "published": "2026-12-02T11:48:05+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "モダンなスマートフォンの写真をアップロード不要で90年代のトイカメラ風に加工できるツールを紹介しています。\nブラウザ上でローカル処理を行い、フラッシュ効果や色調補正、フィルムグレイン、日付スタンプの付与が可能です。\n有料のAI機能を使用すれば、より高度な復元や背景変更などの編集も行えます。",
+      "actionable_takeaway": "プライバシーを保護しながらレトロ調のエフェクトをブラウザで実装したい場合に参考になります。",
+      "tags": [
+        "JavaScript",
+        "Web",
+        "画像処理"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 62,
+      "score_reason": "個人開発の画像処理Webサービスの紹介であり、技術的な新規性よりは実用的なアイデアに留まるため標準的なスコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "なぜ営利企業やVC支援のSaaSは中立的なB2B受発注プラットフォームを構築できないのか",
       "url": "https://dev.to/meshuoffice/why-commercial-vc-backed-saas-can-never-build-a-neutral-b2b-ordering-platform-bn1",
       "source": "Dev.to",
@@ -797,6 +1240,32 @@
       "hatena_count": 0
     },
     {
+      "title": "OpenMono: オープンソースの等幅フォント",
+      "url": "https://openmono.com/",
+      "source": "Hacker News",
+      "published": "2026-12-02T02:50:06+00:00",
+      "hn_score": 216,
+      "hn_comments": 63,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "OpenMonoは、端末やエディタ、Web、グラフィックスなどあらゆる用途で使える100%フリーのオープンソース等幅フォント。\n端末やデスクトップ向けのコーディングエージェント開発の一環としてAnomaly社がIosevkaをベースに開発した。\n9つのウェイト、5つの幅、多彩なコード用リガチャーを備え、多数の文字やスクリプトをサポートしている。",
+      "actionable_takeaway": "ターミナルやコードエディタのフォントとして、無償で利用可能なOpenMonoを導入検討できる。",
+      "tags": [
+        "フォント",
+        "オープンソース",
+        "開発環境"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "実用的なオープンソースフォントの新規リリースであり、開発環境のカスタマイズに役立つため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
       "title": "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
       "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
       "source": "はてなブックマーク",
@@ -818,7 +1287,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 181
+      "hatena_count": 680
     },
     {
       "title": "大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書",
@@ -842,15 +1311,39 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 30
+      "hatena_count": 214
+    },
+    {
+      "title": "Obsidianを何に使ってんの？",
+      "url": "https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-02T01:09:02+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Obsidianを活用した業務日誌やプロジェクト管理の具体的なフォルダ構成と運用の工夫を紹介しています。\n新しくClaudeを取り入れたことで、仕様書ノートからAIにコマンドを生成させるワークフローを構築しています。\nまた、Tasksプラグインから1タスク1ノートのTaskNotesへと移行し、クエリ記述の手間を削減したタスク管理を実現しています。",
+      "actionable_takeaway": "Obsidianでのタスク管理においてTaskNotesを活用し、ノート中心の構造を維持したまま効率的な管理を実現しましょう。",
+      "tags": [
+        "Obsidian",
+        "タスク管理",
+        "AI"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "個人のノートツール活用術に特化した内容であり、限定的なトピックであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Advent of Code 2026",
       "url": "https://adventofcode.com/",
       "source": "Hacker News",
       "published": "2026-11-30T11:52:50+00:00",
-      "hn_score": 339,
-      "hn_comments": 499,
+      "hn_score": 564,
+      "hn_comments": 600,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -867,7 +1360,7 @@
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
       "is_hot": false,
-      "hatena_count": 52
+      "hatena_count": 53
     },
     {
       "title": "TextCanvasBench: 複雑で長文の画像生成のための包括的なベンチマーク",
@@ -889,6 +1382,146 @@
       "analysis_status": "ok",
       "new_at": "2026-12-02T09:42:21.422752+09:00",
       "first_seen": "2026-12-02T09:42:21.422752+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Muse飲みやってみた【人間主権喪失】",
+      "url": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-01T22:06:55+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "話題のAIエージェント「Muse」に社内の飲み会に関する準備や調整を全おまかせする企画のレポートです。\nMuseの多様な機能や特徴、実際に業務外のイベントでAIを活用した際のエピソードを紹介しています。\nセキュリティ上の制約から一部カレンダー連携がうまくいかず、代替手段を用いた経緯などが語られています。",
+      "actionable_takeaway": "パーソナルAIエージェントを社内イベントの調整等に活用する際は、セキュリティや外部連携の制約に注意しよう。",
+      "tags": [
+        "AIエージェント",
+        "ライフハック",
+        "イベント"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "特定のAIエージェントを用いたユニークな体験談であり、一般的な技術ノウハウというよりは読み物としてのエンタメ要素が強い記事です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-02T03:03:03+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AmazonがインドでのKindleストアおよびサブスクリプションサービスの提供終了を発表しました。\nKindle Unlimited等は2027年1月で自動更新が無効化され、その後アクセスできなくなる見込みです。\nストア閉鎖後は米Amazon.comへの移行が必要となり、購入のハードルや決済方法の変更などユーザーへの影響が懸念されています。",
+      "actionable_takeaway": "海外製デジタルコンテンツサービスの利用においては、提供地域の変更やサービス終了リスクに留意しましょう。",
+      "tags": [
+        "Kindle",
+        "Amazon",
+        "ニュース"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "特定の地域における電子書籍サービスの終了ニュースであり、実務への直接的影響は限られるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 171
+    },
+    {
+      "title": "道路IDが移行しない場合: 都市間における道路セット適応型軌跡復元",
+      "url": "https://arxiv.org/abs/2612.00012",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-02T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "異なる都市間で道路IDが移行しない問題を取り扱った研究論文です。\n都市間での道路セット適応型軌跡復元の手法について議論されています。\narXivLabsのフレームワークに関する共通の案内文が含まれています。",
+      "tags": [
+        "AI",
+        "交通解析",
+        "研究論文"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "学術論文のプレプリントであり、本文がarXivLabsの定型文のみで詳細な技術情報が確認できないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "身体化されたスキル選択における内部証拠から行動へのコミットメントまで",
+      "url": "https://arxiv.org/abs/2612.00018",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-02T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "身体化されたエージェントのスキル選択プロセスについての研究論文です。\n内部証拠から行動へのコミットメントに至るメカニズムを考察しています。\narXivLabsの共同開発フレームワークに関する情報が記載されています。",
+      "tags": [
+        "AI",
+        "ロボティクス",
+        "研究論文"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "学術論文のプレプリントであり、本文がarXivLabsの定型文のみで詳細な技術情報が確認できないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "関係的状態メモリ: 関係がどのように変化するかを記憶する",
+      "url": "https://arxiv.org/abs/2612.00020",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-02T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "関係性の変化を記憶する「関係的状態メモリ」に関する論文です。\n状態の変遷や関係性の記憶モデルについての議論が含まれています。\narXivLabsのオープン性とコミュニティに関する案内文が掲載されています。",
+      "tags": [
+        "AI",
+        "機械学習",
+        "研究論文"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "学術論文のプレプリントであり、本文がarXivLabsの定型文のみで詳細な技術情報が確認できないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "推論すべきか、学習すべきか: オンライン自己進化型予測デコーディングのためのワークロード適応制御",
+      "url": "https://arxiv.org/abs/2612.00081",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-02T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "オンライン自己進化型予測デコーディングにおけるワークロード適応制御の論文です。\n予測デコーディングの効率化や制御手法に関する検討が行われています。\narXivLabsのフレームワークや取り組みについての紹介が含まれています。",
+      "tags": [
+        "AI",
+        "LLM",
+        "研究論文"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "学術論文のプレプリントであり、本文がarXivLabsの定型文のみで詳細な技術情報が確認できないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -1062,22 +1695,68 @@
       "hatena_count": 0,
       "topic_group": 3,
       "topic_size": 3
+    },
+    {
+      "title": "パプリカがセルビアのこの村を支えている",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "source": "Hacker News",
+      "published": "2026-11-29T17:26:28+00:00",
+      "hn_score": 70,
+      "hn_comments": 30,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "セルビアの村におけるパプリカ栽培と産業に関する特集記事。\n現地での暮らしやパプリカ生産がもたらす影響について報じている。\n詳細な内容は提供されたタイトル範囲に基づく。",
+      "tags": [
+        "ライフスタイル",
+        "農業",
+        "海外"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 45,
+      "score_reason": "技術的な内容ではなく、一般的なライフスタイルや文化に関する記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "バッテリー劣化ダイナミクスにおける未検出メカニズム発見のための認識対応物理学",
+      "url": "https://arxiv.org/abs/2612.00004",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-02T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのフレームワークおよびコミュニティの値やオープン性に関する情報が記載されています。\n記事の本文では具体的なバッテリー劣化ダイナミクスや物理学に関する詳細な技術データは提供されていません。\narXivプラットフォームの協力者向けプログラムの概要が示されています。",
+      "tags": [
+        "arXiv",
+        "AI"
+      ],
+      "category": "その他",
+      "score": 30,
+      "score_reason": "論文の本文が含まれておらず、arXivLabsの定型文のみであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-02T20:58:05.935170+09:00",
+      "first_seen": "2026-12-02T20:58:05.935170+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-02T09:42:21.422752+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-02T20:58:05.935170+09:00",
     "summary_lines": [
-      "AWSがDuckDBを共通データ分析言語に採用し、データ分析基盤を統合。",
-      "AWSは独自AIモデル「Amazon Ergo」を公開し、AI開発を加速。",
-      "Python型チェッカーTy 1.0が登場、開発効率向上に貢献。"
+      "AWSがDuckDB SQLを共通データ分析言語に採用し、関連する分散処理技術も発表するなど、データ基盤の強化が大きな話題となりました。",
+      "独自オープンウェイトモデルAmazon Ergoの公開をはじめ、AI開発やエージェント最適化に関する最新の発表が相次ぎました。",
+      "AIによるバイナリ高速化と形式検証や、高速Python型チェッカーTy 1.0の登場など、開発効率化を支える技術が注目を集めました。"
     ],
     "focus_tags": [
       "AWS",
       "DuckDB",
       "AI",
-      "機械学習",
-      "Python"
+      "Python",
+      "セキュリティ"
     ]
   }
 }

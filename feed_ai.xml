@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:43:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:58:55 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</guid>
       <description>[Score: 90] AWSがAIネイティブなOffice製品群「Quick Docs」（ワードプロセッサ）、「Quick Sheets」（スプレッドシート）、「Quick Slides」（プレゼンテーション）を発表しました。 / これらは既存の企業向けAIエージェント「AWS Quick」の新機能として提供され、AIエージェントと人間が協力してWebブラウザ上で作業を行います。 / AIエージェントはメールやチャットなどの情報源を参照し、ドキュメント情報を最新に保つことが可能です。プレビュー版は2026年12月から2027年1月にかけて順次提供予定です。 [実務示唆: AWSのAIネイティブOffice製品は、将来的な業務効率化の可能性を秘めるため、今後のプレビュー版提供開始時には積極的に検証し、自社の業務プロセスへの適用可能性を評価しましょう。] (Source: Publickey)</description>
       <pubDate>Mon, 30 Nov 2026 15:38:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
+      <link>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</link>
+      <guid isPermaLink="false">https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</guid>
+      <description>[Score: 88] NoCompilerツールに機能等価性の形式検証機能を追加し、AIエージェントに機械語レベルの直接最適化を行わせた実験の紹介です。 / コンパイラの-O3最適化と比較して約66%のCPUサイクル数削減を実現し、その正しさをLean 4で証明しています。 / 組み込みシステム向けライブラリにおける応用例や機械語レベルでの最適化アプローチについて解説しています。 [実務示唆: AIによるバイナリ最適化とLean 4による形式検証を組み合わせることで、高速化と安全性を両立できます。] [GitHub: h5i-dev/NoCompiler] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 22:42:35 +0000</pubDate>
     </item>
     <item>
       <title>AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</title>
@@ -77,32 +84,32 @@
       <pubDate>Tue, 01 Dec 2026 04:20:09 +0000</pubDate>
     </item>
     <item>
+      <title>CellGemma – がん治療法の新発見を加速させるために構築されたモデル</title>
+      <link>https://deepmind.google/models/gemma/cellgemma/</link>
+      <guid isPermaLink="false">https://deepmind.google/models/gemma/cellgemma/</guid>
+      <description>[Score: 75] Google DeepMindが発表した次世代生物学的基礎モデルCellGemmaは、ヒト細胞の薬物反応を仮想的に予測する。 / 約2万個の人間遺伝子専用トークンを備えており、単一のワークステーションGPUで大規模な仮想スクリーニングを実行可能。 / 治療特有の変化に焦点を当て、がん治療法の探索と研究を加速させることを目的として設計されている。 [実務示唆: Gemma 4 E4BベースのCellGemmaを活用し、単一GPU上でがん治療薬の仮想スクリーニングを効率的に行える。] (Source: Hacker News)</description>
+      <pubDate>Wed, 02 Dec 2026 08:41:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLMアプリケーション評価のアンチパターン7選</title>
+      <link>https://zenn.dev/aishift/articles/7246500ac3064f</link>
+      <guid isPermaLink="false">https://zenn.dev/aishift/articles/7246500ac3064f</guid>
+      <description>[Score: 75] LLMアプリケーションの評価が形骸化したり失敗したりしやすいアンチパターンを列挙して解説しています。 / 評価を始める前にゴールや評価の目的を定義し、結果の読み手を意識したコミュニケーションの重要性を述べています。 / 評価基盤の早期整備や期待値の事前調整など、実務で役立つ確認項目を提供しています。 [実務示唆: LLMアプリ評価では事前のゴールと目的の定義、および読み手にとって意味のある成果に繋げることが重要です。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 22:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI推論の二極化：超高速応答とコスト効率に優れた大量処理</title>
+      <link>https://dev.to/spaisee/ai-inference-is-becoming-two-different-businesses-fast-responses-and-cheap-scale-1nj5</link>
+      <guid isPermaLink="false">https://dev.to/spaisee/ai-inference-is-becoming-two-different-businesses-fast-responses-and-cheap-scale-1nj5</guid>
+      <description>[Score: 75] コーディングアシスタントなどのインタラクティブな用途では、数秒単位の応答遅延がユーザー体験を大きく左右します。 / このため、AI推論市場は極めて低いレイテンシを追求する方向と、トークンあたりのコスト効率を重視する方向に分極化しつつあります。 / 最新の高速プレビューモデルなどを活用し、リアルタイム性と大規模処理を適材適所で使い分けることが求められています。 [実務示唆: AIエージェント導入時は、大規模なコスト効率だけでなくリアルタイムな応答速度も重要な選定基準になる。] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 11:48:01 +0000</pubDate>
+    </item>
+    <item>
       <title>n8n、Python、Apify MCPでゼロプロキシのB2Bシグナル＆AIインテリジェンスパイプラインを構築する</title>
       <link>https://dev.to/jordan_bruse_915ff7fc1dc7/building-a-zero-proxy-b2b-signal-ai-intelligence-pipeline-with-n8n-python-apify-mcp-2oii</link>
       <guid isPermaLink="false">https://dev.to/jordan_bruse_915ff7fc1dc7/building-a-zero-proxy-b2b-signal-ai-intelligence-pipeline-with-n8n-python-apify-mcp-2oii</guid>
       <description>[Score: 70] この記事は、B2Bインテリジェンスパイプラインを構築する際に、静的なディレクトリやプロキシに依存せず、意図シグナルを活用する方法について解説しています。 / 公式JSONエンドポイント、HTMLメタデータ、ストアAPIからデータを取得するApify Actorsを使用することで、プロキシを完全に排除できます。 / 求人情報、ウェブサイトの購入シグナル、競合他社のレビューなどから、ターゲットアカウントの隠れた技術スタックや予算シグナルを特定します。 [実務示唆: B2Bリード生成において、プロキシに依存しないApify Actorsを活用し、公式データソースから意図シグナルを収集するパイプライン構築を検討すると良いでしょう。] (Source: Dev.to)</description>
       <pubDate>Wed, 02 Dec 2026 00:40:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編</title>
-      <link>https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] AIにコーヒー焙煎の味作りを任せる難しさについて、筆者のコーヒー屋経営の経験から考察しています。 / AIが理解しにくい「味、香り、舌触り」といった官能的な感覚をデータとして伝えることの課題が挙げられています。 / 最終的に、AIには「再現性」の維持を任せ、人間が「どんな味にしたいか」という目標設定とインプットを行うという役割分担が提案されています。 [実務示唆: AIに任せるタスクは、再現性やデータ処理に特化させ、人間は目標設定や暗黙知の言語化、インプットの質向上に注力することが重要です。] (Source: Qiita)</description>
-      <pubDate>Mon, 30 Nov 2026 22:09:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI時代の遊びの芸術</title>
-      <link>https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
-      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
-      <description>[Score: 68] AIの進化によりコード開発が加速し、開発者が「遊び」のプロジェクトに費やす時間が増えていることを示唆しています。 / GitHub Universeのハッカブルなカンファレンスバッジの進化を例に、遊びを通じた学習と実験の重要性を強調しています。 / Octoverseレポートによると、プルリクエストの40%がAIエージェントによって開始されており、AIが開発プロセスに深く統合されている現状を伝えています。 [実務示唆: AIによる開発効率向上を活かし、新しい技術や創造的なプロジェクトに遊び心を持って取り組むことで、スキルアップやイノベーションを促進できる。] [GitHub: Drkhsh/octo-drive] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>TextCanvasBench: 複雑で長文の画像生成のための包括的なベンチマーク</title>
-      <link>https://arxiv.org/abs/2611.38066</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.38066</guid>
-      <description>[Score: 55] arXivLabsは、共同研究者が新しいarXiv機能を開発し共有するためのフレームワークです。 / arXivはオープン性、コミュニティ、卓越性、ユーザーデータプライバシーの価値を重視しており、これらの価値を共有するパートナーと協力しています。 / arXivのコミュニティに価値を加えるプロジェクトのアイデアを募集しています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

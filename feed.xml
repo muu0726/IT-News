@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:43:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:58:55 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
       <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
@@ -26,6 +26,13 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</guid>
       <description>[Score: 90] AWSがAIネイティブなOffice製品群「Quick Docs」（ワードプロセッサ）、「Quick Sheets」（スプレッドシート）、「Quick Slides」（プレゼンテーション）を発表しました。 / これらは既存の企業向けAIエージェント「AWS Quick」の新機能として提供され、AIエージェントと人間が協力してWebブラウザ上で作業を行います。 / AIエージェントはメールやチャットなどの情報源を参照し、ドキュメント情報を最新に保つことが可能です。プレビュー版は2026年12月から2027年1月にかけて順次提供予定です。 [実務示唆: AWSのAIネイティブOffice製品は、将来的な業務効率化の可能性を秘めるため、今後のプレビュー版提供開始時には積極的に検証し、自社の業務プロセスへの適用可能性を評価しましょう。] (Source: Publickey)</description>
       <pubDate>Mon, 30 Nov 2026 15:38:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
+      <link>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</link>
+      <guid isPermaLink="false">https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</guid>
+      <description>[Score: 88] NoCompilerツールに機能等価性の形式検証機能を追加し、AIエージェントに機械語レベルの直接最適化を行わせた実験の紹介です。 / コンパイラの-O3最適化と比較して約66%のCPUサイクル数削減を実現し、その正しさをLean 4で証明しています。 / 組み込みシステム向けライブラリにおける応用例や機械語レベルでの最適化アプローチについて解説しています。 [実務示唆: AIによるバイナリ最適化とLean 4による形式検証を組み合わせることで、高速化と安全性を両立できます。] [GitHub: h5i-dev/NoCompiler] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 22:42:35 +0000</pubDate>
     </item>
     <item>
       <title>Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title>
@@ -84,6 +91,13 @@
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>TinyGo 0.45.0</title>
+      <link>https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</link>
+      <guid isPermaLink="false">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</guid>
+      <description>[Score: 80] TinyGoの過去最大規模となるバージョン0.45.0がリリースされ、実行にはGo 1.26以降が必須となった。 / リフレクション機能の拡充やLinuxにおけるposix_spawnの採用、コンパイラの高速化など多くの改善が含まれる。 / ESP32-P4への初期サポート追加や新ボードへの対応など、ハードウェア向けの機能も大幅に強化されている。 [実務示唆: プロジェクトをTinyGo 0.45.0にアップデートする際はGo 1.26以上への移行と互換性の確認が必要。] [GitHub: tinygo-org/tinygo] (Source: Hacker News)</description>
+      <pubDate>Wed, 02 Dec 2026 03:49:59 +0000</pubDate>
+    </item>
+    <item>
       <title>ATProtoのプライベートデータプロトコルがベータ版に</title>
       <link>https://atproto.com/blog/the-spaces-public-beta-is-now-live</link>
       <guid isPermaLink="false">https://atproto.com/blog/the-spaces-public-beta-is-now-live</guid>
@@ -112,6 +126,13 @@
       <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
+      <title>1つのLambdaに複数のルーティング：Honoを第一に選ぶ理由</title>
+      <link>https://dev.to/sascha-ms/one-lambda-many-routes-why-i-reach-for-hono-first-2ggf</link>
+      <guid isPermaLink="false">https://dev.to/sascha-ms/one-lambda-many-routes-why-i-reach-for-hono-first-2ggf</guid>
+      <description>[Score: 78] AWS Lambda上でHTTP APIを構築する際、単一の関数にすべてのルーティングを集約する構成について解説しています。 / TypeScript向けの軽量なWebフレームワークであるHonoを活用することで、コールドスタートを抑えた高速な動作を実現できます。 / すべてのルートがIAMロールやメモリ設定を共有するトレードオフはあるものの、効率的なサーバレス開発を可能にします。 [実務示唆: AWS Lambdaでモノリス的なAPIを構築する際は、軽量でWeb標準に準拠したHonoの導入を検討するとよい。] [GitHub: honojs/hono] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 11:47:34 +0000</pubDate>
+    </item>
+    <item>
       <title>ゲーマーの協力で炎症性腸疾患に関連する細菌を特定</title>
       <link>https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</link>
       <guid isPermaLink="false">https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="false">https://zenn.dev/aishift/articles/68d54381a86d21</guid>
       <description>[Score: 75] AI ShiftがAIエージェント構築プラットフォーム「AI Worker Platform」におけるエージェントサンドボックスの供給アーキテクチャ再設計について解説しています。 / サンドボックスの脱コンテナ化やプロビジョニング速度改善により、ノイジーネイバーの抑制とアイドルコスト削減によるスケーラビリティ確保を実現しました。 / これにより、需要に応じたサンドボックスのオンデマンド供給と、肥大化する共通ライブラリによる起動速度低下の課題を解決し、「弾力性」を向上させています。 [実務示唆: AIエージェントの実行環境を構築する際は、脱コンテナ化やプロビジョニング速度の最適化を検討し、弾力性とコスト効率を両立させるべきです。] (Source: Zenn)</description>
       <pubDate>Tue, 01 Dec 2026 04:20:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる</title>
-      <link>https://zenn.dev/zaico/articles/f5eb7e8eb07909</link>
-      <guid isPermaLink="false">https://zenn.dev/zaico/articles/f5eb7e8eb07909</guid>
-      <description>[Score: 75] Androidエミュレータの「3Dの部屋」の壁にバーコード画像を貼り付け、AIにアプリのスキャン画面の動作確認をさせる仕組みが開発されました。 / これにより、これまで実機でしか確認できなかったバーコード・QRコードのスキャン機能の自動テストが可能になります。 / 特にCameraXとML Kitを利用したAndroidアプリで、エミュレータのカメラに画像ファイルを流す機能が活用されています。 [実務示唆: Androidエミュレータのカメラに画像を流す機能を利用し、AIによるスキャン機能の自動テストを導入することで、開発効率を向上させることができます。] (Source: Zenn)</description>
-      <pubDate>Tue, 01 Dec 2026 03:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meltype</title>
-      <link>https://meltype.moe/</link>
-      <guid isPermaLink="false">https://meltype.moe/</guid>
-      <description>[Score: 75] Meltypeは、半角/全角キーを使わずに日本語と英語を自動で切り替える日本語入力システムです。 / 入力された文字をPC内で処理し、外部サーバーに送信しないためプライバシーが保護されます。 / Mozcとニューラルかな漢字変換のZenzaiを同梱し、文脈に応じた高精度な変換や候補表示、絵文字・顔文字入力に対応しています。 [実務示唆: 半角/全角切り替えの手間を省き、よりスムーズな日本語・英語混在入力環境を構築できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 19 Oct 2026 11:01:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した</title>
-      <link>https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps</link>
-      <guid isPermaLink="false">https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps</guid>
-      <description>[Score: 72] ウェルスナビがAndroidアプリのE2Eテスト自動化を導入し、GitHub Actions上のAndroid Emulatorで実行できる基盤を構築しました。 / 商用サービスからGoogle提供のUI AutomatorとEspressoを組み合わせたテストツールへ移行し、OSやシステムダイアログ操作の要件を満たしています。 / これにより、Jetpack ComposeとレガシーXMLが混在する画面でもE2Eテストを網羅し、安定したテスト実行を実現しています。 [実務示唆: AndroidアプリのE2Eテスト自動化では、UI AutomatorとEspressoを組み合わせることで、多様なUIフレームワークとシステムダイアログ操作に対応できます。] (Source: Zenn)</description>
-      <pubDate>Tue, 01 Dec 2026 04:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

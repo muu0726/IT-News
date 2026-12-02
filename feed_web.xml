@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:43:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:58:55 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
       <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
@@ -28,11 +28,32 @@
       <pubDate>Tue, 01 Dec 2026 19:07:37 +0000</pubDate>
     </item>
     <item>
+      <title>1つのLambdaに複数のルーティング：Honoを第一に選ぶ理由</title>
+      <link>https://dev.to/sascha-ms/one-lambda-many-routes-why-i-reach-for-hono-first-2ggf</link>
+      <guid isPermaLink="false">https://dev.to/sascha-ms/one-lambda-many-routes-why-i-reach-for-hono-first-2ggf</guid>
+      <description>[Score: 78] AWS Lambda上でHTTP APIを構築する際、単一の関数にすべてのルーティングを集約する構成について解説しています。 / TypeScript向けの軽量なWebフレームワークであるHonoを活用することで、コールドスタートを抑えた高速な動作を実現できます。 / すべてのルートがIAMロールやメモリ設定を共有するトレードオフはあるものの、効率的なサーバレス開発を可能にします。 [実務示唆: AWS Lambdaでモノリス的なAPIを構築する際は、軽量でWeb標準に準拠したHonoの導入を検討するとよい。] [GitHub: honojs/hono] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 11:47:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</title>
+      <link>https://wirelesswire.jp/2026/12/95023/</link>
+      <guid isPermaLink="false">https://wirelesswire.jp/2026/12/95023/</guid>
+      <description>[Score: 75] アプリケーションが一切入っておらず、必要に応じてAIがその場でプログラムを生成・実行する実験的OS「Zero-App OS」が紹介されています。 / OSの基本機能から推論エンジン、アセンブラまでがわずか113KBのx86-64アセンブリ言語で実装されており、GPUなしの通常のCPUで動作します。 / アプリケーションがクラッシュした際の処理など、従来のOSの前提を覆す斬新なアプローチが特徴です。 [実務示唆: AIと低レイヤー技術を融合させた実験的OSの仕組みや、生成AIの新たな活用形態に注目してみましょう。] [GitHub: alesha-pro/llm.asm] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 02 Dec 2026 07:37:22 +0000</pubDate>
+    </item>
+    <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
       <description>[Score: 72] レガシーアプリケーションを評価し、段階的なモダナイゼーションのステップを選択するための「エビデンスファースト」な手法を解説しています。 / 既存の動作を検証し、必要な変更箇所を特定するための証拠収集の重要性を強調しています。 / このプロセスをGitHub Copilotエージェントスキルとしてエンコードし、人間の判断と組み合わせる方法も提案されています。 [実務示唆: レガシーシステムのモダナイゼーションでは、まず現状の動作のエビデンスを収集し、小さなステップで検証しながら進めることでリスクを低減できる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>状態を上書きするか、操作を記録するかで変わるデータモデリング</title>
+      <link>https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</link>
+      <guid isPermaLink="false">https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</guid>
+      <description>[Score: 72] データ設計において、UPDATEで1行を上書きするCRUDベースのモデリングと、操作を1件ずつ記録するモデリングの違いを解説している。 / 見積もり機能を題材にし、要件の変更に伴って発生する経緯や証跡の保持におけるメリットとデメリットを比較している。 / データの性質や業務要件に応じて適切なモデリング手法を選択する基準を紹介している。 [実務示唆: 業務システムのデータ設計では、状態の現在値だけでなく変更の経緯が必要かどうかに応じてCRUDと履歴モデルを選択する。] (Source: Zenn)</description>
+      <pubDate>Wed, 02 Dec 2026 00:30:05 +0000</pubDate>
     </item>
     <item>
       <title>管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）</title>
@@ -42,11 +63,39 @@
       <pubDate>Tue, 01 Dec 2026 09:30:02 +0000</pubDate>
     </item>
     <item>
+      <title>無料のCloudflareでMinecraftサーバーを動かす</title>
+      <link>https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202</link>
+      <guid isPermaLink="false">https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202</guid>
+      <description>[Score: 70] Cloudflare WorkersのFreeプラン上でRust製のMinecraftサーバーを動かすための検証記事です。 / TCP接続制限があるFreeプランにおいて、クライアント側でブリッジを介してWebSocketで通信する構成をとっています。 / Durable Objectsを用いてセッション中のCPU時間制限を適切に更新する仕組みについて解説しています。 [実務示唆: Cloudflare WorkersでTCPを直接扱えない環境では、WebSocketブリッジとDurable Objectsを組み合わせてサーバーを構築しよう。] [GitHub: yadokani389/rust-workers-minecraft] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 15:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>大量の調査レポート解析のための3つのAPI実装アプローチ</title>
+      <link>https://dev.to/brtdfb/three-api-paths-for-bulk-research-report-analysis-3481</link>
+      <guid isPermaLink="false">https://dev.to/brtdfb/three-api-paths-for-bulk-research-report-analysis-3481</guid>
+      <description>[Score: 70] 大量の調査レポートを効率的に分析するための3つの実践的なAPIアプローチについて解説しています。 / 外部キューを組み合わせた一般的なチャット補完APIや、プロバイダ管理のバッチAPIを活用する方法が挙げられています。 / レポートの独立性や結果の即時性に応じて、適切なアーキテクチャを選択することが重要です。 [実務示唆: 大量のドキュメントをAIで非同期処理する際は、要件に応じたバッチAPIや外部キューの導入を検討すること。] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 11:47:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI駆動型ビジュアルレイアウトレビューアの内部構造：コンポーネントツリーとスタイル規則の解析</title>
+      <link>https://dev.to/mspk97/inside-ai-driven-visual-layout-reviewers-parsing-component-trees-and-style-rules-je3</link>
+      <guid isPermaLink="false">https://dev.to/mspk97/inside-ai-driven-visual-layout-reviewers-parsing-component-trees-and-style-rules-je3</guid>
+      <description>[Score: 68] AIを用いたUIのビジュアルレビューツールがどのようにレイアウトの不整合を検出しているのかを解説しています。 / 単なる画像認識だけでなく、コンポーネントツリーの再構築とCSSスタイルの詳細な解析を組み合わせてモデルを構築しています。 / これにより、UI要素階層やマージン、配置の矛盾を体系的に検出することが可能になっています。 [実務示唆: AIによるUIレビューの仕組みを理解することで、ツールが指摘するレイアウト不整合の原因究明が容易になる。] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 11:47:30 +0000</pubDate>
+    </item>
+    <item>
       <title>DNSモニタリングの証拠：レコードと結果を4つのステップで保持する方法</title>
       <link>https://dev.to/griffinhayes3461/dns-monitoring-evidence-how-to-retain-records-and-outcomes-in-4-steps-3llk</link>
       <guid isPermaLink="false">https://dev.to/griffinhayes3461/dns-monitoring-evidence-how-to-retain-records-and-outcomes-in-4-steps-3llk</guid>
       <description>[Score: 65] DNSモニタリングでは、DNSレコードと顧客から見える結果の両方を監視し、バージョン管理された意図と比較することが重要です。 / 変更や例外については完全なペイロードを保持し、通常の合致についてはコンパクトな要約を保持することで、証拠のフットプリントを最適化できます。 / ストレージの耐久性だけでは不十分であり、明示的なワークロードモデルに基づいて収集と保存の戦略を立てる必要があります。 [実務示唆: DNSモニタリングの証拠保持においては、すべての生データを保持するのではなく、変更点や例外に焦点を当てた効率的な記録戦略を導入し、コストと診断能力のバランスを取るべきです。] (Source: Dev.to)</description>
       <pubDate>Wed, 02 Dec 2026 00:40:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>ブラウザ上で完結、アップロード不要の90年代トイカメラ風加工ツール</title>
+      <link>https://dev.to/sazerfenor/giving-a-photo-a-90s-disposable-camera-look-in-the-browser-no-upload-needed-437e</link>
+      <guid isPermaLink="false">https://dev.to/sazerfenor/giving-a-photo-a-90s-disposable-camera-look-in-the-browser-no-upload-needed-437e</guid>
+      <description>[Score: 62] モダンなスマートフォンの写真をアップロード不要で90年代のトイカメラ風に加工できるツールを紹介しています。 / ブラウザ上でローカル処理を行い、フラッシュ効果や色調補正、フィルムグレイン、日付スタンプの付与が可能です。 / 有料のAI機能を使用すれば、より高度な復元や背景変更などの編集も行えます。 [実務示唆: プライバシーを保護しながらレトロ調のエフェクトをブラウザで実装したい場合に参考になります。] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 11:48:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
