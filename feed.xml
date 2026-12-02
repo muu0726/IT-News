@@ -5,62 +5,20 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:17:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:43:47 +0000</lastBuildDate>
     <item>
-      <title>メンテナーはAIのバグレポートではなく、修正を求めている</title>
-      <link>https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
-      <guid isPermaLink="false">https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</guid>
-      <description>[Score: 95] AIは脆弱性の発見を高速化しましたが、修正には人間の判断が必要です。 / オープンソースのメンテナーは、AI生成のセキュリティレポート（重複や誤報を含む）に既に圧倒されています。 / GitHubとMicrosoftは、AIが修正を支援するパイロットプログラム「Codename MDASH」を実施し、検証済みの重要な発見のみをメンテナーに提供しました。 [実務示唆: AIツールで脆弱性を報告する際は、単なる発見だけでなく、具体的な修正案やプルリクエストを添えることで、オープンソースプロジェクトのメンテナーの負担を軽減し、より建設的な貢献を心がけましょう。] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 17 Nov 2026 18:29:29 +0000</pubDate>
+      <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
+      <description>[Score: 95] AWSが「AWS re:Invent 2026」で、DuckDB SQLをAWS共通のデータ分析言語として採用することを発表しました。 / DuckDBは単一マシンから大規模分散処理まで対応可能になり、Amazon Athenaでは最大2倍高速化、コストも最大50%削減されます。 / 今後、Amazon EMRやAmazon Redshiftなど、多くのAWSサービスでDuckDB SQLが共通のクエリ言語として利用可能になる予定です。 [実務示唆: AWS上でのデータ分析においてDuckDB SQLの学習と活用を進めることで、複数のサービス間で一貫したクエリ記述とパフォーマンス向上が期待できる。] [GitHub: duckdb/duckdb] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 20:39:36 +0000</pubDate>
     </item>
     <item>
-      <title>NvdriverはNvidia GPU用のクリーンルーム、オープンソースRust Linuxカーネルドライバー</title>
-      <link>https://github.com/QuixiAI/nvdriver</link>
-      <guid isPermaLink="false">https://github.com/QuixiAI/nvdriver</guid>
-      <description>[Score: 95] Nvdriverは、NVIDIA GPU向けのクリーンルーム設計されたオープンソースのRust製Linuxカーネルドライバーです。 / NVIDIAのプロプライエタリドライバーのドロップイン代替を目指し、CUDA、PyTorch、cuDNNなどの既存のNVIDIAユーザー空間ツールと互換性があります。 / このドライバーは、NVIDIAが課す人工的なソフトウェアロックを解除し、PCIe P2P、Resizable BAR1、GPUDirect RDMA、NVENCセッションのアンロック、vGPU/ハイパーバイザー/CSPの許可リスト解除などを実現します。 [実務示唆: NVIDIA GPUを使用するLinux環境のエンジニアは、Nvdriverを検証し、プロプライエタリドライバーの制約から解放される可能性を探るべきです。特に、HBM2メモリクロックのアンロックやP2P機能の活用は、パフォーマンス向上に直結する可能性があります。] [GitHub: QuixiAI/nvdriver] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 12:24:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title>
-      <link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 90] 2026年10〜11月に情報漏えいニュースが急増した背景を分析し、Webシステムからの情報漏えいが32.5倍に増加したことを指摘しています。 / 急増した手口は「Webシステムへの不正アクセス」と「サプライチェーン攻撃」の2つであり、入口は3つ、対策は5つに集約されると解説しています。 / 情報漏えいの全体像を冷静に捉え、効果的な対策を講じるための具体的な指針が示されています。 [実務示唆: Webシステムへの不正アクセスとサプライチェーン攻撃への対策を最優先し、基本的なセキュリティ対策（入口の監視、脆弱性管理、多要素認証など）を徹底的に見直しましょう。] (Source: Qiita)</description>
-      <pubDate>Sun, 29 Nov 2026 19:05:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請</title>
-      <link>https://japan.cnet.com/article/35255575/</link>
-      <guid isPermaLink="false">https://japan.cnet.com/article/35255575/</guid>
-      <description>[Score: 90] 元デジタル相の平将明氏が、AIがRSAなどの公開鍵暗号を破る方法を見つけたとの未確認情報を受け、日本政府に対応準備を要請した。 / 科学誌Natureが複数の研究者の発言を報じたもので、詳細は不明だが、米国などの同盟国との連携強化も求めている。 / 日本政府は量子コンピューター対策として、2035年までに耐量子計算機暗号（PQC）への移行を目指す方針を既に示している。 [実務示唆: 現行の暗号技術に依存するシステムを持つ企業は、最新の暗号技術動向を注視し、耐量子計算機暗号（PQC）への移行計画を早期に検討・策定することが推奨される。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 30 Nov 2026 01:56:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
-      <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
-      <description>[Score: 90] ゼロからレンダリングエンジン「LibWeb」とJavaScriptエンジン「LibJS」を開発しているWebブラウザ「Ladybird」がアルファ版に到達しました。 / 元GitHub創業者らが設立した「Ladybird Browser Initiative」が開発を主導しており、既存エンジンのフォークではない点が特徴です。 / MacとLinuxで利用可能で、今後Windows版も計画されていますが、まだクラッシュする可能性があり、セキュリティ検証も呼びかけられています。 [実務示唆: 新しいWebブラウザ「Ladybird」のアルファ版をMacまたはLinux環境で試用し、そのレンダリングやJavaScript実行の互換性、パフォーマンス、潜在的な脆弱性を検証し、フィードバックを提供することを検討すべきです。] [GitHub: LadybirdBrowser/ladybird] (Source: Publickey)</description>
-      <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
-      <link>https://www.publickey1.jp/blog/26/post_310.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_310.html</guid>
-      <description>[Score: 90] さくらインターネットは「SAKURA DEKIRU Conference 2026」で、さくらのクラウドの強化を発表しました。 / 東京リージョンに第三ゾーンを新設し、石狩・東京ともに3ゾーン体制となります。 / 物理機器を意識しない抽象化された「ネットワークスイート」や、証明書管理サービス、L7ロードバランサー、新データベーススイートなどが投入されます。 [実務示唆: さくらのクラウド利用者は、新設された東京リージョン第三ゾーンやネットワークスイートを活用し、より可用性の高いシステム構築やネットワーク管理の効率化を図りましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gemini 4が初期重みをコードとして書いたLLMを構築（バイトの97%）</title>
-      <link>https://weights-as-code.pages.dev/</link>
-      <guid isPermaLink="false">https://weights-as-code.pages.dev/</guid>
-      <description>[Score: 90] 本記事は、勾配降下法なしで言語モデルの重みの97%をコーパス統計で埋めるプログラムをLLMが書くという、Weight-space programming (WSP)の新しいアプローチを紹介しています。 / この手法では、LLMがコンパイラを書き、31.8Bトークンのコーパス統計を7.96 GiBの疎なテーブルに変換し、モデルの初期重みを形成します。 / その後、103Mパラメータのネットワークが勾配降下法で学習され、外部編集レイヤーにより学習なしで継続的な知識更新が可能になります。 [実務示唆: 既存のLLMの学習済み重みに依存せず、初期重みをコードで生成するWSPの可能性を探り、新しい知識を継続的に追加できるモデル構築手法を検討すべきです。] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 13:00:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています</title>
-      <link>https://zenn.dev/layerx/articles/20261126-haro-clm-automation</link>
-      <guid isPermaLink="false">https://zenn.dev/layerx/articles/20261126-haro-clm-automation</guid>
-      <description>[Score: 90] LayerXのバクラク事業部で内製されているBackground Coding Agent「haro」の活用事例が紹介されています。 / haroは朝会ノート作成、リリースノート下書き、リリース検査、Slack議論の起票など、開発チームの定型業務を自動化しています。 / 指示された内容を元に自身の手順書を修正し、継続的に学習・改善することで、人間の判断に集中できる環境を提供しています。 [実務示唆: 開発チームは、AIエージェントを活用して定型業務を自動化し、人間は判断や創造的な作業に集中することで、生産性向上と開発体験の改善を図るべきです。] (Source: Zenn)</description>
-      <pubDate>Mon, 30 Nov 2026 09:39:43 +0000</pubDate>
+      <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
+      <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</guid>
+      <description>[Score: 92] AWSが年次イベント「AWS re:Invent 2026」で、独自開発のオープンウェイトモデル「Amazon Ergo」を発表しました。 / Amazon Ergoはソフトウェア開発やAIエージェント向けに最適化され、Hugging Faceから無料でダウンロード可能です。 / AWSのベンチマークでは、高速かつ低コストで、既存のオープンウェイトモデルを上回り、クローズドモデルにも匹敵する性能を示しています。 [実務示唆: ソフトウェア開発やAIエージェントの推論モデルとしてAmazon Ergoの導入を検討し、高速かつ低コストなAIアプリケーション開発に活用できる。] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
     </item>
     <item>
       <title>AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」を発表</title>
@@ -70,13 +28,6 @@
       <pubDate>Mon, 30 Nov 2026 15:38:48 +0000</pubDate>
     </item>
     <item>
-      <title>エージェントと画面の間に AG-UI を推す理由</title>
-      <link>https://zenn.dev/chot/articles/agui-between-agent-and-ui</link>
-      <guid isPermaLink="false">https://zenn.dev/chot/articles/agui-between-agent-and-ui</guid>
-      <description>[Score: 88] AIエージェントとUI間の通信を標準化するオープンな仕様「AG-UI（Agent-User Interaction Protocol）」が紹介されています。 / AG-UIは、エージェントの実行基盤と画面の間で「何を、どの形で送るか」を定義し、ツールの呼び出しや回答、承認待ちなどの情報を扱います。 / TanStack AIがAG-UI対応クライアントを安定版として公開し、複数のランタイムにまたがるエージェントと画面の連携を容易にします。 [実務示唆: AIエージェントをUIに統合する開発者は、AG-UIプロトコルを検討し、異なるエージェントフレームワークやランタイム間での連携を標準化することで、開発効率と保守性を向上させるべきです。] (Source: Zenn)</description>
-      <pubDate>Mon, 30 Nov 2026 06:47:29 +0000</pubDate>
-    </item>
-    <item>
       <title>Reactを使っている学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title>
       <link>https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -84,67 +35,116 @@
       <pubDate>Sun, 29 Nov 2026 07:48:28 +0000</pubDate>
     </item>
     <item>
-      <title>さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」</title>
-      <link>https://www.publickey1.jp/blog/26/post_311.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_311.html</guid>
-      <description>[Score: 85] さくらインターネットが「SAKURA DEKIRU Conference 2026」を開催し、田中社長が日本のデジタル基盤強化への意欲を表明しました。 / 過去の「デジタル敗戦」を乗り越え、AI時代には「つくる力」「使いこなす力」「選べる力」の3つの力が重要だと指摘しています。 / 同社はガバメントクラウド採択やGPUインフラ投資を通じて、日本から世界へ挑戦するデジタル基盤を支えることを使命としています。 [実務示唆: さくらインターネットのクラウドサービスやGPUインフラは、AI開発や大規模なデジタル基盤構築において国産の選択肢として有力であり、今後の動向に注目し活用を検討しましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:50:16 +0000</pubDate>
+      <title>AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</title>
+      <link>https://www.publickey1.jp/blog/26/awsproject_c2ailean.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsproject_c2ailean.html</guid>
+      <description>[Score: 85] AWSは「AWS re:Invent 2026」で、AIエージェントと数学的な論理検証を組み合わせた「Project C2」（Project Code Confidence）を発表しました。 / これは、AIエージェントがコード、ドキュメント、顧客の期待からコードの本来の動作を割り出し、数学的証明言語Leanで形式的に定義したプログラムを生成します。 / その後、境界付きモデル検査を用いてLeanプログラムと実際のコードの挙動が一致するかを証明し、バグを発見・修正するものです。 [実務示唆: 将来的に、AIと形式手法を組み合わせたデバッグツールが普及する可能性があり、複雑な分散システムやマルチスレッドコードの品質保証に役立つだろう。] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 06:09:38 +0000</pubDate>
     </item>
     <item>
-      <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
-      <link>https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
-      <guid isPermaLink="false">https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
-      <description>[Score: 85] アプリケーションのモダナイゼーションを安全に進めるための「エビデンスファースト」なアプローチを提案しています。 / 既存システムの動作を検証し、回帰テストの網羅性を確保するための証拠収集の重要性を強調。 / GitHub Copilotエージェントスキルにこの手順をエンコードする方法も示唆されており、AIを活用したモダナイゼーションの可能性に言及しています。 [実務示唆: アプリケーションのモダナイゼーションに着手する際は、まず既存システムの挙動に関するエビデンスを徹底的に収集し、それを基に段階的な変更計画を立てることで、リスクを最小限に抑えましょう。] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
+      <title>Ty 1.0: 高速Python型チェッカーと言語サーバー</title>
+      <link>https://astral.sh/blog/ty-1.0</link>
+      <guid isPermaLink="false">https://astral.sh/blog/ty-1.0</guid>
+      <description>[Score: 85] Astral社がRustで書かれた高速なPython型チェッカー兼言語サーバー「Ty 1.0」をリリースしました。 / OpenAIでは既にデフォルトの型チェッカーとして採用されており、24倍の高速化と73%のメモリ使用量削減を達成しています。 / mypyやPyrightの代替として、本番環境での使用が推奨されています。 [実務示唆: Python開発者は、既存の型チェッカーよりも大幅なパフォーマンス向上が期待できるTyの導入を検討すべきです。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 16:55:20 +0000</pubDate>
     </item>
     <item>
-      <title>Rocバージョン0.1.0、8年の歳月を経てリリース</title>
-      <link>https://rtfeldman.com/roc-0.1.0</link>
-      <guid isPermaLink="false">https://rtfeldman.com/roc-0.1.0</guid>
-      <description>[Score: 85] 8年間の開発を経て、Rocプログラミング言語が初のバージョン0.1.0をリリースしました。 / Rocは「高速、フレンドリー、関数型」を掲げ、Goよりも高速なビルドとRustに近い実行速度、優れたセキュリティと信頼性を提供することを目指しています。 / 0.1.0では、スタンドアロンバイナリへのコンパイル（ホットリロード対応）、WebAssemblyへのコンパイル、Hindley-Milner型推論と純粋性推論、静的ディスパッチ、そしてプラットフォームとアプリケーションの新しいシステムが導入されています。 [実務示唆: Roc言語の0.1.0リリースは、GoやRustの代替となりうる可能性を秘めているため、その性能と機能、特にホットリロードやWebAssembly対応を評価し、新規プロジェクトでの採用を検討すべきです。] [GitHub: roc-lang/roc] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 12:15:41 +0000</pubDate>
+      <title>AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</guid>
+      <description>[Score: 85] AWSは、年次イベント「AWS re:Invent 2026」で「DuckDB Scales」を発表しました。 / これは、数十から数千ものDuckDBインスタンスを使い、ペタバイト級の大容量データを分散処理する技術です。 / DuckDBのプラグインとして提供され、既存のクエリをそのまま利用し、Amazon S3などのオブジェクトストレージ上のデータを高速に分析できます。 [実務示唆: DuckDBユーザーは、将来的に大規模データ分析ワークロードをDuckDB Scalesで効率化できる可能性を考慮に入れると良いでしょう。] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 20:36:35 +0000</pubDate>
     </item>
     <item>
-      <title>KiCad向けオープンソースGPU優先EMシミュレーションと自動メッシュ生成</title>
-      <link>https://github.com/0xSufi/fieldforge</link>
-      <guid isPermaLink="false">https://github.com/0xSufi/fieldforge</guid>
-      <description>[Score: 85] KiCad向けにGPUを優先したオープンソースのEMシミュレーションツール「FieldForge」が開発されました。 / PCBの信号完全性（SI）解析を目的とし、KiCadから直接基板ジオメトリとスタックアップを抽出し、自動でメッシュ生成を行います。 / Touchstone Sパラメータを生成し、KiCadプラグイン内で結果をプロットできるため、手動作業が不要になります。 [実務示唆: KiCadユーザーはFieldForgeを試用し、PCB設計におけるEMシミュレーションの効率化と精度向上を図ることで、設計サイクルを短縮できます。] [GitHub: 0xSufi/fieldforge] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 12:05:44 +0000</pubDate>
+      <title>Amazon Ergo: 高速で費用対効果の高いオープンウェイトモデル</title>
+      <link>https://www.aboutamazon.com/amazon-ergo</link>
+      <guid isPermaLink="false">https://www.aboutamazon.com/amazon-ergo</guid>
+      <description>[Score: 82] Amazon Ergoは、Amazonが開発した高速で費用対効果の高いオープンウェイトAIモデルです。 / DeepSWEやFMR-Benchなどのベンチマークで高いパフォーマンスを示し、既存のオープンウェイトモデルの中でトップクラスの性能を誇ります。 / Kimi K3.1 Proと比較して50%高速で10%低コストであり、チェスのルールエンジンやボードを生成する能力も持っています。 [実務示唆: Amazon Ergoは、コストと性能のバランスに優れたオープンウェイトAIモデルとして、AI開発の選択肢に加える価値があります。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
     </item>
     <item>
-      <title>Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」</title>
-      <link>https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 85] ClaudeなどのLLMにおいて、プロンプトに古い指示や矛盾した指示が蓄積し、応答の質が低下する現象を「太っている」と表現しています。 / この問題に対し、公式機能のみを使ってプロンプトを最適化する「AIZAP」というダイエットプログラムを提案。 / 起動時に読み込む内容と必要な時だけ読み込む内容を分けることで、トークン数を大幅に削減し、Claudeの応答精度を向上させる方法を紹介しています。 [実務示唆: LLMのプロンプトは定期的に見直し、不要な指示や矛盾する指示を削除・整理することで、応答の精度と効率を維持・向上させましょう。] (Source: Qiita)</description>
-      <pubDate>Mon, 30 Nov 2026 03:50:34 +0000</pubDate>
+      <title>Caveling-2-Mini (Inkling-2-Miniの事後学習/ファインチューニング版)</title>
+      <link>https://caveman.so/news/introducing-caveling-2-mini</link>
+      <guid isPermaLink="false">https://caveman.so/news/introducing-caveling-2-mini</guid>
+      <description>[Score: 82] Caveling-2-Miniは、Inkling-2-Miniを事後学習により最適化した小規模なAIモデルです。 / Inkling-2-Miniの「過剰な思考」によるトークン消費を削減し、推論トークンを43.1%削減、回答までの時間を1.71倍高速化しました。 / 精度を維持しつつ、効率的な推論、コーディング、ツール利用に特化しており、重みはApache-2.0ライセンスでHugging Faceで公開されています。 [実務示唆: Inkling-2-Miniを利用している開発者は、効率的な推論とコスト削減のためにCaveling-2-Miniへの移行を検討できます。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 21:20:01 +0000</pubDate>
     </item>
     <item>
-      <title>Trident: 動的エージェントAIシステムを保護するためのTri-LLMアーキテクチャ</title>
-      <link>https://arxiv.org/abs/2611.35150</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.35150</guid>
-      <description>[Score: 85] 本記事は、動的なエージェントAIシステムのセキュリティを強化する「Trident」というTri-LLMアーキテクチャを提案しています。 / 複数の大規模言語モデル（LLM）を連携させることで、AIシステムの脆弱性に対処します。 / AIの安全性と信頼性を向上させるための重要なアプローチです。 [実務示唆: AIシステムを開発・運用するエンジニアは、Tridentのような多層的なセキュリティアーキテクチャを参考に、AIエージェントの安全対策を強化することを検討すべきです。] (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全</title>
+      <link>https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 82] 「RAGは死んだ」という言説に反し、2026年には新しいRAG手法が多様に登場していることを紹介しています。 / 記事では、質問と意味が似ているデータを探す系統、エンティティのつながりをグラフにする系統、LLMに検索を任せる系統の3つの主要なRAG系統と、それぞれの具体的な手法が解説されています。 / キーワード検索とベクトル検索の組み合わせや、知識グラフを活用したGraphRAG、Agentic RAGなどが挙げられています。 [実務示唆: 最新のRAG手法を理解し、プロジェクトの要件に合わせて適切なRAGアーキテクチャを選択・実装することで、LLMアプリケーションの性能を向上させることができます。] (Source: Qiita)</description>
+      <pubDate>Mon, 30 Nov 2026 22:04:05 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropicの格子暗号に関する発見の初期評価</title>
-      <link>https://cirg.org/statements/1/</link>
-      <guid isPermaLink="false">https://cirg.org/statements/1/</guid>
-      <description>[Score: 85] Anthropicは、将来の量子コンピュータによる攻撃に耐えることを目的とした「ポスト量子暗号（PQC）」の主要カテゴリである格子暗号に関する数学的結果を共有しました。 / Anthropicの最も注目すべき主張は、特定のモジュール格子問題（Ring-LWEおよびModule-LWEの一部バージョンを含む）を攻撃するための量子準多項式時間アルゴリズムです。 / しかし、NISTの構造化格子標準（ML-KEMおよびML-DSA）に適用した場合、Anthropicの攻撃アルゴリズムは現在、非常に多くの計算量を必要とします。 [実務示唆: Anthropicの発見は、構造化格子暗号に対する量子攻撃の可能性を示唆するものの、実用化にはまだ課題があり、非構造化格子暗号のセキュリティを強化する証拠も提示されています。] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+      <title>プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している</title>
+      <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
+      <description>[Score: 82] GitHubのプライベート脆弱性報告（PVR）機能が、オープンソースプロジェクトのセキュリティを強化している現状を報告しています。 / 2026年には85,000件以上のプライベート脆弱性報告が提出され、その利用が記録的な規模で拡大していることがデータで示されています。 / PVRの採用増加はオープンソースセキュリティにとって良いことである一方、メンテナーが急増する報告を評価する運用上の課題も生じていると指摘しています。 [実務示唆: オープンソースプロジェクトのメンテナーは、プライベート脆弱性報告の増加に対応するための効率的なトリアージ体制を検討すべきである。] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Usb2shell: USBプラグインからLinuxでroot権限を取得</title>
-      <link>https://usb2shell.com/</link>
-      <guid isPermaLink="false">https://usb2shell.com/</guid>
-      <description>[Score: 85] usb2shellは、細工されたUSBデバイスを物理的に接続することでLinuxシステム上でroot権限を奪取する脆弱性です。 / 車載インフォテインメント、EV充電器、POS端末、キオスクなど、見知らぬ人がUSBポートにアクセスできる多くのLinuxシステムが影響を受けます。 / ユーザー操作やマウントなしに、デバイススキャン中に脆弱性が発動し、Android 6.6以降のカーネルも影響を受けますが、一部ビルドでは書き込みがバッファ内に制限されます。 [実務示唆: CVE-2026-98232の修正パッチを適用するか、カーネルを更新して物理的なUSB攻撃からシステムを保護してください。] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 21:26:04 +0000</pubDate>
+      <title>ATProtoのプライベートデータプロトコルがベータ版に</title>
+      <link>https://atproto.com/blog/the-spaces-public-beta-is-now-live</link>
+      <guid isPermaLink="false">https://atproto.com/blog/the-spaces-public-beta-is-now-live</guid>
+      <description>[Score: 78] AT Protocolは、既存のソーシャルメディアプラットフォームの問題を解決するために構築され、ユーザーがオンライン体験をコントロールできるソーシャルネットワークを目指しています。 / 今回、ATProto Spacesのパブリックベータ版がリリースされ、これによりユーザーはデータを特定のグループと共有できるようになります。 / Spacesは、個人の日記から大規模なコミュニティまで、あらゆる規模のグループでのデータ共有を可能にし、選択と相互運用性の精神を新しいアプリケーションクラスにもたらします。 [実務示唆: ATProto Spacesは、プライベートなデータ共有を重視する分散型ソーシャルアプリケーション開発の新たな選択肢となり、開発者は既存のAtmosphereユーザー基盤を活用できます。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 19:07:37 +0000</pubDate>
     </item>
     <item>
-      <title>RSA暗号、破られていませんでした</title>
-      <link>https://japan.cnet.com/article/35255620/</link>
-      <guid isPermaLink="false">https://japan.cnet.com/article/35255620/</guid>
-      <description>[Score: 85] 最先端AIモデルがRSA暗号などの公開鍵暗号を破ったという噂が広まりましたが、これは誤報であったことが判明しました。 / Anthropicの研究成果は、既存の暗号ではなく、将来の量子コンピューターに耐える「耐量子計算機暗号」（格子暗号）に関するものでした。 / 暗号研究者グループも、この手法で耐量子計算機暗号を破ることは極めて困難であるとの見解を示しています。 [実務示唆: AIによる既存暗号の即時解読の懸念は払拭されたが、量子コンピューター時代に向けた耐量子計算機暗号への移行は引き続き重要であり、その動向を注視する必要がある。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 30 Nov 2026 23:38:10 +0000</pubDate>
+      <title>【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した</title>
+      <link>https://zenn.dev/happy_elements/articles/ba33693ccc1228</link>
+      <guid isPermaLink="false">https://zenn.dev/happy_elements/articles/ba33693ccc1228</guid>
+      <description>[Score: 78] Claude Codeのファイル特定パフォーマンスを向上させるため、キーワードとファイルパスのマッピングを定義したマップを配置しました。 / これにより、設計書とコードの命名規則が異なる機能において、ファイル特定にかかる時間が約25秒から約8秒に短縮されました。 / マップはMarkdown形式の表で作成され、Claude Codeがファイルを探す際の推測プロセスを効率化します。 [実務示唆: Claude Codeの利用者は、キーワードとファイルパスのマップを定義することで、AIのファイル特定時間を大幅に短縮し、開発効率を向上させることができます。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 05:59:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>「AIに仕事を奪われる？」｜今、求人が爆増中の言語TOP5</title>
+      <link>https://qiita.com/nuco_d/items/2509c81f812f2ceb5206?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/nuco_d/items/2509c81f812f2ceb5206?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 78] AIによるコード生成ツールが普及する中でも、エンジニアの仕事は減っておらず、むしろ求人が増加している現状が示されています。 / 特にIT・通信エンジニアの転職求人倍率は12.04倍と非常に高く、人材不足が深刻であることがデータで裏付けられています。 / 記事では、2024年5月〜2026年5月の2年間で求人が大きく増えたプログラミング言語TOP5が紹介されています。 [実務示唆: AI時代においてもプログラミングスキルは引き続き重要であり、需要の高い言語を習得することでキャリアの機会を広げることができます。] (Source: Qiita)</description>
+      <pubDate>Tue, 01 Dec 2026 01:22:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>より多くのエージェント、より少ない死角：GitHub Copilotコードレビューの内部</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+      <description>[Score: 78] GitHub Copilotのコードレビュー機能が、複数の独立したAIレビューアを組み合わせることで、より多くのバグを検出し、誤検出を減らす方法を解説しています。 / Lite、Balanced、そして新しいMaxティアが、それぞれ異なるモデルとアプローチを用いてコードレビューの品質を向上させていることを説明しています。 / 特に、複数の独立したレビューアを並行して実行することで、単一の強力なモデルよりもバグ検出率が向上するメカニズムが紹介されています。 [実務示唆: GitHub Copilotのコードレビュー機能の多層化により、プロジェクトの重要度に応じてAIレビューの厳格さを選択できるようになる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ゲーマーの協力で炎症性腸疾患に関連する細菌を特定</title>
+      <link>https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</link>
+      <guid isPermaLink="false">https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</guid>
+      <description>[Score: 75] カリフォルニア大学サンディエゴ校とマギル大学の研究者らが、オンラインゲーマーが生成したデータをAIで分析し、炎症性腸疾患（IBD）の2つの微生物シグネチャを特定しました。 / AlistipesとPseudoruminococcusという腸内細菌のレベルとIBDとの関連が発見され、これらの細菌が疾患の発症と進行に役割を果たす可能性が示唆されています。 / この研究は、市民科学が生物医学研究を支援し、一般の人々を科学的発見に直接参加させる可能性を強調しています。 [実務示唆: AIと市民科学の組み合わせは、複雑な生物医学データを解析し、新たな疾患メカニズムの発見に貢献する可能性を秘めています。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 20:39:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>エージェントサンドボックスに弾力性を与える2026</title>
+      <link>https://zenn.dev/aishift/articles/68d54381a86d21</link>
+      <guid isPermaLink="false">https://zenn.dev/aishift/articles/68d54381a86d21</guid>
+      <description>[Score: 75] AI ShiftがAIエージェント構築プラットフォーム「AI Worker Platform」におけるエージェントサンドボックスの供給アーキテクチャ再設計について解説しています。 / サンドボックスの脱コンテナ化やプロビジョニング速度改善により、ノイジーネイバーの抑制とアイドルコスト削減によるスケーラビリティ確保を実現しました。 / これにより、需要に応じたサンドボックスのオンデマンド供給と、肥大化する共通ライブラリによる起動速度低下の課題を解決し、「弾力性」を向上させています。 [実務示唆: AIエージェントの実行環境を構築する際は、脱コンテナ化やプロビジョニング速度の最適化を検討し、弾力性とコスト効率を両立させるべきです。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 04:20:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる</title>
+      <link>https://zenn.dev/zaico/articles/f5eb7e8eb07909</link>
+      <guid isPermaLink="false">https://zenn.dev/zaico/articles/f5eb7e8eb07909</guid>
+      <description>[Score: 75] Androidエミュレータの「3Dの部屋」の壁にバーコード画像を貼り付け、AIにアプリのスキャン画面の動作確認をさせる仕組みが開発されました。 / これにより、これまで実機でしか確認できなかったバーコード・QRコードのスキャン機能の自動テストが可能になります。 / 特にCameraXとML Kitを利用したAndroidアプリで、エミュレータのカメラに画像ファイルを流す機能が活用されています。 [実務示唆: Androidエミュレータのカメラに画像を流す機能を利用し、AIによるスキャン機能の自動テストを導入することで、開発効率を向上させることができます。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 03:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meltype</title>
+      <link>https://meltype.moe/</link>
+      <guid isPermaLink="false">https://meltype.moe/</guid>
+      <description>[Score: 75] Meltypeは、半角/全角キーを使わずに日本語と英語を自動で切り替える日本語入力システムです。 / 入力された文字をPC内で処理し、外部サーバーに送信しないためプライバシーが保護されます。 / Mozcとニューラルかな漢字変換のZenzaiを同梱し、文脈に応じた高精度な変換や候補表示、絵文字・顔文字入力に対応しています。 [実務示唆: 半角/全角切り替えの手間を省き、よりスムーズな日本語・英語混在入力環境を構築できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 19 Oct 2026 11:01:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した</title>
+      <link>https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps</link>
+      <guid isPermaLink="false">https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps</guid>
+      <description>[Score: 72] ウェルスナビがAndroidアプリのE2Eテスト自動化を導入し、GitHub Actions上のAndroid Emulatorで実行できる基盤を構築しました。 / 商用サービスからGoogle提供のUI AutomatorとEspressoを組み合わせたテストツールへ移行し、OSやシステムダイアログ操作の要件を満たしています。 / これにより、Jetpack ComposeとレガシーXMLが混在する画面でもE2Eテストを網羅し、安定したテスト実行を実現しています。 [実務示唆: AndroidアプリのE2Eテスト自動化では、UI AutomatorとEspressoを組み合わせることで、多様なUIフレームワークとシステムダイアログ操作に対応できます。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 04:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

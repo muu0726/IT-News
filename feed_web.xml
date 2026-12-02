@@ -5,90 +5,48 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:17:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:43:47 +0000</lastBuildDate>
     <item>
-      <title>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
-      <link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
-      <description>[Score: 90] ゼロからレンダリングエンジン「LibWeb」とJavaScriptエンジン「LibJS」を開発しているWebブラウザ「Ladybird」がアルファ版に到達しました。 / 元GitHub創業者らが設立した「Ladybird Browser Initiative」が開発を主導しており、既存エンジンのフォークではない点が特徴です。 / MacとLinuxで利用可能で、今後Windows版も計画されていますが、まだクラッシュする可能性があり、セキュリティ検証も呼びかけられています。 [実務示唆: 新しいWebブラウザ「Ladybird」のアルファ版をMacまたはLinux環境で試用し、そのレンダリングやJavaScript実行の互換性、パフォーマンス、潜在的な脆弱性を検証し、フィードバックを提供することを検討すべきです。] [GitHub: LadybirdBrowser/ladybird] (Source: Publickey)</description>
-      <pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
+      <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
+      <description>[Score: 95] AWSが「AWS re:Invent 2026」で、DuckDB SQLをAWS共通のデータ分析言語として採用することを発表しました。 / DuckDBは単一マシンから大規模分散処理まで対応可能になり、Amazon Athenaでは最大2倍高速化、コストも最大50%削減されます。 / 今後、Amazon EMRやAmazon Redshiftなど、多くのAWSサービスでDuckDB SQLが共通のクエリ言語として利用可能になる予定です。 [実務示唆: AWS上でのデータ分析においてDuckDB SQLの学習と活用を進めることで、複数のサービス間で一貫したクエリ記述とパフォーマンス向上が期待できる。] [GitHub: duckdb/duckdb] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 20:39:36 +0000</pubDate>
     </item>
     <item>
-      <title>さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表</title>
-      <link>https://www.publickey1.jp/blog/26/post_310.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/post_310.html</guid>
-      <description>[Score: 90] さくらインターネットは「SAKURA DEKIRU Conference 2026」で、さくらのクラウドの強化を発表しました。 / 東京リージョンに第三ゾーンを新設し、石狩・東京ともに3ゾーン体制となります。 / 物理機器を意識しない抽象化された「ネットワークスイート」や、証明書管理サービス、L7ロードバランサー、新データベーススイートなどが投入されます。 [実務示唆: さくらのクラウド利用者は、新設された東京リージョン第三ゾーンやネットワークスイートを活用し、より可用性の高いシステム構築やネットワーク管理の効率化を図りましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 26 Nov 2026 15:47:22 +0000</pubDate>
+      <title>AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</guid>
+      <description>[Score: 85] AWSは、年次イベント「AWS re:Invent 2026」で「DuckDB Scales」を発表しました。 / これは、数十から数千ものDuckDBインスタンスを使い、ペタバイト級の大容量データを分散処理する技術です。 / DuckDBのプラグインとして提供され、既存のクエリをそのまま利用し、Amazon S3などのオブジェクトストレージ上のデータを高速に分析できます。 [実務示唆: DuckDBユーザーは、将来的に大規模データ分析ワークロードをDuckDB Scalesで効率化できる可能性を考慮に入れると良いでしょう。] (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 20:36:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>ATProtoのプライベートデータプロトコルがベータ版に</title>
+      <link>https://atproto.com/blog/the-spaces-public-beta-is-now-live</link>
+      <guid isPermaLink="false">https://atproto.com/blog/the-spaces-public-beta-is-now-live</guid>
+      <description>[Score: 78] AT Protocolは、既存のソーシャルメディアプラットフォームの問題を解決するために構築され、ユーザーがオンライン体験をコントロールできるソーシャルネットワークを目指しています。 / 今回、ATProto Spacesのパブリックベータ版がリリースされ、これによりユーザーはデータを特定のグループと共有できるようになります。 / Spacesは、個人の日記から大規模なコミュニティまで、あらゆる規模のグループでのデータ共有を可能にし、選択と相互運用性の精神を新しいアプリケーションクラスにもたらします。 [実務示唆: ATProto Spacesは、プライベートなデータ共有を重視する分散型ソーシャルアプリケーション開発の新たな選択肢となり、開発者は既存のAtmosphereユーザー基盤を活用できます。] (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 19:07:37 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
-      <link>https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
-      <guid isPermaLink="false">https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
-      <description>[Score: 85] アプリケーションのモダナイゼーションを安全に進めるための「エビデンスファースト」なアプローチを提案しています。 / 既存システムの動作を検証し、回帰テストの網羅性を確保するための証拠収集の重要性を強調。 / GitHub Copilotエージェントスキルにこの手順をエンコードする方法も示唆されており、AIを活用したモダナイゼーションの可能性に言及しています。 [実務示唆: アプリケーションのモダナイゼーションに着手する際は、まず既存システムの挙動に関するエビデンスを徹底的に収集し、それを基に段階的な変更計画を立てることで、リスクを最小限に抑えましょう。] (Source: GitHub Blog)</description>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
+      <description>[Score: 72] レガシーアプリケーションを評価し、段階的なモダナイゼーションのステップを選択するための「エビデンスファースト」な手法を解説しています。 / 既存の動作を検証し、必要な変更箇所を特定するための証拠収集の重要性を強調しています。 / このプロセスをGitHub Copilotエージェントスキルとしてエンコードし、人間の判断と組み合わせる方法も提案されています。 [実務示唆: レガシーシステムのモダナイゼーションでは、まず現状の動作のエビデンスを収集し、小さなステップで検証しながら進めることでリスクを低減できる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Linuxカーネルにおける隠れたTCPスロットリングの発見</title>
-      <link>https://www.cdn77.com/blog/debugging-nginx-linux-contribution</link>
-      <guid isPermaLink="false">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</guid>
-      <description>[Score: 78] CDN77の顧客がダウンロード速度の低下を訴え、原因不明のTCPスロットリングがLinuxカーネル内で発生していることが判明しました。 / この問題は、特定の接続で速度が低下し、数時間継続した後に自然に回復するというランダムな挙動を示し、Nginxが重要な役割を果たすことが示唆されました。 / 調査の結果、LinuxカーネルのTCPスタックにおける特定の条件が、意図しない帯域制限を引き起こしていることが明らかになりました。 [実務示唆: LinuxカーネルのTCP設定、特にtcp_rmem、tcp_wmem、tcp_memだけでなく、隠れたスロットリングの可能性も考慮し、ネットワークパフォーマンス問題のデバッグ時にはカーネルレベルの挙動を深く調査するツールや手法を導入すべきです。] (Source: Hacker News)</description>
-      <pubDate>Mon, 30 Nov 2026 13:15:32 +0000</pubDate>
+      <title>管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）</title>
+      <link>https://zenn.dev/my_vision/articles/b6a59833ef2356</link>
+      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/b6a59833ef2356</guid>
+      <description>[Score: 70] 複数のブランドサイトを持つ企業が、管理画面のMarkdownプレビューと公開サイトのデザインの差異を解決した事例です。 / iframeとReactのcreatePortalを組み合わせることで、公開サイトのCSSを管理画面のプレビューに適用し、見た目を一致させました。 / これにより、レンダラや公開サイトのコードに手を加えることなく、CSSを分離しつつプレビューの正確性を向上させています。 [実務示唆: Reactとiframeを使用し、createPortalでコンポーネントを隔離することで、異なるCSS環境下でのUI表示問題を解決できます。] (Source: Zenn)</description>
+      <pubDate>Tue, 01 Dec 2026 09:30:02 +0000</pubDate>
     </item>
     <item>
-      <title>自動更新をオンにするか、リリースごとにテストするか？あなたはどちらの陣営にいますか？</title>
-      <link>https://dev.to/wbcomdesigns/auto-updates-on-or-hold-every-release-until-youve-tested-it-which-camp-are-you-in-2jdi</link>
-      <guid isPermaLink="false">https://dev.to/wbcomdesigns/auto-updates-on-or-hold-every-release-until-youve-tested-it-which-camp-are-you-in-2jdi</guid>
-      <description>[Score: 75] WordPressコミュニティで、プラグインの自動更新を有効にするか、各リリースをテストしてから更新するかという議論が再燃しています。 / 小規模サイトは更新を怠ることで既知の脆弱性に晒されやすい一方、更新がサイトを破損させるリスクも存在します。 / 記事では、自動更新のメリット（セキュリティパッチの迅速な適用）とデメリット（互換性問題によるサイト破損）の両面を提示し、それぞれの立場からの意見を紹介しています。 [実務示唆: 小規模サイトの運用者は、セキュリティリスクと運用コストを考慮し、重要なプラグインは自動更新を有効にしつつ、定期的なバックアップとステージング環境でのテストを組み合わせる運用を検討しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 30 Nov 2026 15:46:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
-      <link>https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] ドラマ「VIVANT」をパロディし、1000万ドルを1億ドルと誤送金してしまうシステムをAWS（API Gateway, Lambda, DynamoDB）とTerraformで構築する手順を解説しています。 / 誤送金の原因は、コード自体は問題なく、IAMロールの環境変数UNITの値を変更することで金額を操作するという、コード外の仕込みにあると説明されています。 / 本記事は検証用AWS環境での実施であり、セキュリティ上の脆弱性を意図的に作り出すことで、システム設計における潜在的なリスクを学ぶことを目的としています。 [実務示唆: システム開発ではコードレビューだけでなく、環境変数やIAMポリシーといったコード外の設定が意図しない脆弱性や誤動作を引き起こす可能性があるため、包括的なセキュリティレビューを徹底しましょう。] (Source: Qiita)</description>
-      <pubDate>Sun, 29 Nov 2026 04:40:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました</title>
-      <link>https://zenn.dev/bishi/articles/20261130a_article</link>
-      <guid isPermaLink="false">https://zenn.dev/bishi/articles/20261130a_article</guid>
-      <description>[Score: 72] ESP32（ESP-IDF / FreeRTOS）向けの小さなタスクフレームワーク「eava RTOS Framework for ESP32」（略称 erf）が公開されました。 / このフレームワークは、FreeRTOSのタスク・キュー・タイマの「正しい使い方」をコードと文書で示し、安定したファームウェア開発を支援します。 / タスク定義の簡素化、メッセージングの一本化、キューの確実な処理により、複雑なRTOS開発の課題を解決することを目指しています。 [実務示唆: ESP32でFreeRTOSを使用する際、このフレームワークを導入することで、タスク管理やメッセージングの複雑さを軽減し、より堅牢なファームウェア開発が可能になる。] [GitHub: bishi-eava/eava-rtos-framework] (Source: Zenn)</description>
-      <pubDate>Mon, 30 Nov 2026 11:32:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>シングルSaaSのSQLite前方移行：バージョン番号、バックアップ、自動ロールバック</title>
-      <link>https://dev.to/whjin/dan-ji-saasde-sqliteqian-xiang-qian-yi-ban-ben-hao-bei-fen-yu-zi-dong-hui-gun-3o19</link>
-      <guid isPermaLink="false">https://dev.to/whjin/dan-ji-saasde-sqliteqian-xiang-qian-yi-ban-ben-hao-bei-fen-yu-zi-dong-hui-gun-3o19</guid>
-      <description>[Score: 72] 小規模なシングルSaaSアプリケーションにおけるSQLiteのデータベースマイグレーションについて、バージョン管理、バックアップ、自動ロールバックの重要性を解説しています。 / マイグレーションは単なるSQLではなく、前置条件、原子性、ロールバックパスを持つデプロイメントアクションであると強調されています。 / SQLiteのuser_versionを使ってデータベースのバージョンを管理し、コード内のマイグレーションリストと比較して不足分のみを実行する自作のマイグレーション手法が紹介されています。 [実務示唆: SQLiteを使用する小規模アプリケーションでは、PRAGMA user_versionを活用し、各マイグレーションが冪等であることを保証することで、安全かつ自動的なデータベーススキーマ更新を実現できる。] (Source: Dev.to)</description>
-      <pubDate>Tue, 01 Dec 2026 06:05:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Flutter Webの入力補助を、もう少し快適にした話</title>
-      <link>https://zenn.dev/simplex/articles/45024f35486ac4</link>
-      <guid isPermaLink="false">https://zenn.dev/simplex/articles/45024f35486ac4</guid>
-      <description>[Score: 70] Flutter Webアプリ開発において、Safari（WebKit系ブラウザ）での日本語入力補助（下線、ハイライト）の表示ずれ問題が解説されています。 / Flutter Webの描画とDOM上のtextareaの同期ずれが原因で、入力補助の位置がずれてしまう事象が発生します。 / Flutter側とDOM側の座標や文字スタイルのわずかな差異が原因であり、その対処方法が紹介されています。 [実務示唆: Flutter Webで日本語入力を含むWebアプリを開発する際は、特にSafariでの入力補助表示に注意し、DOM要素とFlutterの描画の同期に関する潜在的な問題を検証し、必要に応じて調整を行うべきです。] (Source: Zenn)</description>
-      <pubDate>Mon, 30 Nov 2026 05:23:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>SendGrid Event Webhook で 届かなかったメールを拾う</title>
-      <link>https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd</link>
-      <guid isPermaLink="false">https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd</guid>
-      <description>[Score: 70] SendGridの送信APIが202 Acceptedを返しても、実際にメールが届かないケースがあるため、Event Webhookを利用して未達イベントを検知する仕組みが重要です。 / 記事では、AWSを利用した受信基盤の構成や、イベントの取りこぼし対策、冪等性の確保など、実際の開発で得られた知見が紹介されています。 / バウンスやDroppedなどのイベントを適切に処理し、配信履歴への反映と送信対象からの除外を行うことで、メール配信の信頼性を向上させます。 [実務示唆: SendGrid利用者はEvent Webhookを導入し、未達メールの検知と処理を自動化して配信信頼性を向上させるべきです。] (Source: Zenn)</description>
-      <pubDate>Tue, 01 Dec 2026 01:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>公開データソースからファンドの実際の保有銘柄を読み取る</title>
-      <link>https://dev.to/whjin/cong-gong-kai-shu-ju-yuan-du-chu-ji-jin-de-zhen-shi-chi-cang-2l08</link>
-      <guid isPermaLink="false">https://dev.to/whjin/cong-gong-kai-shu-ju-yuan-du-chu-ji-jin-de-zhen-shi-chi-cang-2l08</guid>
-      <description>[Score: 69] ファンドの実際の保有銘柄、比率、増減といった重要な情報を公開データソースから取得し、可視化する「FundScope」というツールについて解説しています。 / このツールは、Node.jsプロキシを介して公開された、匿名アクセス可能なデータソースから情報を取得し、安定したJSON形式に変換します。 / JSONPやHTML、GBKエンコーディングなど、多様なデータ形式に対応するための具体的な解析手法や、Refererヘッダーの重要性などの技術的詳細が説明されています。 [実務示唆: 公開されているが扱いにくいデータソースから情報を取得する際は、Node.jsプロキシを介してデータ形式の正規化、デコード、キャッシュを行うことで、安定したデータ取得と利用が可能になる。] (Source: Dev.to)</description>
-      <pubDate>Tue, 01 Dec 2026 06:04:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>サブドメインかサブパスか：製品とブログが同じドメインに共存する際のトレードオフ</title>
-      <link>https://dev.to/whjin/zi-yu-ming-huan-shi-zi-lu-jing-ge-chan-pin-yu-bo-ke-tong-yu-bing-cun-de-qu-she-1kmn</link>
-      <guid isPermaLink="false">https://dev.to/whjin/zi-yu-ming-huan-shi-zi-lu-jing-ge-chan-pin-yu-bo-ke-tong-yu-bing-cun-de-qu-she-1kmn</guid>
-      <description>[Score: 68] 製品とブログを同じドメインで運用する際に、サブドメイン（app.example.com）とサブパス（example.com/app）のどちらを選ぶべきか、そのメリットとデメリットを比較しています。 / サブドメインは設定が容易でアプリケーションが独立しやすい一方、SEOの評価が分散するデメリットがあります。 / サブパスはSEOの恩恵を受けやすいものの、リバースプロキシの設定やアプリケーションコードのパス対応が必要で、設定ミスによる問題が発生しやすいと解説されています。 [実務示唆: 製品とブログを同ドメインで運用する際は、SEOの統合を重視するならサブパス、独立性を重視するならサブドメインを選び、それぞれの設定とコード修正の複雑さを考慮して選択すべきである。] (Source: Dev.to)</description>
-      <pubDate>Tue, 01 Dec 2026 06:06:09 +0000</pubDate>
+      <title>DNSモニタリングの証拠：レコードと結果を4つのステップで保持する方法</title>
+      <link>https://dev.to/griffinhayes3461/dns-monitoring-evidence-how-to-retain-records-and-outcomes-in-4-steps-3llk</link>
+      <guid isPermaLink="false">https://dev.to/griffinhayes3461/dns-monitoring-evidence-how-to-retain-records-and-outcomes-in-4-steps-3llk</guid>
+      <description>[Score: 65] DNSモニタリングでは、DNSレコードと顧客から見える結果の両方を監視し、バージョン管理された意図と比較することが重要です。 / 変更や例外については完全なペイロードを保持し、通常の合致についてはコンパクトな要約を保持することで、証拠のフットプリントを最適化できます。 / ストレージの耐久性だけでは不十分であり、明示的なワークロードモデルに基づいて収集と保存の戦略を立てる必要があります。 [実務示唆: DNSモニタリングの証拠保持においては、すべての生データを保持するのではなく、変更点や例外に焦点を当てた効率的な記録戦略を導入し、コストと診断能力のバランスを取るべきです。] (Source: Dev.to)</description>
+      <pubDate>Wed, 02 Dec 2026 00:40:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
