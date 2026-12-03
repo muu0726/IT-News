@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:10:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:46:21 +0000</lastBuildDate>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
@@ -42,6 +42,13 @@
       <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>APIヘルスチェックとCron稼働監視を用いたゲーム配信システムの再構築</title>
+      <link>https://dev.to/sunspirevalerius59/gaming-delivery-reconstruction-using-api-healthcheck-and-cron-uptime-monitoring-1klb</link>
+      <guid isPermaLink="false">https://dev.to/sunspirevalerius59/gaming-delivery-reconstruction-using-api-healthcheck-and-cron-uptime-monitoring-1klb</guid>
+      <description>[Score: 68] ゲームの通知サービスではAPIが正常応答しても、スケジュールされた配信ワーカーが実行されていないインシデントが発生しうる。 / 可用性の結果だけでは実行漏れや配信試行後の状況を説明できないため、複数のタイムラインを追跡する必要がある。 / パブリックなエンドポイント監視、定期ジョブのハートビート監視、内部ログやメトリクスを組み合わせて障害を切り分ける。 [実務示唆: APIの生死だけでなくバックグラウンドジョブの実行状態も個別に監視し、複数のタイムラインを結合して障害検知の精度を上げましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 03 Dec 2026 21:42:29 +0000</pubDate>
+    </item>
+    <item>
       <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>
       <link>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</link>
       <guid isPermaLink="false">https://zenn.dev/mavericks/articles/e56d1c99eaeedf</guid>
@@ -61,6 +68,13 @@
       <guid isPermaLink="false">https://dev.to/hpoyrazk/custom-domain-stuck-on-pending-dns-or-ssl-how-to-find-the-missing-record-314e</guid>
       <description>[Score: 65] Gregaleドメイン診断APIにより、カスタムドメイン設定の失敗原因を特定できるようになった。 / 5つのDNSおよび証明書チェックを実行し、追加または削除すべき正確なレコードを表示する。 / 非ゼロで終了するためスクリプトへの組み込みにも対応し、プレビューとして全プランで利用可能。 [実務示唆: カスタムドメイン設定が保留中になった際は、DNSレコードとTLS証明書の検証項目を自動診断ツールで個別に確認しましょう。] (Source: Dev.to)</description>
       <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>HTTP 200の中に404が含まれる場合: フェッチパイプラインの両方のステータスの追跡</title>
+      <link>https://dev.to/ipapiio/when-http-200-contains-a-404-track-both-statuses-in-a-fetch-pipeline-3904</link>
+      <guid isPermaLink="false">https://dev.to/ipapiio/when-http-200-contains-a-404-track-both-statuses-in-a-fetch-pipeline-3904</guid>
+      <description>[Score: 65] URLフェッチャーがサイトの「見つからない」ページを正常に取得した場合でも、インジェスョンジョブはページが欠落していることを知る必要がある。 / 外側のHTTPステータスと、プロバイダーが返すソースステータスの両方をログに記録し区別することが重要である。 / ソースステータスが200であっても内容が正しいとは限らないため、特定のマーカーを確認してからページを受け入れるべきである。 [実務示唆: 外部APIやスクレイピングのフェッチ処理では、HTTPの成功ステータスだけでなくコンテンツ固有の状態やコストも同時に記録・検証しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 03 Dec 2026 21:41:58 +0000</pubDate>
     </item>
     <item>
       <title>ブラウザネイティブなCNC防音エンクロージャー・レーザー排気フード・プラズマCAD/CAMスタジオの構築</title>

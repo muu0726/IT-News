@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T06:09:23.223553+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-04T06:45:18.995606+09:00",
+  "total_count": 52,
+  "success_count": 52,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -56,7 +56,7 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 173,
+      "hatena_count": 179,
       "topic_group": 1,
       "topic_size": 2
     },
@@ -82,7 +82,7 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 34,
+      "hatena_count": 39,
       "topic_group": 1,
       "topic_size": 2
     },
@@ -166,8 +166,8 @@
       "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
       "published": "2026-12-03T18:29:02+00:00",
-      "hn_score": 151,
-      "hn_comments": 26,
+      "hn_score": 191,
+      "hn_comments": 30,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -288,6 +288,30 @@
       "hatena_count": 0
     },
     {
+      "title": "Antigravityで始めるエージェントスウォーム開発（後編）：12時間ベンチマークとagy swarm playbook",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+      "source": "Zenn",
+      "published": "2026-12-03T08:17:55+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "大規模なエージェントスウォーム開発におけるボトルネックと、それを解消するためのプラクティスについて解説しています。\nGitHubのissueを唯一の情報源（Single Source of Truth）とし、エージェントにコード作成とレビューに集中させる手法を提案しています。\nクラウドVM上で12時間・最大30体のエージェントを使った実測結果と、オープンソースのプレイブックを公開しています。",
+      "actionable_takeaway": "複数エージェントによる開発ではタスク管理を単一の情報源に集約し、git操作などを自動化脚本に任せることで効率が向上します。",
+      "tags": [
+        "AI Agents",
+        "GitHub",
+        "Development"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "エージェントを活用した実践的な開発手法と具体的な改善策が示されており、多くのエンジニアの実務に直結するため高得点です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
       "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
       "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
       "source": "Publickey",
@@ -339,12 +363,36 @@
       "is_prev_seen": true
     },
     {
+      "title": "baymuttをお試しあれ！エージェントネイティブでゼロ知識のシークレットストア",
+      "url": "https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0",
+      "source": "Dev.to",
+      "published": "2026-12-03T21:44:16+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "コーディングエージェントの並列実行が増える中で従来のシークレットマネージャーに生じる課題を解決するため、オープンソースのツールを開発した経緯を述べています。\n人間の操作を前提とした既存のパスワードマネージャーでは、複数のエージェントが並列稼働する環境で頻繁な承認プロンプトやコンテキスト不足の課題があるとしています。\nエージェントネイティブでゼロ知識のシークレットストアとして「baymutt」を提案しています。",
+      "actionable_takeaway": "複数のコーディングエージェントを並列稼働させる環境では、エージェントの権限や認証情報の管理方法を専用のツールで効率化しましょう。",
+      "tags": [
+        "Security",
+        "Coding Agents",
+        "Open Source"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "AIコーディングエージェントの普及に伴う実用的な課題に対するOSSの解決策を提示しており、実践的な価値が高いです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Prelude 9B：オープンな欧州製LLMモデル",
       "url": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "Hacker News",
       "published": "2026-12-03T17:32:51+00:00",
-      "hn_score": 492,
-      "hn_comments": 117,
+      "hn_score": 561,
+      "hn_comments": 132,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -412,6 +460,32 @@
       "analysis_status": "ok",
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Vitalik Buterin：量子緊急時に備えたハードフォークによる資金保護の仕組み",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "source": "Hacker News",
+      "published": "2026-12-03T20:15:19+00:00",
+      "hn_score": 66,
+      "hn_comments": 16,
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "量子コンピュータの登場による暗号資産の脆弱化リスクに備えた、イーサリアムのリカバリフォークの可能性を解説しています。\nアドレスと公開鍵の仕組みに基づき、トランザクション未実行のアカウントは安全である一方、署名済みアカウントはリスクに晒される点を指摘しています。\nユーザーが新しいウォレットソフトウェアをダウンロードすることで、ほとんどの資金を量子緊急時から保護できるとしています。",
+      "actionable_takeaway": "量子コンピュータの脅威に備え、将来的な耐量子署名への移行やリカバリ戦略の議論に目を通しておきましょう。",
+      "tags": [
+        "Ethereum",
+        "Quantum Computing",
+        "Cryptocurrency"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "暗号通貨業界全体に影響を与える量子耐性に関する重要な提言ですが、即時の実務的対応が必要なものではないため標準的な高めのスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -489,7 +563,31 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 87
+      "hatena_count": 95
+    },
+    {
+      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
+      "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
+      "source": "Zenn",
+      "published": "2026-12-03T02:23:44+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "カウシェ社がSlack上に常駐する「AI社員」botを内製し、カスタマーサポートなどの社内業務を肩代わりさせている取り組みについて紹介しています。\nBPOメンバーなどClaude Codeを直接使えない環境のスタッフでもAIに調査を依頼できる仕組みを構築しました。\nSaaS導入と比較して、内製によるPoCの速さやNotionマニュアルの不備発見といった副次的メリットがあったと述べています。",
+      "actionable_takeaway": "非エンジニアや外部メンバーを含むチーム向けにSlack botを内製することで、社内全体のAI活用と業務効率化を迅速に進められます。",
+      "tags": [
+        "Slack Bot",
+        "AI",
+        "Internal Tools"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 72,
+      "score_reason": "社内業務効率化のための具体的な内製事例として有益ですが、組織特有の取り組みであるため標準的な良記事の範囲内です。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "sudo権限なしでdotnetupを使って.NET SDKをインストール・更新する方法",
@@ -546,8 +644,8 @@
       "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
       "source": "Hacker News",
       "published": "2026-12-03T19:24:34+00:00",
-      "hn_score": 148,
-      "hn_comments": 55,
+      "hn_score": 198,
+      "hn_comments": 77,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -665,6 +763,54 @@
       "hatena_count": 0
     },
     {
+      "title": "Googleの2026年12月コアアップデートとAI生成サイト：その内容と確認すべきポイント",
+      "url": "https://dev.to/abdulhaseeb/googles-december-2026-core-update-and-ai-built-sites-what-it-says-and-what-to-check-7on",
+      "source": "Dev.to",
+      "published": "2026-12-03T21:44:30+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Googleが事前発表した2026年12月のコアアップデートについて、公式発表とAIコンテンツに関する噂の検証を行っています。\n今回のアップデートは検索システムの関連性や複雑な質問への理解度向上が目的であり、AI生成コンテンツやコードを直接的にペナルティ対象とするものではないと説明しています。\n一方で、生成AIを用いたスパムポリシー（スケールコンテンツ濫用）の適用については引き続き注意が必要であると述べています。",
+      "actionable_takeaway": "コアアップデートの噂に惑わされず、Googleのスパムポリシーや生成AI利用に関する公式な定義を確認してサイトを運営しましょう。",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Content"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "検索エンジンのアルゴリズム変更に関する有益な解説ですが、内容は一般的なWebマスター向けの情報に留まるため標準的なスコアです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "APIヘルスチェックとCron稼働監視を用いたゲーム配信システムの再構築",
+      "url": "https://dev.to/sunspirevalerius59/gaming-delivery-reconstruction-using-api-healthcheck-and-cron-uptime-monitoring-1klb",
+      "source": "Dev.to",
+      "published": "2026-12-03T21:42:29+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "ゲームの通知サービスではAPIが正常応答しても、スケジュールされた配信ワーカーが実行されていないインシデントが発生しうる。\n可用性の結果だけでは実行漏れや配信試行後の状況を説明できないため、複数のタイムラインを追跡する必要がある。\nパブリックなエンドポイント監視、定期ジョブのハートビート監視、内部ログやメトリクスを組み合わせて障害を切り分ける。",
+      "actionable_takeaway": "APIの生死だけでなくバックグラウンドジョブの実行状態も個別に監視し、複数のタイムラインを結合して障害検知の精度を上げましょう。",
+      "tags": [
+        "監視",
+        "インフラ",
+        "信頼性"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "実運用における監視設計の課題とアプローチを解説した実践的な内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "npm・pnpm・Bun、2026年末の自分ならどれを選ぶか",
       "url": "https://zenn.dev/mavericks/articles/e56d1c99eaeedf",
       "source": "Zenn",
@@ -718,8 +864,8 @@
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "Hacker News",
       "published": "2026-12-03T16:22:57+00:00",
-      "hn_score": 354,
-      "hn_comments": 293,
+      "hn_score": 384,
+      "hn_comments": 318,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -744,8 +890,8 @@
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
       "published": "2026-12-03T17:20:53+00:00",
-      "hn_score": 397,
-      "hn_comments": 164,
+      "hn_score": 444,
+      "hn_comments": 183,
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -809,7 +955,7 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 98
+      "hatena_count": 102
     },
     {
       "title": "カスタムドメインが保留中のDNSやSSLでスタックした時の解決策",
@@ -832,6 +978,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "RTX 4090 1枚で動作する無修正の 748B DeepSeek-v4.1-Flash",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News",
+      "published": "2026-12-03T20:30:54+00:00",
+      "hn_score": 33,
+      "hn_comments": 9,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "RTX 4090を搭載した単一のマシンでDeepSeekモデルを実行した際のパフォーマンス検証結果について述べています。\nSVGのアニメーション生成タスクにおいて、平均78.76トークン毎秒のデコード速度を記録したことを示しています。\nプロースやコーディングのリクエストなど、ワークロードの違いによる処理速度の変動についても触れられています。",
+      "actionable_takeaway": "ローカル環境でのLLM実行時は、プロンプトの長さやタスクの性質によって処理速度が大きく変動することを考慮しましょう。",
+      "tags": [
+        "AI",
+        "LLM",
+        "RTX 4090"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "ハードウェア上でのAIモデルの挙動に関する興味深い実測値ですが、限定的な検証結果のため標準的なスコアです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "HTTP 200の中に404が含まれる場合: フェッチパイプラインの両方のステータスの追跡",
+      "url": "https://dev.to/ipapiio/when-http-200-contains-a-404-track-both-statuses-in-a-fetch-pipeline-3904",
+      "source": "Dev.to",
+      "published": "2026-12-03T21:41:58+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "URLフェッチャーがサイトの「見つからない」ページを正常に取得した場合でも、インジェスョンジョブはページが欠落していることを知る必要がある。\n外側のHTTPステータスと、プロバイダーが返すソースステータスの両方をログに記録し区別することが重要である。\nソースステータスが200であっても内容が正しいとは限らないため、特定のマーカーを確認してからページを受け入れるべきである。",
+      "actionable_takeaway": "外部APIやスクレイピングのフェッチ処理では、HTTPの成功ステータスだけでなくコンテンツ固有の状態やコストも同時に記録・検証しましょう。",
+      "tags": [
+        "HTTP",
+        "Webスクレイピング",
+        "API"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 65,
+      "score_reason": "Webフェッチ処理におけるステータス管理の落とし穴と対策を論じた実用的な知識が得られる記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -976,6 +1172,30 @@
       "hatena_count": 0
     },
     {
+      "title": "決定性有限オートマトン（DFA）の解説: 5つ組、遷移の仕組み、受理の証明",
+      "url": "https://dev.to/binarydose/demystifying-deterministic-finite-automata-the-5-tuple-transition-mechanics-acceptance-proofs-3g01",
+      "source": "Dev.to",
+      "published": "2026-12-03T21:43:01+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "有限オートマトンは補助記憶を持たず現在の状態のみで記憶を保持する最も単純な計算モデルである。\nDFAは5つの要素（状態の集合、アルファベット、遷移関数、開始状態、受理状態）の順序対として形式化される。\nDFAの定義上の特徴は、すべての状態とアルファベットの組み合わせに対して次の状態が一意に決まる全域関数である点である。",
+      "actionable_takeaway": "計算機科学の基礎であるDFAの数学的定義や5つ組の構造を理解することで、文字列処理やパーサ設計の理論的背景が明確になります。",
+      "tags": [
+        "理論計算機科学",
+        "オートマトン",
+        "数学"
+      ],
+      "category": "プログラミング言語",
+      "score": 60,
+      "score_reason": "計算機科学の基礎理論に関する解説記事であり、標準的な良記事として実務的な直接の変更はないが有益な内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-04T06:45:18.995606+09:00",
+      "first_seen": "2026-12-04T06:45:18.995606+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "お前らがAIと書いた記事がクソつまらん理由。",
       "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -1020,15 +1240,15 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 115
+      "hatena_count": 117
     },
     {
       "title": "COBOL向けのLaravel風フレームワーク「Laravel for COBOL」",
       "url": "https://github.com/pihedy/laravel-cobol",
       "source": "Hacker News",
       "published": "2026-12-03T16:37:44+00:00",
-      "hn_score": 301,
-      "hn_comments": 104,
+      "hn_score": 318,
+      "hn_comments": 107,
       "body_fetched": true,
       "reading_min": 7,
       "source_basis": "body",
@@ -1075,17 +1295,18 @@
   ],
   "briefing": {
     "edition": "朝刊",
-    "generated_at": "2026-12-04T06:09:23.223553+09:00",
+    "generated_at": "2026-12-04T06:45:18.995606+09:00",
     "summary_lines": [
-      "米政府による耐量子暗号への移行勧告をAnthropicやOpenAIなどのテック大手8社が強く支持し、暗号技術の近代化が急務となっています。",
-      "AWSがPostgreSQLのデータベースブランチ機能をプレビュー公開し、オリジナルDBのコピー作成が容易になりました。",
-      "オープンなマルチモーダルMoEモデルであるMiniMax-M4や欧州製LLMの登場など、AIモデルの多様化が進んでいます。"
+      "米政府による耐量子暗号への移行勧告をAnthropicやOpenAIなど大手テック8社が強く支持し、暗号技術の近代化が急務となっています。",
+      "AWSがPostgreSQLのデータベースブランチ機能をプレビュー公開し、オリジナルDBの効率的なコピー作成が可能になりました。",
+      "MiniMax-M4やPrelude 9Bなど、オープンウェイトな最先端LLMやマルチモーダルモデルの公開が相次いでいます。"
     ],
     "focus_tags": [
-      "セキュリティ",
       "耐量子暗号",
+      "セキュリティ",
       "AI",
-      "AWS"
+      "AWS",
+      "データベース"
     ]
   }
 }

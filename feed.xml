@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:10:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:46:21 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
@@ -84,6 +84,13 @@
       <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
     </item>
     <item>
+      <title>Antigravityで始めるエージェントスウォーム開発（後編）：12時間ベンチマークとagy swarm playbook</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</link>
+      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</guid>
+      <description>[Score: 82] 大規模なエージェントスウォーム開発におけるボトルネックと、それを解消するためのプラクティスについて解説しています。 / GitHubのissueを唯一の情報源（Single Source of Truth）とし、エージェントにコード作成とレビューに集中させる手法を提案しています。 / クラウドVM上で12時間・最大30体のエージェントを使った実測結果と、オープンソースのプレイブックを公開しています。 [実務示唆: 複数エージェントによる開発ではタスク管理を単一の情報源に集約し、git操作などを自動化脚本に任せることで効率が向上します。] (Source: Zenn)</description>
+      <pubDate>Thu, 03 Dec 2026 08:17:55 +0000</pubDate>
+    </item>
+    <item>
       <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</guid>
@@ -96,6 +103,13 @@
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
       <description>[Score: 78] GitHub Copilotのコードレビュー機能が、複数の独立したAIレビューアを組み合わせることで、より多くのバグを検出し、誤検出を減らす方法を解説しています。 / Lite、Balanced、そして新しいMaxティアが、それぞれ異なるモデルとアプローチを用いてコードレビューの品質を向上させていることを説明しています。 / 特に、複数の独立したレビューアを並行して実行することで、単一の強力なモデルよりもバグ検出率が向上するメカニズムが紹介されています。 [実務示唆: GitHub Copilotのコードレビュー機能の多層化により、プロジェクトの重要度に応じてAIレビューの厳格さを選択できるようになる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>baymuttをお試しあれ！エージェントネイティブでゼロ知識のシークレットストア</title>
+      <link>https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0</link>
+      <guid isPermaLink="false">https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0</guid>
+      <description>[Score: 78] コーディングエージェントの並列実行が増える中で従来のシークレットマネージャーに生じる課題を解決するため、オープンソースのツールを開発した経緯を述べています。 / 人間の操作を前提とした既存のパスワードマネージャーでは、複数のエージェントが並列稼働する環境で頻繁な承認プロンプトやコンテキスト不足の課題があるとしています。 / エージェントネイティブでゼロ知識のシークレットストアとして「baymutt」を提案しています。 [実務示唆: 複数のコーディングエージェントを並列稼働させる環境では、エージェントの権限や認証情報の管理方法を専用のツールで効率化しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 03 Dec 2026 21:44:16 +0000</pubDate>
     </item>
     <item>
       <title>Prelude 9B：オープンな欧州製LLMモデル</title>
@@ -119,32 +133,18 @@
       <pubDate>Wed, 02 Dec 2026 22:09:49 +0000</pubDate>
     </item>
     <item>
+      <title>Vitalik Buterin：量子緊急時に備えたハードフォークによる資金保護の仕組み</title>
+      <link>https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</link>
+      <guid isPermaLink="false">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</guid>
+      <description>[Score: 75] 量子コンピュータの登場による暗号資産の脆弱化リスクに備えた、イーサリアムのリカバリフォークの可能性を解説しています。 / アドレスと公開鍵の仕組みに基づき、トランザクション未実行のアカウントは安全である一方、署名済みアカウントはリスクに晒される点を指摘しています。 / ユーザーが新しいウォレットソフトウェアをダウンロードすることで、ほとんどの資金を量子緊急時から保護できるとしています。 [実務示唆: 量子コンピュータの脅威に備え、将来的な耐量子署名への移行やリカバリ戦略の議論に目を通しておきましょう。] (Source: Hacker News)</description>
+      <pubDate>Thu, 03 Dec 2026 20:15:19 +0000</pubDate>
+    </item>
+    <item>
       <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
       <link>https://zenn.dev/noetra_techblog/articles/3a812979343f05</link>
       <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/3a812979343f05</guid>
       <description>[Score: 74] LLMの強化学習（RL）では学習の途中で崩壊が起きることがあり、その主要な要因の一つがTraining/Inference Mismatch（TIM）です。 / 学習と生成を別エンジンで行う構成において、モデルの重みが同じでも確率分布に差異が生じることがあります。 / ログ確率（logprob）の散布図や設定コードの解析により、実装上のパラメータのずれを特定し切り分けるプロセスが解説されています。 [実務示唆: LLMの強化学習で崩壊が発生した際は、学習と生成エンジン間の実装差異やパラメータ設定を調査する。] [GitHub: radixark/Megatron-Bridge] (Source: Zenn)</description>
       <pubDate>Thu, 03 Dec 2026 08:00:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
-      <description>[Score: 72] レガシーアプリケーションを評価し、段階的なモダナイゼーションのステップを選択するための「エビデンスファースト」な手法を解説しています。 / 既存の動作を検証し、必要な変更箇所を特定するための証拠収集の重要性を強調しています。 / このプロセスをGitHub Copilotエージェントスキルとしてエンコードし、人間の判断と組み合わせる方法も提案されています。 [実務示唆: レガシーシステムのモダナイゼーションでは、まず現状の動作のエビデンスを収集し、小さなステップで検証しながら進めることでリスクを低減できる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>放置サイトはMuseにまかせよう - ぼくはまちちゃん！</title>
-      <link>https://blog.hamachiya.jp/entry/muse</link>
-      <guid isPermaLink="false">https://blog.hamachiya.jp/entry/muse</guid>
-      <description>[Score: 72] 放置された古い個人サイトやサーバーの保守管理にAIエージェント「Muse」を活用している。 / MuseがSSH経由でLinuxマシンにアクセスし、コマンド実行やファイル確認を自律的に行う。 / セキュリティリスクのある古いWordPressや複数サーバーの整理を効率的に進めることができる。 [実務示唆: AIエージェントにSSH権限を安全に付与することで、放置されたサーバーの保守や整理作業を自動化できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 02 Dec 2026 08:55:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>sudo権限なしでdotnetupを使って.NET SDKをインストール・更新する方法</title>
-      <link>https://dev.to/mango7777/how-to-install-and-update-net-sdks-with-dotnetup-no-sudo-needed-2ke6</link>
-      <guid isPermaLink="false">https://dev.to/mango7777/how-to-install-and-update-net-sdks-with-dotnetup-no-sudo-needed-2ke6</guid>
-      <description>[Score: 70] MicrosoftはRustのrustupやNodeのnvmに似た.NET SDK管理ツール「dotnetup」のパブリックプレビューを公開した。 / 管理者権限不要でユーザーディレクトリ内にSDKを保持し、バージョンではなくチャネルを指定して管理できる。 / macOS、Linux、Windowsをサポートし、スクリプトを通じて手軽にインストールや初期化が可能。 [実務示唆: 複数バージョンの.NET SDKを権限なしで管理したい場合、プレビュー版のdotnetupの導入を検討してください。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
