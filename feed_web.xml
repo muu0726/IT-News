@@ -5,41 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:02:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:10:51 +0000</lastBuildDate>
     <item>
-      <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
-      <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
-      <description>[Score: 95] AWSが「AWS re:Invent 2026」で、DuckDB SQLをAWS共通のデータ分析言語として採用することを発表しました。 / DuckDBは単一マシンから大規模分散処理まで対応可能になり、Amazon Athenaでは最大2倍高速化、コストも最大50%削減されます。 / 今後、Amazon EMRやAmazon Redshiftなど、多くのAWSサービスでDuckDB SQLが共通のクエリ言語として利用可能になる予定です。 [実務示唆: AWS上でのデータ分析においてDuckDB SQLの学習と活用を進めることで、複数のサービス間で一貫したクエリ記述とパフォーマンス向上が期待できる。] [GitHub: duckdb/duckdb] (Source: Publickey)</description>
-      <pubDate>Tue, 01 Dec 2026 20:39:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
-      <link>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</guid>
-      <description>[Score: 85] AWSは、年次イベント「AWS re:Invent 2026」で「DuckDB Scales」を発表しました。 / これは、数十から数千ものDuckDBインスタンスを使い、ペタバイト級の大容量データを分散処理する技術です。 / DuckDBのプラグインとして提供され、既存のクエリをそのまま利用し、Amazon S3などのオブジェクトストレージ上のデータを高速に分析できます。 [実務示唆: DuckDBユーザーは、将来的に大規模データ分析ワークロードをDuckDB Scalesで効率化できる可能性を考慮に入れると良いでしょう。] (Source: Publickey)</description>
-      <pubDate>Tue, 01 Dec 2026 20:36:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</title>
-      <link>https://wirelesswire.jp/2026/12/95023/</link>
-      <guid isPermaLink="false">https://wirelesswire.jp/2026/12/95023/</guid>
-      <description>[Score: 75] アプリケーションが一切入っておらず、必要に応じてAIがその場でプログラムを生成・実行する実験的OS「Zero-App OS」が紹介されています。 / OSの基本機能から推論エンジン、アセンブラまでがわずか113KBのx86-64アセンブリ言語で実装されており、GPUなしの通常のCPUで動作します。 / アプリケーションがクラッシュした際の処理など、従来のOSの前提を覆す斬新なアプローチが特徴です。 [実務示唆: AIと低レイヤー技術を融合させた実験的OSの仕組みや、生成AIの新たな活用形態に注目してみましょう。] [GitHub: alesha-pro/llm.asm] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 02 Dec 2026 07:37:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHubエージェントワークフローに移行すべきCIジョブの選び方</title>
-      <link>https://dev.to/abdullah_almania_be4b69d4/which-ci-jobs-to-move-to-github-agentic-workflows-4l22</link>
-      <guid isPermaLink="false">https://dev.to/abdullah_almania_be4b69d4/which-ci-jobs-to-move-to-github-agentic-workflows-4l22</guid>
-      <description>[Score: 75] GitHub Actionsの既存リポジトリ内にあるジョブを、決定的な処理とエージェント向け処理に分類する手法を解説している。 / ビルドやテストなどの決定的処理はGitHub Actionsに残し、トリアージやCI失敗原因の調査などの読み取り・判断が必要なタスクをAgentic Workflowsに移行することを提案している。 / Copilotライセンス等が必要となる前提で、安全な初手としての課題調査への適用を勧めている。 [実務示唆: CI/CDパイプラインのうち、人間がテキストを読んで判断していたトリアージや障害調査などのタスクをAgentic Workflowsへ移行を検討する。] (Source: Dev.to)</description>
-      <pubDate>Wed, 02 Dec 2026 17:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>状態を上書きするか、操作を記録するかで変わるデータモデリング</title>
-      <link>https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</link>
-      <guid isPermaLink="false">https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</guid>
-      <description>[Score: 72] データ設計において、UPDATEで1行を上書きするCRUDベースのモデリングと、操作を1件ずつ記録するモデリングの違いを解説している。 / 見積もり機能を題材にし、要件の変更に伴って発生する経緯や証跡の保持におけるメリットとデメリットを比較している。 / データの性質や業務要件に応じて適切なモデリング手法を選択する基準を紹介している。 [実務示唆: 業務システムのデータ設計では、状態の現在値だけでなく変更の経緯が必要かどうかに応じてCRUDと履歴モデルを選択する。] (Source: Zenn)</description>
-      <pubDate>Wed, 02 Dec 2026 00:30:05 +0000</pubDate>
+      <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
+      <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awspostgresql.html</guid>
+      <description>[Score: 82] AWSはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開した。 / Gitのようにデータベースのブランチを作成でき、Copy-on-Write方式により迅速な複製と独立したエンドポイント利用が可能になる。 / TTLによる自動削除も設定可能で、多数のAIエージェントや開発者が並列でテストを行うユースケースに便利である。 [実務示唆: Aurora PostgreSQLの新ブランチ機能を活用し、AIエージェントや複数環境でのテスト用DB作成を効率化しましょう。] (Source: Publickey)</description>
+      <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -49,11 +21,53 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ブラウザタブ内の仮想カメラマン：サーバーなしで16:9を9:16に変換する</title>
-      <link>https://dev.to/pzanella/a-virtual-camera-operator-in-a-browser-tab-turning-169-into-916-with-zero-servers-lg1</link>
-      <guid isPermaLink="false">https://dev.to/pzanella/a-virtual-camera-operator-in-a-browser-tab-turning-169-into-916-with-zero-servers-lg1</guid>
-      <description>[Score: 65] ブラウザ上で動作し、サーバーやアップロードなしで16:9の動画を9:16の縦長動画にリアルタイム変換するプロジェクト「Vertix」が公開された。 / 音声・映像技術のバックグラウンドを持つ開発者が、ブラウザの限界を試すためにブラウザ単体で動作する小規模モデルとして構築した。 / デモページには複数サンプルのベンチマークモードも搭載されている。 [実務示唆: ブラウザ上でのリアルタイム動画処理やクライアントサイド技術の限界を試したい場合に、オープンソースのコードやデモを参考にできる。] [GitHub: pzanella/vertix] (Source: Dev.to)</description>
-      <pubDate>Wed, 02 Dec 2026 17:00:24 +0000</pubDate>
+      <title>放置サイトはMuseにまかせよう - ぼくはまちちゃん！</title>
+      <link>https://blog.hamachiya.jp/entry/muse</link>
+      <guid isPermaLink="false">https://blog.hamachiya.jp/entry/muse</guid>
+      <description>[Score: 72] 放置された古い個人サイトやサーバーの保守管理にAIエージェント「Muse」を活用している。 / MuseがSSH経由でLinuxマシンにアクセスし、コマンド実行やファイル確認を自律的に行う。 / セキュリティリスクのある古いWordPressや複数サーバーの整理を効率的に進めることができる。 [実務示唆: AIエージェントにSSH権限を安全に付与することで、放置されたサーバーの保守や整理作業を自動化できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 02 Dec 2026 08:55:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>NixOS 26.11「Zokor」がリリース</title>
+      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
+      <guid isPermaLink="false">https://nixos.org/blog/announcements/2026/nixos-2611/</guid>
+      <description>[Score: 68] NixOSの最新バージョンとなる「26.11 Zokor」が公開されました。 / GNOMEのバージョンアップやGCC 16への更新など、多数のパッケージとモジュールが刷新されています。 / 本リリースは2027年6月末までセキュリティアップデートが提供される予定です。 [実務示唆: NixOS環境の最新バージョンへのアップデート計画とリリースノートの変更点を確認する。] [GitHub: NixOS/nixpkgs] (Source: Hacker News)</description>
+      <pubDate>Thu, 03 Dec 2026 19:24:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>2つのシステムが在庫数を巡って競合するバグの対処法</title>
+      <link>https://dev.to/getdropflow/two-systems-both-think-they-own-your-stock-count-that-is-the-bug-520m</link>
+      <guid isPermaLink="false">https://dev.to/getdropflow/two-systems-both-think-they-own-your-stock-count-that-is-the-bug-520m</guid>
+      <description>[Score: 68] 複数のシステムが同時に在庫数を書き換えることで、手動の修正が上書きされてしまう「二重書き込み問題」について解説している。 / 同期エラーの原因はSKUの不一致や複数システムからの書き込みにあり、個別の同期は正常に見えるため原因特定が難しい。 / 調整履歴を追跡して在庫変更のソースを特定することが、この種の問題を解決するための確実な第一歩となる。 [実務示唆: 在庫同期の不整合に直面した際は、設定を触る前にまずSKUの調整履歴を確認して変更の発生源を特定しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>
+      <link>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</link>
+      <guid isPermaLink="false">https://zenn.dev/mavericks/articles/e56d1c99eaeedf</guid>
+      <description>[Score: 67] npm、pnpm、Bunの3つのパッケージマネージャーについて、近年の機能追加や特徴を比較検討しています。 / 全ツールにサプライチェーン攻撃対策としてのクールダウン機能（minimum-release-age）が導入されました。 / pnpmはバージョン12でRustに書き直され、カタログ機能やコンフリクト自動解消などチーム開発向けの利便性が高められています。 [実務示唆: プロジェクトの要件やモノレポ対応、サプライチェーン攻撃対策の観点から最適なパッケージマネージャーを選定する。] (Source: Zenn)</description>
+      <pubDate>Thu, 03 Dec 2026 07:42:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>ターミナルフロントエンド「Rex」が一般公開され誰でも利用可能に</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid isPermaLink="false">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
+      <description>[Score: 65] 待機リストが撤廃され、招待やアカウントなしで「Rex」が誰でもダウンロードできるようになりました。 / ターミナルフロントエンドと強力なマルチプレクサバックエンドを組み合わせたツールです。 / macOSアプリに加え、モバイルからの接続やLinux、Windows、FreeBSDでのサーバー運用をサポートしています。 [実務示唆: 新しいターミナル環境やマルチプレクサとしてRexの導入を検討してみる。] (Source: Hacker News)</description>
+      <pubDate>Thu, 03 Dec 2026 17:20:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>カスタムドメインが保留中のDNSやSSLでスタックした時の解決策</title>
+      <link>https://dev.to/hpoyrazk/custom-domain-stuck-on-pending-dns-or-ssl-how-to-find-the-missing-record-314e</link>
+      <guid isPermaLink="false">https://dev.to/hpoyrazk/custom-domain-stuck-on-pending-dns-or-ssl-how-to-find-the-missing-record-314e</guid>
+      <description>[Score: 65] Gregaleドメイン診断APIにより、カスタムドメイン設定の失敗原因を特定できるようになった。 / 5つのDNSおよび証明書チェックを実行し、追加または削除すべき正確なレコードを表示する。 / 非ゼロで終了するためスクリプトへの組み込みにも対応し、プレビューとして全プランで利用可能。 [実務示唆: カスタムドメイン設定が保留中になった際は、DNSレコードとTLS証明書の検証項目を自動診断ツールで個別に確認しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ブラウザネイティブなCNC防音エンクロージャー・レーザー排気フード・プラズマCAD/CAMスタジオの構築</title>
+      <link>https://dev.to/cutpathcad/engineering-a-browser-native-cnc-soundproof-enclosure-laser-fume-hood-plasma-downdraft-cadcam-3fn6</link>
+      <guid isPermaLink="false">https://dev.to/cutpathcad/engineering-a-browser-native-cnc-soundproof-enclosure-laser-fume-hood-plasma-downdraft-cadcam-3fn6</guid>
+      <description>[Score: 64] CNCルーターやレーザー加工機向けの設計・物理計算・CAMパイプラインをTypeScriptでブラウザ内に実装した。 / 音響の透過損失計算やパラメータ化された幾何学的処理、DXF出力などをサーバー通信なしで実行可能にする。 / 音響や排気の物理法則を考慮した複数のプリセットを備え、一貫したCAD/CAM環境を提供する。 [実務示唆: ブラウザ上で動作する高度なCAD/CAMや物理計算ツールを構築する際は、TypeScriptによるクライアントサイド処理の活用を検討しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 03 Dec 2026 20:59:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
