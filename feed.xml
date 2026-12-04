@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
@@ -26,6 +26,13 @@
       <guid isPermaLink="false">https://togetter.com/li/2778225</guid>
       <description>[Score: 85] Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社がポスト量子暗号への移行を求める共同声明を発表した。 / 米国政府の指針を支持し、NISTのPQC標準への移行加速を呼びかけている。 / AIの進化スピードと暗号解読のリスクを巡り、インターネットのセキュリティ基盤の将来について議論が巻き起こっている。 [実務示唆: ポスト量子暗号（PQC）への移行トレンドを注視し、将来的な暗号資産・通信プロトコルの見直しに備えましょう。] (Source: はてなブックマーク)</description>
       <pubDate>Thu, 03 Dec 2026 14:53:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChromeにおけるHTTPS接続の安全性維持に向けた取り組み</title>
+      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
+      <guid isPermaLink="false">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
+      <description>[Score: 85] Google Chromeチームは、2027年3月15日以降にECDSA P-256（secp256r1）を使用するCAキーの信頼を停止する予定です。 / 影響を受ける証明書チェーンを持つWebサイトは、P-256を使用しない新しい証明書を取得する必要があります。 / また、トラフィックを新興の攻撃から保護するためにハイブリッドML-KEM鍵合意の採用が強く推奨されています。 [実務示唆: 運用中のWebサイトの証明書チェーンを確認し、必要に応じて2027年3月までにECDSA P-256以外のCAによる証明書へ更新してください。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 05:16:56 +0000</pubDate>
     </item>
     <item>
       <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全</title>
@@ -112,6 +119,20 @@
       <pubDate>Thu, 03 Dec 2026 21:44:16 +0000</pubDate>
     </item>
     <item>
+      <title>全社のゼロトラストプロキシとSSL VPNをCloudflare Oneに移行した話</title>
+      <link>https://zenn.dev/mixi/articles/6ac0b875241771</link>
+      <guid isPermaLink="false">https://zenn.dev/mixi/articles/6ac0b875241771</guid>
+      <description>[Score: 78] MIXI社が社内で利用していたゼロトラスト製品およびSSL VPNをCloudflare One（Cloudflare Zero Trust）へ移行した事例。 / 検討から既存製品の解約・VPN装置撤去完了までに約14ヶ月を要し、検証を含めた詳細なプロセスが紹介されている。 / HTTPだけでなくSSHやRDPなどの要件も含め、マネージドな機能だけで要件を満たせることを確認して導入に至った。 [実務示唆: 社内のゼロトラスト移行やVPN廃止を検討する際は、HTTPだけでなくSSHやRDPなどのプロトコル要件も含めてマネージドサービスを評価する。] (Source: Zenn)</description>
+      <pubDate>Thu, 03 Dec 2026 22:04:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>お客様情報漏えいに関する経緯と今後の対応について（第3報）：楽天証券</title>
+      <link>https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</link>
+      <guid isPermaLink="false">https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</guid>
+      <description>[Score: 78] 楽天証券のステージング環境に対する外部からの不正アクセスによる顧客情報の漏えい事案の報告です。 / 本番データがマスキング処理されずに検証用データベースに保存されていたことが原因とされています。 / 現在はSTG環境の全停止やダークウェブの監視、リアルタイム監視の導入など再発防止策が進められています。 [実務示唆: 検証環境（ステージング環境）においても本番データを扱う際は、適切なマスキング処理を徹底しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 08:16:36 +0000</pubDate>
+    </item>
+    <item>
       <title>Prelude 9B：オープンな欧州製LLMモデル</title>
       <link>https://openeurollm.eu/blog/prelude-announcement</link>
       <guid isPermaLink="false">https://openeurollm.eu/blog/prelude-announcement</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="false">https://blog.cloudflare.com/project-quantum-leap/</guid>
       <description>[Score: 75] Cloudflareはインターネットのセキュリティを向上させるため、10年以上にわたり耐量子暗号の研究を進めてきました。 / これまでにポスト量子暗号のオープンソースコード公開やTLS対応、無料提供などを段階的に実施しています。 / Merkle Tree Certificatesなどの標準化や認証局の構築を推進し、2027年までに完全な耐量子暗号化を実現する予定です。 [実務示唆: インフラストラクチャにおける耐量子暗号化の動向を把握し、将来的なセキュリティ移行計画を準備する。] (Source: Hacker News)</description>
       <pubDate>Thu, 03 Dec 2026 12:26:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~</title>
-      <link>https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] ChatGPT dotsと音声通話を用いてAIと会話しながら開発する環境を構築している。 / 音声で指示を出すと、自作のPythonスクリプトがClaude CodeやCodexを適切に呼び出す。 / モデル選定や二重レビューを自動化し、ハンズフリーに近い形でコーディング作業を支援する。 [実務示唆: 音声対話インターフェースとAIエージェントを組み合わせることで、ハンズフリーの開発ワークフローを構築できる。] (Source: Qiita)</description>
-      <pubDate>Wed, 02 Dec 2026 22:09:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vitalik Buterin：量子緊急時に備えたハードフォークによる資金保護の仕組み</title>
-      <link>https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</link>
-      <guid isPermaLink="false">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</guid>
-      <description>[Score: 75] 量子コンピュータの登場による暗号資産の脆弱化リスクに備えた、イーサリアムのリカバリフォークの可能性を解説しています。 / アドレスと公開鍵の仕組みに基づき、トランザクション未実行のアカウントは安全である一方、署名済みアカウントはリスクに晒される点を指摘しています。 / ユーザーが新しいウォレットソフトウェアをダウンロードすることで、ほとんどの資金を量子緊急時から保護できるとしています。 [実務示唆: 量子コンピュータの脅威に備え、将来的な耐量子署名への移行やリカバリ戦略の議論に目を通しておきましょう。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 20:15:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
-      <link>https://zenn.dev/noetra_techblog/articles/3a812979343f05</link>
-      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/3a812979343f05</guid>
-      <description>[Score: 74] LLMの強化学習（RL）では学習の途中で崩壊が起きることがあり、その主要な要因の一つがTraining/Inference Mismatch（TIM）です。 / 学習と生成を別エンジンで行う構成において、モデルの重みが同じでも確率分布に差異が生じることがあります。 / ログ確率（logprob）の散布図や設定コードの解析により、実装上のパラメータのずれを特定し切り分けるプロセスが解説されています。 [実務示唆: LLMの強化学習で崩壊が発生した際は、学習と生成エンジン間の実装差異やパラメータ設定を調査する。] [GitHub: radixark/Megatron-Bridge] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 08:00:33 +0000</pubDate>
     </item>
   </channel>
 </rss>

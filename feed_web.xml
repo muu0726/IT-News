@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awspostgresql.html</guid>
       <description>[Score: 82] AWSはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開した。 / Gitのようにデータベースのブランチを作成でき、Copy-on-Write方式により迅速な複製と独立したエンドポイント利用が可能になる。 / TTLによる自動削除も設定可能で、多数のAIエージェントや開発者が並列でテストを行うユースケースに便利である。 [実務示唆: Aurora PostgreSQLの新ブランチ機能を活用し、AIエージェントや複数環境でのテスト用DB作成を効率化しましょう。] (Source: Publickey)</description>
       <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Podのメモリについてはrequests = limitsにしろって偉い人が言ってました</title>
+      <link>https://zenn.dev/ntk221/articles/7ee645d6176432</link>
+      <guid isPermaLink="false">https://zenn.dev/ntk221/articles/7ee645d6176432</guid>
+      <description>[Score: 75] KubernetesにおけるPodのメモリリソース設定において、requestsとlimitsの値を常に一致させるべき理由を解説した記事。 / Kubernetesのスケジューラーは実際のノード使用量ではなくrequestsの合計値に基づいて配置を決定する仕組みになっている。 / limitsをrequestsより大きく設定した際のリスクや、ノード共有環境におけるリソース競合の問題点について解説されている。 [実務示唆: KubernetesでPodを安定稼働させるため、メモリのrequestsとlimitsは常に同値に設定する運用を徹底する。] (Source: Zenn)</description>
+      <pubDate>Thu, 03 Dec 2026 22:00:07 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -26,6 +33,13 @@
       <guid isPermaLink="false">https://blog.hamachiya.jp/entry/muse</guid>
       <description>[Score: 72] 放置された古い個人サイトやサーバーの保守管理にAIエージェント「Muse」を活用している。 / MuseがSSH経由でLinuxマシンにアクセスし、コマンド実行やファイル確認を自律的に行う。 / セキュリティリスクのある古いWordPressや複数サーバーの整理を効率的に進めることができる。 [実務示唆: AIエージェントにSSH権限を安全に付与することで、放置されたサーバーの保守や整理作業を自動化できる。] (Source: はてなブックマーク)</description>
       <pubDate>Wed, 02 Dec 2026 08:55:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memtest86+ v9.10リリース：マルチソケットサーバー向けNUMAサポートを追加</title>
+      <link>https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</link>
+      <guid isPermaLink="false">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</guid>
+      <description>[Score: 72] Memtest86+ v9.10がリリースされ、マルチソケットおよびマルチノードサーバー向けにNUMAサポートが追加された。 / これにより一部環境では最大2倍の高速化を実現し、古いCPUや最新のAMD製CPUにおけるECCサポートも強化された。 / ARM64やUSBコードのバグ修正が行われ、WindowsインストーラーにはEV Authenticode署名が適用されている。 [実務示唆: マルチソケットサーバーでメモリテストを実施する際は、NUMAサポートが追加されたMemtest86+ v9.10の利用を検討する。] [GitHub: memtest86plus/memtest86plus] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 04:17:06 +0000</pubDate>
     </item>
     <item>
       <title>NixOS 26.11「Zokor」がリリース</title>
@@ -47,6 +61,13 @@
       <guid isPermaLink="false">https://dev.to/sunspirevalerius59/gaming-delivery-reconstruction-using-api-healthcheck-and-cron-uptime-monitoring-1klb</guid>
       <description>[Score: 68] ゲームの通知サービスではAPIが正常応答しても、スケジュールされた配信ワーカーが実行されていないインシデントが発生しうる。 / 可用性の結果だけでは実行漏れや配信試行後の状況を説明できないため、複数のタイムラインを追跡する必要がある。 / パブリックなエンドポイント監視、定期ジョブのハートビート監視、内部ログやメトリクスを組み合わせて障害を切り分ける。 [実務示唆: APIの生死だけでなくバックグラウンドジョブの実行状態も個別に監視し、複数のタイムラインを結合して障害検知の精度を上げましょう。] (Source: Dev.to)</description>
       <pubDate>Thu, 03 Dec 2026 21:42:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>スレッドのないOS：アクターモデルの採用</title>
+      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
+      <guid isPermaLink="false">https://www.timdbg.com/posts/dbgos-actor-model/</guid>
+      <description>[Score: 68] DbgOSという独自のOSをRustでスクラッチから開発している著者が、コンリレンシー処理のデザインについて解説しています。 / 共有状態を完全に排除するため、1973年に提唱されたアクターモデルを採用しています。 / 各アクターは独立して動作し、メールボックスを通じてメッセージパッシングのみでデータをやり取りします。 [実務示唆: 共有状態によるバグを防ぐ設計手法として、メッセージパッシングベースのアクターモデルの採用を検討してみましょう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 09:34:13 +0000</pubDate>
     </item>
     <item>
       <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>

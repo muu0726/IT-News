@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
@@ -63,6 +63,13 @@
       <pubDate>Wed, 02 Dec 2026 22:09:49 +0000</pubDate>
     </item>
     <item>
+      <title>Claude CodeとObsidianの連携：公式コネクターの解説</title>
+      <link>https://dev.to/joancomadran/connect-claude-code-to-obsidian-the-official-connector-4365</link>
+      <guid isPermaLink="false">https://dev.to/joancomadran/connect-claude-code-to-obsidian-the-official-connector-4365</guid>
+      <description>[Score: 75] Obsidianが発表した公式コネクターによるClaude Code連携の手順を解説。 / 本機能はMCPサーバーではなく、オープンソースのAgent Skills（obsidianmd/obsidian-skills）を使用。 / マークダウン形式のフォルダ構造を活かしたノートの読み書きやCLI・ヘッドレス機能の拡張が可能。 [実務示唆: 公式リポジトリからプラグインを追加して、Claude CodeとObsidianの連携を試してみましょう。] [GitHub: obsidianmd/obsidian-skills] (Source: Dev.to)</description>
+      <pubDate>Fri, 04 Dec 2026 10:40:40 +0000</pubDate>
+    </item>
+    <item>
       <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
       <link>https://zenn.dev/noetra_techblog/articles/3a812979343f05</link>
       <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/3a812979343f05</guid>
@@ -91,25 +98,18 @@
       <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>オープンウェイトモデルは最先端からどれほど遅れているのか</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
-      <description>[Score: 65] プロプライエタリな最先端モデルとオープンウェイトモデルの性能差の推移に関する分析が公開されました。 / Artificial Analysisの進捗インデックスを用い、各オープンウェイトモデルのリリース時の遅延を測定しています。 / 主要なオープンウェイトモデルは、公開時点で最先端モデルからおよそ2〜6ヶ月の遅延があることが示されています。 [実務示唆: オープンウェイトモデル採用時の性能ギャップを考慮し、ユースケースに応じたモデル選定を行う。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
+      <title>ビッグテックを辞めてAIを使ったプロダクト開発に挑んだ話</title>
+      <link>https://drawsolve.com/blog/building-with-ai</link>
+      <guid isPermaLink="false">https://drawsolve.com/blog/building-with-ai</guid>
+      <description>[Score: 68] 大規模テック企業のプロダクトデザイン職を辞め、AIを活用したエンジニアリング計算ツールを開発した体験談。 / AIエージェントの強みと弱みを深く理解し、過剰な複雑性を排して根本的な原因解決に導く重要性を学んだ。 / 5ヶ月間に及ぶ100時間超の週労働を経て、手書きのスケッチから数分で計算を行えるDrawSolveをローンチした。 [実務示唆: AIエージェントに複雑な処理を任せる際は、過剰な複雑性を排除し、常に根本的な原因解決へ向けて人間が方向付けを行うこと。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 00:55:48 +0000</pubDate>
     </item>
     <item>
-      <title>Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition</title>
-      <link>https://zenn.dev/rktm/articles/bc8bcc604d431c</link>
-      <guid isPermaLink="false">https://zenn.dev/rktm/articles/bc8bcc604d431c</guid>
-      <description>[Score: 65] GoogleのGemma 4を用いた開発者エージェントの性能を競うKaggleコンペティションの参加レポートと上位解法の共有です。 / 課題はSWE-bench形式で、限られた時間と環境の中でコードの読み込みや編集、テスト実行を自律的に行う必要があります。 / 設定ファイル（ADK形式）やプロンプト、LoRAアダプターの調整が求められる高難度のコンペティションです。 [実務示唆: コーディングエージェントのベンチマークや限られた計算資源での最適化手法の知見をコンペの事例から学ぶ。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 07:57:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>RTX 4090 1枚で動作する無修正の 748B DeepSeek-v4.1-Flash</title>
-      <link>https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</link>
-      <guid isPermaLink="false">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</guid>
-      <description>[Score: 65] RTX 4090を搭載した単一のマシンでDeepSeekモデルを実行した際のパフォーマンス検証結果について述べています。 / SVGのアニメーション生成タスクにおいて、平均78.76トークン毎秒のデコード速度を記録したことを示しています。 / プロースやコーディングのリクエストなど、ワークロードの違いによる処理速度の変動についても触れられています。 [実務示唆: ローカル環境でのLLM実行時は、プロンプトの長さやタスクの性質によって処理速度が大きく変動することを考慮しましょう。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 20:30:54 +0000</pubDate>
+      <title>AIエージェントの限界は「頼む側の野心」</title>
+      <link>https://www.techno-edge.net/article/2026/12/04/5897.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/04/5897.html</guid>
+      <description>[Score: 68] Claude Code開発者Addy Osmani氏が、AIエージェントに課せる仕事の大きさは人間側の見積もり次第であると主張した。 / AIの実装速度を上げるよりも、検証・決定・停止の工程がボトルネックになると指摘。 / 大きなゴールと制約を与えることで、10倍の検証済み生産を目指すべきと提案した。 [実務示唆: AIエージェントを活用する際は、細かい手順ではなく大きなゴールと明確な制約を設定し、検証工程を重視することが重要です。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 00:54:52 +0000</pubDate>
     </item>
   </channel>
 </rss>

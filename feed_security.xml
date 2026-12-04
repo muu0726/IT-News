@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
     <item>
       <title>「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」</title>
       <link>https://www.itmedia.co.jp/news/article/2612/03/2000003702/</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://togetter.com/li/2778225</guid>
       <description>[Score: 85] Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社がポスト量子暗号への移行を求める共同声明を発表した。 / 米国政府の指針を支持し、NISTのPQC標準への移行加速を呼びかけている。 / AIの進化スピードと暗号解読のリスクを巡り、インターネットのセキュリティ基盤の将来について議論が巻き起こっている。 [実務示唆: ポスト量子暗号（PQC）への移行トレンドを注視し、将来的な暗号資産・通信プロトコルの見直しに備えましょう。] (Source: はてなブックマーク)</description>
       <pubDate>Thu, 03 Dec 2026 14:53:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChromeにおけるHTTPS接続の安全性維持に向けた取り組み</title>
+      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
+      <guid isPermaLink="false">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
+      <description>[Score: 85] Google Chromeチームは、2027年3月15日以降にECDSA P-256（secp256r1）を使用するCAキーの信頼を停止する予定です。 / 影響を受ける証明書チェーンを持つWebサイトは、P-256を使用しない新しい証明書を取得する必要があります。 / また、トラフィックを新興の攻撃から保護するためにハイブリッドML-KEM鍵合意の採用が強く推奨されています。 [実務示唆: 運用中のWebサイトの証明書チェーンを確認し、必要に応じて2027年3月までにECDSA P-256以外のCAによる証明書へ更新してください。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 05:16:56 +0000</pubDate>
     </item>
     <item>
       <title>プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している</title>
@@ -56,6 +63,20 @@
       <pubDate>Thu, 03 Dec 2026 21:44:16 +0000</pubDate>
     </item>
     <item>
+      <title>全社のゼロトラストプロキシとSSL VPNをCloudflare Oneに移行した話</title>
+      <link>https://zenn.dev/mixi/articles/6ac0b875241771</link>
+      <guid isPermaLink="false">https://zenn.dev/mixi/articles/6ac0b875241771</guid>
+      <description>[Score: 78] MIXI社が社内で利用していたゼロトラスト製品およびSSL VPNをCloudflare One（Cloudflare Zero Trust）へ移行した事例。 / 検討から既存製品の解約・VPN装置撤去完了までに約14ヶ月を要し、検証を含めた詳細なプロセスが紹介されている。 / HTTPだけでなくSSHやRDPなどの要件も含め、マネージドな機能だけで要件を満たせることを確認して導入に至った。 [実務示唆: 社内のゼロトラスト移行やVPN廃止を検討する際は、HTTPだけでなくSSHやRDPなどのプロトコル要件も含めてマネージドサービスを評価する。] (Source: Zenn)</description>
+      <pubDate>Thu, 03 Dec 2026 22:04:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>お客様情報漏えいに関する経緯と今後の対応について（第3報）：楽天証券</title>
+      <link>https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</link>
+      <guid isPermaLink="false">https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</guid>
+      <description>[Score: 78] 楽天証券のステージング環境に対する外部からの不正アクセスによる顧客情報の漏えい事案の報告です。 / 本番データがマスキング処理されずに検証用データベースに保存されていたことが原因とされています。 / 現在はSTG環境の全停止やダークウェブの監視、リアルタイム監視の導入など再発防止策が進められています。 [実務示唆: 検証環境（ステージング環境）においても本番データを扱う際は、適切なマスキング処理を徹底しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 08:16:36 +0000</pubDate>
+    </item>
+    <item>
       <title>Cloudflareは2027年までに完全な耐量子暗号へ移行へ</title>
       <link>https://blog.cloudflare.com/project-quantum-leap/</link>
       <guid isPermaLink="false">https://blog.cloudflare.com/project-quantum-leap/</guid>
@@ -70,11 +91,25 @@
       <pubDate>Thu, 03 Dec 2026 20:15:19 +0000</pubDate>
     </item>
     <item>
-      <title>【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261203de85590</link>
-      <guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261203de85590</guid>
-      <description>[Score: 65] 企業や団体への不正アクセスによる個人情報の漏えい事案が相次いで発生している。 / NHKニュースでは、情報漏えいを公表した組織の一覧を随時更新してまとめて掲載している。 / 個人情報が漏えいした際のリスクや注意すべき対策についても併せて解説されている。 (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 03 Dec 2026 10:23:30 +0000</pubDate>
+      <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
+      <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] 教育用Spring Bootアプリ「EasyBuggy Boot」と関連書籍についての紹介記事です。 / 古典的な脆弱性だけでなく、生成AI関連のプロンプトインジェクションやAIエージェントの活用法も扱っています。 / 実際に攻撃者の立場に立って検証を行うことで、脆弱性への理解と対策を深く学べる内容になっています。 [実務示唆: 教育用アプリを活用して実際に攻撃を体験することで、実践的な脆弱性への理解と対策スキルが向上します。] [GitHub: easybuggy/easybuggy] (Source: Qiita)</description>
+      <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>偽のAcrossbridgeサイトを承認した後：取り消すか移動するか？</title>
+      <link>https://dev.to/jerome_barton/after-approving-a-fake-acrossbridge-site-revoke-or-move-31i0</link>
+      <guid isPermaLink="false">https://dev.to/jerome_barton/after-approving-a-fake-acrossbridge-site-revoke-or-move-31i0</guid>
+      <description>[Score: 70] 偽のAcrossbridgeサイトでトークン許可を承認した場合、キーが安全であれば許可を取り消す。 / キーが危険にさらされている場合は残り資産を新しいウォレットへ移動する。 / 取引・署名記録を確認し、許可が無効化されたことを確認して作業を完了する。 [実務示唆: 偽サイトで承認したトークンは、まず許可を取り消し、キーが危険な場合は資産を安全なウォレットへ移動する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 04 Dec 2026 10:40:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応</title>
+      <link>https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps</link>
+      <guid isPermaLink="false">https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps</guid>
+      <description>[Score: 68] OSSライブラリに脆弱性が発見された際にエンジニアが確認すべき基本事項について解説しています。 / CVE、CWE、CVSSといった脆弱性を評価・特定するための国際的な標準知識を整理しています。 / 日頃から利用しているオープンソースソフトウェアのリスク管理と能動的な対応の重要性を説いています。 [実務示唆: ライブラリの脆弱性対応では、CVEやCVSSなどの基礎知識を押さえ、能動的にリスクを評価することが重要です。] (Source: Zenn)</description>
+      <pubDate>Thu, 03 Dec 2026 15:00:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
