@@ -5,27 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:46:27 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</guid>
       <description>[Score: 92] AWSが年次イベント「AWS re:Invent 2026」で、独自開発のオープンウェイトモデル「Amazon Ergo」を発表しました。 / Amazon Ergoはソフトウェア開発やAIエージェント向けに最適化され、Hugging Faceから無料でダウンロード可能です。 / AWSのベンチマークでは、高速かつ低コストで、既存のオープンウェイトモデルを上回り、クローズドモデルにも匹敵する性能を示しています。 [実務示唆: ソフトウェア開発やAIエージェントの推論モデルとしてAmazon Ergoの導入を検討し、高速かつ低コストなAIアプリケーション開発に活用できる。] (Source: Publickey)</description>
       <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全</title>
-      <link>https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 82] 「RAGは死んだ」という言説に反し、2026年には新しいRAG手法が多様に登場していることを紹介しています。 / 記事では、質問と意味が似ているデータを探す系統、エンティティのつながりをグラフにする系統、LLMに検索を任せる系統の3つの主要なRAG系統と、それぞれの具体的な手法が解説されています。 / キーワード検索とベクトル検索の組み合わせや、知識グラフを活用したGraphRAG、Agentic RAGなどが挙げられています。 [実務示唆: 最新のRAG手法を理解し、プロジェクトの要件に合わせて適切なRAGアーキテクチャを選択・実装することで、LLMアプリケーションの性能を向上させることができます。] (Source: Qiita)</description>
-      <pubDate>Mon, 30 Nov 2026 22:04:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model</title>
-      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <guid isPermaLink="false">https://github.com/MiniMax-AI/MiniMax-M4</guid>
-      <description>[Score: 82] MiniMax-M4は、2.74兆の総パラメータと66Bのアクティブパラメータを持つオープンウェイトのマルチモーダルMoEモデルです。 / ハードウェア効率を最大化し、MSA2やMFlashKVを用いてKVキャッシュをSSDにオフロードする機能を備えています。 / 長文のコーディングやエージェントタスクにおいて高い推論スループットと競争力のあるパフォーマンスを発揮します。 [実務示唆: 大規模なMoEモデルやマルチモーダルタスクの展開においてハードウェア効率とメモリ制約の対策を確認する。] [GitHub: MiniMax-AI/MiniMax-M4] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 15:52:34 +0000</pubDate>
     </item>
     <item>
       <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
@@ -35,13 +21,6 @@
       <pubDate>Thu, 03 Dec 2026 15:29:28 +0000</pubDate>
     </item>
     <item>
-      <title>Antigravityで始めるエージェントスウォーム開発（後編）：12時間ベンチマークとagy swarm playbook</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</link>
-      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</guid>
-      <description>[Score: 82] 大規模なエージェントスウォーム開発におけるボトルネックと、それを解消するためのプラクティスについて解説しています。 / GitHubのissueを唯一の情報源（Single Source of Truth）とし、エージェントにコード作成とレビューに集中させる手法を提案しています。 / クラウドVM上で12時間・最大30体のエージェントを使った実測結果と、オープンソースのプレイブックを公開しています。 [実務示唆: 複数エージェントによる開発ではタスク管理を単一の情報源に集約し、git操作などを自動化脚本に任せることで効率が向上します。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 08:17:55 +0000</pubDate>
-    </item>
-    <item>
       <title>より多くのエージェント、より少ない死角：GitHub Copilotコードレビューの内部</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
@@ -49,32 +28,18 @@
       <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>Prelude 9B：オープンな欧州製LLMモデル</title>
-      <link>https://openeurollm.eu/blog/prelude-announcement</link>
-      <guid isPermaLink="false">https://openeurollm.eu/blog/prelude-announcement</guid>
-      <description>[Score: 75] OpenEuroLLMコンソーシアムが初の公式モデル「Prelude 9B」を発表しました。 / Qwen 3アーキテクチャをベースにし、欧州のスーパーコンピュータ上で多様な言語データを学習しています。 / コードやトレーニングデータを含むすべての構成要素がApache 2.0ライセンスの下で公開されています。 [実務示唆: オープンなマルチリンガルLLMの選択肢として、多言語対応や学習データ構成を確認する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 17:32:51 +0000</pubDate>
+      <title>フロンティアモデルのペース配分に向けたモデル能力の測定</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <description>[Score: 75] Anthropicの共同創業者兼チーフサイエンスオフィサーが、プレトレーニングの損失トレンドについてのデータを公開しました。 / AIの整合性に関する不確実性から、人間の監督なしでの再帰的自己改善を回避する必要性を論じています。 / 損失（ロス）を指標として利用することの利点と3つの欠点について詳しく解説しています。 [実務示唆: フロンティアAIモデルの開発ペース制御において損失メトリクスを評価基準に含める検討を行う。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 19:32:35 +0000</pubDate>
     </item>
     <item>
-      <title>dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~</title>
-      <link>https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] ChatGPT dotsと音声通話を用いてAIと会話しながら開発する環境を構築している。 / 音声で指示を出すと、自作のPythonスクリプトがClaude CodeやCodexを適切に呼び出す。 / モデル選定や二重レビューを自動化し、ハンズフリーに近い形でコーディング作業を支援する。 [実務示唆: 音声対話インターフェースとAIエージェントを組み合わせることで、ハンズフリーの開発ワークフローを構築できる。] (Source: Qiita)</description>
-      <pubDate>Wed, 02 Dec 2026 22:09:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude CodeとObsidianの連携：公式コネクターの解説</title>
-      <link>https://dev.to/joancomadran/connect-claude-code-to-obsidian-the-official-connector-4365</link>
-      <guid isPermaLink="false">https://dev.to/joancomadran/connect-claude-code-to-obsidian-the-official-connector-4365</guid>
-      <description>[Score: 75] Obsidianが発表した公式コネクターによるClaude Code連携の手順を解説。 / 本機能はMCPサーバーではなく、オープンソースのAgent Skills（obsidianmd/obsidian-skills）を使用。 / マークダウン形式のフォルダ構造を活かしたノートの読み書きやCLI・ヘッドレス機能の拡張が可能。 [実務示唆: 公式リポジトリからプラグインを追加して、Claude CodeとObsidianの連携を試してみましょう。] [GitHub: obsidianmd/obsidian-skills] (Source: Dev.to)</description>
-      <pubDate>Fri, 04 Dec 2026 10:40:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
-      <link>https://zenn.dev/noetra_techblog/articles/3a812979343f05</link>
-      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/3a812979343f05</guid>
-      <description>[Score: 74] LLMの強化学習（RL）では学習の途中で崩壊が起きることがあり、その主要な要因の一つがTraining/Inference Mismatch（TIM）です。 / 学習と生成を別エンジンで行う構成において、モデルの重みが同じでも確率分布に差異が生じることがあります。 / ログ確率（logprob）の散布図や設定コードの解析により、実装上のパラメータのずれを特定し切り分けるプロセスが解説されています。 [実務示唆: LLMの強化学習で崩壊が発生した際は、学習と生成エンジン間の実装差異やパラメータ設定を調査する。] [GitHub: radixark/Megatron-Bridge] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 08:00:33 +0000</pubDate>
+      <title>コーディングエージェントのハーネスは自作せよ</title>
+      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
+      <guid isPermaLink="false">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
+      <description>[Score: 72] 既存の有名なコーディングエージェントのハーネスをそのまま使うのではなく、自作すべき理由について論じています。 / データエンジニアリングや技術スタックの個別性を考慮したハーネスを構築することが生産性向上につながります。 / 基盤モデルの進化に伴い、ハーネス自体の設計とエンジニアのスキルの重要性が高まると指摘しています。 [実務示唆: 自社の技術スタックや個別要件に合わせてコーディングエージェント用のハーネスを内製する。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
     <item>
       <title>AI時代の遊びの芸術</title>
@@ -84,32 +49,53 @@
       <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</link>
-      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</guid>
-      <description>[Score: 68] 1対1のチャットや単体エージェントの限界を超えるため、複数のコーディングエージェントをチームとして動かすスウォーム開発が注目されています。 / Google Antigravityは、まとめ役とワーカーを1行のコマンドで立ち上げる/swarm機能を備えたエージェント型環境です。 / 大規模なアプリ開発において、開発者が単一コンソールの監視から抜け出し、全体を統率するフロー状態を維持するのに役立ちます。 [実務示唆: 複数のコーディングエージェントを並行活用するスウォーム開発を取り入れ、大規模なタスク処理効率を高める。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 08:17:22 +0000</pubDate>
+      <title>Claudeは依然として古いジェイルブレイクの脆弱性を回避できない</title>
+      <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
+      <guid isPermaLink="false">https://spectrum.ieee.org/anthropic-ipo-security</guid>
+      <description>[Score: 68] AI研究者がアンソロピックのチャットボットにおけるセキュリティ対策の課題を指摘している。 / 過去に見つかったジェイルブレイク手法によって、危険な情報の出力を防ぐ保護バイパスが可能であるという。 / 同社は責任あるAI企業を標榜しているが、セキュリティ対策の現状に懸念が示されている。 [実務示唆: AIモデルの安全性を評価する際は、既知のジェイルブレイク手法に対する耐性を継続的に確認すべきである。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 18:03:19 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントにコミットのタイミングを任せてはいけない</title>
-      <link>https://dev.to/ianwieds/your-ai-agent-should-not-decide-when-to-commit-2403</link>
-      <guid isPermaLink="false">https://dev.to/ianwieds/your-ai-agent-should-not-decide-when-to-commit-2403</guid>
-      <description>[Score: 68] AI開発ワークフローでの誤った自動コミットを防ぐため、カスタムツールにルールを導入した。 / メッセージ内の特定のオーダー語を解析し、明示的な許可がない限りコミットやプッシュを拒否する。 / これにより、エージェントが勝手に作業を完了と判断してコードを送信するリスクを排除している。 [実務示唆: AIエージェントによる自動コミットやプッシュは誤動作の原因になるため、明示的な許可要件をワークフローに組み込みましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+      <title>2つの世界、1つの時間エンジン：Kiro IDEとKiro CrewでENTROPYを構築する</title>
+      <link>https://dev.to/ashita_phulwani_bd15426fc/two-worlds-one-temporal-engine-building-entropy-with-kiro-ide-and-kiro-crew-535b</link>
+      <guid isPermaLink="false">https://dev.to/ashita_phulwani_bd15426fc/two-worlds-one-temporal-engine-building-entropy-with-kiro-ide-and-kiro-crew-535b</guid>
+      <description>[Score: 58] ハッカソン向けに、時間の経過やタスク、サブスクリプションの未了を視覚化するアプリケーション「ENTROPY」を開発した。 / Kiro IDEやKiro Crewを用いて、2つの異なる世界を1つの再利用可能な基盤上で構築している。 / 開発過程での失敗やプロパティテストを通じて得られた知見について語られている。 [実務示唆: AIを活用した開発 IDEを用いる際は、仕様の検証やプロパティテストを組み込むことが重要です。] (Source: Dev.to)</description>
+      <pubDate>Fri, 04 Dec 2026 21:41:22 +0000</pubDate>
     </item>
     <item>
-      <title>ビッグテックを辞めてAIを使ったプロダクト開発に挑んだ話</title>
-      <link>https://drawsolve.com/blog/building-with-ai</link>
-      <guid isPermaLink="false">https://drawsolve.com/blog/building-with-ai</guid>
-      <description>[Score: 68] 大規模テック企業のプロダクトデザイン職を辞め、AIを活用したエンジニアリング計算ツールを開発した体験談。 / AIエージェントの強みと弱みを深く理解し、過剰な複雑性を排して根本的な原因解決に導く重要性を学んだ。 / 5ヶ月間に及ぶ100時間超の週労働を経て、手書きのスケッチから数分で計算を行えるDrawSolveをローンチした。 [実務示唆: AIエージェントに複雑な処理を任せる際は、過剰な複雑性を排除し、常に根本的な原因解決へ向けて人間が方向付けを行うこと。] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 00:55:48 +0000</pubDate>
+      <title>世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？</title>
+      <link>https://togetter.com/li/2778513</link>
+      <guid isPermaLink="false">https://togetter.com/li/2778513</guid>
+      <description>[Score: 55] 生成AIの急速な発展により理系学習や研究の価値について議論された内容のまとめです。 / AIが人間の能力を超える中で、学習や研究の道に進む意味やモチベーションの保ち方が話題になっています。 / 技術者としての人間性や、AIを作る側に回るアプローチなど多様な意見が交わされています。 [実務示唆: 生成AIの普及が進む現代において、人間の研究活動や学びの意義についての考察を深めるきっかけになります。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 06:57:40 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントの限界は「頼む側の野心」</title>
-      <link>https://www.techno-edge.net/article/2026/12/04/5897.html</link>
-      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/04/5897.html</guid>
-      <description>[Score: 68] Claude Code開発者Addy Osmani氏が、AIエージェントに課せる仕事の大きさは人間側の見積もり次第であると主張した。 / AIの実装速度を上げるよりも、検証・決定・停止の工程がボトルネックになると指摘。 / 大きなゴールと制約を与えることで、10倍の検証済み生産を目指すべきと提案した。 [実務示唆: AIエージェントを活用する際は、細かい手順ではなく大きなゴールと明確な制約を設定し、検証工程を重視することが重要です。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 00:54:52 +0000</pubDate>
+      <title>AIと人間の数学への貢献における知識圧縮と再利用</title>
+      <link>https://arxiv.org/abs/2612.04372</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04372</guid>
+      <description>[Score: 45] arXivLabsのフレームワークを通じて共有された研究プレプリントのページ。 / オープンネスやコミュニティ、プライバシーの価値観に焦点を当てている。 / 詳細は本文ではなくarXivLabsの紹介プラットフォームに関する記述となっている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>普遍的アライメントの不可能性：何を犠牲にすべきか？</title>
+      <link>https://arxiv.org/abs/2612.04420</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04420</guid>
+      <description>[Score: 45] arXivLabsのフレームワークを通じて共有された研究プレプリントのページ。 / オープンネスやコミュニティ、プライバシーの価値観に焦点を当てている。 / 詳細は本文ではなくarXivLabsの紹介プラットフォームに関する記述となっている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SKILLTIDE：進化するスキルを用いたTencent機械学習プラットフォームエージェントの管理</title>
+      <link>https://arxiv.org/abs/2612.04441</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04441</guid>
+      <description>[Score: 45] arXivLabsのフレームワークを通じて共有された研究プレプリントのページ。 / オープンネスやコミュニティ、プライバシーの価値観に焦点を当てている。 / 詳細は本文ではなくarXivLabsの紹介プラットフォームに関する記述となっている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ORGWorld：現実的な企業環境における協調的な同僚としてのAIエージェントのベンチマーク</title>
+      <link>https://arxiv.org/abs/2612.04464</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04464</guid>
+      <description>[Score: 45] arXivLabsのフレームワークを通じて共有された研究プレプリントのページ。 / オープンネスやコミュニティ、プライバシーの価値観に焦点を当てている。 / 詳細は本文ではなくarXivLabsの紹介プラットフォームに関する記述となっている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,27 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:46:27 +0000</lastBuildDate>
     <item>
-      <title>「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003702/</link>
-      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/03/2000003702/</guid>
-      <description>[Score: 88] 米政府機関の共同勧告により、耐量子暗号（PQC）への速やかな移行が求められている。 / AnthropicやOpenAI、Cloudflareなどの米大手8社がこの勧告を強く支持する声明を発表した。 / AIの進歩に伴う暗号技術への影響が懸念されており、業界全体での早急なセキュリティ対策が急務となっている。 [実務示唆: AIの急速な進化による暗号技術への影響を見据え、組織における耐量子暗号への移行計画を早期に検討する。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 03 Dec 2026 08:37:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」</title>
-      <link>https://togetter.com/li/2778225</link>
-      <guid isPermaLink="false">https://togetter.com/li/2778225</guid>
-      <description>[Score: 85] Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社がポスト量子暗号への移行を求める共同声明を発表した。 / 米国政府の指針を支持し、NISTのPQC標準への移行加速を呼びかけている。 / AIの進化スピードと暗号解読のリスクを巡り、インターネットのセキュリティ基盤の将来について議論が巻き起こっている。 [実務示唆: ポスト量子暗号（PQC）への移行トレンドを注視し、将来的な暗号資産・通信プロトコルの見直しに備えましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 03 Dec 2026 14:53:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>ChromeにおけるHTTPS接続の安全性維持に向けた取り組み</title>
-      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
-      <guid isPermaLink="false">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
-      <description>[Score: 85] Google Chromeチームは、2027年3月15日以降にECDSA P-256（secp256r1）を使用するCAキーの信頼を停止する予定です。 / 影響を受ける証明書チェーンを持つWebサイトは、P-256を使用しない新しい証明書を取得する必要があります。 / また、トラフィックを新興の攻撃から保護するためにハイブリッドML-KEM鍵合意の採用が強く推奨されています。 [実務示唆: 運用中のWebサイトの証明書チェーンを確認し、必要に応じて2027年3月までにECDSA P-256以外のCAによる証明書へ更新してください。] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 05:16:56 +0000</pubDate>
+      <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
+      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
+      <description>[Score: 82] AIが生成するコードの増加に伴い、脆弱性やシークレットの露出リスクが高まっている。 / GitHubは、ビルド時のセキュリティチェックやプルリクエストでのレビューを統合し、継続的な脆弱性検出を支援する。 / 1月から10月の間に検出された脆弱性の増加を踏まえ、開発の各段階でセキュリティを組み込む重要性を指摘している。 [実務示唆: AI生成コードを安全にデプロイするため、開発プロセス全体に自動化されたセキュリティ分析ツールを統合しましょう。] (Source: GitHub Blog)</description>
+      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
     </item>
     <item>
       <title>プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している</title>
@@ -35,32 +21,11 @@
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Tailscale v1.106における耐量子暗号鍵交換の導入</title>
-      <link>https://tailscale.com/blog/pqc-key-exchange</link>
-      <guid isPermaLink="false">https://tailscale.com/blog/pqc-key-exchange</guid>
-      <description>[Score: 82] Tailscaleのクライアントバージョン1.106がリリースされ、耐量子暗号（PQC）への移行が開始されました。 / WireGuardによる通常の暗号化に加え、ハイブリッドハンドシェイクとしてML-KEM-768が導入されています。 / これにより、将来の「今傍受して後で復号する」攻撃からユーザーのトラフィックを保護します。 [実務示唆: Tailscaleクライアントをv1.106以降にアップデートし、耐量子暗号による通信保護を有効にする。] [GitHub: tailscale/tailscale] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 18:29:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <description>[Score: 82] AIが生成するコードの増加に伴い、脆弱性やシークレットの露出リスクが高まっている。 / GitHubは、ビルド時のセキュリティチェックやプルリクエストでのレビューを統合し、継続的な脆弱性検出を支援する。 / 1月から10月の間に検出された脆弱性の増加を踏まえ、開発の各段階でセキュリティを組み込む重要性を指摘している。 [実務示唆: AI生成コードを安全にデプロイするため、開発プロセス全体に自動化されたセキュリティ分析ツールを統合しましょう。] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
-    </item>
-    <item>
       <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</guid>
       <description>[Score: 80] AWSはマルチクラウド環境で稼働するAIエージェントを自動検出し把握する「AWS Continuum for agents」のプレビュー公開を発表した。 / 社内で稼働するAIエージェントや使用モデル、権限などを分析し、過剰な権限やセキュリティ課題を報告する機能を持つ。 / AIエージェントの普及に伴うガバナンスやセキュリティリスクに対処するためのツールとなっている。 [実務示唆: マルチクラウド環境で管理されていないAIエージェントのセキュリティリスク対策としてプレビュー機能を評価するとよい。] (Source: Publickey)</description>
       <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>baymuttをお試しあれ！エージェントネイティブでゼロ知識のシークレットストア</title>
-      <link>https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0</link>
-      <guid isPermaLink="false">https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0</guid>
-      <description>[Score: 78] コーディングエージェントの並列実行が増える中で従来のシークレットマネージャーに生じる課題を解決するため、オープンソースのツールを開発した経緯を述べています。 / 人間の操作を前提とした既存のパスワードマネージャーでは、複数のエージェントが並列稼働する環境で頻繁な承認プロンプトやコンテキスト不足の課題があるとしています。 / エージェントネイティブでゼロ知識のシークレットストアとして「baymutt」を提案しています。 [実務示唆: 複数のコーディングエージェントを並列稼働させる環境では、エージェントの権限や認証情報の管理方法を専用のツールで効率化しましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:44:16 +0000</pubDate>
     </item>
     <item>
       <title>全社のゼロトラストプロキシとSSL VPNをCloudflare Oneに移行した話</title>
@@ -77,18 +42,11 @@
       <pubDate>Fri, 04 Dec 2026 08:16:36 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflareは2027年までに完全な耐量子暗号へ移行へ</title>
-      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
-      <guid isPermaLink="false">https://blog.cloudflare.com/project-quantum-leap/</guid>
-      <description>[Score: 75] Cloudflareはインターネットのセキュリティを向上させるため、10年以上にわたり耐量子暗号の研究を進めてきました。 / これまでにポスト量子暗号のオープンソースコード公開やTLS対応、無料提供などを段階的に実施しています。 / Merkle Tree Certificatesなどの標準化や認証局の構築を推進し、2027年までに完全な耐量子暗号化を実現する予定です。 [実務示唆: インフラストラクチャにおける耐量子暗号化の動向を把握し、将来的なセキュリティ移行計画を準備する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 12:26:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vitalik Buterin：量子緊急時に備えたハードフォークによる資金保護の仕組み</title>
-      <link>https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</link>
-      <guid isPermaLink="false">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</guid>
-      <description>[Score: 75] 量子コンピュータの登場による暗号資産の脆弱化リスクに備えた、イーサリアムのリカバリフォークの可能性を解説しています。 / アドレスと公開鍵の仕組みに基づき、トランザクション未実行のアカウントは安全である一方、署名済みアカウントはリスクに晒される点を指摘しています。 / ユーザーが新しいウォレットソフトウェアをダウンロードすることで、ほとんどの資金を量子緊急時から保護できるとしています。 [実務示唆: 量子コンピュータの脅威に備え、将来的な耐量子署名への移行やリカバリ戦略の議論に目を通しておきましょう。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 20:15:19 +0000</pubDate>
+      <title>macOS標準のsshで耐量子暗号が優先されていない件</title>
+      <link>https://hnw.hatenablog.com/entry/2026/12/04/214758</link>
+      <guid isPermaLink="false">https://hnw.hatenablog.com/entry/2026/12/04/214758</guid>
+      <description>[Score: 78] 米NSAによる耐量子計算機暗号への移行勧告を受け、macOS標準のSSH接続の暗号化方式を調査した。 / OpenSSH自体は耐量子暗号（ハイブリッド鍵交換など）に対応している。 / しかし、手元のMacからの接続では依然として従来の楕円曲線暗号が優先されていることが確認された。 [実務示唆: 使用しているSSHクライアントの鍵交換アルゴリズムを確認し、必要に応じて設定を見直しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 14:22:56 +0000</pubDate>
     </item>
     <item>
       <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
@@ -98,18 +56,18 @@
       <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
     </item>
     <item>
-      <title>偽のAcrossbridgeサイトを承認した後：取り消すか移動するか？</title>
-      <link>https://dev.to/jerome_barton/after-approving-a-fake-acrossbridge-site-revoke-or-move-31i0</link>
-      <guid isPermaLink="false">https://dev.to/jerome_barton/after-approving-a-fake-acrossbridge-site-revoke-or-move-31i0</guid>
-      <description>[Score: 70] 偽のAcrossbridgeサイトでトークン許可を承認した場合、キーが安全であれば許可を取り消す。 / キーが危険にさらされている場合は残り資産を新しいウォレットへ移動する。 / 取引・署名記録を確認し、許可が無効化されたことを確認して作業を完了する。 [実務示唆: 偽サイトで承認したトークンは、まず許可を取り消し、キーが危険な場合は資産を安全なウォレットへ移動する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 04 Dec 2026 10:40:56 +0000</pubDate>
+      <title>AIがNSAの2015年からの暗号攻撃を発見したか？</title>
+      <link>https://an.dywa.ng/ecc.html</link>
+      <guid isPermaLink="false">https://an.dywa.ng/ecc.html</guid>
+      <description>[Score: 75] NSAが楕円曲線暗号（ECC）に関する既存のセキュリティ影響を発表し議論を呼んでいる。 / LLMが脆弱性を再現できるようになったことで、広く使われてきた256ビット曲線のリスクが浮き彫りになった。 / 一部の主流な通信やプロトコルで使われてきた暗号方式への影響が懸念されている。 [実務示唆: ECCの脆弱性リスクとPQCへの移行動向を注視し、システムの暗号設定を見直す必要がある。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 16:00:11 +0000</pubDate>
     </item>
     <item>
-      <title>「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応</title>
-      <link>https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps</link>
-      <guid isPermaLink="false">https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps</guid>
-      <description>[Score: 68] OSSライブラリに脆弱性が発見された際にエンジニアが確認すべき基本事項について解説しています。 / CVE、CWE、CVSSといった脆弱性を評価・特定するための国際的な標準知識を整理しています。 / 日頃から利用しているオープンソースソフトウェアのリスク管理と能動的な対応の重要性を説いています。 [実務示唆: ライブラリの脆弱性対応では、CVEやCVSSなどの基礎知識を押さえ、能動的にリスクを評価することが重要です。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 15:00:38 +0000</pubDate>
+      <title>Claude Code、Codex、Cursor向けMCPサーバーセキュリティチェックリスト</title>
+      <link>https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10</link>
+      <guid isPermaLink="false">https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10</guid>
+      <description>[Score: 75] コーディングエージェントが使用するMCPサーバーは環境変数の継承や外部通信などの権限を持つため脅威となり得ます。 / 公式ドキュメント等に基づき、不要なサーバーの削除や構成ファイルの確認を行うための実践的な15分間のチェックリストを解説しています。 / 利用していないサーバーの整理やバージョン固定の重要性が示されています。 [実務示唆: MCP設定ファイルを見直し、不要なサーバーの削除とバージョン固定を実施してください。] (Source: Dev.to)</description>
+      <pubDate>Fri, 04 Dec 2026 21:41:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:50:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:46:27 +0000</lastBuildDate>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awspostgresql.html</guid>
       <description>[Score: 82] AWSはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開した。 / Gitのようにデータベースのブランチを作成でき、Copy-on-Write方式により迅速な複製と独立したエンドポイント利用が可能になる。 / TTLによる自動削除も設定可能で、多数のAIエージェントや開発者が並列でテストを行うユースケースに便利である。 [実務示唆: Aurora PostgreSQLの新ブランチ機能を活用し、AIエージェントや複数環境でのテスト用DB作成を効率化しましょう。] (Source: Publickey)</description>
       <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話</title>
+      <link>https://buildersbox.corp-sansan.com/entry/2026/12/04/150000</link>
+      <guid isPermaLink="false">https://buildersbox.corp-sansan.com/entry/2026/12/04/150000</guid>
+      <description>[Score: 82] Flutter製モバイルアプリのCI/CDでGitHub ActionsのランナーからBlacksmithへ移行した。 / シングルスレッド性能の高いCPUやキャッシュシステムにより、ツール環境構築や依存関係解決の時間が大幅に短縮された。 / 結果として、CI/CDの速度向上とコスト削減の両方を達成している。 [実務示唆: CI/CDのビルド時間やコストに課題がある場合、高速なカスタムランナーへの移行を検討しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 12:31:36 +0000</pubDate>
     </item>
     <item>
       <title>Podのメモリについてはrequests = limitsにしろって偉い人が言ってました</title>
@@ -28,81 +35,32 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>放置サイトはMuseにまかせよう - ぼくはまちちゃん！</title>
-      <link>https://blog.hamachiya.jp/entry/muse</link>
-      <guid isPermaLink="false">https://blog.hamachiya.jp/entry/muse</guid>
-      <description>[Score: 72] 放置された古い個人サイトやサーバーの保守管理にAIエージェント「Muse」を活用している。 / MuseがSSH経由でLinuxマシンにアクセスし、コマンド実行やファイル確認を自律的に行う。 / セキュリティリスクのある古いWordPressや複数サーバーの整理を効率的に進めることができる。 [実務示唆: AIエージェントにSSH権限を安全に付与することで、放置されたサーバーの保守や整理作業を自動化できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 02 Dec 2026 08:55:58 +0000</pubDate>
+      <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
+      <link>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</link>
+      <guid isPermaLink="false">https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</guid>
+      <description>[Score: 70] Vue.jsからReactへのフロントエンドリプレイスプロジェクトにおいて、AIを活用したテスト設計の反省を述べています。 / AIによる大量のテストケース自動生成を行ったものの、業務知識や利用環境といった暗黙的コンテキストが不足し障害を引き起こしました。 / コードの網羅性だけでなく、実際の使われ方や利用環境を考慮したテスト設計の重要性を振り返っています。 [実務示唆: AIにテストケース生成を任せる際は業務知識や環境依存のコンテキストを十分に補うこと。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:13 +0000</pubDate>
     </item>
     <item>
-      <title>Memtest86+ v9.10リリース：マルチソケットサーバー向けNUMAサポートを追加</title>
-      <link>https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</link>
-      <guid isPermaLink="false">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</guid>
-      <description>[Score: 72] Memtest86+ v9.10がリリースされ、マルチソケットおよびマルチノードサーバー向けにNUMAサポートが追加された。 / これにより一部環境では最大2倍の高速化を実現し、古いCPUや最新のAMD製CPUにおけるECCサポートも強化された。 / ARM64やUSBコードのバグ修正が行われ、WindowsインストーラーにはEV Authenticode署名が適用されている。 [実務示唆: マルチソケットサーバーでメモリテストを実施する際は、NUMAサポートが追加されたMemtest86+ v9.10の利用を検討する。] [GitHub: memtest86plus/memtest86plus] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 04:17:06 +0000</pubDate>
+      <title>GitHub Actionsのcronが7時間遅れたのでCloudflare Workersから起動するようにした</title>
+      <link>https://zenn.dev/fusic/articles/36d293c5202806</link>
+      <guid isPermaLink="false">https://zenn.dev/fusic/articles/36d293c5202806</guid>
+      <description>[Score: 65] GitHub Actionsのschedule機能によるcron実行が7時間以上遅延するトラブルが発生しました。 / 遅延の原因が実行前のランナー待ち状態にあり、外部から状態が見えない問題を指摘しています。 / 対策として、scheduleの利用をやめ、Cloudflare WorkersのCron TriggersからWorkflowを起動する方式に変更しました。 [実務示唆: 正確な時間実行が必要なタスクはGitHub Actionsのcronに頼らず外部トリガーを利用する。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 00:06:50 +0000</pubDate>
     </item>
     <item>
-      <title>NixOS 26.11「Zokor」がリリース</title>
-      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-      <guid isPermaLink="false">https://nixos.org/blog/announcements/2026/nixos-2611/</guid>
-      <description>[Score: 68] NixOSの最新バージョンとなる「26.11 Zokor」が公開されました。 / GNOMEのバージョンアップやGCC 16への更新など、多数のパッケージとモジュールが刷新されています。 / 本リリースは2027年6月末までセキュリティアップデートが提供される予定です。 [実務示唆: NixOS環境の最新バージョンへのアップデート計画とリリースノートの変更点を確認する。] [GitHub: NixOS/nixpkgs] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 19:24:34 +0000</pubDate>
+      <title>ウェブを徘徊する：Kiroを使ったアクセシビリティ監査ツールの構築（Kiroween 2026）</title>
+      <link>https://dev.to/muhammadghiffari/haunting-the-web-building-an-accessibility-auditor-with-kiro-kiroween-2026-cf7</link>
+      <guid isPermaLink="false">https://dev.to/muhammadghiffari/haunting-the-web-building-an-accessibility-auditor-with-kiro-kiroween-2026-cf7</guid>
+      <description>[Score: 65] Kiroハッカソンの一環として、ページ上のアクセシビリティ違反を幽霊のアイコンで視覚化するChromium拡張機能の開発事例です。 / 仕様駆動開発やfast-checkを用いた正確性検証により、開発初期の技術的課題やバグの発見に成功しています。 / 自動化ツールの限界を認識しつつ、コーディングエージェントを活用した効率的な開発手法を示しています。 [実務示唆: ブラウザ拡張機能の開発では、Content Security Policyの制約やAPIの挙動を事前に検証するスパイクを導入しましょう。] (Source: Dev.to)</description>
+      <pubDate>Fri, 04 Dec 2026 21:40:28 +0000</pubDate>
     </item>
     <item>
-      <title>2つのシステムが在庫数を巡って競合するバグの対処法</title>
-      <link>https://dev.to/getdropflow/two-systems-both-think-they-own-your-stock-count-that-is-the-bug-520m</link>
-      <guid isPermaLink="false">https://dev.to/getdropflow/two-systems-both-think-they-own-your-stock-count-that-is-the-bug-520m</guid>
-      <description>[Score: 68] 複数のシステムが同時に在庫数を書き換えることで、手動の修正が上書きされてしまう「二重書き込み問題」について解説している。 / 同期エラーの原因はSKUの不一致や複数システムからの書き込みにあり、個別の同期は正常に見えるため原因特定が難しい。 / 調整履歴を追跡して在庫変更のソースを特定することが、この種の問題を解決するための確実な第一歩となる。 [実務示唆: 在庫同期の不整合に直面した際は、設定を触る前にまずSKUの調整履歴を確認して変更の発生源を特定しましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>APIヘルスチェックとCron稼働監視を用いたゲーム配信システムの再構築</title>
-      <link>https://dev.to/sunspirevalerius59/gaming-delivery-reconstruction-using-api-healthcheck-and-cron-uptime-monitoring-1klb</link>
-      <guid isPermaLink="false">https://dev.to/sunspirevalerius59/gaming-delivery-reconstruction-using-api-healthcheck-and-cron-uptime-monitoring-1klb</guid>
-      <description>[Score: 68] ゲームの通知サービスではAPIが正常応答しても、スケジュールされた配信ワーカーが実行されていないインシデントが発生しうる。 / 可用性の結果だけでは実行漏れや配信試行後の状況を説明できないため、複数のタイムラインを追跡する必要がある。 / パブリックなエンドポイント監視、定期ジョブのハートビート監視、内部ログやメトリクスを組み合わせて障害を切り分ける。 [実務示唆: APIの生死だけでなくバックグラウンドジョブの実行状態も個別に監視し、複数のタイムラインを結合して障害検知の精度を上げましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:42:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>スレッドのないOS：アクターモデルの採用</title>
-      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
-      <guid isPermaLink="false">https://www.timdbg.com/posts/dbgos-actor-model/</guid>
-      <description>[Score: 68] DbgOSという独自のOSをRustでスクラッチから開発している著者が、コンリレンシー処理のデザインについて解説しています。 / 共有状態を完全に排除するため、1973年に提唱されたアクターモデルを採用しています。 / 各アクターは独立して動作し、メールボックスを通じてメッセージパッシングのみでデータをやり取りします。 [実務示唆: 共有状態によるバグを防ぐ設計手法として、メッセージパッシングベースのアクターモデルの採用を検討してみましょう。] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 09:34:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>
-      <link>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</link>
-      <guid isPermaLink="false">https://zenn.dev/mavericks/articles/e56d1c99eaeedf</guid>
-      <description>[Score: 67] npm、pnpm、Bunの3つのパッケージマネージャーについて、近年の機能追加や特徴を比較検討しています。 / 全ツールにサプライチェーン攻撃対策としてのクールダウン機能（minimum-release-age）が導入されました。 / pnpmはバージョン12でRustに書き直され、カタログ機能やコンフリクト自動解消などチーム開発向けの利便性が高められています。 [実務示唆: プロジェクトの要件やモノレポ対応、サプライチェーン攻撃対策の観点から最適なパッケージマネージャーを選定する。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 07:42:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>ターミナルフロントエンド「Rex」が一般公開され誰でも利用可能に</title>
-      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-      <guid isPermaLink="false">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
-      <description>[Score: 65] 待機リストが撤廃され、招待やアカウントなしで「Rex」が誰でもダウンロードできるようになりました。 / ターミナルフロントエンドと強力なマルチプレクサバックエンドを組み合わせたツールです。 / macOSアプリに加え、モバイルからの接続やLinux、Windows、FreeBSDでのサーバー運用をサポートしています。 [実務示唆: 新しいターミナル環境やマルチプレクサとしてRexの導入を検討してみる。] (Source: Hacker News)</description>
-      <pubDate>Thu, 03 Dec 2026 17:20:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>カスタムドメインが保留中のDNSやSSLでスタックした時の解決策</title>
-      <link>https://dev.to/hpoyrazk/custom-domain-stuck-on-pending-dns-or-ssl-how-to-find-the-missing-record-314e</link>
-      <guid isPermaLink="false">https://dev.to/hpoyrazk/custom-domain-stuck-on-pending-dns-or-ssl-how-to-find-the-missing-record-314e</guid>
-      <description>[Score: 65] Gregaleドメイン診断APIにより、カスタムドメイン設定の失敗原因を特定できるようになった。 / 5つのDNSおよび証明書チェックを実行し、追加または削除すべき正確なレコードを表示する。 / 非ゼロで終了するためスクリプトへの組み込みにも対応し、プレビューとして全プランで利用可能。 [実務示唆: カスタムドメイン設定が保留中になった際は、DNSレコードとTLS証明書の検証項目を自動診断ツールで個別に確認しましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>HTTP 200の中に404が含まれる場合: フェッチパイプラインの両方のステータスの追跡</title>
-      <link>https://dev.to/ipapiio/when-http-200-contains-a-404-track-both-statuses-in-a-fetch-pipeline-3904</link>
-      <guid isPermaLink="false">https://dev.to/ipapiio/when-http-200-contains-a-404-track-both-statuses-in-a-fetch-pipeline-3904</guid>
-      <description>[Score: 65] URLフェッチャーがサイトの「見つからない」ページを正常に取得した場合でも、インジェスョンジョブはページが欠落していることを知る必要がある。 / 外側のHTTPステータスと、プロバイダーが返すソースステータスの両方をログに記録し区別することが重要である。 / ソースステータスが200であっても内容が正しいとは限らないため、特定のマーカーを確認してからページを受け入れるべきである。 [実務示唆: 外部APIやスクレイピングのフェッチ処理では、HTTPの成功ステータスだけでなくコンテンツ固有の状態やコストも同時に記録・検証しましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 21:41:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>ブラウザネイティブなCNC防音エンクロージャー・レーザー排気フード・プラズマCAD/CAMスタジオの構築</title>
-      <link>https://dev.to/cutpathcad/engineering-a-browser-native-cnc-soundproof-enclosure-laser-fume-hood-plasma-downdraft-cadcam-3fn6</link>
-      <guid isPermaLink="false">https://dev.to/cutpathcad/engineering-a-browser-native-cnc-soundproof-enclosure-laser-fume-hood-plasma-downdraft-cadcam-3fn6</guid>
-      <description>[Score: 64] CNCルーターやレーザー加工機向けの設計・物理計算・CAMパイプラインをTypeScriptでブラウザ内に実装した。 / 音響の透過損失計算やパラメータ化された幾何学的処理、DXF出力などをサーバー通信なしで実行可能にする。 / 音響や排気の物理法則を考慮した複数のプリセットを備え、一貫したCAD/CAM環境を提供する。 [実務示唆: ブラウザ上で動作する高度なCAD/CAMや物理計算ツールを構築する際は、TypeScriptによるクライアントサイド処理の活用を検討しましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 03 Dec 2026 20:59:43 +0000</pubDate>
+      <title>AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する</title>
+      <link>https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 60] 卒業論文のための実験用Gemが終了したため、自分でAIチャット画面を自作することにした。 / HTMLとCSSを用いたフロントエンドの実装を通じて、システム構築の基礎を学んでいる。 / APIやクライアントとサーバの通信方式について実体験ベースで理解を深める内容となっている。 [実務示唆: 既存の外部ツールが終了した際、自作で代替手段を作る過程はWebアーキテクチャの学習に有効です。] (Source: Qiita)</description>
+      <pubDate>Fri, 04 Dec 2026 02:28:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
