@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:46:09 +0000</lastBuildDate>
     <item>
       <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
       <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
@@ -49,6 +49,13 @@
       <pubDate>Fri, 04 Dec 2026 14:22:56 +0000</pubDate>
     </item>
     <item>
+      <title>P-256、ED25519、Curve25519を使用するSSHおよびPGPキーの検出とアップグレード方法</title>
+      <link>https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</link>
+      <guid isPermaLink="false">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</guid>
+      <description>[Score: 76] 256ビット楕円曲線暗号の見直しが進む中、SSHやPGPキーの洗い出しとアップグレード手法が解説されています。 / GoogleがECDSA P-256を用いたルートCA証明書の廃止を発表した背景に触れています。 / 手元の環境で対象となるキーを特定するためのコマンドライン例が提示されています。 [実務示唆: 提供されたコマンドを使用してシステム内の対象SSH/PGPキーを確認し、将来の移行に備える。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 22:28:51 +0000</pubDate>
+    </item>
+    <item>
       <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
       <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -68,6 +75,27 @@
       <guid isPermaLink="false">https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10</guid>
       <description>[Score: 75] コーディングエージェントが使用するMCPサーバーは環境変数の継承や外部通信などの権限を持つため脅威となり得ます。 / 公式ドキュメント等に基づき、不要なサーバーの削除や構成ファイルの確認を行うための実践的な15分間のチェックリストを解説しています。 / 利用していないサーバーの整理やバージョン固定の重要性が示されています。 [実務示唆: MCP設定ファイルを見直し、不要なサーバーの削除とバージョン固定を実施してください。] (Source: Dev.to)</description>
       <pubDate>Fri, 04 Dec 2026 21:41:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>RealOrRender: 正直な数値を開示するローカル動作の無料AIチェッカー</title>
+      <link>https://dev.to/ranjitk/realorrender-a-free-local-ai-detector-with-honest-numbers-1jb7</link>
+      <guid isPermaLink="false">https://dev.to/ranjitk/realorrender-a-free-local-ai-detector-with-honest-numbers-1jb7</guid>
+      <description>[Score: 72] ローカル環境で動作し、画像やテキスト、PDFなどを検査する無料のAIコンテンツチェッカー「RealOrRender」が公開された。 / 判定の断定を避け、AIらしさのスコアと、ツールの誤検知率のベンチマークデータを公開している。 / C2PAコンテンツクレデンシャルの有無なども確認可能となっている。 [実務示唆: AI検出ツールのスコアを過信せず、誤検知率のデータを参考にしながら補助的に利用する。] [GitHub: ranchork123-bot/realorrender] (Source: Dev.to)</description>
+      <pubDate>Sat, 05 Dec 2026 05:36:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>病院の待合室で発生した怪しいアプリの自動インストールトラブルと高齢者スマホの現状</title>
+      <link>https://togetter.com/li/2778803</link>
+      <guid isPermaLink="false">https://togetter.com/li/2778803</guid>
+      <description>[Score: 60] 病院の待合室で高齢者のスマートフォンから詐欺を疑わせる警告音とアプリの自動インストールが発生した事例。 / 悪質な広告や不要なアプリが勝手にインストールされるトラブルへの対処の難しさが指摘されている。 / ITリテラシーに不安のある高齢者のスマートフォン利用やセキュリティ対策における課題を浮き彫りにしている。 [実務示唆: 家族や高齢者のスマートフォンで不審な挙動が見られた場合は、怪しいアプリのアンインストールやブラウザの広告設定を確認する。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 22:33:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitとSSHでPQCを有効にした際に発生した問題</title>
+      <link>https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</link>
+      <guid isPermaLink="false">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</guid>
+      <description>[Score: 58] GitおよびSSHで耐量子暗号（PQC）を有効化した際のトラブルシューティングに関する共有ノートです。 / 具体的なエラー内容や影響範囲について解説が行われています。 / 詳細な読み込みや設定変更に伴う挙動の変化が記録されています。 [実務示唆: GitやSSHで耐量子暗号を導入する際は、互換性や通信時のエラーに注意して検証を行うこと。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 04:34:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

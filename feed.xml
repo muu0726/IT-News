@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:46:09 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</guid>
       <description>[Score: 92] AWSが年次イベント「AWS re:Invent 2026」で、独自開発のオープンウェイトモデル「Amazon Ergo」を発表しました。 / Amazon Ergoはソフトウェア開発やAIエージェント向けに最適化され、Hugging Faceから無料でダウンロード可能です。 / AWSのベンチマークでは、高速かつ低コストで、既存のオープンウェイトモデルを上回り、クローズドモデルにも匹敵する性能を示しています。 [実務示唆: ソフトウェア開発やAIエージェントの推論モデルとしてAmazon Ergoの導入を検討し、高速かつ低コストなAIアプリケーション開発に活用できる。] (Source: Publickey)</description>
       <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>コーディングエージェントのハーネスは自作せよ</title>
+      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
+      <guid isPermaLink="false">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
+      <description>[Score: 92] 既存の有名なコーディングエージェントのハーネスをそのまま使うのではなく、自作すべき理由について論じています。 / データエンジニアリングや技術スタックの個別性を考慮したハーネスを構築することが生産性向上につながります。 / 基盤モデルの進化に伴い、ハーネス自体の設計とエンジニアのスキルの重要性が高まると指摘しています。 [実務示唆: 自社の技術スタックや個別要件に合わせてコーディングエージェント用のハーネスを内製する。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
@@ -91,6 +98,20 @@
       <pubDate>Fri, 04 Dec 2026 14:22:56 +0000</pubDate>
     </item>
     <item>
+      <title>Storybookの見た目の差分をGitHub ActionsでPRごとに確認できるようにした</title>
+      <link>https://zenn.dev/pksha/articles/de30c8af29b068</link>
+      <guid isPermaLink="false">https://zenn.dev/pksha/articles/de30c8af29b068</guid>
+      <description>[Score: 78] PKSHA TechnologyのエンジニアがGitHub Actionsを活用した内製VRTツールについて解説している。 / 依存グラフを用いて変更のあったStoryだけを効率的に抽出し、CIの高速化とコスト削減を実現している。 / 外部サービスと比較して月々のVRT費用を約97%削減した運用の工夫が紹介されている。 [実務示唆: Storybookの依存関係を活用してVRTの対象を絞り込むことで、CIの実行時間を抑えつつ効率的なUIレビュー環境を構築する。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 06:16:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>P-256、ED25519、Curve25519を使用するSSHおよびPGPキーの検出とアップグレード方法</title>
+      <link>https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</link>
+      <guid isPermaLink="false">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</guid>
+      <description>[Score: 76] 256ビット楕円曲線暗号の見直しが進む中、SSHやPGPキーの洗い出しとアップグレード手法が解説されています。 / GoogleがECDSA P-256を用いたルートCA証明書の廃止を発表した背景に触れています。 / 手元の環境で対象となるキーを特定するためのコマンドライン例が提示されています。 [実務示唆: 提供されたコマンドを使用してシステム内の対象SSH/PGPキーを確認し、将来の移行に備える。] (Source: Hacker News)</description>
+      <pubDate>Fri, 04 Dec 2026 22:28:51 +0000</pubDate>
+    </item>
+    <item>
       <title>Podのメモリについてはrequests = limitsにしろって偉い人が言ってました</title>
       <link>https://zenn.dev/ntk221/articles/7ee645d6176432</link>
       <guid isPermaLink="false">https://zenn.dev/ntk221/articles/7ee645d6176432</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="false">https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10</guid>
       <description>[Score: 75] コーディングエージェントが使用するMCPサーバーは環境変数の継承や外部通信などの権限を持つため脅威となり得ます。 / 公式ドキュメント等に基づき、不要なサーバーの削除や構成ファイルの確認を行うための実践的な15分間のチェックリストを解説しています。 / 利用していないサーバーの整理やバージョン固定の重要性が示されています。 [実務示唆: MCP設定ファイルを見直し、不要なサーバーの削除とバージョン固定を実施してください。] (Source: Dev.to)</description>
       <pubDate>Fri, 04 Dec 2026 21:41:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
-      <description>[Score: 72] レガシーアプリケーションを評価し、段階的なモダナイゼーションのステップを選択するための「エビデンスファースト」な手法を解説しています。 / 既存の動作を検証し、必要な変更箇所を特定するための証拠収集の重要性を強調しています。 / このプロセスをGitHub Copilotエージェントスキルとしてエンコードし、人間の判断と組み合わせる方法も提案されています。 [実務示唆: レガシーシステムのモダナイゼーションでは、まず現状の動作のエビデンスを収集し、小さなステップで検証しながら進めることでリスクを低減できる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CleanYourTV：Android TVおよびGoogle TVから広告とブロートウェアを削除する</title>
-      <link>https://cleanyour.tv</link>
-      <guid isPermaLink="false">https://cleanyour.tv</guid>
-      <description>[Score: 72] Android TVやGoogle TV搭載のテレビから広告や不要なアプリを無効化し、シンプルなランチャーを導入できるツール。 / ルート化不要で、バックアップからの復元や1つのコマンドで元に戻すことが可能である。 / Wi-Fiデバッグ機能を有効にしてコーディングアシスタント等を使って簡単にセットアップできる。 [実務示唆: Android TVの広告や不要なプリインストールアプリを整理したい場合に活用できる。] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 15:44:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>コーディングエージェントのハーネスは自作せよ</title>
-      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
-      <guid isPermaLink="false">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
-      <description>[Score: 72] 既存の有名なコーディングエージェントのハーネスをそのまま使うのではなく、自作すべき理由について論じています。 / データエンジニアリングや技術スタックの個別性を考慮したハーネスを構築することが生産性向上につながります。 / 基盤モデルの進化に伴い、ハーネス自体の設計とエンジニアのスキルの重要性が高まると指摘しています。 [実務示唆: 自社の技術スタックや個別要件に合わせてコーディングエージェント用のハーネスを内製する。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
     </item>
   </channel>
 </rss>

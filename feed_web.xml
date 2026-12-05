@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:46:09 +0000</lastBuildDate>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
@@ -21,11 +21,25 @@
       <pubDate>Fri, 04 Dec 2026 12:31:36 +0000</pubDate>
     </item>
     <item>
+      <title>Storybookの見た目の差分をGitHub ActionsでPRごとに確認できるようにした</title>
+      <link>https://zenn.dev/pksha/articles/de30c8af29b068</link>
+      <guid isPermaLink="false">https://zenn.dev/pksha/articles/de30c8af29b068</guid>
+      <description>[Score: 78] PKSHA TechnologyのエンジニアがGitHub Actionsを活用した内製VRTツールについて解説している。 / 依存グラフを用いて変更のあったStoryだけを効率的に抽出し、CIの高速化とコスト削減を実現している。 / 外部サービスと比較して月々のVRT費用を約97%削減した運用の工夫が紹介されている。 [実務示唆: Storybookの依存関係を活用してVRTの対象を絞り込むことで、CIの実行時間を抑えつつ効率的なUIレビュー環境を構築する。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 06:16:17 +0000</pubDate>
+    </item>
+    <item>
       <title>Podのメモリについてはrequests = limitsにしろって偉い人が言ってました</title>
       <link>https://zenn.dev/ntk221/articles/7ee645d6176432</link>
       <guid isPermaLink="false">https://zenn.dev/ntk221/articles/7ee645d6176432</guid>
       <description>[Score: 75] KubernetesにおけるPodのメモリリソース設定において、requestsとlimitsの値を常に一致させるべき理由を解説した記事。 / Kubernetesのスケジューラーは実際のノード使用量ではなくrequestsの合計値に基づいて配置を決定する仕組みになっている。 / limitsをrequestsより大きく設定した際のリスクや、ノード共有環境におけるリソース競合の問題点について解説されている。 [実務示唆: KubernetesでPodを安定稼働させるため、メモリのrequestsとlimitsは常に同値に設定する運用を徹底する。] (Source: Zenn)</description>
       <pubDate>Thu, 03 Dec 2026 22:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tinybrowser: ブラウザ上で直接動作するブラウザ</title>
+      <link>https://tinybrowser.ericc.ch/</link>
+      <guid isPermaLink="false">https://tinybrowser.ericc.ch/</guid>
+      <description>[Score: 74] 約19MBのRustバイナリで構築された実験的なヘッドレスブラウザです。 / Chrome DevTools ProtocolやW3C WebDriverをサポートし、WebAssemblyとしてブラウザ上でも実行可能です。 / Web Platform Testsの一部をパスするなど、軽量な自動化テスト等への応用が期待されています。 [実務示唆: 軽量なブラウザ自動化やWasm環境でのヘッドレスブラウザ利用にTinybrowserの導入を検討する。] [GitHub: tinybrowser-dev/tinybrowser] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 01:48:41 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -35,11 +49,32 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>HTML-in-Canvasで作るアクセシブルなUI</title>
+      <link>https://zenn.dev/gemcook/articles/css-accessibility-tips5</link>
+      <guid isPermaLink="false">https://zenn.dev/gemcook/articles/css-accessibility-tips5</guid>
+      <description>[Score: 72] HTML-in-Canvas APIを活用してCanvas内にHTML要素を描画しつつアクセシビリティを確保する方法を解説。 / 小さなプラネタリウムのデモを通じて、スクリーンリーダー対応やキーボード操作を維持する手法を紹介。 / 見た目用と操作用の要素を分ける必要がなくなり、1つのHTMLで管理しやすくなるメリットがある。 [実務示唆: HTML-in-Canvasを利用する際はdrawable属性を活用し、スクリーンリーダーやキーボード操作が機能するアクセシブルなUIを実装する。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 02:58:09 +0000</pubDate>
+    </item>
+    <item>
       <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
       <link>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</link>
       <guid isPermaLink="false">https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</guid>
       <description>[Score: 70] Vue.jsからReactへのフロントエンドリプレイスプロジェクトにおいて、AIを活用したテスト設計の反省を述べています。 / AIによる大量のテストケース自動生成を行ったものの、業務知識や利用環境といった暗黙的コンテキストが不足し障害を引き起こしました。 / コードの網羅性だけでなく、実際の使われ方や利用環境を考慮したテスト設計の重要性を振り返っています。 [実務示唆: AIにテストケース生成を任せる際は業務知識や環境依存のコンテキストを十分に補うこと。] (Source: Zenn)</description>
       <pubDate>Fri, 04 Dec 2026 00:00:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>そろそろActive Directoryは終わりにしようか</title>
+      <link>https://qiita.com/murasamelabo/items/df5879377310054004a7</link>
+      <guid isPermaLink="false">https://qiita.com/murasamelabo/items/df5879377310054004a7</guid>
+      <description>[Score: 70] オンプレミスActive Directoryの仕様を網羅したドキュメント「How the Active Directory works 2026」をGitHubで公開した背景と経緯。 / 長年の構想をAI（Claude Code Ultra）の助けを借りて実現させたプロセスについて振り返っている。 / ADの各概念や実機の動きに関する詳細な情報をエンジニア向けに提供している。 [実務示唆: Active Directoryの仕様や詳細な挙動を確認する際は、公開されたオープンなドキュメントやリポジトリを参照する。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 04 Dec 2026 23:29:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI構築コードベースの再設計：ファイル構成とデータベースの比較</title>
+      <link>https://dev.to/bgprogramming79/redesigning-an-ai-built-codebase-files-vs-the-database-n5p</link>
+      <guid isPermaLink="false">https://dev.to/bgprogramming79/redesigning-an-ai-built-codebase-files-vs-the-database-n5p</guid>
+      <description>[Score: 67] AIによって構築されたコードベースのフォルダ構造に設計上の問題を発見した。 / フォルダ名に順序番号、画面表示名、URLパスなど複数の役割を持たせていることが原因である。 / 順序を変更した際にURLや識別子まで変わり、リンク切れやSEOへの影響が発生する課題を指摘している。 [実務示唆: AIにコード生成を任せる場合でも、URLやIDなどの永続的な識別子と表示用のメタデータを適切に分離する設計を維持する。] (Source: Dev.to)</description>
+      <pubDate>Sat, 05 Dec 2026 05:37:03 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Actionsのcronが7時間遅れたのでCloudflare Workersから起動するようにした</title>

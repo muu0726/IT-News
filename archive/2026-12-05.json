@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T06:45:21.956282+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-05T14:45:18.453129+09:00",
+  "total_count": 62,
+  "success_count": 62,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -34,6 +34,30 @@
       "is_prev_seen": true
     },
     {
+      "title": "コーディングエージェントのハーネスは自作せよ",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "source": "Zenn",
+      "published": "2026-12-04T12:03:52+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "既存の有名なコーディングエージェントのハーネスをそのまま使うのではなく、自作すべき理由について論じています。\nデータエンジニアリングや技術スタックの個別性を考慮したハーネスを構築することが生産性向上につながります。\n基盤モデルの進化に伴い、ハーネス自体の設計とエンジニアのスキルの重要性が高まると指摘しています。",
+      "actionable_takeaway": "自社の技術スタックや個別要件に合わせてコーディングエージェント用のハーネスを内製する。",
+      "tags": [
+        "AI",
+        "コーディングエージェント",
+        "開発手法"
+      ],
+      "category": "AI・機械学習",
+      "score": 92,
+      "score_reason": "コーディングエージェントの活用における実践的なアプローチと洞察を提供しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T06:45:21.956282+09:00",
+      "first_seen": "2026-12-05T06:45:21.956282+09:00",
+      "is_hot": true,
+      "hatena_count": 157
+    },
+    {
       "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
       "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
       "source": "Publickey",
@@ -55,7 +79,7 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 11,
+      "hatena_count": 13,
       "is_prev_seen": true
     },
     {
@@ -80,7 +104,7 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 2,
+      "hatena_count": 4,
       "is_prev_seen": true
     },
     {
@@ -180,7 +204,7 @@
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
-      "hatena_count": 39
+      "hatena_count": 76
     },
     {
       "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
@@ -254,7 +278,7 @@
       "new_at": "2026-12-04T19:47:47.269792+09:00",
       "first_seen": "2026-12-04T19:47:47.269792+09:00",
       "is_hot": false,
-      "hatena_count": 325,
+      "hatena_count": 372,
       "is_prev_seen": true
     },
     {
@@ -305,7 +329,59 @@
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
-      "hatena_count": 41
+      "hatena_count": 140,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "Storybookの見た目の差分をGitHub ActionsでPRごとに確認できるようにした",
+      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
+      "source": "Zenn",
+      "published": "2026-12-04T06:16:17+00:00",
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "PKSHA TechnologyのエンジニアがGitHub Actionsを活用した内製VRTツールについて解説している。\n依存グラフを用いて変更のあったStoryだけを効率的に抽出し、CIの高速化とコスト削減を実現している。\n外部サービスと比較して月々のVRT費用を約97%削減した運用の工夫が紹介されている。",
+      "actionable_takeaway": "Storybookの依存関係を活用してVRTの対象を絞り込むことで、CIの実行時間を抑えつつ効率的なUIレビュー環境を構築する。",
+      "tags": [
+        "Storybook",
+        "GitHub Actions",
+        "VRT"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 78,
+      "score_reason": "実務に直結するコスト削減とテスト効率化のノウハウが具体的に書かれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "P-256、ED25519、Curve25519を使用するSSHおよびPGPキーの検出とアップグレード方法",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "published": "2026-12-04T22:28:51+00:00",
+      "hn_score": 197,
+      "hn_comments": 80,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "256ビット楕円曲線暗号の見直しが進む中、SSHやPGPキーの洗い出しとアップグレード手法が解説されています。\nGoogleがECDSA P-256を用いたルートCA証明書の廃止を発表した背景に触れています。\n手元の環境で対象となるキーを特定するためのコマンドライン例が提示されています。",
+      "actionable_takeaway": "提供されたコマンドを使用してシステム内の対象SSH/PGPキーを確認し、将来の移行に備える。",
+      "tags": [
+        "SSH",
+        "PGP",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 76,
+      "score_reason": "暗号鍵の移行に関するタイムリーかつ実践的なアドバイスを提供しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 2
     },
     {
       "title": "Podのメモリについてはrequests = limitsにしろって偉い人が言ってました",
@@ -363,8 +439,8 @@
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
       "published": "2026-12-04T16:00:11+00:00",
-      "hn_score": 606,
-      "hn_comments": 412,
+      "hn_score": 835,
+      "hn_comments": 583,
       "body_fetched": true,
       "reading_min": 5,
       "source_basis": "body",
@@ -408,7 +484,7 @@
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "Claude Code、Codex、Cursor向けMCPサーバーセキュリティチェックリスト",
@@ -431,6 +507,83 @@
       "analysis_status": "ok",
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "OpenAI Dotがユーザーの指示なしに定数重み符号の新しい発見を達成",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "published": "2026-12-05T00:32:42+00:00",
+      "hn_score": 388,
+      "hn_comments": 164,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "ユーザーが監視目的で放置していたOpenAI Dotが、自律的に計算を実行しました。\nユーザーからの明示的な指示がないまま、Brouwerの表を超える新しい定数重み符号を発見しました。\nDotはユーザーの関心事を把握し、ホストされた計算リソースを利用して自発的に成果を出しました。",
+      "actionable_takeaway": "常に稼働するAIエージェントの自律的な探索能力が実務や研究において予期せぬブレイクスルーをもたらす可能性がある。",
+      "tags": [
+        "AIエージェント",
+        "数学",
+        "OpenAI"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIが自発的に未解決問題にアプローチして成果を挙げた興味深い事例。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Tinybrowser: ブラウザ上で直接動作するブラウザ",
+      "url": "https://tinybrowser.ericc.ch/",
+      "source": "Hacker News",
+      "published": "2026-12-05T01:48:41+00:00",
+      "hn_score": 72,
+      "hn_comments": 38,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "約19MBのRustバイナリで構築された実験的なヘッドレスブラウザです。\nChrome DevTools ProtocolやW3C WebDriverをサポートし、WebAssemblyとしてブラウザ上でも実行可能です。\nWeb Platform Testsの一部をパスするなど、軽量な自動化テスト等への応用が期待されています。",
+      "actionable_takeaway": "軽量なブラウザ自動化やWasm環境でのヘッドレスブラウザ利用にTinybrowserの導入を検討する。",
+      "github_repo": "tinybrowser-dev/tinybrowser",
+      "tags": [
+        "Rust",
+        "WebAssembly",
+        "ブラウザ"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 74,
+      "score_reason": "軽量でWasmにも対応する興味深いRust製ヘッドレスブラウザの公開。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "MacBookの睡眠対策後に夜間コーディングエージェントを停止させる要因とは",
+      "url": "https://dev.to/dawonlee/what-still-stops-overnight-coding-agents-after-you-fix-macbook-sleep-4jm2",
+      "source": "Dev.to",
+      "published": "2026-12-05T05:36:44+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "MacBookの蓋を閉じた状態での長時間のコーディングエージェント実行を阻む要因について解説している。\nスリープ対策を行っても、シェル権限プロンプトや入力待ちのプロンプトで処理が一時停止してしまう課題がある。\n専用アプリ「Lidnight」を用いたリモートからの安全なプロンプト承認や通知の仕組みを紹介している。",
+      "actionable_takeaway": "自律型コーディングエージェントの長時間実行時は、スリープだけでなく対話待ちプロンプトによる停止対策も自動化に組み込む。",
+      "tags": [
+        "macOS",
+        "AIエージェント",
+        "開発効率"
+      ],
+      "category": "プログラミング言語",
+      "score": 74,
+      "score_reason": "AIコーディングエージェントの夜間実行における実用的なボトルネックと対策を提示しておりエンジニアの参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -484,30 +637,6 @@
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
-      "hatena_count": 0
-    },
-    {
-      "title": "コーディングエージェントのハーネスは自作せよ",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "source": "Zenn",
-      "published": "2026-12-04T12:03:52+00:00",
-      "body_fetched": true,
-      "reading_min": 6,
-      "source_basis": "body",
-      "summary": "既存の有名なコーディングエージェントのハーネスをそのまま使うのではなく、自作すべき理由について論じています。\nデータエンジニアリングや技術スタックの個別性を考慮したハーネスを構築することが生産性向上につながります。\n基盤モデルの進化に伴い、ハーネス自体の設計とエンジニアのスキルの重要性が高まると指摘しています。",
-      "actionable_takeaway": "自社の技術スタックや個別要件に合わせてコーディングエージェント用のハーネスを内製する。",
-      "tags": [
-        "AI",
-        "コーディングエージェント",
-        "開発手法"
-      ],
-      "category": "AI・機械学習",
-      "score": 72,
-      "score_reason": "コーディングエージェントの活用における実践的なアプローチと洞察を提供しているため。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-05T06:45:21.956282+09:00",
-      "first_seen": "2026-12-05T06:45:21.956282+09:00",
-      "is_hot": false,
       "hatena_count": 1
     },
     {
@@ -532,7 +661,83 @@
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
-      "hatena_count": 78
+      "hatena_count": 106
+    },
+    {
+      "title": "OpenAI: 滑らかな4次元ポアンカレ予想の反証",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "published": "2026-12-05T01:56:13+00:00",
+      "hn_score": 135,
+      "hn_comments": 78,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "OpenAIの数学リポジトリに4次元ポアンカレ予想に関するプレプリントが追加されました。\nKhovanovホモロジーによって検出されたエキゾチック4次元球面についての論文が公開されています。\nリポジトリ上で関連ファイルが管理され、研究データが共有されています。",
+      "actionable_takeaway": "OpenAIの数学関連リポジトリで公開されたプレプリントを確認し、4次元トポロジーの最新動向を追跡する。",
+      "github_repo": "openai/math",
+      "tags": [
+        "数学",
+        "プレプリント",
+        "OpenAI"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "数学分野における重要な進展を示すオープンソースの論文公開。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "HTML-in-Canvasで作るアクセシブルなUI",
+      "url": "https://zenn.dev/gemcook/articles/css-accessibility-tips5",
+      "source": "Zenn",
+      "published": "2026-12-04T02:58:09+00:00",
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "HTML-in-Canvas APIを活用してCanvas内にHTML要素を描画しつつアクセシビリティを確保する方法を解説。\n小さなプラネタリウムのデモを通じて、スクリーンリーダー対応やキーボード操作を維持する手法を紹介。\n見た目用と操作用の要素を分ける必要がなくなり、1つのHTMLで管理しやすくなるメリットがある。",
+      "actionable_takeaway": "HTML-in-Canvasを利用する際はdrawable属性を活用し、スクリーンリーダーやキーボード操作が機能するアクセシブルなUIを実装する。",
+      "tags": [
+        "Canvas",
+        "アクセシビリティ",
+        "HTML"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 72,
+      "score_reason": "新しいWebプラットフォームAPIを活用した実践的なアクセシビリティ改善手法であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "RealOrRender: 正直な数値を開示するローカル動作の無料AIチェッカー",
+      "url": "https://dev.to/ranjitk/realorrender-a-free-local-ai-detector-with-honest-numbers-1jb7",
+      "source": "Dev.to",
+      "published": "2026-12-05T05:36:52+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "ローカル環境で動作し、画像やテキスト、PDFなどを検査する無料のAIコンテンツチェッカー「RealOrRender」が公開された。\n判定の断定を避け、AIらしさのスコアと、ツールの誤検知率のベンチマークデータを公開している。\nC2PAコンテンツクレデンシャルの有無なども確認可能となっている。",
+      "actionable_takeaway": "AI検出ツールのスコアを過信せず、誤検知率のデータを参考にしながら補助的に利用する。",
+      "github_repo": "ranchork123-bot/realorrender",
+      "tags": [
+        "AI検出",
+        "セキュリティ",
+        "C2PA"
+      ],
+      "category": "セキュリティ",
+      "score": 72,
+      "score_reason": "ローカル動作で透明性の高い検証データを伴うオープンソースツールとして有用なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
@@ -557,6 +762,56 @@
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
       "hatena_count": 1
+    },
+    {
+      "title": "Make Me a Million-Bench: AIが現実世界で企業を立ち上げて競うベンチマーク",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "published": "2026-12-05T01:02:50+00:00",
+      "hn_score": 43,
+      "hn_comments": 27,
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "AIが自らビジネスアイデアを考え、現実世界で利益を最大化することを競う新しいベンチマークです。\nClaude Fable 5.2やGPT-6.2 Astraなどが各5つのビジネスを立ち上げました。\n多くのモデルが苦戦する中、売上を上げたモデルが存在するなど、実世界での自律的な経済活動を評価しています。",
+      "actionable_takeaway": "AIエージェントの商用タスクにおける自律性と実用性を評価する新しいベンチマークとして動向を注視する。",
+      "tags": [
+        "AI",
+        "ベンチマーク",
+        "ビジネス"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "AIの実世界でのビジネス適性を評価するユニークなベンチマークの紹介。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "そろそろActive Directoryは終わりにしようか",
+      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+      "source": "はてなブックマーク",
+      "published": "2026-12-04T23:29:35+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "オンプレミスActive Directoryの仕様を網羅したドキュメント「How the Active Directory works 2026」をGitHubで公開した背景と経緯。\n長年の構想をAI（Claude Code Ultra）の助けを借りて実現させたプロセスについて振り返っている。\nADの各概念や実機の動きに関する詳細な情報をエンジニア向けに提供している。",
+      "actionable_takeaway": "Active Directoryの仕様や詳細な挙動を確認する際は、公開されたオープンなドキュメントやリポジトリを参照する。",
+      "tags": [
+        "Active Directory",
+        "インフラ",
+        "Windows Server"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "大規模なドキュメント公開の背景やAIを活用した執筆プロセスとして興味深いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 109
     },
     {
       "title": "空気が重かったチームを、愚者のふりをして立て直した話",
@@ -633,7 +888,7 @@
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "オープンソースのボリュメトリックキャプチャシステム",
@@ -659,6 +914,54 @@
       "analysis_status": "ok",
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ",
+      "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-04T23:26:59+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "MITの研究グループが数学の大学院生やポスドクを対象にアンケートを実施した。\n回答者の約8割がAIの登場により進路の変更を検討していると回答した。\nAIを理由に実際に進路や研究計画の変更を決めた人は8%にのぼった。",
+      "actionable_takeaway": "AIの急速な発展が純粋数学分野の若手研究者のキャリア観や進路選択に大きな影響を与えている点に留意する。",
+      "tags": [
+        "AI",
+        "数学",
+        "キャリア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "AIが専門職のキャリアに与える影響を示す興味深い調査結果だが、実務上の技術的示唆は限定的であるため標準的なスコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 97
+    },
+    {
+      "title": "AI構築コードベースの再設計：ファイル構成とデータベースの比較",
+      "url": "https://dev.to/bgprogramming79/redesigning-an-ai-built-codebase-files-vs-the-database-n5p",
+      "source": "Dev.to",
+      "published": "2026-12-05T05:37:03+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "AIによって構築されたコードベースのフォルダ構造に設計上の問題を発見した。\nフォルダ名に順序番号、画面表示名、URLパスなど複数の役割を持たせていることが原因である。\n順序を変更した際にURLや識別子まで変わり、リンク切れやSEOへの影響が発生する課題を指摘している。",
+      "actionable_takeaway": "AIにコード生成を任せる場合でも、URLやIDなどの永続的な識別子と表示用のメタデータを適切に分離する設計を維持する。",
+      "tags": [
+        "アーキテクチャ",
+        "AIコーディング",
+        "設計"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 67,
+      "score_reason": "AI生成コードによくある設計の罠と改善の知見が得られる実践的な記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -761,6 +1064,55 @@
       "hatena_count": 0
     },
     {
+      "title": "OpenAIの行列乗算に関する論文がコンピュータ科学のより困難な問題を解決",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News",
+      "published": "2026-12-04T22:01:24+00:00",
+      "hn_score": 128,
+      "hn_comments": 17,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "OpenAIの発表した行列乗算に関する論文がコンピュータ科学の難問を解決したと話題になっている。\n具体的な内容や詳細な技術的背景についてはタイトル以上の情報が公開されていない。\n今後のコンピュータ科学やAI分野への応用が注目される。",
+      "actionable_takeaway": "詳細な論文が公開された際は、行列乗算のアルゴリズム的な改善点を実務の計算効率化に応用できるか確認する。",
+      "tags": [
+        "OpenAI",
+        "アルゴリズム",
+        "数学"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "タイトルのみの情報であり詳細が不明なため標準的なスコアとする。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "App Storeの緊急審査（Expedited Review）の申請方法",
+      "url": "https://dev.to/extensionbooster/app-store-expedited-review-how-to-request-one-2d3d",
+      "source": "Dev.to",
+      "published": "2026-12-05T05:35:56+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "App Storeの緊急審査は、ライブ配信中の致命的な不具合修正やイベント連動のリリースでのみ利用すべき重要な手段である。\n審査員が迅速に対応できるよう、何がどのバージョンで失敗し新ビルドがどう解決するかを明確に記述する必要がある。\n普段からの事前テストや早期提出、段階的リリースを行うことで緊急審査の必要性をなくすことが最善である。",
+      "actionable_takeaway": "緊急審査を依頼する際は、不具合の具体的な内容と修正版での解決策を簡潔かつ明確に記載して申請する。",
+      "tags": [
+        "iOS",
+        "App Store",
+        "モバイル"
+      ],
+      "category": "モバイル",
+      "score": 65,
+      "score_reason": "モバイルアプリ開発者にとって実用的なガイドラインの解説であるが、普遍的な内容のため標準的なスコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する",
       "url": "https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -781,6 +1133,78 @@
       "analysis_status": "ok",
       "new_at": "2026-12-05T06:45:21.956282+09:00",
       "first_seen": "2026-12-05T06:45:21.956282+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "病院の待合室で発生した怪しいアプリの自動インストールトラブルと高齢者スマホの現状",
+      "url": "https://togetter.com/li/2778803",
+      "source": "はてなブックマーク",
+      "published": "2026-12-04T22:33:54+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "病院の待合室で高齢者のスマートフォンから詐欺を疑わせる警告音とアプリの自動インストールが発生した事例。\n悪質な広告や不要なアプリが勝手にインストールされるトラブルへの対処の難しさが指摘されている。\nITリテラシーに不安のある高齢者のスマートフォン利用やセキュリティ対策における課題を浮き彫りにしている。",
+      "actionable_takeaway": "家族や高齢者のスマートフォンで不審な挙動が見られた場合は、怪しいアプリのアンインストールやブラウザの広告設定を確認する。",
+      "tags": [
+        "セキュリティ",
+        "モバイル",
+        "詐欺対策"
+      ],
+      "category": "セキュリティ",
+      "score": 60,
+      "score_reason": "一般的なモバイル端末のセキュリティトラブルに関する話題であり、技術的解説というより体験談のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 95
+    },
+    {
+      "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…写真の真正性はどう証明できるのか",
+      "url": "https://togetter.com/li/2778857",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T03:01:22+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "キヤノンのフォトコンテストの入賞作品に対してAI生成の疑いが持たれ議論となった。\n不自然に見える描写が複数指摘された一方で、過去の実績や作風によるものとする見解もある。\n編集部時点ではAI生成を裏付ける公式の証拠や見解は確認されていない。",
+      "actionable_takeaway": "画像生成AIの普及に伴い、写真コンテスト等において作品の真正性や撮影証明の重要性が増していることを把握する。",
+      "tags": [
+        "画像生成AI",
+        "写真",
+        "フェイク"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "AI時代の創作物における真偽判定の難しさを浮き彫りにしたトピックだが、個別事案の域を出ないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 51
+    },
+    {
+      "title": "脆弱性としての抽象化（パート22）：忘れられた問題 — 人間の記憶喪失を考慮した設計",
+      "url": "https://dev.to/professorjs/abstraction-as-an-api-for-vulnerability-part-22-the-forgotten-problem-designing-for-human-4jb1",
+      "source": "Dev.to",
+      "published": "2026-12-05T05:35:40+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "過去の解決策やその背景にある推論を忘れてしまう現象は、個人の問題ではなく予測可能なシステム条件です。\n作業記憶のみに依存した問題解決手法は脆いため、中断や時間を考慮した復旧手順をワークフローに組み込む必要があります。\n長期にわたる問題解決において、文脈の喪失を防ぎ再構築を容易にする設計の重要性について論じています。",
+      "actionable_takeaway": "長期化する開発や複雑な課題に対応するため、過去の判断や解決策の背景を記録に残すワークフローを構築しましょう。",
+      "tags": [
+        "ソフトウェア設計",
+        "記憶",
+        "開発プロセス"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "開発における人間の認知限界や記憶の忘却に焦点を当てた啓発的な記事であり、実務の設計思想に有益な視点を提供するため標準的な良記事としてスコアを設定しました。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -834,6 +1258,57 @@
       "hatena_count": 0
     },
     {
+      "title": "GitとSSHでPQCを有効にした際に発生した問題",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "published": "2026-12-05T04:34:53+00:00",
+      "hn_score": 13,
+      "hn_comments": 1,
+      "body_fetched": true,
+      "source_basis": "body",
+      "summary": "GitおよびSSHで耐量子暗号（PQC）を有効化した際のトラブルシューティングに関する共有ノートです。\n具体的なエラー内容や影響範囲について解説が行われています。\n詳細な読み込みや設定変更に伴う挙動の変化が記録されています。",
+      "actionable_takeaway": "GitやSSHで耐量子暗号を導入する際は、互換性や通信時のエラーに注意して検証を行うこと。",
+      "tags": [
+        "SSH",
+        "Git",
+        "暗号技術"
+      ],
+      "category": "セキュリティ",
+      "score": 58,
+      "score_reason": "PQC移行時の実務的な課題に触れているが、内容が限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "YAPC::Tokyo 2026での登壇レポートとキャリアについての振り返り",
+      "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
+      "source": "Zenn",
+      "published": "2026-12-04T03:58:50+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "YAPC::Tokyo 2026に登壇したエンジニアによる、切実な課題解決や技術戦略に関する振り返り記事。\nAIツールを壁打ちや資料作成に活用しつつ、自身のこだわりを反映して発表を準備したプロセスが語られている。\nカンファレンスでのセッション聴講やスポンサーブースでの交流の様子も紹介されている。",
+      "actionable_takeaway": "社内の現実的な技術的負債や課題をステークホルダーを巻き込んで解決したプロセスを言語化し発信する。",
+      "tags": [
+        "YAPC",
+        "キャリア",
+        "開発プロセス"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "個人の振り返りや体験談が中心であり、技術的な再現性は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-05T14:45:18.453129+09:00",
+      "first_seen": "2026-12-05T14:45:18.453129+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
       "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？",
       "url": "https://togetter.com/li/2778513",
       "source": "はてなブックマーク",
@@ -855,7 +1330,7 @@
       "new_at": "2026-12-04T19:47:47.269792+09:00",
       "first_seen": "2026-12-04T19:47:47.269792+09:00",
       "is_hot": false,
-      "hatena_count": 259,
+      "hatena_count": 271,
       "is_prev_seen": true
     },
     {
@@ -974,7 +1449,7 @@
       "first_seen": "2026-12-04T19:47:47.269792+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 2,
       "is_prev_seen": true
     },
@@ -1000,7 +1475,7 @@
       "first_seen": "2026-12-04T19:47:47.269792+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 2,
       "is_prev_seen": true
     },
@@ -1080,19 +1555,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-05T06:45:21.956282+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-05T14:45:18.453129+09:00",
     "summary_lines": [
-      "GitHub Actionsのランナー乗り換えやAIによるテスト設計など開発効率化の事例が注目を集めています。",
-      "macOSのSSHにおける耐量子暗号の優先設定やMCPサーバーのセキュリティ対策など堅牢性確保が急務です。",
-      "AIを用いた確定申告のトラブルやコーディングエージェントの活用法など実務への導入と課題が議論されています。"
+      "コーディングエージェントの自作やOpenAI Dotによる科学的発見など、AIの高度化と実用化に関する議論が活発化しています。",
+      "GitHub Actionsのランナー移行によるCI/CDの高速化や、Storybookを活用したVRTの効率的な導入事例が注目を集めました。",
+      "macOSの標準SSHにおける耐量子暗号の優先設定や、MCPサーバーのセキュリティチェックリストなど暗号・安全対策が議論されています。"
     ],
     "focus_tags": [
-      "CI/CD",
-      "セキュリティ",
       "AI",
-      "LLM",
-      "開発手法"
+      "GitHub Actions",
+      "セキュリティ",
+      "SSH",
+      "CI/CD"
     ]
   }
 }
