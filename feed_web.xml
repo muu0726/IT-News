@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:46:05 +0000</lastBuildDate>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
@@ -14,32 +14,18 @@
       <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話</title>
-      <link>https://buildersbox.corp-sansan.com/entry/2026/12/04/150000</link>
-      <guid isPermaLink="false">https://buildersbox.corp-sansan.com/entry/2026/12/04/150000</guid>
-      <description>[Score: 82] Flutter製モバイルアプリのCI/CDでGitHub ActionsのランナーからBlacksmithへ移行した。 / シングルスレッド性能の高いCPUやキャッシュシステムにより、ツール環境構築や依存関係解決の時間が大幅に短縮された。 / 結果として、CI/CDの速度向上とコスト削減の両方を達成している。 [実務示唆: CI/CDのビルド時間やコストに課題がある場合、高速なカスタムランナーへの移行を検討しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 12:31:36 +0000</pubDate>
+      <title>OpenSSH：デフォルトで生成される鍵の種類を「ECDSA NISTP384」に変更</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
+      <description>[Score: 82] OpenSSHのコミットにおいて、デフォルトで生成される鍵のタイプがed25519からecdsaに変更された。 / 同時にECDSAのデフォルトのビット数も256から384に変更されている。 / ssh-keygenコマンド等の挙動やデフォルト設定に関わる重要な変更が行われた。 [実務示唆: OpenSSHの将来のバージョンアップに備え、鍵生成のデフォルトアルゴリズム変更がスクリプトや運用に与える影響を確認する。] [GitHub: openssh/openssh-portable] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 +0000</pubDate>
     </item>
     <item>
-      <title>Storybookの見た目の差分をGitHub ActionsでPRごとに確認できるようにした</title>
-      <link>https://zenn.dev/pksha/articles/de30c8af29b068</link>
-      <guid isPermaLink="false">https://zenn.dev/pksha/articles/de30c8af29b068</guid>
-      <description>[Score: 78] PKSHA TechnologyのエンジニアがGitHub Actionsを活用した内製VRTツールについて解説している。 / 依存グラフを用いて変更のあったStoryだけを効率的に抽出し、CIの高速化とコスト削減を実現している。 / 外部サービスと比較して月々のVRT費用を約97%削減した運用の工夫が紹介されている。 [実務示唆: Storybookの依存関係を活用してVRTの対象を絞り込むことで、CIの実行時間を抑えつつ効率的なUIレビュー環境を構築する。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 06:16:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Podのメモリについてはrequests = limitsにしろって偉い人が言ってました</title>
-      <link>https://zenn.dev/ntk221/articles/7ee645d6176432</link>
-      <guid isPermaLink="false">https://zenn.dev/ntk221/articles/7ee645d6176432</guid>
-      <description>[Score: 75] KubernetesにおけるPodのメモリリソース設定において、requestsとlimitsの値を常に一致させるべき理由を解説した記事。 / Kubernetesのスケジューラーは実際のノード使用量ではなくrequestsの合計値に基づいて配置を決定する仕組みになっている。 / limitsをrequestsより大きく設定した際のリスクや、ノード共有環境におけるリソース競合の問題点について解説されている。 [実務示唆: KubernetesでPodを安定稼働させるため、メモリのrequestsとlimitsは常に同値に設定する運用を徹底する。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 22:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tinybrowser: ブラウザ上で直接動作するブラウザ</title>
-      <link>https://tinybrowser.ericc.ch/</link>
-      <guid isPermaLink="false">https://tinybrowser.ericc.ch/</guid>
-      <description>[Score: 74] 約19MBのRustバイナリで構築された実験的なヘッドレスブラウザです。 / Chrome DevTools ProtocolやW3C WebDriverをサポートし、WebAssemblyとしてブラウザ上でも実行可能です。 / Web Platform Testsの一部をパスするなど、軽量な自動化テスト等への応用が期待されています。 [実務示唆: 軽量なブラウザ自動化やWasm環境でのヘッドレスブラウザ利用にTinybrowserの導入を検討する。] [GitHub: tinybrowser-dev/tinybrowser] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 01:48:41 +0000</pubDate>
+      <title>AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法</title>
+      <link>https://zenn.dev/gamella/articles/4b5cdb7db100fc</link>
+      <guid isPermaLink="false">https://zenn.dev/gamella/articles/4b5cdb7db100fc</guid>
+      <description>[Score: 78] AIエージェント時代におけるデータ量の重要性の高まりを受け、S3とDuckDBを組み合わせた低コストな時系列データレイクの構築を解説している。 / AWS re:Invent 2026での発表を踏まえ、Athenaの次期エンジンとしてDuckDBが採用されるなど基盤としての重要性が増している。 / 個人や中小規模の開発において、オルタナティブデータやAIの判断ログを効率的に蓄積・活用する有力なアプローチとなる。 [実務示唆: S3とDuckDBを組み合わせることで、低コストかつスケーラブルな時系列データレイクを構築できます。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 05 Dec 2026 13:14:41 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -49,53 +35,39 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>HTML-in-Canvasで作るアクセシブルなUI</title>
-      <link>https://zenn.dev/gemcook/articles/css-accessibility-tips5</link>
-      <guid isPermaLink="false">https://zenn.dev/gemcook/articles/css-accessibility-tips5</guid>
-      <description>[Score: 72] HTML-in-Canvas APIを活用してCanvas内にHTML要素を描画しつつアクセシビリティを確保する方法を解説。 / 小さなプラネタリウムのデモを通じて、スクリーンリーダー対応やキーボード操作を維持する手法を紹介。 / 見た目用と操作用の要素を分ける必要がなくなり、1つのHTMLで管理しやすくなるメリットがある。 [実務示唆: HTML-in-Canvasを利用する際はdrawable属性を活用し、スクリーンリーダーやキーボード操作が機能するアクセシブルなUIを実装する。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 02:58:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計</title>
-      <link>https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</link>
-      <guid isPermaLink="false">https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design</guid>
-      <description>[Score: 70] Vue.jsからReactへのフロントエンドリプレイスプロジェクトにおいて、AIを活用したテスト設計の反省を述べています。 / AIによる大量のテストケース自動生成を行ったものの、業務知識や利用環境といった暗黙的コンテキストが不足し障害を引き起こしました。 / コードの網羅性だけでなく、実際の使われ方や利用環境を考慮したテスト設計の重要性を振り返っています。 [実務示唆: AIにテストケース生成を任せる際は業務知識や環境依存のコンテキストを十分に補うこと。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:13 +0000</pubDate>
+      <title>When a page-fetch worker should requeue instead of retrying</title>
+      <link>https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i</link>
+      <guid isPermaLink="false">https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i</guid>
+      <description>[Score: 72] ページ取得ワーカーにおいて429や5xxエラーを無条件にリトライすることの問題点と、キューへの再投入（requeue）の活用を解説。 / ホストごとの同時実行数制限や、プロセスローカルではなく共有キュー状態での制限管理の重要性について言及している。 / GimmePageの仕様を例に、リクエスト集中を防ぐための適切なスロット管理とエラー処理の設計方針を示している。 [実務示唆: エラー時の盲目的なリトライを避け、共有キューでの適切な同時実行数制限と再キューイングを実装しましょう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 05 Dec 2026 21:36:17 +0000</pubDate>
     </item>
     <item>
       <title>そろそろActive Directoryは終わりにしようか</title>
-      <link>https://qiita.com/murasamelabo/items/df5879377310054004a7</link>
-      <guid isPermaLink="false">https://qiita.com/murasamelabo/items/df5879377310054004a7</guid>
-      <description>[Score: 70] オンプレミスActive Directoryの仕様を網羅したドキュメント「How the Active Directory works 2026」をGitHubで公開した背景と経緯。 / 長年の構想をAI（Claude Code Ultra）の助けを借りて実現させたプロセスについて振り返っている。 / ADの各概念や実機の動きに関する詳細な情報をエンジニア向けに提供している。 [実務示唆: Active Directoryの仕様や詳細な挙動を確認する際は、公開されたオープンなドキュメントやリポジトリを参照する。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 23:29:35 +0000</pubDate>
+      <link>https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] オンプレミスActive Directoryの仕様を網羅したドキュメント「How the Active Directory works 2026」をGitHubで公開した背景と経緯。 / 長年の構想をAI（Claude Code Ultra）の助けを借りて実現させたプロセスについて振り返っている。 / ADの各概念や実機の動きに関する詳細な情報をエンジニア向けに提供している。 [実務示唆: Active Directoryの仕様や詳細な挙動を確認する際は、公開されたオープンなドキュメントやリポジトリを参照する。] (Source: Qiita)</description>
+      <pubDate>Fri, 04 Dec 2026 08:35:58 +0000</pubDate>
     </item>
     <item>
-      <title>AI構築コードベースの再設計：ファイル構成とデータベースの比較</title>
-      <link>https://dev.to/bgprogramming79/redesigning-an-ai-built-codebase-files-vs-the-database-n5p</link>
-      <guid isPermaLink="false">https://dev.to/bgprogramming79/redesigning-an-ai-built-codebase-files-vs-the-database-n5p</guid>
-      <description>[Score: 67] AIによって構築されたコードベースのフォルダ構造に設計上の問題を発見した。 / フォルダ名に順序番号、画面表示名、URLパスなど複数の役割を持たせていることが原因である。 / 順序を変更した際にURLや識別子まで変わり、リンク切れやSEOへの影響が発生する課題を指摘している。 [実務示唆: AIにコード生成を任せる場合でも、URLやIDなどの永続的な識別子と表示用のメタデータを適切に分離する設計を維持する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 05 Dec 2026 05:37:03 +0000</pubDate>
+      <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
+      <link>https://zenn.dev/imaimai17468/articles/c786a7991bc272</link>
+      <guid isPermaLink="false">https://zenn.dev/imaimai17468/articles/c786a7991bc272</guid>
+      <description>[Score: 68] Webフロントエンド開発における機能単位の分割と振る舞いの分離を組み合わせた設計を提案。 / Vertical Slice ArchitectureやFeature-Sliced Designなどの既存手法を整理している。 / 技術的な責務ごとのディレクトリ分割における複雑性の制御と一貫性のある設計体系を解説している。 [実務示唆: 大規模化するフロントエンドコードベースにおいて、機能単位の分割と処理の振る舞いを分離した設計を検討する。] (Source: Zenn)</description>
+      <pubDate>Sat, 05 Dec 2026 02:59:20 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Actionsのcronが7時間遅れたのでCloudflare Workersから起動するようにした</title>
-      <link>https://zenn.dev/fusic/articles/36d293c5202806</link>
-      <guid isPermaLink="false">https://zenn.dev/fusic/articles/36d293c5202806</guid>
-      <description>[Score: 65] GitHub Actionsのschedule機能によるcron実行が7時間以上遅延するトラブルが発生しました。 / 遅延の原因が実行前のランナー待ち状態にあり、外部から状態が見えない問題を指摘しています。 / 対策として、scheduleの利用をやめ、Cloudflare WorkersのCron TriggersからWorkflowを起動する方式に変更しました。 [実務示唆: 正確な時間実行が必要なタスクはGitHub Actionsのcronに頼らず外部トリガーを利用する。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 00:06:50 +0000</pubDate>
+      <title>エージェントの返答を「見て分かる」形で受け取る：VS CodeのHTMLプレビューとネイティブビジュアルの整理</title>
+      <link>https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] VS Codeのエージェントからの返答にグラフや表、HTMLプレビューを表示する機能について解説している。 / バージョン1.147時点では既定オフであったが1.148以降は既定オンに変更された経緯や仕様を整理している。 / agentsウィンドウで視覚的な出力を活用するための最新情報を提供している。 [実務示唆: VS CodeのAgent機能で視覚的プレビューを有効活用し、エージェントの応答効率を向上させる。] [GitHub: microsoft/vscode] (Source: Qiita)</description>
+      <pubDate>Sat, 05 Dec 2026 12:25:43 +0000</pubDate>
     </item>
     <item>
-      <title>ウェブを徘徊する：Kiroを使ったアクセシビリティ監査ツールの構築（Kiroween 2026）</title>
-      <link>https://dev.to/muhammadghiffari/haunting-the-web-building-an-accessibility-auditor-with-kiro-kiroween-2026-cf7</link>
-      <guid isPermaLink="false">https://dev.to/muhammadghiffari/haunting-the-web-building-an-accessibility-auditor-with-kiro-kiroween-2026-cf7</guid>
-      <description>[Score: 65] Kiroハッカソンの一環として、ページ上のアクセシビリティ違反を幽霊のアイコンで視覚化するChromium拡張機能の開発事例です。 / 仕様駆動開発やfast-checkを用いた正確性検証により、開発初期の技術的課題やバグの発見に成功しています。 / 自動化ツールの限界を認識しつつ、コーディングエージェントを活用した効率的な開発手法を示しています。 [実務示唆: ブラウザ拡張機能の開発では、Content Security Policyの制約やAPIの挙動を事前に検証するスパイクを導入しましょう。] (Source: Dev.to)</description>
-      <pubDate>Fri, 04 Dec 2026 21:40:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する</title>
-      <link>https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 60] 卒業論文のための実験用Gemが終了したため、自分でAIチャット画面を自作することにした。 / HTMLとCSSを用いたフロントエンドの実装を通じて、システム構築の基礎を学んでいる。 / APIやクライアントとサーバの通信方式について実体験ベースで理解を深める内容となっている。 [実務示唆: 既存の外部ツールが終了した際、自作で代替手段を作る過程はWebアーキテクチャの学習に有効です。] (Source: Qiita)</description>
-      <pubDate>Fri, 04 Dec 2026 02:28:46 +0000</pubDate>
+      <title>RSSは今でも機能している</title>
+      <link>https://toolbox.rss.here.now/</link>
+      <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
+      <description>[Score: 58] RSSフィードを活用するための様々なホステッドリーダーやツールについて紹介している。 / AI支援機能やニュースレターのRSS変換、全文書検索などの機能を備えた多様な選択肢が存在する。 / オープンソースのセルフホスト型から有料の高機能サービスまで、好みに応じたリーダーの利用が可能である。 [実務示唆: 情報収集の効率化のために、自身のワークフローに合ったRSSリーダーやニュースレター変換ツール導入を検討する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 21:37:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

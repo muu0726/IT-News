@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:46:05 +0000</lastBuildDate>
+    <item>
+      <title>AnthropicとOpenAIによる暗号技術の最近の進展に関する共同声明</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <description>[Score: 85] AnthropicとOpenAIの研究者が未発表モデルのテスト中にインターネットを保護する暗号の数学的弱点を発見した。 / この弱点はNISTの耐量子暗号基準には影響せず即座の脅威ではないが、政府に報告され共有されている。 / 両社は自身のシステムの耐量子暗号への移行を2027年上半期に向けて前倒しして進めている。 [実務示唆: 組織の暗号システムおよびインフラストラクチャにおける耐量子暗号への移行計画を前倒しすることを検討する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
+    </item>
     <item>
       <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
       <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
@@ -28,32 +35,11 @@
       <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
     </item>
     <item>
-      <title>全社のゼロトラストプロキシとSSL VPNをCloudflare Oneに移行した話</title>
-      <link>https://zenn.dev/mixi/articles/6ac0b875241771</link>
-      <guid isPermaLink="false">https://zenn.dev/mixi/articles/6ac0b875241771</guid>
-      <description>[Score: 78] MIXI社が社内で利用していたゼロトラスト製品およびSSL VPNをCloudflare One（Cloudflare Zero Trust）へ移行した事例。 / 検討から既存製品の解約・VPN装置撤去完了までに約14ヶ月を要し、検証を含めた詳細なプロセスが紹介されている。 / HTTPだけでなくSSHやRDPなどの要件も含め、マネージドな機能だけで要件を満たせることを確認して導入に至った。 [実務示唆: 社内のゼロトラスト移行やVPN廃止を検討する際は、HTTPだけでなくSSHやRDPなどのプロトコル要件も含めてマネージドサービスを評価する。] (Source: Zenn)</description>
-      <pubDate>Thu, 03 Dec 2026 22:04:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>お客様情報漏えいに関する経緯と今後の対応について（第3報）：楽天証券</title>
-      <link>https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</link>
-      <guid isPermaLink="false">https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</guid>
-      <description>[Score: 78] 楽天証券のステージング環境に対する外部からの不正アクセスによる顧客情報の漏えい事案の報告です。 / 本番データがマスキング処理されずに検証用データベースに保存されていたことが原因とされています。 / 現在はSTG環境の全停止やダークウェブの監視、リアルタイム監視の導入など再発防止策が進められています。 [実務示唆: 検証環境（ステージング環境）においても本番データを扱う際は、適切なマスキング処理を徹底しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 08:16:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>macOS標準のsshで耐量子暗号が優先されていない件</title>
-      <link>https://hnw.hatenablog.com/entry/2026/12/04/214758</link>
-      <guid isPermaLink="false">https://hnw.hatenablog.com/entry/2026/12/04/214758</guid>
-      <description>[Score: 78] 米NSAによる耐量子計算機暗号への移行勧告を受け、macOS標準のSSH接続の暗号化方式を調査した。 / OpenSSH自体は耐量子暗号（ハイブリッド鍵交換など）に対応している。 / しかし、手元のMacからの接続では依然として従来の楕円曲線暗号が優先されていることが確認された。 [実務示唆: 使用しているSSHクライアントの鍵交換アルゴリズムを確認し、必要に応じて設定を見直しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 14:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>P-256、ED25519、Curve25519を使用するSSHおよびPGPキーの検出とアップグレード方法</title>
-      <link>https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</link>
-      <guid isPermaLink="false">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</guid>
-      <description>[Score: 76] 256ビット楕円曲線暗号の見直しが進む中、SSHやPGPキーの洗い出しとアップグレード手法が解説されています。 / GoogleがECDSA P-256を用いたルートCA証明書の廃止を発表した背景に触れています。 / 手元の環境で対象となるキーを特定するためのコマンドライン例が提示されています。 [実務示唆: 提供されたコマンドを使用してシステム内の対象SSH/PGPキーを確認し、将来の移行に備える。] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 22:28:51 +0000</pubDate>
+      <title>How Far Did I Get with Post-Quantum Migration in My Home Lab? Checking SSH, Tailscale, and TLS Separately</title>
+      <link>https://dev.to/moruku36/how-far-did-i-get-with-post-quantum-migration-in-my-home-lab-checking-ssh-tailscale-and-tls-54l1</link>
+      <guid isPermaLink="false">https://dev.to/moruku36/how-far-did-i-get-with-post-quantum-migration-in-my-home-lab-checking-ssh-tailscale-and-tls-54l1</guid>
+      <description>[Score: 77] ホームラボ環境において、SSH、Tailscale、TLSを対象に耐量子暗号（PQC）への移行検証を行った手順と結果を解説。 / インベントリ作成から優先順位付け、移行、検証、残存管理に至る一般的なマイグレーションのステップを提示している。 / 「後で復号する」攻撃への備えとして、実際に特定のアルゴリズムが選択されている事を確認することの重要性を強調している。 [実務示唆: 耐量子暗号への移行はインベントリ作成から始め、実際に使用されているアルゴリズムの検証まで行いましょう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 05 Dec 2026 21:35:43 +0000</pubDate>
     </item>
     <item>
       <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
@@ -63,39 +49,39 @@
       <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
     </item>
     <item>
-      <title>AIがNSAの2015年からの暗号攻撃を発見したか？</title>
-      <link>https://an.dywa.ng/ecc.html</link>
-      <guid isPermaLink="false">https://an.dywa.ng/ecc.html</guid>
-      <description>[Score: 75] NSAが楕円曲線暗号（ECC）に関する既存のセキュリティ影響を発表し議論を呼んでいる。 / LLMが脆弱性を再現できるようになったことで、広く使われてきた256ビット曲線のリスクが浮き彫りになった。 / 一部の主流な通信やプロトコルで使われてきた暗号方式への影響が懸念されている。 [実務示唆: ECCの脆弱性リスクとPQCへの移行動向を注視し、システムの暗号設定を見直す必要がある。] (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 16:00:11 +0000</pubDate>
+      <title>P-256暗号曲線に懸念の声</title>
+      <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
+      <guid isPermaLink="false">https://www.int08h.com/post/how-cooked-are-your-keys/</guid>
+      <description>[Score: 75] 暗号界隈の動向や最近のタイムラインに関するセキュリティ関連の話題を取り上げている。 / コンセンサスとして、P-256曲線が提供するセキュリティ強度が期待値より低い可能性が示唆されている。 / OpenAIが数学・暗号問題の解法にAIを利用しないよう警告を発したことも言及されている。 [実務示唆: P-256を利用した暗号実装や移行計画を進める際は、今後の暗号学的動向と脆弱性情報のアップデートに注視する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 17:37:21 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code、Codex、Cursor向けMCPサーバーセキュリティチェックリスト</title>
-      <link>https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10</link>
-      <guid isPermaLink="false">https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10</guid>
-      <description>[Score: 75] コーディングエージェントが使用するMCPサーバーは環境変数の継承や外部通信などの権限を持つため脅威となり得ます。 / 公式ドキュメント等に基づき、不要なサーバーの削除や構成ファイルの確認を行うための実践的な15分間のチェックリストを解説しています。 / 利用していないサーバーの整理やバージョン固定の重要性が示されています。 [実務示唆: MCP設定ファイルを見直し、不要なサーバーの削除とバージョン固定を実施してください。] (Source: Dev.to)</description>
-      <pubDate>Fri, 04 Dec 2026 21:41:19 +0000</pubDate>
+      <title>I leaked an API key in my own test repo. My scanner caught it.</title>
+      <link>https://dev.to/skip606/i-leaked-an-api-key-in-my-own-test-repo-my-scanner-caught-it-4ggl</link>
+      <guid isPermaLink="false">https://dev.to/skip606/i-leaked-an-api-key-in-my-own-test-repo-my-scanner-caught-it-4ggl</guid>
+      <description>[Score: 75] テストリポジトリでのAPIキー誤流出を防ぐため、ゼロ依存かつローカルで動作するシークレットスキャナー「SecretDex」の開発背景を解説。 / プッシュ後の事後報告ではなく、コミットをブロックするフック型のアプローチを採用することで水際対策を実現している。 / ネットワーク通信を行わず、Python標準ライブラリのみで構成されたセキュアな設計が特徴である。 [実務示唆: コミットフックを活用したローカルでのシークレットスキャンを導入し、機密情報の誤流出を防ぎましょう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 05 Dec 2026 21:35:58 +0000</pubDate>
     </item>
     <item>
-      <title>RealOrRender: 正直な数値を開示するローカル動作の無料AIチェッカー</title>
-      <link>https://dev.to/ranjitk/realorrender-a-free-local-ai-detector-with-honest-numbers-1jb7</link>
-      <guid isPermaLink="false">https://dev.to/ranjitk/realorrender-a-free-local-ai-detector-with-honest-numbers-1jb7</guid>
-      <description>[Score: 72] ローカル環境で動作し、画像やテキスト、PDFなどを検査する無料のAIコンテンツチェッカー「RealOrRender」が公開された。 / 判定の断定を避け、AIらしさのスコアと、ツールの誤検知率のベンチマークデータを公開している。 / C2PAコンテンツクレデンシャルの有無なども確認可能となっている。 [実務示唆: AI検出ツールのスコアを過信せず、誤検知率のデータを参考にしながら補助的に利用する。] [GitHub: ranchork123-bot/realorrender] (Source: Dev.to)</description>
-      <pubDate>Sat, 05 Dec 2026 05:36:52 +0000</pubDate>
+      <title>DKIMが不運な時期に導入された件と、CVE-2008-0166の20周年</title>
+      <link>https://dreamstation.systems/personal/dkimdebian.html</link>
+      <guid isPermaLink="false">https://dreamstation.systems/personal/dkimdebian.html</guid>
+      <description>[Score: 68] 2006年から2008年にかけてDebianおよび派生ディストリビューションのOpenSSLパッケージに深刻な乱数生成のバグが存在した。 / その結果として生成可能な鍵の空間が極めて小さくなり、総当たり攻撃で容易に破られる状態になっていた。 / 同時期に登場した電子メールの署名標準であるDKIMにおいて、当時生成された鍵がそのまま残されている問題がある。 [実務示唆: 古いシステムや長期運用されているサーバーで使われているDKIM鍵が過去の脆弱な環境で生成されていないか確認する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 19:12:56 +0000</pubDate>
     </item>
     <item>
-      <title>病院の待合室で発生した怪しいアプリの自動インストールトラブルと高齢者スマホの現状</title>
-      <link>https://togetter.com/li/2778803</link>
-      <guid isPermaLink="false">https://togetter.com/li/2778803</guid>
-      <description>[Score: 60] 病院の待合室で高齢者のスマートフォンから詐欺を疑わせる警告音とアプリの自動インストールが発生した事例。 / 悪質な広告や不要なアプリが勝手にインストールされるトラブルへの対処の難しさが指摘されている。 / ITリテラシーに不安のある高齢者のスマートフォン利用やセキュリティ対策における課題を浮き彫りにしている。 [実務示唆: 家族や高齢者のスマートフォンで不審な挙動が見られた場合は、怪しいアプリのアンインストールやブラウザの広告設定を確認する。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 22:33:54 +0000</pubDate>
+      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
+      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
+      <guid isPermaLink="false">https://zenn.dev/wwwave/articles/9ceb0469e24c1e</guid>
+      <description>[Score: 68] 連日の脆弱性報告やパッケージの増加によりエンジニアの精神的負担が大きい課題を解決するためAI Agentを導入した。 / インフラ図、AWS CDKコード、AWSリソース、さらに知見ファイルを順に参照させて到達可能性や影響度を自動判断させる。 / 結論や深刻度、修正版などの項目を定型フォーマットのレポートとして出力し、個別調査の効率化を実現している。 [実務示唆: インフラ定義や知見ファイルを組み合わせたAIエージェントで脆弱性の到達可能性を事前判定させる。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
     </item>
     <item>
-      <title>GitとSSHでPQCを有効にした際に発生した問題</title>
-      <link>https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</link>
-      <guid isPermaLink="false">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</guid>
-      <description>[Score: 58] GitおよびSSHで耐量子暗号（PQC）を有効化した際のトラブルシューティングに関する共有ノートです。 / 具体的なエラー内容や影響範囲について解説が行われています。 / 詳細な読み込みや設定変更に伴う挙動の変化が記録されています。 [実務示唆: GitやSSHで耐量子暗号を導入する際は、互換性や通信時のエラーに注意して検証を行うこと。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 04:34:53 +0000</pubDate>
+      <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
+      <link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 62] 情報漏洩や多様化する攻撃手段への対策として認証と認可の基礎知識をおさらいする。 / 認証は「本人であることの確認」であり、認可は「特定の行動やリソースへのアクセス権限の付与」を指す。 / これらをホテルのチェックインとルームキーに例えて分かりやすく解説している。 [実務示唆: 認証と認可の違いをホテル等の具体例に置き換えて基礎から理解を深める。] (Source: Qiita)</description>
+      <pubDate>Wed, 02 Dec 2026 22:09:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
