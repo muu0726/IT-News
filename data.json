@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T06:45:18.642339+09:00",
-  "total_count": 38,
-  "success_count": 38,
+  "generated_at": "2026-12-06T14:45:19.727751+09:00",
+  "total_count": 53,
+  "success_count": 53,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -34,12 +34,36 @@
       "is_prev_seen": true
     },
     {
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "source": "Zenn",
+      "published": "2026-12-04T14:58:57+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "連日の脆弱性報告やパッケージの増加によりエンジニアの精神的負担が大きい課題を解決するためAI Agentを導入した。\nインフラ図、AWS CDKコード、AWSリソース、さらに知見ファイルを順に参照させて到達可能性や影響度を自動判断させる。\n結論や深刻度、修正版などの項目を定型フォーマットのレポートとして出力し、個別調査の効率化を実現している。",
+      "actionable_takeaway": "インフラ定義や知見ファイルを組み合わせたAIエージェントで脆弱性の到達可能性を事前判定させる。",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "AWS"
+      ],
+      "category": "セキュリティ",
+      "score": 88,
+      "score_reason": "AIを活用した実用的な脆弱性管理の取り組みを紹介しており、多くのエンジニアに参考になるため標準的な良記事として68点。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T06:45:18.642339+09:00",
+      "first_seen": "2026-12-06T06:45:18.642339+09:00",
+      "is_hot": true,
+      "hatena_count": 54
+    },
+    {
       "title": "AnthropicとOpenAIによる暗号技術の最近の進展に関する共同声明",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "published": "2026-12-05T17:22:31+00:00",
-      "hn_score": 635,
-      "hn_comments": 500,
+      "hn_score": 1025,
+      "hn_comments": 706,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -57,7 +81,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 3
+      "hatena_count": 15
     },
     {
       "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
@@ -106,7 +130,7 @@
       "new_at": "2026-12-04T06:09:23.223553+09:00",
       "first_seen": "2026-12-04T06:09:23.223553+09:00",
       "is_hot": false,
-      "hatena_count": 4,
+      "hatena_count": 5,
       "is_prev_seen": true
     },
     {
@@ -209,6 +233,30 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
+      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-02T22:09:28+00:00",
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "情報漏洩や多様化する攻撃手段への対策として認証と認可の基礎知識をおさらいする。\n認証は「本人であることの確認」であり、認可は「特定の行動やリソースへのアクセス権限の付与」を指す。\nこれらをホテルのチェックインとルームキーに例えて分かりやすく解説している。",
+      "actionable_takeaway": "認証と認可の違いをホテル等の具体例に置き換えて基礎から理解を深める。",
+      "tags": [
+        "認証",
+        "セキュリティ",
+        "パスキー"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "セキュリティの基本概念である認証と認可の分かりやすい解説記事であり、基礎知識の整理に役立つため62点。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T06:45:18.642339+09:00",
+      "first_seen": "2026-12-06T06:45:18.642339+09:00",
+      "is_hot": true,
       "hatena_count": 1
     },
     {
@@ -284,7 +332,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
@@ -308,7 +356,34 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 14
+      "hatena_count": 68
+    },
+    {
+      "title": "4MBのMacintosh PlusでLinux 7.3を動かす",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "published": "2026-12-06T00:37:45+00:00",
+      "hn_score": 96,
+      "hn_comments": 30,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "MMUを持たない68000プロセッサ（7.83 MHz）と4MBのRAMを搭載したMacintosh Plusで、メインラインLinuxを動作させるプロジェクトです。\nフロッピーディスクからブートし、独自のアウトラインデスクトップ環境やネットワーク機能を利用可能です。\nDockerを使用したビルド環境や、カスタムの超軽量デスクトップ環境（NADS）が含まれています。",
+      "actionable_takeaway": "リソースが極端に制限されたレトロハードウェアでのLinux構築手法やクロスコンパイル環境の構築に参考になります。",
+      "github_repo": "ActionRetro/nugget-linux",
+      "tags": [
+        "Linux",
+        "Retro Computing",
+        "C"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 78,
+      "score_reason": "極限の制約下での低レイヤー実装として技術的価値が高く、ハッカーコミュニティで注目される内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "How Far Did I Get with Post-Quantum Migration in My Home Lab? Checking SSH, Tailscale, and TLS Separately",
@@ -410,7 +485,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "I leaked an API key in my own test repo. My scanner caught it.",
@@ -433,6 +508,106 @@
       "analysis_status": "ok",
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "MAI Transcribe 2.5: 音声認識の新たなフロンティア",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "published": "2026-12-06T04:03:56+00:00",
+      "hn_score": 81,
+      "hn_comments": 17,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Microsoftは音声認識モデル「MAI Transcribe 2.5」を発表しました。\n前世代モデルから速度、認識精度、話者分離のすべてにおいて大幅に性能が向上しています。\n65言語に対応し、多様な環境や専門用語を含む音声を高速かつ高精度に処理します。",
+      "actionable_takeaway": "コールセンターや会議の文字起こしにおいて、話者分離エラーを大幅に削減する新モデルの導入検討が推奨されます。",
+      "tags": [
+        "AI",
+        "Speech Recognition",
+        "Machine Learning"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "主要企業による最新の音声認識モデルの発表であり、実務へのインパクトが大きいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+      "url": "https://www.47news.jp/15335759.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T15:04:19+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "YouTubeはAIで完全に生成された楽曲を定額課金の収益分配対象外にすると発表しました。\nアーティスト向けに自身の声を模倣した作品を検出するツールも提供されます。\n権利保護を強化し、削除申請にも応じる方針を示しています。",
+      "actionable_takeaway": "AI生成コンテンツを活用した配信を行う際はプラットフォームの収益化ポリシーの変更に注意しよう。",
+      "tags": [
+        "YouTube",
+        "AI生成",
+        "著作権"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 75,
+      "score_reason": "主要プラットフォームのポリシー変更であり、クリエイターや業界全体に影響を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 84
+    },
+    {
+      "title": "ネット環境が贅沢品である地域のためのIoTデバイス設計：ウォーターポンプコントローラーからの教訓",
+      "url": "https://dev.to/tinajonpro/designing-an-iot-device-for-places-where-internet-is-a-luxury-lessons-from-a-water-pump-controller-334",
+      "source": "Dev.to",
+      "published": "2026-12-06T05:43:01+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "インターネット接続が不安定な地域向けのESP32を使ったウォーターポンプコントローラーの開発談です。\nクラウド依存を避け、デバイス側で制御ロジックを完結させる設計思想について解説しています。\nローカルネットワーク（HTTP + WebSocket）を介した通信やアクセスポイント機能の実装に触れています。",
+      "actionable_takeaway": "オフラインや接続不安定な環境向けのIoT機器ではクラウド依存を避けデバイス側で制御を完結させよう。",
+      "tags": [
+        "IoT",
+        "ESP32",
+        "組み込み開発"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "不安定な通信環境におけるIoTデバイスの設計思想という実践的な知見が含まれるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Screen Studioの無料・オープンソース代替「velvet-cast」を開発しました",
+      "url": "https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m",
+      "source": "Dev.to",
+      "published": "2026-12-06T05:42:23+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "macOS限定の高価なScreen Studioに対し、ブラウザおよびWindows等で使える無料・オープンソースの代替ツール「velvet-cast」が開発された。\nブラウザ版はHTML5 CanvasとMediaRecorderにより完全ローカルで動作し、クラウドへのアップロードを行わない。\nPythonとFFmpegを使用したネイティブのWindows CLI版も提供されており、自動クリック追跡や高画質出力が可能である。",
+      "actionable_takeaway": "Screen Studioの代替として、ブラウザまたはCLIで動作するオープンソースの画面録画ツールを試してみる。",
+      "github_repo": "rm-rf-enjoyer163/velvet-cast",
+      "tags": [
+        "Python",
+        "JavaScript",
+        "オープンソース",
+        "画面録画"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "実用的なオープンソースの代替ツールの公開であり、デモ動画作成を行う開発者にとって有用性が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -485,7 +660,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 53
+      "hatena_count": 66
     },
     {
       "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて",
@@ -509,7 +684,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 89
+      "hatena_count": 127
     },
     {
       "title": "When a page-fetch worker should requeue instead of retrying",
@@ -532,6 +707,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIエージェントの記憶における「苦い教訓」",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "published": "2026-12-06T00:06:28+00:00",
+      "hn_score": 211,
+      "hn_comments": 71,
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "AIエージェントの記憶システム構築において、複雑なカスタム設計よりも生データを用いた検索が優れているという考察です。\nリチャード・サットンの「苦い教訓」と同様に、ドメイン知識を詰め込んだ設計よりも汎用的な検索手法がベンチマークで優位性を示しています。\nエージェントのイベントログに対してクエリを実行するアプローチが、情報圧縮による損失を防ぎます。",
+      "actionable_takeaway": "AIエージェントの記憶設計では、複雑な圧縮機構よりも生イベントログに対する検索・SQLクエリの活用を検討すべきです。",
+      "tags": [
+        "AI Agents",
+        "Memory",
+        "Architecture"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AIエージェントの設計思想に関する有益な考察であり、開発者の実務的アプローチに示唆を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Claude Codeを活用して3Dツインスティックローグライトゲームを開発・リリースした方法",
+      "url": "https://dev.to/kelvariongames/how-i-built-and-shipped-a-3d-twin-stick-roguelite-with-claude-code-bot-playtests-4ngk",
+      "source": "Dev.to",
+      "published": "2026-12-06T05:43:19+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AIコーディングアシスタントのClaude Codeを主体として3Dゲームを開発した開発録です。\nブラウザ版やGoogle Playのクローズドテスト向けにリリースしたワークフローを紹介しています。\nBotによるプレイテストやBlenderのスクリプト自動化を活用しています。",
+      "actionable_takeaway": "AIコーディングアシスタントを活用して個人開発の効率化と出荷を試みよう。",
+      "tags": [
+        "Claude Code",
+        "ゲーム開発",
+        "AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AIを活用した個人開発の実践的なワークフローとして参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -559,6 +784,31 @@
       "is_hot": false,
       "hatena_count": 0,
       "is_prev_seen": true
+    },
+    {
+      "title": "Gaiaが銀河系内外の20億個の星のマップを公開",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "published": "2026-12-06T02:14:12+00:00",
+      "hn_score": 60,
+      "hn_comments": 17,
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "欧州宇宙機関（ESA）の宇宙望遠鏡「Gaia」が、ミッション期間中の観測データに基づく大規模なデータリリースを行いました。\n銀河系内外の28億個の天体に関する1.5兆件もの観測データが含まれています。\n多数の新しい系外惑星候補や休眠状態のブラックホールが発見され、天文学に多大な影響を与えます。",
+      "tags": [
+        "Astronomy",
+        "ESA",
+        "Space"
+      ],
+      "category": "その他",
+      "score": 70,
+      "score_reason": "天文学分野における非常に大規模かつ重要なデータ公開ですが、ソフトウェア開発等の実務に直結するものではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "空気が重かったチームを、愚者のふりをして立て直した話",
@@ -659,30 +909,6 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 1
-    },
-    {
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "source": "Zenn",
-      "published": "2026-12-04T14:58:57+00:00",
-      "body_fetched": true,
-      "reading_min": 4,
-      "source_basis": "body",
-      "summary": "連日の脆弱性報告やパッケージの増加によりエンジニアの精神的負担が大きい課題を解決するためAI Agentを導入した。\nインフラ図、AWS CDKコード、AWSリソース、さらに知見ファイルを順に参照させて到達可能性や影響度を自動判断させる。\n結論や深刻度、修正版などの項目を定型フォーマットのレポートとして出力し、個別調査の効率化を実現している。",
-      "actionable_takeaway": "インフラ定義や知見ファイルを組み合わせたAIエージェントで脆弱性の到達可能性を事前判定させる。",
-      "tags": [
-        "AI",
-        "セキュリティ",
-        "AWS"
-      ],
-      "category": "セキュリティ",
-      "score": 68,
-      "score_reason": "AIを活用した実用的な脆弱性管理の取り組みを紹介しており、多くのエンジニアに参考になるため標準的な良記事として68点。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-06T06:45:18.642339+09:00",
-      "first_seen": "2026-12-06T06:45:18.642339+09:00",
-      "is_hot": false,
       "hatena_count": 2
     },
     {
@@ -707,7 +933,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 95
+      "hatena_count": 147
     },
     {
       "title": "自分で作ったセルフホストシステムをやめた話",
@@ -731,7 +957,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "title": "エージェントの返答を「見て分かる」形で受け取る：VS CodeのHTMLプレビューとネイティブビジュアルの整理",
@@ -780,7 +1006,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 250
+      "hatena_count": 328
     },
     {
       "title": "Legged Robot Mechanics and Dynamics — Ch.11: Case Studies [KR]",
@@ -804,6 +1030,31 @@
       "analysis_status": "ok",
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Claudeに100ドルのドローンといくつかの指示を与えてみた",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "published": "2026-12-05T23:13:03+00:00",
+      "hn_score": 119,
+      "hn_comments": 35,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "安価なドローンとLLM（Claude）を組み合わせた自律型ドローンの実証実験に関するブログ記事です。\n災害救助や農業、自律配送など、危険な作業を代行する自律型ドローンの有用性と将来性について論じています。\nAIを活用した物理世界の自動化における可能性と技術的な展望を示しています。",
+      "tags": [
+        "AI",
+        "Drones",
+        "Robotics"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "興味深い個人プロジェクトおよび実証実験の紹介ですが、一般的なソフトウェアエンジニアリングへの直接的影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -832,30 +1083,6 @@
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
       "hatena_count": 0
-    },
-    {
-      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
-      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-02T22:09:28+00:00",
-      "body_fetched": true,
-      "reading_min": 11,
-      "source_basis": "body",
-      "summary": "情報漏洩や多様化する攻撃手段への対策として認証と認可の基礎知識をおさらいする。\n認証は「本人であることの確認」であり、認可は「特定の行動やリソースへのアクセス権限の付与」を指す。\nこれらをホテルのチェックインとルームキーに例えて分かりやすく解説している。",
-      "actionable_takeaway": "認証と認可の違いをホテル等の具体例に置き換えて基礎から理解を深める。",
-      "tags": [
-        "認証",
-        "セキュリティ",
-        "パスキー"
-      ],
-      "category": "セキュリティ",
-      "score": 62,
-      "score_reason": "セキュリティの基本概念である認証と認可の分かりやすい解説記事であり、基礎知識の整理に役立つため62点。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-06T06:45:18.642339+09:00",
-      "first_seen": "2026-12-06T06:45:18.642339+09:00",
-      "is_hot": false,
-      "hatena_count": 1
     },
     {
       "title": "足式ロボットの機構と力学 第10章: 検証 [KR]",
@@ -904,7 +1131,33 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 232
+      "hatena_count": 261
+    },
+    {
+      "title": "OpenBridge: 産業用UIのためのモダンな標準",
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "published": "2026-12-05T21:31:51+00:00",
+      "hn_score": 249,
+      "hn_comments": 47,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "OpenBridgeは、産業用および海上向けのUI/UXデザインシステムです。\nFigma等で利用可能なコンポーネントライブラリを提供しています。\n一貫性のあるモダンな産業用インターフェースの構築を支援します。",
+      "actionable_takeaway": "産業用UIを設計する際はOpenBridgeのデザインシステムやFigmaライブラリの活用を検討しよう。",
+      "tags": [
+        "UI/UX",
+        "デザインシステム",
+        "Figma"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 60,
+      "score_reason": "産業用UIデザインシステムの紹介であり実務での限定的な参考情報に留まるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 1
     },
     {
       "title": "RSSは今でも機能している",
@@ -930,7 +1183,7 @@
       "new_at": "2026-12-06T06:45:18.642339+09:00",
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "SF嫌いな人のためのSF小説論",
@@ -957,19 +1210,137 @@
       "first_seen": "2026-12-06T06:45:18.642339+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "CSSでYouTubeサムネイルのフィードサイズプレビューを作成する",
+      "url": "https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a",
+      "source": "Dev.to",
+      "published": "2026-12-06T05:42:48+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "クリエイター向けツールで表示される16:9の画像は大きいため、縮小時にテキストが消えることがある。\nCSSのmin関数とaspect-ratio、object-fitを用いることで、フィードサイズでの表示を事前に確認できる。\nプレビューでの切れ方を確認した上で、画像自体を切り抜いて保存しアップロードすることが推奨される。",
+      "actionable_takeaway": "プレビュー用にCSSでアスペクト比とobject-fitを設定し、縮小時の視認性を事前に確認する。",
+      "tags": [
+        "CSS",
+        "Webデザイン",
+        "フロントエンド"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 58,
+      "score_reason": "実用的なCSSのTipsであるものの、内容は基礎的であり一般的なWeb制作の範疇にとどまるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "オープン・ミュージック・セオリー 第2版",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News",
+      "published": "2026-12-06T02:03:12+00:00",
+      "hn_score": 82,
+      "hn_comments": 15,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "音楽理論の大学学部向けカリキュラムを網羅したオンラインオープン教材の第2版です。\n伝統的な和声や調性理論だけでなく、ジャズ、ポピュラー音楽、リズム、オーケストレーションなども包括しています。\n多様な作曲家の作品を取り入れ、包括的な内容と演習用ワークブックを提供します。",
+      "tags": [
+        "Music Theory",
+        "Education",
+        "Open Source"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "教育用のオープン教材としては優れているものの、IT・エンジニアリングの実務への直接的な関連性は低いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」",
+      "url": "https://alfalfalfa.com/articles/11138062.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T15:15:59+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "駐日デンマーク大使のヤール・フリース＝マスン氏へのインタビュー記事です。\n民主主義への誇りや経済大国としての地位維持の重要性について言及しています。\n日本の持つ高い技術力や教育を受けた女性の力をデジタル化に生かすべきだと提言しています。",
+      "tags": [
+        "経済",
+        "インタビュー",
+        "社会"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "一般的なニュース・インタビュー記事であり、直接的なIT技術の実務情報ではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 94
+    },
+    {
+      "title": "職業別の専門外国語を学べる「Parlance」を開発中",
+      "url": "https://dev.to/arnalich/estoy-construyendo-parlance-vocabulario-tecnico-de-tu-profesion-en-otro-idioma-b04",
+      "source": "Dev.to",
+      "published": "2026-12-06T05:42:35+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "技術文書や医療カルテなど、実際の仕事のテキストから専門用語を学べるWebサービス「Parlance」の開発が進められている。\n一般的な外国語学習アプリとは異なり、各職業や業界に特化したリアルなフレーズや音声を提供する。\n職種や言語（英語、ドイツ語、フランス語、ロシア語、日本語など）でフィルタリングが可能である。",
+      "tags": [
+        "語学",
+        "専門用語",
+        "Webサービス"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 52,
+      "score_reason": "個人の個人開発サービスの紹介であり、エンジニアの実務に直接的な技術的影響を与えるものではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "【日記】Museをインストールしてから1週間が経った",
+      "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
+      "source": "はてなブックマーク",
+      "published": "2026-11-26T09:05:23+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "キャラクターと対話できるAIチャットツール「Muse」を1週間使った個人の感想です。\nチャットAIの自然な対話能力やキャラクターへの感情移入についての考察が述べられています。\n技術的な詳細や特定のノウハウは含まれていないエッセイ風の記事です。",
+      "tags": [
+        "AIチャット",
+        "エッセイ",
+        "日常"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "個人の体験記や感想が中心であり、技術的な新規性や実用的な情報が乏しいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-06T14:45:19.727751+09:00",
+      "first_seen": "2026-12-06T14:45:19.727751+09:00",
+      "is_hot": false,
+      "hatena_count": 88
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-06T06:45:18.642339+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-06T14:45:19.727751+09:00",
     "summary_lines": [
-      "AnthropicとOpenAIの共同声明やOpenSSHの鍵種類変更などセキュリティと暗号技術のアップデートが相次いで注目を集めています。",
-      "AIエージェントの実装手法やDuckDBを活用した低コストなデータレイク構築などバックエンドとAIの連携技術が深化しています。",
-      "ポスト量子暗号への移行やAPIキー漏洩対策など、開発現場におけるセキュリティ確保の重要性が高まっています。"
+      "脆弱性判断AIやコーディングエージェントなど、開発・セキュリティ現場でのAI活用がさらに加速しています。",
+      "OpenSSHのデフォルト鍵変更や暗号技術の動向など、インフラストラクチャにおけるセキュリティ強化が進んでいます。",
+      "DuckDBとS3を組み合わせた低コストなデータレイク構築など、大規模データ処理の効率化が注目されています。"
     ],
     "focus_tags": [
       "セキュリティ",
-      "AIエージェント",
+      "AI",
       "暗号技術",
       "OpenSSH",
       "データレイク"

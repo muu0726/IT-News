@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:45:48 +0000</lastBuildDate>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
@@ -26,6 +26,27 @@
       <guid isPermaLink="false">https://zenn.dev/gamella/articles/4b5cdb7db100fc</guid>
       <description>[Score: 78] AIエージェント時代におけるデータ量の重要性の高まりを受け、S3とDuckDBを組み合わせた低コストな時系列データレイクの構築を解説している。 / AWS re:Invent 2026での発表を踏まえ、Athenaの次期エンジンとしてDuckDBが採用されるなど基盤としての重要性が増している。 / 個人や中小規模の開発において、オルタナティブデータやAIの判断ログを効率的に蓄積・活用する有力なアプローチとなる。 [実務示唆: S3とDuckDBを組み合わせることで、低コストかつスケーラブルな時系列データレイクを構築できます。] (Source: はてなブックマーク)</description>
       <pubDate>Sat, 05 Dec 2026 13:14:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>4MBのMacintosh PlusでLinux 7.3を動かす</title>
+      <link>https://github.com/ActionRetro/nugget-linux</link>
+      <guid isPermaLink="false">https://github.com/ActionRetro/nugget-linux</guid>
+      <description>[Score: 78] MMUを持たない68000プロセッサ（7.83 MHz）と4MBのRAMを搭載したMacintosh Plusで、メインラインLinuxを動作させるプロジェクトです。 / フロッピーディスクからブートし、独自のアウトラインデスクトップ環境やネットワーク機能を利用可能です。 / Dockerを使用したビルド環境や、カスタムの超軽量デスクトップ環境（NADS）が含まれています。 [実務示唆: リソースが極端に制限されたレトロハードウェアでのLinux構築手法やクロスコンパイル環境の構築に参考になります。] [GitHub: ActionRetro/nugget-linux] (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 00:37:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>ネット環境が贅沢品である地域のためのIoTデバイス設計：ウォーターポンプコントローラーからの教訓</title>
+      <link>https://dev.to/tinajonpro/designing-an-iot-device-for-places-where-internet-is-a-luxury-lessons-from-a-water-pump-controller-334</link>
+      <guid isPermaLink="false">https://dev.to/tinajonpro/designing-an-iot-device-for-places-where-internet-is-a-luxury-lessons-from-a-water-pump-controller-334</guid>
+      <description>[Score: 75] インターネット接続が不安定な地域向けのESP32を使ったウォーターポンプコントローラーの開発談です。 / クラウド依存を避け、デバイス側で制御ロジックを完結させる設計思想について解説しています。 / ローカルネットワーク（HTTP + WebSocket）を介した通信やアクセスポイント機能の実装に触れています。 [実務示唆: オフラインや接続不安定な環境向けのIoT機器ではクラウド依存を避けデバイス側で制御を完結させよう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 05:43:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Screen Studioの無料・オープンソース代替「velvet-cast」を開発しました</title>
+      <link>https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m</link>
+      <guid isPermaLink="false">https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m</guid>
+      <description>[Score: 75] macOS限定の高価なScreen Studioに対し、ブラウザおよびWindows等で使える無料・オープンソースの代替ツール「velvet-cast」が開発された。 / ブラウザ版はHTML5 CanvasとMediaRecorderにより完全ローカルで動作し、クラウドへのアップロードを行わない。 / PythonとFFmpegを使用したネイティブのWindows CLI版も提供されており、自動クリック追跡や高画質出力が可能である。 [実務示唆: Screen Studioの代替として、ブラウザまたはCLIで動作するオープンソースの画面録画ツールを試してみる。] [GitHub: rm-rf-enjoyer163/velvet-cast] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 05:42:23 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -63,11 +84,25 @@
       <pubDate>Sat, 05 Dec 2026 12:25:43 +0000</pubDate>
     </item>
     <item>
+      <title>OpenBridge: 産業用UIのためのモダンな標準</title>
+      <link>https://www.openbridge.no</link>
+      <guid isPermaLink="false">https://www.openbridge.no</guid>
+      <description>[Score: 60] OpenBridgeは、産業用および海上向けのUI/UXデザインシステムです。 / Figma等で利用可能なコンポーネントライブラリを提供しています。 / 一貫性のあるモダンな産業用インターフェースの構築を支援します。 [実務示唆: 産業用UIを設計する際はOpenBridgeのデザインシステムやFigmaライブラリの活用を検討しよう。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 21:31:51 +0000</pubDate>
+    </item>
+    <item>
       <title>RSSは今でも機能している</title>
       <link>https://toolbox.rss.here.now/</link>
       <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
       <description>[Score: 58] RSSフィードを活用するための様々なホステッドリーダーやツールについて紹介している。 / AI支援機能やニュースレターのRSS変換、全文書検索などの機能を備えた多様な選択肢が存在する。 / オープンソースのセルフホスト型から有料の高機能サービスまで、好みに応じたリーダーの利用が可能である。 [実務示唆: 情報収集の効率化のために、自身のワークフローに合ったRSSリーダーやニュースレター変換ツール導入を検討する。] (Source: Hacker News)</description>
       <pubDate>Sat, 05 Dec 2026 21:37:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>CSSでYouTubeサムネイルのフィードサイズプレビューを作成する</title>
+      <link>https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a</link>
+      <guid isPermaLink="false">https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a</guid>
+      <description>[Score: 58] クリエイター向けツールで表示される16:9の画像は大きいため、縮小時にテキストが消えることがある。 / CSSのmin関数とaspect-ratio、object-fitを用いることで、フィードサイズでの表示を事前に確認できる。 / プレビューでの切れ方を確認した上で、画像自体を切り抜いて保存しアップロードすることが推奨される。 [実務示唆: プレビュー用にCSSでアスペクト比とobject-fitを設定し、縮小時の視認性を事前に確認する。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 05:42:48 +0000</pubDate>
     </item>
   </channel>
 </rss>

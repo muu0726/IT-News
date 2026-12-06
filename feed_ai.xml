@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:45:48 +0000</lastBuildDate>
     <item>
       <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
       <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
@@ -42,11 +42,32 @@
       <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
     </item>
     <item>
+      <title>MAI Transcribe 2.5: 音声認識の新たなフロンティア</title>
+      <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
+      <guid isPermaLink="false">https://microsoft.ai/news/mai-transcribe-2-5/</guid>
+      <description>[Score: 75] Microsoftは音声認識モデル「MAI Transcribe 2.5」を発表しました。 / 前世代モデルから速度、認識精度、話者分離のすべてにおいて大幅に性能が向上しています。 / 65言語に対応し、多様な環境や専門用語を含む音声を高速かつ高精度に処理します。 [実務示唆: コールセンターや会議の文字起こしにおいて、話者分離エラーを大幅に削減する新モデルの導入検討が推奨されます。] (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 04:03:56 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude Code のサブスクリプションで e2e テストを動かす方法</title>
       <link>https://zenn.dev/ubie_dev/articles/ec5badae9082af</link>
       <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/ec5badae9082af</guid>
       <description>[Score: 72] AI駆動E2Eテストフレームワーク「e2e」でClaudeのサブスクリプションを利用する手順を解説。 / 外部エージェントハーネスでClaude Codeを動かすためにZed発のACPプロトコルを活用する。 / 専用のアダプターを導入し、Claude Code自身の認証を利用してAPIキー不要で連携する方法を紹介している。 [実務示唆: ACP対応のアダプターを導入し、Claude Codeを外部テストフレームワークのエージェントとして連携させる。] [GitHub: e2e-dev/e2e] (Source: Zenn)</description>
       <pubDate>Fri, 04 Dec 2026 15:53:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIエージェントの記憶における「苦い教訓」</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="false">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+      <description>[Score: 72] AIエージェントの記憶システム構築において、複雑なカスタム設計よりも生データを用いた検索が優れているという考察です。 / リチャード・サットンの「苦い教訓」と同様に、ドメイン知識を詰め込んだ設計よりも汎用的な検索手法がベンチマークで優位性を示しています。 / エージェントのイベントログに対してクエリを実行するアプローチが、情報圧縮による損失を防ぎます。 [実務示唆: AIエージェントの記憶設計では、複雑な圧縮機構よりも生イベントログに対する検索・SQLクエリの活用を検討すべきです。] (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Codeを活用して3Dツインスティックローグライトゲームを開発・リリースした方法</title>
+      <link>https://dev.to/kelvariongames/how-i-built-and-shipped-a-3d-twin-stick-roguelite-with-claude-code-bot-playtests-4ngk</link>
+      <guid isPermaLink="false">https://dev.to/kelvariongames/how-i-built-and-shipped-a-3d-twin-stick-roguelite-with-claude-code-bot-playtests-4ngk</guid>
+      <description>[Score: 72] AIコーディングアシスタントのClaude Codeを主体として3Dゲームを開発した開発録です。 / ブラウザ版やGoogle Playのクローズドテスト向けにリリースしたワークフローを紹介しています。 / BotによるプレイテストやBlenderのスクリプト自動化を活用しています。 [実務示唆: AIコーディングアシスタントを活用して個人開発の効率化と出荷を試みよう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 05:43:19 +0000</pubDate>
     </item>
     <item>
       <title>AI時代の遊びの芸術</title>
@@ -61,6 +82,20 @@
       <guid isPermaLink="false">https://dev.to/richard_minsoogo/legged-robot-mechanics-and-dynamics-ch11-case-studies-kr-7o8</guid>
       <description>[Score: 65] ボストン・ダイナミクス社の「Spot」を事例に、電気駆動式四足歩行ロボットの機械的アーキテクチャと動的制御を解説している。 / 移動性、耐久性、バランスを重視した設計思想と、12個の駆動関節による運動学的柔軟性について詳しく分析されている。 / コンパクトなアクチュエータ配置と関節幾何学の調和が、不整地での安定した移動を実現する仕組みを説明している。 [実務示唆: 四足歩行ロボットの設計では、アクチュエータの配置と関節幾何学の調和が機動性と耐久性を左右します。] [GitHub: Statera-Library/04_Vol_02_Legged_Robot_Mechanics_and_Dynamics] (Source: Dev.to)</description>
       <pubDate>Sat, 05 Dec 2026 21:36:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claudeに100ドルのドローンといくつかの指示を与えてみた</title>
+      <link>https://oleksgorpynich.com/blog/claude-drone</link>
+      <guid isPermaLink="false">https://oleksgorpynich.com/blog/claude-drone</guid>
+      <description>[Score: 65] 安価なドローンとLLM（Claude）を組み合わせた自律型ドローンの実証実験に関するブログ記事です。 / 災害救助や農業、自律配送など、危険な作業を代行する自律型ドローンの有用性と将来性について論じています。 / AIを活用した物理世界の自動化における可能性と技術的な展望を示しています。 (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 23:13:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>【日記】Museをインストールしてから1週間が経った</title>
+      <link>https://note.com/guiltyjake/n/n44ef90bc0d8b</link>
+      <guid isPermaLink="false">https://note.com/guiltyjake/n/n44ef90bc0d8b</guid>
+      <description>[Score: 45] キャラクターと対話できるAIチャットツール「Muse」を1週間使った個人の感想です。 / チャットAIの自然な対話能力やキャラクターへの感情移入についての考察が述べられています。 / 技術的な詳細や特定のノウハウは含まれていないエッセイ風の記事です。 (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 26 Nov 2026 09:05:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

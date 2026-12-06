@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:45:48 +0000</lastBuildDate>
+    <item>
+      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
+      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
+      <guid isPermaLink="false">https://zenn.dev/wwwave/articles/9ceb0469e24c1e</guid>
+      <description>[Score: 88] 連日の脆弱性報告やパッケージの増加によりエンジニアの精神的負担が大きい課題を解決するためAI Agentを導入した。 / インフラ図、AWS CDKコード、AWSリソース、さらに知見ファイルを順に参照させて到達可能性や影響度を自動判断させる。 / 結論や深刻度、修正版などの項目を定型フォーマットのレポートとして出力し、個別調査の効率化を実現している。 [実務示唆: インフラ定義や知見ファイルを組み合わせたAIエージェントで脆弱性の到達可能性を事前判定させる。] (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
+    </item>
     <item>
       <title>AnthropicとOpenAIによる暗号技術の最近の進展に関する共同声明</title>
       <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
@@ -26,6 +33,13 @@
       <guid isPermaLink="false">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
       <description>[Score: 82] GitHubのプライベート脆弱性報告（PVR）機能が、オープンソースプロジェクトのセキュリティを強化している現状を報告しています。 / 2026年には85,000件以上のプライベート脆弱性報告が提出され、その利用が記録的な規模で拡大していることがデータで示されています。 / PVRの採用増加はオープンソースセキュリティにとって良いことである一方、メンテナーが急増する報告を評価する運用上の課題も生じていると指摘しています。 [実務示唆: オープンソースプロジェクトのメンテナーは、プライベート脆弱性報告の増加に対応するための効率的なトリアージ体制を検討すべきである。] (Source: GitHub Blog)</description>
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
+      <link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 82] 情報漏洩や多様化する攻撃手段への対策として認証と認可の基礎知識をおさらいする。 / 認証は「本人であることの確認」であり、認可は「特定の行動やリソースへのアクセス権限の付与」を指す。 / これらをホテルのチェックインとルームキーに例えて分かりやすく解説している。 [実務示唆: 認証と認可の違いをホテル等の具体例に置き換えて基礎から理解を深める。] (Source: Qiita)</description>
+      <pubDate>Wed, 02 Dec 2026 22:09:28 +0000</pubDate>
     </item>
     <item>
       <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
@@ -68,20 +82,6 @@
       <guid isPermaLink="false">https://dreamstation.systems/personal/dkimdebian.html</guid>
       <description>[Score: 68] 2006年から2008年にかけてDebianおよび派生ディストリビューションのOpenSSLパッケージに深刻な乱数生成のバグが存在した。 / その結果として生成可能な鍵の空間が極めて小さくなり、総当たり攻撃で容易に破られる状態になっていた。 / 同時期に登場した電子メールの署名標準であるDKIMにおいて、当時生成された鍵がそのまま残されている問題がある。 [実務示唆: 古いシステムや長期運用されているサーバーで使われているDKIM鍵が過去の脆弱な環境で生成されていないか確認する。] (Source: Hacker News)</description>
       <pubDate>Sat, 05 Dec 2026 19:12:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
-      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
-      <guid isPermaLink="false">https://zenn.dev/wwwave/articles/9ceb0469e24c1e</guid>
-      <description>[Score: 68] 連日の脆弱性報告やパッケージの増加によりエンジニアの精神的負担が大きい課題を解決するためAI Agentを導入した。 / インフラ図、AWS CDKコード、AWSリソース、さらに知見ファイルを順に参照させて到達可能性や影響度を自動判断させる。 / 結論や深刻度、修正版などの項目を定型フォーマットのレポートとして出力し、個別調査の効率化を実現している。 [実務示唆: インフラ定義や知見ファイルを組み合わせたAIエージェントで脆弱性の到達可能性を事前判定させる。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
-      <link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 62] 情報漏洩や多様化する攻撃手段への対策として認証と認可の基礎知識をおさらいする。 / 認証は「本人であることの確認」であり、認可は「特定の行動やリソースへのアクセス権限の付与」を指す。 / これらをホテルのチェックインとルームキーに例えて分かりやすく解説している。 [実務示唆: 認証と認可の違いをホテル等の具体例に置き換えて基礎から理解を深める。] (Source: Qiita)</description>
-      <pubDate>Wed, 02 Dec 2026 22:09:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
