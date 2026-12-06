@@ -5,7 +5,21 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:45:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:46:06 +0000</lastBuildDate>
+    <item>
+      <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
+      <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/rexmacwindows.html</guid>
+      <description>[Score: 100] HashiCorp共同創業者によるターミナルマルチプレクサ「Rex」のMac版が正式リリースされ、各OS向けに展開が開始されました。 / Ghosttyのコア技術を活用し、アプリを終了してもセッションが維持され別端末から復元できる強力な機能を備えています。 / AIエージェントの動作状態を通知する新プロトコルにも対応しており、マルチデバイスでの開発効率化に貢献します。 [実務示唆: マルチデバイス間でセッションを継続できるRexを導入し、AIエージェントを活用した開発ワークフローを効率化しよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 06 Dec 2026 14:41:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>仕様書をAIが読める形にした：取得・整形・振り分けの設計</title>
+      <link>https://zenn.dev/mediba/articles/8ac621d40b67da</link>
+      <guid isPermaLink="false">https://zenn.dev/mediba/articles/8ac621d40b67da</guid>
+      <description>[Score: 88] 社内のバラバラな仕様書をAIが正確に探索できるようローカルのMarkdownに取得する設計を解説しています。 / wikiのAPIからデータを取得・正規化し、構造化されたファイルと目次・参照リンクの付与を行っています。 / 推測による誤った回答を防ぎつつ、効率的に仕様を参照するための実用的なアプローチを提供します。 [実務示唆: 社内Wikiの仕様書をローカルにMarkdownとして同期・整形し、AIの参照精度を高める仕組みを取り入れよう。] (Source: Zenn)</description>
+      <pubDate>Sat, 05 Dec 2026 22:00:05 +0000</pubDate>
+    </item>
     <item>
       <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
       <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
@@ -14,39 +28,18 @@
       <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
     </item>
     <item>
-      <title>OpenSSH：デフォルトで生成される鍵の種類を「ECDSA NISTP384」に変更</title>
-      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
-      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
-      <description>[Score: 82] OpenSSHのコミットにおいて、デフォルトで生成される鍵のタイプがed25519からecdsaに変更された。 / 同時にECDSAのデフォルトのビット数も256から384に変更されている。 / ssh-keygenコマンド等の挙動やデフォルト設定に関わる重要な変更が行われた。 [実務示唆: OpenSSHの将来のバージョンアップに備え、鍵生成のデフォルトアルゴリズム変更がスクリプトや運用に与える影響を確認する。] [GitHub: openssh/openssh-portable] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 12:51:07 +0000</pubDate>
+      <title>年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか</title>
+      <link>https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 82] GitHub Actionsのpull_request_targetの既定ブロックをはじめ、年末年始から2月にかけて期限が来るGitHubの重要な変更12件をまとめています。 / 公開リポジトリの運用やCopilotの課金体系、GitHub App開発などに関わる管理者の注意点を解説しています。 / 期限付きの変更に早めに対処するためのチェックリストとして活用できます。 [実務示唆: GitHubの直近の仕様変更や期限付きのアップデート内容を確認し、影響を受けるワークフローを事前に修正しよう。] (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 11:08:12 +0000</pubDate>
     </item>
     <item>
-      <title>AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法</title>
-      <link>https://zenn.dev/gamella/articles/4b5cdb7db100fc</link>
-      <guid isPermaLink="false">https://zenn.dev/gamella/articles/4b5cdb7db100fc</guid>
-      <description>[Score: 78] AIエージェント時代におけるデータ量の重要性の高まりを受け、S3とDuckDBを組み合わせた低コストな時系列データレイクの構築を解説している。 / AWS re:Invent 2026での発表を踏まえ、Athenaの次期エンジンとしてDuckDBが採用されるなど基盤としての重要性が増している。 / 個人や中小規模の開発において、オルタナティブデータやAIの判断ログを効率的に蓄積・活用する有力なアプローチとなる。 [実務示唆: S3とDuckDBを組み合わせることで、低コストかつスケーラブルな時系列データレイクを構築できます。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 05 Dec 2026 13:14:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>4MBのMacintosh PlusでLinux 7.3を動かす</title>
-      <link>https://github.com/ActionRetro/nugget-linux</link>
-      <guid isPermaLink="false">https://github.com/ActionRetro/nugget-linux</guid>
-      <description>[Score: 78] MMUを持たない68000プロセッサ（7.83 MHz）と4MBのRAMを搭載したMacintosh Plusで、メインラインLinuxを動作させるプロジェクトです。 / フロッピーディスクからブートし、独自のアウトラインデスクトップ環境やネットワーク機能を利用可能です。 / Dockerを使用したビルド環境や、カスタムの超軽量デスクトップ環境（NADS）が含まれています。 [実務示唆: リソースが極端に制限されたレトロハードウェアでのLinux構築手法やクロスコンパイル環境の構築に参考になります。] [GitHub: ActionRetro/nugget-linux] (Source: Hacker News)</description>
-      <pubDate>Sun, 06 Dec 2026 00:37:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>ネット環境が贅沢品である地域のためのIoTデバイス設計：ウォーターポンプコントローラーからの教訓</title>
-      <link>https://dev.to/tinajonpro/designing-an-iot-device-for-places-where-internet-is-a-luxury-lessons-from-a-water-pump-controller-334</link>
-      <guid isPermaLink="false">https://dev.to/tinajonpro/designing-an-iot-device-for-places-where-internet-is-a-luxury-lessons-from-a-water-pump-controller-334</guid>
-      <description>[Score: 75] インターネット接続が不安定な地域向けのESP32を使ったウォーターポンプコントローラーの開発談です。 / クラウド依存を避け、デバイス側で制御ロジックを完結させる設計思想について解説しています。 / ローカルネットワーク（HTTP + WebSocket）を介した通信やアクセスポイント機能の実装に触れています。 [実務示唆: オフラインや接続不安定な環境向けのIoT機器ではクラウド依存を避けデバイス側で制御を完結させよう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 06 Dec 2026 05:43:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Screen Studioの無料・オープンソース代替「velvet-cast」を開発しました</title>
-      <link>https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m</link>
-      <guid isPermaLink="false">https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m</guid>
-      <description>[Score: 75] macOS限定の高価なScreen Studioに対し、ブラウザおよびWindows等で使える無料・オープンソースの代替ツール「velvet-cast」が開発された。 / ブラウザ版はHTML5 CanvasとMediaRecorderにより完全ローカルで動作し、クラウドへのアップロードを行わない。 / PythonとFFmpegを使用したネイティブのWindows CLI版も提供されており、自動クリック追跡や高画質出力が可能である。 [実務示唆: Screen Studioの代替として、ブラウザまたはCLIで動作するオープンソースの画面録画ツールを試してみる。] [GitHub: rm-rf-enjoyer163/velvet-cast] (Source: Dev.to)</description>
-      <pubDate>Sun, 06 Dec 2026 05:42:23 +0000</pubDate>
+      <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
+      <link>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</guid>
+      <description>[Score: 82] VercelはNext.js 16.5をリリースし、Turbopackの高速化に加え、実験的機能としてGo言語によるAPIルートの実装が可能になりました。 / AIエージェントの普及に伴い、言語の適材適所が重要視される中で、コンパイル言語の高い処理効率とメモリ効率が評価されています。 / 今後はサーバ機能自体のGo言語移行も計画されており、パフォーマンスの向上が期待されます。 [実務示唆: Next.js 16.5の実験的機能を用いて、パフォーマンスが求められるAPIエンドポイントをGo言語で実装してみよう。] (Source: Publickey)</description>
+      <pubDate>Sun, 06 Dec 2026 15:58:21 +0000</pubDate>
     </item>
     <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
@@ -56,11 +49,18 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>When a page-fetch worker should requeue instead of retrying</title>
-      <link>https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i</link>
-      <guid isPermaLink="false">https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i</guid>
-      <description>[Score: 72] ページ取得ワーカーにおいて429や5xxエラーを無条件にリトライすることの問題点と、キューへの再投入（requeue）の活用を解説。 / ホストごとの同時実行数制限や、プロセスローカルではなく共有キュー状態での制限管理の重要性について言及している。 / GimmePageの仕様を例に、リクエスト集中を防ぐための適切なスロット管理とエラー処理の設計方針を示している。 [実務示唆: エラー時の盲目的なリトライを避け、共有キューでの適切な同時実行数制限と再キューイングを実装しましょう。] (Source: Dev.to)</description>
-      <pubDate>Sat, 05 Dec 2026 21:36:17 +0000</pubDate>
+      <title>Google Apps Scriptをローカルで開発する方法</title>
+      <link>https://zenn.dev/bita/articles/a78c1aac88a69b</link>
+      <guid isPermaLink="false">https://zenn.dev/bita/articles/a78c1aac88a69b</guid>
+      <description>[Score: 72] Google Apps Script（GAS）のコードをローカル環境で開発しビルド・デプロイする方法を解説している。 / claspツールを用いてプロジェクトの作成やログイン、TypeScriptの型定義導入の手順を紹介している。 / ローカルのTypeScript環境で型補完を効かせながら効率的にウェブアプリを構築できる。 [実務示唆: claspとTypeScriptを組み合わせてGASの開発環境をローカルに構築し、型安全な開発を行おう。] [GitHub: google/CLASP] (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>I Picked Firestore for One SaaS and Supabase for the Other. I Use Neither as a BaaS.</title>
+      <link>https://dev.to/nabeelbaghoor/i-picked-firestore-for-one-saas-and-supabase-for-the-other-i-use-neither-as-a-baas-5hj1</link>
+      <guid isPermaLink="false">https://dev.to/nabeelbaghoor/i-picked-firestore-for-one-saas-and-supabase-for-the-other-i-use-neither-as-a-baas-5hj1</guid>
+      <description>[Score: 72] 2つのSaaSでFirestoreとSupabaseをそれぞれ採用しているものの、どちらもBaaSとしては使用していない開発者の設計アプローチが解説されています。 / ブラウザから直接データベースにアクセスさせず、Next.jsのAPIルートを介してサーバーサイドからのみ管理しています。 / セキュリティルールやRLSに頼らず、従来のバックエンドと同様にセキュアで管理しやすい構成をとっています。 [実務示唆: BaaSを直接ブラウザから使わず、サーバー側のAPIを経由してマネージドデータベースにアクセスするアーキテクチャを検討しよう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 21:35:34 +0000</pubDate>
     </item>
     <item>
       <title>そろそろActive Directoryは終わりにしようか</title>
@@ -70,39 +70,39 @@
       <pubDate>Fri, 04 Dec 2026 08:35:58 +0000</pubDate>
     </item>
     <item>
-      <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
-      <link>https://zenn.dev/imaimai17468/articles/c786a7991bc272</link>
-      <guid isPermaLink="false">https://zenn.dev/imaimai17468/articles/c786a7991bc272</guid>
-      <description>[Score: 68] Webフロントエンド開発における機能単位の分割と振る舞いの分離を組み合わせた設計を提案。 / Vertical Slice ArchitectureやFeature-Sliced Designなどの既存手法を整理している。 / 技術的な責務ごとのディレクトリ分割における複雑性の制御と一貫性のある設計体系を解説している。 [実務示唆: 大規模化するフロントエンドコードベースにおいて、機能単位の分割と処理の振る舞いを分離した設計を検討する。] (Source: Zenn)</description>
-      <pubDate>Sat, 05 Dec 2026 02:59:20 +0000</pubDate>
+      <title>HTML5 CanvasとMediaRecorderを用いたブラウザベースのScreen Studio代替ツール開発</title>
+      <link>https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld</link>
+      <guid isPermaLink="false">https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld</guid>
+      <description>[Score: 68] WindowsやLinux向けに、macOS限定のScreen Studioに代わるスムーズなズーム機能付き録画ツールを構築した。 / Web標準APIとMediaRecorderを活用することで、バックエンドのトランスコードなしでブラウザ内処理を実現している。 / 画面録画だけでなく、アプリストア向けのスクリーンショットモックアップスタジオ機能も提供している。 [実務示唆: ブラウザ標準のMediaRecorderやWebCodecsを活用してクライアントサイドで動画処理を行う手法の参考にできる。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 21:34:51 +0000</pubDate>
     </item>
     <item>
-      <title>エージェントの返答を「見て分かる」形で受け取る：VS CodeのHTMLプレビューとネイティブビジュアルの整理</title>
-      <link>https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 65] VS Codeのエージェントからの返答にグラフや表、HTMLプレビューを表示する機能について解説している。 / バージョン1.147時点では既定オフであったが1.148以降は既定オンに変更された経緯や仕様を整理している。 / agentsウィンドウで視覚的な出力を活用するための最新情報を提供している。 [実務示唆: VS CodeのAgent機能で視覚的プレビューを有効活用し、エージェントの応答効率を向上させる。] [GitHub: microsoft/vscode] (Source: Qiita)</description>
-      <pubDate>Sat, 05 Dec 2026 12:25:43 +0000</pubDate>
+      <title>Validating and Generating Factur-X / ZUGFeRD (EN 16931) PDF/A-3 E-Invoices 100% Client-Side in JavaScript</title>
+      <link>https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h</link>
+      <guid isPermaLink="false">https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h</guid>
+      <description>[Score: 64] 欧州のB2B電子インボイス義務化に伴い、機密性の高い商用PDFをリモートサーバーに送信せずにブラウザ内で完結して検証・生成するツール「FacturBridge」が紹介されています。 / クライアントサイドでFactur-XやZUGFeRDのPDF/A-3インボイスを100%ローカル処理できるのが特徴です。 / オプションとして自動化パイプライン向けのEdge REST APIも提供されています。 [実務示唆: 機密データを扱う電子インボイスの検証には、サーバー送信不要なクライアントサイド完結型のツールを活用しよう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 21:35:39 +0000</pubDate>
     </item>
     <item>
-      <title>OpenBridge: 産業用UIのためのモダンな標準</title>
-      <link>https://www.openbridge.no</link>
-      <guid isPermaLink="false">https://www.openbridge.no</guid>
-      <description>[Score: 60] OpenBridgeは、産業用および海上向けのUI/UXデザインシステムです。 / Figma等で利用可能なコンポーネントライブラリを提供しています。 / 一貫性のあるモダンな産業用インターフェースの構築を支援します。 [実務示唆: 産業用UIを設計する際はOpenBridgeのデザインシステムやFigmaライブラリの活用を検討しよう。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 21:31:51 +0000</pubDate>
+      <title>Microsoft Copilotが作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
+      <link>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 62] Microsoft Copilotに生成してもらうHTMLに出力結果をインタラクティブにする工夫を加える手法を紹介しています。 / 単なる情報の提示だけでなく、ボタンによる判定、自動計算、直接編集といった機能を付与するプロンプト例が挙げられています。 / AIとのやり取りを効率化し、実用的な作業をブラウザ上で完結させるアイデアが示されています。 [実務示唆: AIにコードを生成させる際は、単なるテキストではなくUIや計算機能を持つHTMLを出力させ、作業を効率化しよう。] (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 07:42:46 +0000</pubDate>
     </item>
     <item>
-      <title>RSSは今でも機能している</title>
-      <link>https://toolbox.rss.here.now/</link>
-      <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
-      <description>[Score: 58] RSSフィードを活用するための様々なホステッドリーダーやツールについて紹介している。 / AI支援機能やニュースレターのRSS変換、全文書検索などの機能を備えた多様な選択肢が存在する。 / オープンソースのセルフホスト型から有料の高機能サービスまで、好みに応じたリーダーの利用が可能である。 [実務示唆: 情報収集の効率化のために、自身のワークフローに合ったRSSリーダーやニュースレター変換ツール導入を検討する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 21:37:19 +0000</pubDate>
+      <title>セラー通知：ポーリング受け入れテストを伴うメールおよびSMSのタイムアウト処理</title>
+      <link>https://dev.to/malachinilsson7591/seller-notifications-email-and-sms-timeout-handling-with-polling-acceptance-tests-58f1</link>
+      <guid isPermaLink="false">https://dev.to/malachinilsson7591/seller-notifications-email-and-sms-timeout-handling-with-polling-acceptance-tests-58f1</guid>
+      <description>[Score: 62] マーケットプレイスのセラー向け注文通知において、メールやSMSの送信タイムアウトやWebhook未受信時の対応策を解説している。 / 送信処理と配信状態を分離し、スケジュールされたワーカーでメッセージ識別子を照合する設計を提案している。 / タイムアウト時に不確実なまま自動で再送を行うのではなく、例外状態を明確に表現する重要性に焦点を当てている。 [実務示唆: 外部API連携でのタイムアウトや不明確なレスポンスに対する状態管理とテスト設計の設計方針として活用できる。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 21:31:10 +0000</pubDate>
     </item>
     <item>
-      <title>CSSでYouTubeサムネイルのフィードサイズプレビューを作成する</title>
-      <link>https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a</link>
-      <guid isPermaLink="false">https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a</guid>
-      <description>[Score: 58] クリエイター向けツールで表示される16:9の画像は大きいため、縮小時にテキストが消えることがある。 / CSSのmin関数とaspect-ratio、object-fitを用いることで、フィードサイズでの表示を事前に確認できる。 / プレビューでの切れ方を確認した上で、画像自体を切り抜いて保存しアップロードすることが推奨される。 [実務示唆: プレビュー用にCSSでアスペクト比とobject-fitを設定し、縮小時の視認性を事前に確認する。] (Source: Dev.to)</description>
-      <pubDate>Sun, 06 Dec 2026 05:42:48 +0000</pubDate>
+      <title>Connect 4ゲームにおけるWebオーディオキューとゴーストプレビューの実装</title>
+      <link>https://dev.to/pixilens_photography_9050/web-audio-cues-ghost-previews-in-a-connect-4-game-3j7g</link>
+      <guid isPermaLink="false">https://dev.to/pixilens_photography_9050/web-audio-cues-ghost-previews-in-a-connect-4-game-3j7g</guid>
+      <description>[Score: 60] ビルドツールや外部アセットを使用せず、単一のHTMLファイルで完結するConnect 4（四目並べ）ブラウザゲームのチュートリアル。 / HTML5 CanvasとバニラJavaScriptを用いて、重力アニメーションや合成Webオーディオキュー、AI対戦モードを実装している。 / 高速なクリックによるターン順序の崩れやストレージ例外といった、堅牢なステート管理の重要性についても触れている。 [実務示唆: 単一ファイルでのHTML5 Canvas実装やWeb Audio APIの組み込み手法を小規模ゲーム開発で試すことができる。] (Source: Dev.to)</description>
+      <pubDate>Sun, 06 Dec 2026 21:30:34 +0000</pubDate>
     </item>
   </channel>
 </rss>

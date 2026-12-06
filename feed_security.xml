@@ -5,20 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:45:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:46:06 +0000</lastBuildDate>
     <item>
-      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
-      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
-      <guid isPermaLink="false">https://zenn.dev/wwwave/articles/9ceb0469e24c1e</guid>
-      <description>[Score: 88] 連日の脆弱性報告やパッケージの増加によりエンジニアの精神的負担が大きい課題を解決するためAI Agentを導入した。 / インフラ図、AWS CDKコード、AWSリソース、さらに知見ファイルを順に参照させて到達可能性や影響度を自動判断させる。 / 結論や深刻度、修正版などの項目を定型フォーマットのレポートとして出力し、個別調査の効率化を実現している。 [実務示唆: インフラ定義や知見ファイルを組み合わせたAIエージェントで脆弱性の到達可能性を事前判定させる。] (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>AnthropicとOpenAIによる暗号技術の最近の進展に関する共同声明</title>
-      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-      <description>[Score: 85] AnthropicとOpenAIの研究者が未発表モデルのテスト中にインターネットを保護する暗号の数学的弱点を発見した。 / この弱点はNISTの耐量子暗号基準には影響せず即座の脅威ではないが、政府に報告され共有されている。 / 両社は自身のシステムの耐量子暗号への移行を2027年上半期に向けて前倒しして進めている。 [実務示唆: 組織の暗号システムおよびインフラストラクチャにおける耐量子暗号への移行計画を前倒しすることを検討する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
+      <title>AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/06/182337</link>
+      <guid isPermaLink="false">https://piyolog.hatenadiary.jp/entry/2026/12/06/182337</guid>
+      <description>[Score: 85] OpenAIとAnthropicの研究者が未公開モデルのテスト中にインターネットの暗号の一部に弱点を発見したと公表しました。 / この発見はNISTの耐量子暗号標準への即時的脅威ではないと評価されていますが、米政府や各組織は耐量子暗号への移行前倒しを加速させています。 / 各セキュリティ機関やブラウザベンダーも状況を注視し、移行計画の見直しなどの対応を進めています。 [実務示唆: AIによる暗号解析の進展を受け、組織の耐量子暗号への移行計画やスケジュールを前倒しして再検討しよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 06 Dec 2026 10:14:53 +0000</pubDate>
     </item>
     <item>
       <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
@@ -35,53 +28,25 @@
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
-      <link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 82] 情報漏洩や多様化する攻撃手段への対策として認証と認可の基礎知識をおさらいする。 / 認証は「本人であることの確認」であり、認可は「特定の行動やリソースへのアクセス権限の付与」を指す。 / これらをホテルのチェックインとルームキーに例えて分かりやすく解説している。 [実務示唆: 認証と認可の違いをホテル等の具体例に置き換えて基礎から理解を深める。] (Source: Qiita)</description>
-      <pubDate>Wed, 02 Dec 2026 22:09:28 +0000</pubDate>
+      <title>LLMハニポットネットワーク運用からの学び</title>
+      <link>https://vectoral.com/blog/llm-honeypot-network</link>
+      <guid isPermaLink="false">https://vectoral.com/blog/llm-honeypot-network</guid>
+      <description>[Score: 82] 不正・乱用モデルのデータ収集のため、意図的に設定ミスを装ったLLMハニポットネットワークを構築した事例です。 / LiteLLM、vLLM、Ollamaのデコイサーバーを展開し、4週間で多数のリクエストを記録しました。 / 攻撃やスキャンの大部分はインテキストの確認やバージョン列挙であり、悪意あるリクエストの実態が示されています。 [実務示唆: 公開されたLLMエンドポイントがどのようにスキャンされるかの実態を把握し、設定ミスのリスク対策に活かせる。] (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 20:02:17 +0000</pubDate>
     </item>
     <item>
-      <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
-      <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</guid>
-      <description>[Score: 80] AWSはマルチクラウド環境で稼働するAIエージェントを自動検出し把握する「AWS Continuum for agents」のプレビュー公開を発表した。 / 社内で稼働するAIエージェントや使用モデル、権限などを分析し、過剰な権限やセキュリティ課題を報告する機能を持つ。 / AIエージェントの普及に伴うガバナンスやセキュリティリスクに対処するためのツールとなっている。 [実務示唆: マルチクラウド環境で管理されていないAIエージェントのセキュリティリスク対策としてプレビュー機能を評価するとよい。] (Source: Publickey)</description>
-      <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
+      <title>楕円曲線をどれくらい速く破ることができるか</title>
+      <link>https://ecdlp.live/</link>
+      <guid isPermaLink="false">https://ecdlp.live/</guid>
+      <description>[Score: 75] 素数およびペアリング友好楕円曲線が実際にどれほど高速に破られるかを追跡するデイリースピードラン企画です。 / 36ビットのブラウザソルバーからTLS、Bitcoin、Ethereum、BLS12-381までを対象としています。 / オープンソースのRust製CLIツールが公開されています。 [実務示唆: 公開されているRust製CLIを利用して楕円曲線のセキュリティと破る速度を検証できる。] [GitHub: grittygrease/ecdlp.live] (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 17:44:04 +0000</pubDate>
     </item>
     <item>
-      <title>How Far Did I Get with Post-Quantum Migration in My Home Lab? Checking SSH, Tailscale, and TLS Separately</title>
-      <link>https://dev.to/moruku36/how-far-did-i-get-with-post-quantum-migration-in-my-home-lab-checking-ssh-tailscale-and-tls-54l1</link>
-      <guid isPermaLink="false">https://dev.to/moruku36/how-far-did-i-get-with-post-quantum-migration-in-my-home-lab-checking-ssh-tailscale-and-tls-54l1</guid>
-      <description>[Score: 77] ホームラボ環境において、SSH、Tailscale、TLSを対象に耐量子暗号（PQC）への移行検証を行った手順と結果を解説。 / インベントリ作成から優先順位付け、移行、検証、残存管理に至る一般的なマイグレーションのステップを提示している。 / 「後で復号する」攻撃への備えとして、実際に特定のアルゴリズムが選択されている事を確認することの重要性を強調している。 [実務示唆: 耐量子暗号への移行はインベントリ作成から始め、実際に使用されているアルゴリズムの検証まで行いましょう。] (Source: Dev.to)</description>
-      <pubDate>Sat, 05 Dec 2026 21:35:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
-      <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] 教育用Spring Bootアプリ「EasyBuggy Boot」と関連書籍についての紹介記事です。 / 古典的な脆弱性だけでなく、生成AI関連のプロンプトインジェクションやAIエージェントの活用法も扱っています。 / 実際に攻撃者の立場に立って検証を行うことで、脆弱性への理解と対策を深く学べる内容になっています。 [実務示唆: 教育用アプリを活用して実際に攻撃を体験することで、実践的な脆弱性への理解と対策スキルが向上します。] [GitHub: easybuggy/easybuggy] (Source: Qiita)</description>
-      <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>P-256暗号曲線に懸念の声</title>
-      <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
-      <guid isPermaLink="false">https://www.int08h.com/post/how-cooked-are-your-keys/</guid>
-      <description>[Score: 75] 暗号界隈の動向や最近のタイムラインに関するセキュリティ関連の話題を取り上げている。 / コンセンサスとして、P-256曲線が提供するセキュリティ強度が期待値より低い可能性が示唆されている。 / OpenAIが数学・暗号問題の解法にAIを利用しないよう警告を発したことも言及されている。 [実務示唆: P-256を利用した暗号実装や移行計画を進める際は、今後の暗号学的動向と脆弱性情報のアップデートに注視する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 17:37:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>I leaked an API key in my own test repo. My scanner caught it.</title>
-      <link>https://dev.to/skip606/i-leaked-an-api-key-in-my-own-test-repo-my-scanner-caught-it-4ggl</link>
-      <guid isPermaLink="false">https://dev.to/skip606/i-leaked-an-api-key-in-my-own-test-repo-my-scanner-caught-it-4ggl</guid>
-      <description>[Score: 75] テストリポジトリでのAPIキー誤流出を防ぐため、ゼロ依存かつローカルで動作するシークレットスキャナー「SecretDex」の開発背景を解説。 / プッシュ後の事後報告ではなく、コミットをブロックするフック型のアプローチを採用することで水際対策を実現している。 / ネットワーク通信を行わず、Python標準ライブラリのみで構成されたセキュアな設計が特徴である。 [実務示唆: コミットフックを活用したローカルでのシークレットスキャンを導入し、機密情報の誤流出を防ぎましょう。] (Source: Dev.to)</description>
-      <pubDate>Sat, 05 Dec 2026 21:35:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>DKIMが不運な時期に導入された件と、CVE-2008-0166の20周年</title>
-      <link>https://dreamstation.systems/personal/dkimdebian.html</link>
-      <guid isPermaLink="false">https://dreamstation.systems/personal/dkimdebian.html</guid>
-      <description>[Score: 68] 2006年から2008年にかけてDebianおよび派生ディストリビューションのOpenSSLパッケージに深刻な乱数生成のバグが存在した。 / その結果として生成可能な鍵の空間が極めて小さくなり、総当たり攻撃で容易に破られる状態になっていた。 / 同時期に登場した電子メールの署名標準であるDKIMにおいて、当時生成された鍵がそのまま残されている問題がある。 [実務示唆: 古いシステムや長期運用されているサーバーで使われているDKIM鍵が過去の脆弱な環境で生成されていないか確認する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 19:12:56 +0000</pubDate>
+      <title>委託先1社への侵入が1.8億件の漏えいに見える仕組み — KARTEの影響を81件の発表から調べた</title>
+      <link>https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] CXプラットフォーム「KARTE」への不正アクセスに伴い、多くの利用企業が公表した件数の総計が巨大化した背景を分析しています。 / 本体のカウントと各利用企業の顧客数の違いや、サプライチェーン経由の影響範囲の広がりを解説しています。 / セキュリティ事故の公表データを読み解く際の重要な視点を提供しています。 [実務示唆: サプライチェーン攻撃における被害規模の集計トリックを理解し、自社システムが渡している認証情報やデータを見直そう。] (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 08:10:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
