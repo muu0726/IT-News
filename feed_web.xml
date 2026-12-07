@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:46:08 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/rexmacwindows.html</guid>
       <description>[Score: 100] HashiCorp共同創業者によるターミナルマルチプレクサ「Rex」のMac版が正式リリースされ、各OS向けに展開が開始されました。 / Ghosttyのコア技術を活用し、アプリを終了してもセッションが維持され別端末から復元できる強力な機能を備えています。 / AIエージェントの動作状態を通知する新プロトコルにも対応しており、マルチデバイスでの開発効率化に貢献します。 [実務示唆: マルチデバイス間でセッションを継続できるRexを導入し、AIエージェントを活用した開発ワークフローを効率化しよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 06 Dec 2026 14:41:27 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 16:01:51 +0000</pubDate>
     </item>
     <item>
       <title>仕様書をAIが読める形にした：取得・整形・振り分けの設計</title>
@@ -42,6 +42,13 @@
       <pubDate>Sun, 06 Dec 2026 15:58:21 +0000</pubDate>
     </item>
     <item>
+      <title>「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html</guid>
+      <description>[Score: 82] Windows Server 2025のActive Directory（AD DS）を解説する日本語の技術書がGitHubで無償公開されました。 / 全76章、約1,400点の図解と約2,300点の画面を備えた圧倒的なボリュームが特徴です。 / Claude Code等のAIを活用して執筆され、CC BY 4.0ライセンスで提供されています。 [実務示唆: 社内のインフラ研修やActive Directoryの設計・運用に関するトラブルシューティングの資料として活用する。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 07 Dec 2026 00:49:35 +0000</pubDate>
+    </item>
+    <item>
       <title>アプリケーションのモダナイゼーションにおける次の安全なステップを選択する方法</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
@@ -61,6 +68,13 @@
       <guid isPermaLink="false">https://dev.to/nabeelbaghoor/i-picked-firestore-for-one-saas-and-supabase-for-the-other-i-use-neither-as-a-baas-5hj1</guid>
       <description>[Score: 72] 2つのSaaSでFirestoreとSupabaseをそれぞれ採用しているものの、どちらもBaaSとしては使用していない開発者の設計アプローチが解説されています。 / ブラウザから直接データベースにアクセスさせず、Next.jsのAPIルートを介してサーバーサイドからのみ管理しています。 / セキュリティルールやRLSに頼らず、従来のバックエンドと同様にセキュアで管理しやすい構成をとっています。 [実務示唆: BaaSを直接ブラウザから使わず、サーバー側のAPIを経由してマネージドデータベースにアクセスするアーキテクチャを検討しよう。] (Source: Dev.to)</description>
       <pubDate>Sun, 06 Dec 2026 21:35:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS Context をマネジメントコンソールでひと通り触ってみた</title>
+      <link>https://zenn.dev/aws_japan/articles/f150a96c913d8a</link>
+      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/f150a96c913d8a</guid>
+      <description>[Score: 72] 一般提供が開始されたAWS Contextをコンソールで実際に操作し、その機能を検証したレポート。 / テーブル、用語集、ドキュメントの間にあるつながりをコンテキストグラフとしてまとめ、エージェントから利用できるようにする仕組みを確認。 / 会員ランクのルールと顧客・注文データを組み合わせたシナリオを通じて、グラフによる文脈統合の動きをテストしている。 [実務示唆: AWS Contextを用いて構造化データと非構造化ドキュメントを統合し、AIエージェントの回答精度向上に応用する手順を掴める。] (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 09:02:48 +0000</pubDate>
     </item>
     <item>
       <title>そろそろActive Directoryは終わりにしようか</title>
@@ -96,13 +110,6 @@
       <guid isPermaLink="false">https://dev.to/malachinilsson7591/seller-notifications-email-and-sms-timeout-handling-with-polling-acceptance-tests-58f1</guid>
       <description>[Score: 62] マーケットプレイスのセラー向け注文通知において、メールやSMSの送信タイムアウトやWebhook未受信時の対応策を解説している。 / 送信処理と配信状態を分離し、スケジュールされたワーカーでメッセージ識別子を照合する設計を提案している。 / タイムアウト時に不確実なまま自動で再送を行うのではなく、例外状態を明確に表現する重要性に焦点を当てている。 [実務示唆: 外部API連携でのタイムアウトや不明確なレスポンスに対する状態管理とテスト設計の設計方針として活用できる。] (Source: Dev.to)</description>
       <pubDate>Sun, 06 Dec 2026 21:31:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Connect 4ゲームにおけるWebオーディオキューとゴーストプレビューの実装</title>
-      <link>https://dev.to/pixilens_photography_9050/web-audio-cues-ghost-previews-in-a-connect-4-game-3j7g</link>
-      <guid isPermaLink="false">https://dev.to/pixilens_photography_9050/web-audio-cues-ghost-previews-in-a-connect-4-game-3j7g</guid>
-      <description>[Score: 60] ビルドツールや外部アセットを使用せず、単一のHTMLファイルで完結するConnect 4（四目並べ）ブラウザゲームのチュートリアル。 / HTML5 CanvasとバニラJavaScriptを用いて、重力アニメーションや合成Webオーディオキュー、AI対戦モードを実装している。 / 高速なクリックによるターン順序の崩れやストレージ例外といった、堅牢なステート管理の重要性についても触れている。 [実務示唆: 単一ファイルでのHTML5 Canvas実装やWeb Audio APIの組み込み手法を小規模ゲーム開発で試すことができる。] (Source: Dev.to)</description>
-      <pubDate>Sun, 06 Dec 2026 21:30:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
