@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:46:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:10:32 +0000</lastBuildDate>
     <item>
-      <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
-      <link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</guid>
-      <description>[Score: 82] AWSは「AWS AI Factories」の新サービスとして、OpenAIおよびAnthropicのAIモデルに対応することを発表した。 / 顧客のデータセンター内にAWSがAI基盤を構築し、Amazon Bedrockを用いてChatGPTやClaudeなどをマネージドサービスとして提供する。 / 顧客はデータを組織外に出すことなく、オンプレミス環境で強力なAIエージェントやモデルを利用できるようになる。 [実務示唆: オンプレミス環境でのAI活用を検討する際は、AWS AI FactoriesによるChatGPTやClaudeの導入オプションを評価しましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 03 Dec 2026 15:29:28 +0000</pubDate>
+      <title>Cohere Transcribe 2：オープンウェイトの音声認識モデル</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+      <description>[Score: 82] Cohereが最新の音声認識モデル「Transcribe 2」および「Transcribe 2 Nano」を発表しました。 / オープンウェイトで公開され、高い単語誤り率（WER）の削減や多言語対応を実現しています。 / Apache 2.0ライセンスの下で提供され、オンプレミスやクラウド環境など柔軟な導入が可能です。 [実務示唆: 高精度なオープンウェイト音声認識が必要なシステムにおいて、モデルの重みをダウンロードして検討する。] (Source: Hacker News)</description>
+      <pubDate>Mon, 07 Dec 2026 19:49:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Copilot Fusion：コーディングエージェントで1位、コストは3分の1</title>
+      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+      <description>[Score: 82] GitHub Copilot Fusionは、コーディングエージェントのタスクごとにモデルやワークフローを自動選択する機能です。 / Artificial Analysis Coding Agent Indexで1位を獲得し、コストを大幅に削減しています。 / Project HydraFusionを前身とし、すべてのCopilotプランで一般提供が開始されています。 [実務示唆: タスクの難易度に応じてモデルや推論コストを動的に切り替えるエージェント機能を導入して効率化を図る。] [GitHub: ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
     </item>
     <item>
       <title>より多くのエージェント、より少ない死角：GitHub Copilotコードレビューの内部</title>
@@ -21,39 +28,39 @@
       <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>RAG in Production: Chunking Strategies, Evaluation Metrics, and Avoiding Hallucinations</title>
-      <link>https://dev.to/sarasvi/rag-in-production-chunking-strategies-evaluation-metrics-and-avoiding-hallucinations-4ek</link>
-      <guid isPermaLink="false">https://dev.to/sarasvi/rag-in-production-chunking-strategies-evaluation-metrics-and-avoiding-hallucinations-4ek</guid>
-      <description>[Score: 78] 本番環境で動くRAG（Retrieval-Augmented Generation）パイプラインの設計手法が解説されています。 / 固定サイズチャンキングの限界、スマートなチャンキング戦略、ハイブリッド検索や再ランク付けが重要になります。 / ハルシネーションを防ぐための出力検証や定量的な評価指標についても網羅されています。 [実務示唆: 本番運用を視野に入れたRAG構築では、単純な固定長分割を避けハイブリッド検索や出力ガードレールを導入する。] (Source: Dev.to)</description>
-      <pubDate>Mon, 07 Dec 2026 05:37:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>各社オントロジープロダクトの思想を比較する</title>
-      <link>https://zenn.dev/aishift/articles/22a98ea5311bed</link>
-      <guid isPermaLink="false">https://zenn.dev/aishift/articles/22a98ea5311bed</guid>
-      <description>[Score: 75] LLMの普及に伴い注目されるオントロジーエンジニアリングの関連プロダクトの設計思想を比較している。 / ビジネス上の語彙や関係性とデータを紐付け、AIエージェントをビジネスに接地させる仕組みを解説している。 / 特に初期構築や更新時のヒューマン・イン・ザ・ループの観点から各社プロダクトのスタンスを分類している。 [実務示唆: AIエージェントを業務に統合する際は、オントロジー構築における人的関与の設計思想を比較検討しよう。] (Source: Zenn)</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:07 +0000</pubDate>
+      <title>OpenAIが公開した「mcpfs」：MCPツールをファイルシステム化してコンテキスト問題を解決</title>
+      <link>https://dev.to/sarantoon/openai-epid-mcpfs-epliiynekhruuengmuue-mcp-aihepnaifl-aelwmanaekpayhaa-context-aidcchringaekhaihn-4945</link>
+      <guid isPermaLink="false">https://dev.to/sarantoon/openai-epid-mcpfs-epliiynekhruuengmuue-mcp-aihepnaifl-aelwmanaekpayhaa-context-aidcchringaekhaihn-4945</guid>
+      <description>[Score: 78] OpenAIがRustで開発した「mcpfs」は、MCPサーバーのツール群をLinuxの読み取り専用ファイルシステムとして公開します。 / 大量のツールの定義やスキーマを最初からコンテキストに含めず、エージェントがlsやcatコマンドで必要なときだけ探索するプログレッシブ・ディスクロージャーを実現します。 / Linux FUSEやvhost-user virtio-fsを用いてマウントし、ツール群をスクリプトのように呼び出すことが可能です。 [実務示唆: 大量の外部ツールをAIエージェントに連携させる際は、コンテキスト圧迫を防ぐためにファイルシステム等を用いた遅延ロードの仕組みを検討しましょう。] [GitHub: openai/mcpfs] (Source: Dev.to)</description>
+      <pubDate>Tue, 08 Dec 2026 03:00:04 +0000</pubDate>
     </item>
     <item>
       <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
       <link>https://zenn.dev/dalab/articles/574b7fd4c42313</link>
       <guid isPermaLink="false">https://zenn.dev/dalab/articles/574b7fd4c42313</guid>
-      <description>[Score: 75] RTX 3060等のミドルレンジGPUと32GB RAMの環境で、新旧のローカルLLM計14モデルの日本語指示追従性能を比較検証。 / GPUのみ・CPUオフロード・SSDストリーミングの3つの実行方式を用いて、2025年と2026年公開モデルの進化を分析。 / GGUF形式の量子化モデルを使用し、NeoAI-InstructBenchによる自動判定で精度を評価している。 [実務示唆: ミドルレンジGPU環境でローカルLLMを運用する際の新旧モデル性能差を実際の検証データから把握できる。] (Source: Zenn)</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:08 +0000</pubDate>
+      <description>[Score: 75] RTX 3060等のミドルレンジGPUと32GB RAMの環境で、新旧のローカルLLM計14モデルの日本語指示追従性能を比較検証。 / GPUのみ・CPUオフロード・SSDストリーミングの3つの実行方式を用いて、2025年と2026年公開モデルの進化を分析。 / GGUF形式の量子化モデルを使用し、NeoAI-InstructBenchによる自動判定で精度を評価している。 [実務示唆: ミドルレンジGPU環境でローカルLLMを運用する際の新旧モデル性能差を実際の検証データから把握できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 07 Dec 2026 05:45:45 +0000</pubDate>
     </item>
     <item>
-      <title>あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話</title>
-      <link>https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299</link>
-      <guid isPermaLink="false">https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299</guid>
-      <description>[Score: 74] AIによる調査の精度を高めるために開発されたClaude Code向け調査スキル「imozuru」の背景と仕組みを解説しています。 / 生成AIに検索や情報探索の手順をそのまま委ねるのではなく、芋づる式に探索するスキルを自作した経緯が語られています。 / オープンソース開発を通じて得られた知見や、既存の手段を疑う重要性が示されています。 [実務示唆: AIのデフォルトの検索手順に頼らず、独自の調査スキルやプロセスの仕組みを組み込んで検索精度を向上させよう。] [GitHub: MaryCache/imozuru] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 17 Nov 2026 04:38:48 +0000</pubDate>
+      <title>布シミュレーション向けの学習型反復ソルバー「Neural Deformable Optimizer」</title>
+      <link>https://zhoujingyu.com/nedo/</link>
+      <guid isPermaLink="false">https://zhoujingyu.com/nedo/</guid>
+      <description>[Score: 75] 布シミュレーションのための学習型反復ソルバーであるNeural Deformable Optimizer（NeDO）が発表されました。 / 教師ソルバーやシミュレーションデータを使用せず、増分ポテンシャル自体を学習ロスとして完全教師なしで訓練されています。 / 従来の数値ソルバーと比較して高速かつ高精度であり、自己交差のない安定したシミュレーションを実現します。 [実務示唆: 複雑な物理シミュレーションやクロスシミュレーションにおいて、学習ベースの最適化手法の導入を検討してみましょう。] (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 02:03:23 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントがコードを計画するとき実際に何が起きているか：ReActループ、状態管理、そしてエージェントが立ち往生する理由</title>
-      <link>https://dev.to/syed_anzar/what-actually-happens-when-an-ai-agent-plans-your-code-the-react-loop-state-management-and-why-1100</link>
-      <guid isPermaLink="false">https://dev.to/syed_anzar/what-actually-happens-when-an-ai-agent-plans-your-code-the-react-loop-state-management-and-why-1100</guid>
-      <description>[Score: 72] AIコード生成エージェントの多くが採用するReAct（Reason + Act）アーキテクチャの仕組みを解説しています。 / 思考、行動、観測を繰り返すループの中で、思考は環境で実行されずコンテキストを更新する役割を持ちます。 / 論文データに基づき、推論トレースがエージェントの成功率向上に不可欠である理由が示されています。 [実務示唆: AIエージェントの設計では、思考トレースがコンテキストをどのように更新するかを意識した状態管理が重要です。] (Source: Dev.to)</description>
-      <pubDate>Mon, 07 Dec 2026 05:35:25 +0000</pubDate>
+      <title>OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化</title>
+      <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
+      <description>[Score: 75] SalesforceとOpenAIは提携を強化し、ChatGPTにヘッドレスのSalesforceを統合した「ChatGPTforce」を発表しました。 / AIエージェントのdotsを通じて、営業担当者が画面を開かずに顧客の動向把握や見積もり作成を行えるようになります。 / Salesforceの既存権限や承認プロセスを維持したまま、効率的なワークフローの実行が可能になります。 [実務示唆: AIエージェントを活用した業務自動化を導入する際は、既存のCRM権限やワークフローとの統合を検討しましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話</title>
+      <link>https://zenn.dev/harumikun/articles/9b0af8c027cc2d</link>
+      <guid isPermaLink="false">https://zenn.dev/harumikun/articles/9b0af8c027cc2d</guid>
+      <description>[Score: 72] 作者が個人開発したExcel構造化ライブラリ「ExStruct」が、OpenAIの研究論文の実験に使用されていたことが明かされています。 / 論文ではLLMの学習におけるプライバシー保護のための「サプライズ・マスキング」手法が提案されています。 / 製造業などの現場で発生するExcelデータの課題を解決するために開発された背景が語られています。 [実務示唆: 業務課題を解決するために開発したOSSが予期せぬ形で最先端の研究に活用されることがある。] [GitHub: harumiWeb/exstruct] (Source: Zenn)</description>
+      <pubDate>Mon, 07 Dec 2026 14:02:27 +0000</pubDate>
     </item>
     <item>
       <title>AI時代の遊びの芸術</title>
@@ -63,39 +70,32 @@
       <pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>LLMによるUIのアンチパターンと回避方法</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-      <description>[Score: 68] 生成AIが作るソフトウェアには目的のない視差スクロールや過剰な演出などの不自然なUIが含まれることが多い。 / 本ガイドではモデルがこのようなUIスロップを生成してしまう理由や代表的な問題点を解説している。 / 実用的で過剰ではない適切なユーザーインターフェースを設計するための原則をまとめている。 [実務示唆: AI生成のUIを導入する際は、無意味な装飾や演出を避け、目的に合致したデザインか検証すること。] [GitHub: birep/bb865b2799d3f86d55fde62d7911afbb] (Source: Hacker News)</description>
-      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
+      <title>ハーネスエンジニアリングの定義を知っておこう</title>
+      <link>https://zenn.dev/finatext/articles/a6d0bed1c06f90</link>
+      <guid isPermaLink="false">https://zenn.dev/finatext/articles/a6d0bed1c06f90</guid>
+      <description>[Score: 68] AIエージェント開発におけるハーネスの定義について補足し整理しています。 / 基盤モデル以外の全ての構成要素をハーネスと定義し下位分類を解説しています。 / GuideとSensorの仕組みを組み合わせて開発を効率化する重要性が述べられています。 [実務示唆: AIエージェント開発では基盤モデル以外の要素をハーネスと捉え、GuideとSensorをセットで整備しよう。] (Source: Zenn)</description>
+      <pubDate>Mon, 07 Dec 2026 12:27:56 +0000</pubDate>
     </item>
     <item>
-      <title>ただでさえ強いMuseにimozuruを導入して最高にしよう</title>
-      <link>https://note.com/seasonedegg/n/n9e159a56c1df</link>
-      <guid isPermaLink="false">https://note.com/seasonedegg/n/n9e159a56c1df</guid>
-      <description>[Score: 62] 生活のあらゆる管理をAIツールのMuseに任せる筆者が、その検索能力の物足りなさを解消するための工夫について述べています。 / 一次資料や裏付けを徹底的に追うねちっこい検索をAIに要求するユーザーの心理とわがままな実用例を紹介しています。 / 日常の面倒な作業や情報収集をAIに全任せすることの利便性と、さらなる進化を求める視点が描かれています。 [実務示唆: 日常のルーティンや情報収集をAIに一任しつつ、一次資料の裏付けを求めるプロンプトや仕組みを導入しよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 06 Dec 2026 04:34:05 +0000</pubDate>
+      <title>現場で進むバイブコーディングの現状</title>
+      <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
+      <guid isPermaLink="false">https://fig.blue/posts/they-are-vibecoding-in-the-field/</guid>
+      <description>[Score: 65] 海洋保全などの現場において、非プログラマの作業員がAIエージェントを活用してソフトウェアを構築しているトレンドが報告されています。 / 電気やサポートが限られた環境でも、AIを使ってカスタムタグ付けやデータ処理ツールを自作しています。 / 専門的なコーディング経験なしにGitHub上のモデルやツールを実務に応用する動きが広がっています。 [実務示唆: AIエージェントを活用することで、非エンジニアでも現場の課題を解決するカスタムツールを構築できる。] (Source: Hacker News)</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:54 +0000</pubDate>
     </item>
     <item>
-      <title>LessWrongのコーパスを使いPangramのバウンティ獲得に挑戦して715ドルを失った話</title>
-      <link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
-      <guid isPermaLink="false">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
-      <description>[Score: 62] 著者はPangramのAI検出器の誤検出を疑い、LessWrongのデータを用いてバウンティ獲得に挑戦しました。 / 検証の結果、事前の2020年以前の文章ではAI検出がゼロであり、検出器の精度が高いことを思い知らされました。 / この経験を通じて著者は、従来の懐疑的な立場を改めて検出器の有効性を信じるようになりました。 [実務示唆: AI生成テキスト検出器の誤検出率は非常に低く設計されているため、検出結果を安易に疑う前にその精度を考慮することが重要です。] (Source: Hacker News)</description>
-      <pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
+      <title>なぜ社内データを全部入れてもAIは使えないのか？ ― PMのための「価値から逆算する」データ整理4ステップ</title>
+      <link>https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] 生成AIを業務で活用する際に直面しがちな課題とデータの扱い方を解説しています。 / 何を達成したいかの目的が曖昧なままデータを投入しても成果に結びつかない点を指摘しています。 / 価値から逆算してデータを整理するための4ステップをプロジェクトマネージャー向けに提示しています。 [実務示唆: AI導入の際は目的を明確にし、価値から逆算して必要なデータを選定・整備することから始めましょう。] (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 22:10:58 +0000</pubDate>
     </item>
     <item>
-      <title>Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた</title>
-      <link>https://www.gizmodo.jp/article/2612-muse-spaces-guide/</link>
-      <guid isPermaLink="false">https://www.gizmodo.jp/article/2612-muse-spaces-guide/</guid>
-      <description>[Score: 62] MetaのAIアプリ「Muse」の「スペース」機能を活用したミニアプリ作成事例が紹介されています。 / チャットで指示するだけで、物件探しなどのtodoリストや情報ポータル画面を構築可能です。 / チャット履歴をさかのぼる必要がなく、毎日見に行く場所としてサイドバーに残るため便利です。 [実務示唆: 定期的な情報収集や繰り返し行う検索タスクをAIエージェントに自動化させたい場合に活用する。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 06 Dec 2026 02:17:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>数学者のためのオープンソースモデルの信頼できる研究アシスタント化</title>
-      <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-      <guid isPermaLink="false">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
-      <description>[Score: 50] Tencent Hyによる数学者向けの研究アシスタントに関する取り組みについての記事です。 / オープンソースモデルを信頼性の高いツールとして活用する方法を模索しています。 / 詳細な内容は提供されていません。 (Source: Hacker News)</description>
-      <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
+      <title>確率補正を活用した競馬AIの設計論</title>
+      <link>https://zenn.dev/ageonsen/articles/15417dfc88eaa5</link>
+      <guid isPermaLink="false">https://zenn.dev/ageonsen/articles/15417dfc88eaa5</guid>
+      <description>[Score: 60] 単なる勝率予測ではなく、loglossの最適化やオッズに基づいた確率の見積もりの重要性が解説されています。 / 除外される馬や来ない馬を特定して除外確率を算出することで、勝率を補正するアプローチが提案されています。 / データに基づくスクリーニング条件を設定し、期待値がプラスになる馬券の導出を目指す理論です。 [実務示唆: 予測確率の妥当性を高めるために、勝率そのものではなく除外確率やバイアスを考慮した補正を行う。] (Source: Zenn)</description>
+      <pubDate>Mon, 07 Dec 2026 15:33:08 +0000</pubDate>
     </item>
     <item>
       <title>パーソナライズされたLLMエージェントが暗黙的な嗜好の更新に失敗する理由</title>
