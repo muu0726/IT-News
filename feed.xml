@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:10:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:16:03 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -33,6 +33,20 @@
       <guid isPermaLink="false">https://blog.flatt.tech/entry/hashicorp_repo_compromise</guid>
       <description>[Score: 85] HashiCorpの自動化用botアカウントが乗っ取られ発生したサプライチェーン攻撃の経緯をまとめています。 / 公開データや公式アドバイザリをもとに攻撃手法や影響範囲の整理を行っています。 / 日本のソフトウェアコミュニティに向けた技術的概略と対応方針を解説しています。 [実務示唆: サプライチェーン攻撃のリスクに備え、公式アドバイザリを確認し必要な認証情報のローテーションを実施しましょう。] (Source: はてなブックマーク)</description>
       <pubDate>Mon, 07 Dec 2026 18:06:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>ZoomのカスタムビデオコーデックにおけるゼロデイRCEの発見</title>
+      <link>https://mrbruh.com/zoom/</link>
+      <guid isPermaLink="false">https://mrbruh.com/zoom/</guid>
+      <description>[Score: 85] Linux版ZoomバイナリからIDA Proを用いた解析を開始した。 / 複数プラットフォームのモジュール化されたライブラリから機能構造を特定した。 / 4日間の調査で未パッチのゼロデイRCEを発見した。 [実務示唆: 大規模なモノリシックバイナリを解析する際は、他プラットフォームのモジュール構造を活用すると効率的である。] (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 01:32:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>GhostAction後のシークレットローテーションでも、wfx-lootはクラウドにバックドアを残す</title>
+      <link>https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5</link>
+      <guid isPermaLink="false">https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5</guid>
+      <description>[Score: 85] GitHub Actionsのワークフローを狙った攻撃により、シークレットのローテーションだけでは防げないクラウド上のバックドアの存在を警告。 / AWSの信頼ポリシーの書き換えやAzureのフェデレーション認証情報の追加など、攻撃者が残した痕跡を検出するコマンドを紹介。 / シークレット漏洩インシデント発生後におけるクラウド環境の網羅的な確認の必要性を解説している。 [実務示唆: シークレットローテーション後もAWSの信頼ポリシーやAzureの認証情報を監査しバックドアを確認しよう。] (Source: Dev.to)</description>
+      <pubDate>Tue, 08 Dec 2026 07:03:00 +0000</pubDate>
     </item>
     <item>
       <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
@@ -105,6 +119,13 @@
       <pubDate>Tue, 08 Dec 2026 03:00:04 +0000</pubDate>
     </item>
     <item>
+      <title>ABC予想もAIで証明か、リーマン予想を解いた米数学者がXに投稿</title>
+      <link>https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html</link>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html</guid>
+      <description>[Score: 78] リーマン予想を証明した米数学者が、AnthropicのClaudeを駆使してABC予想などを証明したと主張した。 / 数学の証明の正しさを検証するソフト「Lean」のコードも公開されているが、証明部分は省略されている。 / 専門家による検証や数学界の合意形成にはまだ時間がかかる見込みである。 [実務示唆: AIを活用した数学の難問証明においては、生成された結果の形式的な検証手法と専門家による査読が不可欠である。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 08 Dec 2026 04:14:55 +0000</pubDate>
+    </item>
+    <item>
       <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
       <link>https://zenn.dev/dalab/articles/574b7fd4c42313</link>
       <guid isPermaLink="false">https://zenn.dev/dalab/articles/574b7fd4c42313</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
       <description>[Score: 75] SalesforceとOpenAIは提携を強化し、ChatGPTにヘッドレスのSalesforceを統合した「ChatGPTforce」を発表しました。 / AIエージェントのdotsを通じて、営業担当者が画面を開かずに顧客の動向把握や見積もり作成を行えるようになります。 / Salesforceの既存権限や承認プロセスを維持したまま、効率的なワークフローの実行が可能になります。 [実務示唆: AIエージェントを活用した業務自動化を導入する際は、既存のCRM権限やワークフローとの統合を検討しましょう。] (Source: Publickey)</description>
       <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話</title>
-      <link>https://zenn.dev/harumikun/articles/9b0af8c027cc2d</link>
-      <guid isPermaLink="false">https://zenn.dev/harumikun/articles/9b0af8c027cc2d</guid>
-      <description>[Score: 72] 作者が個人開発したExcel構造化ライブラリ「ExStruct」が、OpenAIの研究論文の実験に使用されていたことが明かされています。 / 論文ではLLMの学習におけるプライバシー保護のための「サプライズ・マスキング」手法が提案されています。 / 製造業などの現場で発生するExcelデータの課題を解決するために開発された背景が語られています。 [実務示唆: 業務課題を解決するために開発したOSSが予期せぬ形で最先端の研究に活用されることがある。] [GitHub: harumiWeb/exstruct] (Source: Zenn)</description>
-      <pubDate>Mon, 07 Dec 2026 14:02:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>SOC2レポート取得にまつわるあれこれ</title>
-      <link>https://zenn.dev/eugenek9969/articles/829a7441120ab6</link>
-      <guid isPermaLink="false">https://zenn.dev/eugenek9969/articles/829a7441120ab6</guid>
-      <description>[Score: 70] SOC2レポート取得に向けて動き始めてから運用に至るまでの実体験や知見が共有されています。 / GRCツールの活用や日本国内における監査費用の傾向、証跡管理の重要性に言及しています。 / AICPAによる2027年版の改訂案など、今後のセキュリティ基準の動向についても触れられています。 [実務示唆: SOC2取得時はGRCツールを活用して日々の運用から証跡を確実に残す仕組みを整えておく。] (Source: Zenn)</description>
-      <pubDate>Mon, 07 Dec 2026 16:16:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>手動診断でしか見つからない脆弱性の話</title>
-      <link>https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] 自動スキャンツールと手動診断の役割の違いやそれぞれの得意分野を解説しています。 / アプリケーションの文脈や仕様を理解する必要がある脆弱性は自動ツールでは検出しにくいとしています。 / 価格改ざんなどの具体例を挙げながら、手動診断の重要性について説明しています。 [実務示唆: 自動スキャンだけでなく、仕様の文脈を理解する手動診断を組み合わせてセキュリティを担保しましょう。] (Source: Qiita)</description>
-      <pubDate>Sun, 06 Dec 2026 02:27:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

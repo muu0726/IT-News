@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T12:08:58.105999+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-08T16:15:34.259088+09:00",
+  "total_count": 54,
+  "success_count": 54,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -28,7 +28,7 @@
       "new_at": "2026-12-07T06:45:17.547898+09:00",
       "first_seen": "2026-12-07T06:45:17.547898+09:00",
       "is_hot": true,
-      "hatena_count": 65,
+      "hatena_count": 66,
       "is_prev_seen": true
     },
     {
@@ -36,8 +36,8 @@
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "source": "Hacker News",
       "published": "2026-12-07T21:20:41+00:00",
-      "hn_score": 177,
-      "hn_comments": 49,
+      "hn_score": 236,
+      "hn_comments": 72,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -63,8 +63,8 @@
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "Hacker News",
       "published": "2026-12-07T21:06:26+00:00",
-      "hn_score": 417,
-      "hn_comments": 100,
+      "hn_score": 554,
+      "hn_comments": 127,
       "body_fetched": true,
       "reading_min": 5,
       "source_basis": "body",
@@ -106,7 +106,57 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 147
+      "hatena_count": 176
+    },
+    {
+      "title": "ZoomのカスタムビデオコーデックにおけるゼロデイRCEの発見",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "Hacker News",
+      "published": "2026-12-08T01:32:55+00:00",
+      "hn_score": 147,
+      "hn_comments": 20,
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "Linux版ZoomバイナリからIDA Proを用いた解析を開始した。\n複数プラットフォームのモジュール化されたライブラリから機能構造を特定した。\n4日間の調査で未パッチのゼロデイRCEを発見した。",
+      "actionable_takeaway": "大規模なモノリシックバイナリを解析する際は、他プラットフォームのモジュール構造を活用すると効率的である。",
+      "tags": [
+        "セキュリティ",
+        "リバースエンジニアリング",
+        "Zoom"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "メジャーなソフトウェアにおける未パッチの重大なゼロデイ脆弱性発見のレポートであり、実務的な影響が大きいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "GhostAction後のシークレットローテーションでも、wfx-lootはクラウドにバックドアを残す",
+      "url": "https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5",
+      "source": "Dev.to",
+      "published": "2026-12-08T07:03:00+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "GitHub Actionsのワークフローを狙った攻撃により、シークレットのローテーションだけでは防げないクラウド上のバックドアの存在を警告。\nAWSの信頼ポリシーの書き換えやAzureのフェデレーション認証情報の追加など、攻撃者が残した痕跡を検出するコマンドを紹介。\nシークレット漏洩インシデント発生後におけるクラウド環境の網羅的な確認の必要性を解説している。",
+      "actionable_takeaway": "シークレットローテーション後もAWSの信頼ポリシーやAzureの認証情報を監査しバックドアを確認しよう。",
+      "tags": [
+        "セキュリティ",
+        "GitHub Actions",
+        "クラウド"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "実際のサプライチェーン攻撃に関連する重要なセキュリティリスクと具体的な対策を扱っているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
@@ -256,7 +306,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 78
+      "hatena_count": 95
     },
     {
       "title": "Copilot Fusion：コーディングエージェントで1位、コストは3分の1",
@@ -281,7 +331,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに",
@@ -306,7 +356,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "より多くのエージェント、より少ない死角：GitHub Copilotコードレビューの内部",
@@ -360,6 +410,30 @@
       "hatena_count": 0
     },
     {
+      "title": "ABC予想もAIで証明か、リーマン予想を解いた米数学者がXに投稿",
+      "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-08T04:14:55+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "リーマン予想を証明した米数学者が、AnthropicのClaudeを駆使してABC予想などを証明したと主張した。\n数学の証明の正しさを検証するソフト「Lean」のコードも公開されているが、証明部分は省略されている。\n専門家による検証や数学界の合意形成にはまだ時間がかかる見込みである。",
+      "actionable_takeaway": "AIを活用した数学の難問証明においては、生成された結果の形式的な検証手法と専門家による査読が不可欠である。",
+      "tags": [
+        "AI",
+        "数学",
+        "Anthropic"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIによる科学的・数学的ブレイクスルーの可能性を示す話題だが、現時点で証明が未検証のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 61
+    },
+    {
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
       "source": "はてなブックマーク",
@@ -381,7 +455,7 @@
       "new_at": "2026-12-07T14:45:23.088383+09:00",
       "first_seen": "2026-12-07T14:45:23.088383+09:00",
       "is_hot": false,
-      "hatena_count": 41,
+      "hatena_count": 65,
       "is_prev_seen": true
     },
     {
@@ -389,8 +463,8 @@
       "url": "https://zhoujingyu.com/nedo/",
       "source": "Hacker News",
       "published": "2026-12-08T02:03:23+00:00",
-      "hn_score": 25,
-      "hn_comments": 0,
+      "hn_score": 83,
+      "hn_comments": 10,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -408,7 +482,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "title": "OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化",
@@ -432,7 +506,31 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 3
+    },
+    {
+      "title": "AIコーディングアシスタントの物忘れをなくす：ローカルベクトルデータベースの活用",
+      "url": "https://dev.to/sumit0rn/stop-giving-your-ai-coding-assistant-amnesia-use-a-local-vector-database-3b72",
+      "source": "Dev.to",
+      "published": "2026-12-08T07:04:15+00:00",
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "外部の埋め込みAPIに頼らず、ローカルのベクトルデータベースを使ってAIコーディングアシスタントの文脈理解を向上させる手法。\nコードベースやドキュメントをベクトル化し、類似性検索によって関連情報のコンテキストを効率的に提供。\nプロジェクトが大きくなってもAIがリポジトリの構造や既存のユーティリティを正確に把握できるようにする。",
+      "actionable_takeaway": "AIコーディングの文脈理解力向上にはローカルベクトルDBを活用したコンテキスト検索を導入しよう。",
+      "tags": [
+        "ベクトルデータベース",
+        "AI",
+        "開発効率"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AI開発におけるコンテキスト管理の課題に対する実践的な解決策を提示しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
@@ -457,7 +555,31 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 4
+    },
+    {
+      "title": "作業を外注するのをやめて、AIに「作りたい状態」を渡そう",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+      "source": "はてなブックマーク",
+      "published": "2026-12-08T00:43:47+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "AIに細かく指示を出して作業を外注するのではなく、実現したい状態を定義することが重要である。\nClaude Codeを活用した「SVモード」により、設計からレビューまでを構造化して進めている。\n決まった手順のワークフローと独立したレビューを組み合わせることで品質向上を図っている。",
+      "actionable_takeaway": "AIコーディングを活用する際は、単なる作業指示ではなく、システム全体を見据えた「実現したい状態」を定義しよう。",
+      "tags": [
+        "AI",
+        "開発手法",
+        "Claude"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AIを活用した開発プロセスやプロンプト設計の実践的な知見が得られる良記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 86
     },
     {
       "title": "SOC2レポート取得にまつわるあれこれ",
@@ -579,7 +701,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 10
+      "hatena_count": 29
     },
     {
       "title": "Flutter Video Player With Caching",
@@ -630,12 +752,60 @@
       "hatena_count": 0
     },
     {
+      "title": "「AIの成果物に責任を持つ」とは具体的に何をすることか",
+      "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
+      "source": "はてなブックマーク",
+      "published": "2026-12-08T03:21:30+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "AIの成果物に責任を持つという言葉の意味や範囲について技術者間で議論が行われた。\n日本語の「責任」を、担当する役割（responsibility）や説明責任（accountability）などに分けて考える。\n日々の開発において自分が果たすべき役割を具体的に言語化することが重要である。",
+      "actionable_takeaway": "AIツールを利用する際は、単なる結果の受け入れだけでなく、判断の理由を説明するアカウンタビリティを意識しよう。",
+      "tags": [
+        "AI",
+        "開発プロセス",
+        "エンジニアリング"
+      ],
+      "category": "その他",
+      "score": 68,
+      "score_reason": "AI活用におけるエンジニアの姿勢や責任の所在についての有益な考察であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 30
+    },
+    {
+      "title": "プレーンなPythonで書く30行のAI機能評価ハーネス",
+      "url": "https://dev.to/saraswati_stitch/a-30-line-eval-harness-for-an-ai-feature-in-plain-python-3pmo",
+      "source": "Dev.to",
+      "published": "2026-12-08T07:05:07+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AIモデルの出力の揺らぎに対応するため、同じプロンプトを複数回実行してパス率を算出する最小限の評価ハーネス。\nJSONの形式チェックや必須・禁止フレーズの検証機能をPythonの標準ライブラリに近い形でシンプルに実装している。\n複雑なフレームワークを使わずに独自のAI機能のテストを素早く導入したい開発者に役立つアプローチを解説。",
+      "actionable_takeaway": "AI機能の出力テストには1回限りの実行ではなく複数回実行によるパス率測定を取り入れよう。",
+      "tags": [
+        "Python",
+        "AI",
+        "テスト"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "シンプルかつ実用的なAI評価の仕組みをコード付きで解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Ask HN：学ぶことは時間の無駄なのか？",
       "url": "https://news.ycombinator.com/item?id=50797973",
       "source": "Hacker News",
       "published": "2026-12-07T17:37:36+00:00",
-      "hn_score": 394,
-      "hn_comments": 366,
+      "hn_score": 574,
+      "hn_comments": 500,
       "body_fetched": true,
       "reading_min": 60,
       "source_basis": "body",
@@ -653,7 +823,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "現場で進むバイブコーディングの現状",
@@ -727,7 +897,55 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 126
+      "hatena_count": 284
+    },
+    {
+      "title": "PHPのPEAR/PECL終了のお知らせ",
+      "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b",
+      "source": "はてなブックマーク",
+      "published": "2026-12-07T14:38:13+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "メンテナンスされず管理者とも連絡が取れなくなっていたPEARおよびPECLが終了する運びとなった。\nComposerやPHP公式のPIEなどの代替手段が普及したことが背景にある。\n古いインフラやセキュリティリスクを抱えていた公式ドメイン上のサービスが整理される。",
+      "actionable_takeaway": "レガシーなパッケージ管理システムからComposerやPIEなどのモダンなツールへ速やかに移行しよう。",
+      "tags": [
+        "PHP",
+        "PEAR",
+        "Composer"
+      ],
+      "category": "プログラミング言語",
+      "score": 65,
+      "score_reason": "PHPエコシステムの歴史的なインフラ終了に関する重要なお知らせであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 55
+    },
+    {
+      "title": "本番アプリ向けベストテキスト読み上げ（TTS）API",
+      "url": "https://dev.to/voice_developer/best-text-to-speech-apis-for-production-apps-41h0",
+      "source": "Dev.to",
+      "published": "2026-12-08T07:04:28+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "音声ファーストのアプリケーション開発において品質の高いテキスト読み上げ（TTS）APIを選定するためのガイド。\n自然な音声や音声クローン機能を備えたElevenLabsなどの主要なAPIの特徴と実装例を紹介している。\nプロダクション環境でスケールするTTSエンジンを選ぶための要件定義のポイントを解説。",
+      "actionable_takeaway": "プロジェクトの要件を明確にしてから、ユースケースに最適なTTS APIを選定しよう。",
+      "tags": [
+        "TTS",
+        "API",
+        "音声合成"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "実務で役立つTTS APIの比較とコード例がまとまっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Microsoft Copilotが作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
@@ -759,8 +977,8 @@
       "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "source": "Hacker News",
       "published": "2026-12-08T01:43:08+00:00",
-      "hn_score": 38,
-      "hn_comments": 17,
+      "hn_score": 205,
+      "hn_comments": 98,
       "body_fetched": true,
       "reading_min": 4,
       "source_basis": "body",
@@ -832,8 +1050,8 @@
       "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "Hacker News",
       "published": "2026-12-07T18:46:09+00:00",
-      "hn_score": 709,
-      "hn_comments": 82,
+      "hn_score": 875,
+      "hn_comments": 95,
       "body_fetched": true,
       "reading_min": 27,
       "source_basis": "body",
@@ -896,7 +1114,7 @@
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
       "is_hot": false,
-      "hatena_count": 42
+      "hatena_count": 51
     },
     {
       "title": "送金、AI、そして海外で暮らす1000万人のバングラデシュ人",
@@ -919,6 +1137,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-08T12:08:58.105999+09:00",
       "first_seen": "2026-12-08T12:08:58.105999+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "15,250平方フィートの温室におけるBIM：フレーム、ファン、基礎、そしてMEP",
+      "url": "https://dev.to/genanywhere/bim-for-a-15250-sq-ft-greenhouse-frame-fans-foundations-and-mep-hi5",
+      "source": "Dev.to",
+      "published": "2026-12-08T07:04:39+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "植物研究用温室のプロジェクトにおけるBIMモデリングのワークフローと実践的な手順について解説。\n金属フレームの正確なモデリングから基礎、ガラスや屋根の換気装置、MEP調整までの順序を詳述。\n手戻りを防ぐために架台や基礎などの干渉を初期段階でチェックすることの重要性を強調している。",
+      "actionable_takeaway": "温室建築などのBIMモデリングでは、正確なフレーム寸法から始めて後続の干渉を防ごう。",
+      "tags": [
+        "BIM",
+        "CAD",
+        "建築"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "特定の建築分野における専門的なワークフロー解説であり、対象読者が限定されるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -948,10 +1190,36 @@
       "is_prev_seen": true
     },
     {
+      "title": "Zeit AIがロンドンでプロダクトエンジニアを募集中",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "source": "Hacker News",
+      "published": "2026-12-08T07:00:38+00:00",
+      "hn_score": 1,
+      "hn_comments": 0,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Zeit AIはエンタープライズ向けのAIエージェントプラットフォームを開発している企業。\nフルスタックTypeScriptエンジニアとしてエージェントワークフローの構築を担当する。\nBun、tRPC、Postgresなどを用いた迅速なイテレーションが求められる。",
+      "actionable_takeaway": "モダンなTypeScriptスタックを用いてAIエージェントと人間の協調ワークフローを開発する経験が得られる。",
+      "tags": [
+        "TypeScript",
+        "AIエージェント",
+        "求人"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 50,
+      "score_reason": "求人情報であり、技術的な新規性やエンジニア向けの直接的な知見が限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-08T16:15:34.259088+09:00",
+      "first_seen": "2026-12-08T16:15:34.259088+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "パーソナライズされたLLMエージェントが暗黙的な嗜好の更新に失敗する理由",
       "url": "https://arxiv.org/abs/2612.06323",
       "source": "arXiv cs.AI",
-      "published": "2026-12-07T05:00:00+00:00",
+      "published": "2026-12-08T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -975,7 +1243,7 @@
       "title": "大規模言語モデルが古典的影響図上で意思決定分析を自律的に実行する方法：その境界線はどこにあるのか",
       "url": "https://arxiv.org/abs/2612.06327",
       "source": "arXiv cs.AI",
-      "published": "2026-12-07T05:00:00+00:00",
+      "published": "2026-12-08T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -999,7 +1267,7 @@
       "title": "SWO：自己改善型AIエージェントのための構造化ワークフロー最適化",
       "url": "https://arxiv.org/abs/2612.06334",
       "source": "arXiv cs.AI",
-      "published": "2026-12-07T05:00:00+00:00",
+      "published": "2026-12-08T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -1023,7 +1291,7 @@
       "title": "OwnPI：あなた自身の主任研究員",
       "url": "https://arxiv.org/abs/2612.06341",
       "source": "arXiv cs.AI",
-      "published": "2026-12-07T05:00:00+00:00",
+      "published": "2026-12-08T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -1047,7 +1315,7 @@
       "title": "言語質量の精度: 有限ログと無限モデル言語の測度論的視点",
       "url": "https://arxiv.org/abs/2612.06345",
       "source": "arXiv cs.AI",
-      "published": "2026-12-07T05:00:00+00:00",
+      "published": "2026-12-08T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -1070,17 +1338,17 @@
   ],
   "briefing": {
     "edition": "夕刊",
-    "generated_at": "2026-12-08T12:08:58.105999+09:00",
+    "generated_at": "2026-12-08T16:15:34.259088+09:00",
     "summary_lines": [
-      "本日はLinuxカーネルの長年の脆弱性やTCPポートハイジャックなど、セキュリティに関する重大なリスクが多数報告されました。",
-      "AI分野ではCohereの音声認識モデルや高効率なコーディングエージェントなど、実用的な新モデルの発表が相次いでいます。",
-      "インフラストラクチャ領域ではKubeVirtがCNCFの卒業プロジェクトに昇格し、Kubernetesの活用がさらに進展しています。"
+      "Linuxカーネルの深刻な脆弱性が複数発覚し、ファイアウォールバイパスやポートハイジャックへの対策が急務となっています。",
+      "GitHub ActionsやHashiCorpのリポジトリを狙ったサプライチェーン攻撃など、開発インフラの安全性が問われています。",
+      "OpenAIのmcpfs登場やCohereの音声認識モデル発表など、AI分野における新たな技術展開が続いています。"
     ],
     "focus_tags": [
       "Linux",
       "セキュリティ",
-      "AI",
-      "Kubernetes"
+      "サプライチェーン攻撃",
+      "AI"
     ]
   }
 }

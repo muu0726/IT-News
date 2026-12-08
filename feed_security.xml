@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:10:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:16:03 +0000</lastBuildDate>
     <item>
       <title>21年前から存在したLinuxカーネルの欠陥により細工されたIPv6パケットでファイアウォールバイパスが可能に</title>
       <link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
@@ -26,6 +26,20 @@
       <guid isPermaLink="false">https://blog.flatt.tech/entry/hashicorp_repo_compromise</guid>
       <description>[Score: 85] HashiCorpの自動化用botアカウントが乗っ取られ発生したサプライチェーン攻撃の経緯をまとめています。 / 公開データや公式アドバイザリをもとに攻撃手法や影響範囲の整理を行っています。 / 日本のソフトウェアコミュニティに向けた技術的概略と対応方針を解説しています。 [実務示唆: サプライチェーン攻撃のリスクに備え、公式アドバイザリを確認し必要な認証情報のローテーションを実施しましょう。] (Source: はてなブックマーク)</description>
       <pubDate>Mon, 07 Dec 2026 18:06:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>ZoomのカスタムビデオコーデックにおけるゼロデイRCEの発見</title>
+      <link>https://mrbruh.com/zoom/</link>
+      <guid isPermaLink="false">https://mrbruh.com/zoom/</guid>
+      <description>[Score: 85] Linux版ZoomバイナリからIDA Proを用いた解析を開始した。 / 複数プラットフォームのモジュール化されたライブラリから機能構造を特定した。 / 4日間の調査で未パッチのゼロデイRCEを発見した。 [実務示唆: 大規模なモノリシックバイナリを解析する際は、他プラットフォームのモジュール構造を活用すると効率的である。] (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 01:32:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>GhostAction後のシークレットローテーションでも、wfx-lootはクラウドにバックドアを残す</title>
+      <link>https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5</link>
+      <guid isPermaLink="false">https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5</guid>
+      <description>[Score: 85] GitHub Actionsのワークフローを狙った攻撃により、シークレットのローテーションだけでは防げないクラウド上のバックドアの存在を警告。 / AWSの信頼ポリシーの書き換えやAzureのフェデレーション認証情報の追加など、攻撃者が残した痕跡を検出するコマンドを紹介。 / シークレット漏洩インシデント発生後におけるクラウド環境の網羅的な確認の必要性を解説している。 [実務示唆: シークレットローテーション後もAWSの信頼ポリシーやAzureの認証情報を監査しバックドアを確認しよう。] (Source: Dev.to)</description>
+      <pubDate>Tue, 08 Dec 2026 07:03:00 +0000</pubDate>
     </item>
     <item>
       <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
