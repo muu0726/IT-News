@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:18:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:05:31 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -98,6 +98,20 @@
       <pubDate>Wed, 09 Dec 2026 00:05:50 +0000</pubDate>
     </item>
     <item>
+      <title>Chromeが設定署名をP-256からハイブリッド耐量子暗号ML-DSAとP-256へ切り替え</title>
+      <link>https://twitter.com/paulmillr/status/2129049156719427881</link>
+      <guid isPermaLink="false">https://twitter.com/paulmillr/status/2129049156719427881</guid>
+      <description>[Score: 82] Google Chromeが設定の署名方式を変更しました。 / 従来のP-256から、耐量子暗号であるML-DSAとP-256を組み合わせたハイブリッド方式に移行しています。 / 量子コンピューターの脅威を見据えた暗号アルゴリズムの近代化の一環となっています。 [実務示唆: ブラウザおよびセキュリティ領域において耐量子暗号のハイブリッド移行が進んでおり、動向を注視する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 07:26:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話</title>
+      <link>https://zenn.dev/rentio/articles/ruby4-memory-take-two</link>
+      <guid isPermaLink="false">https://zenn.dev/rentio/articles/ruby4-memory-take-two</guid>
+      <description>[Score: 82] Ruby 4.0へのアップデート時に発生したメモリ増加問題により一度3.4へロールバックした事例。 / Ruby 4.0.10にて、長時間稼働アプリで発生していたfstring tableの不具合が修正された。 / この修正により、arm64環境などの本番環境でRuby 4.0系へのバージョンアップを無事再実施できた。 [実務示唆: Ruby 4.0系でメモリ増加に悩んでいる場合は、fstring tableの修正が含まれる4.0.10以降へのアップデートを試す。] (Source: Zenn)</description>
+      <pubDate>Tue, 08 Dec 2026 08:49:22 +0000</pubDate>
+    </item>
+    <item>
       <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに</title>
       <link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
       <description>[Score: 75] 暗号学の研究において大規模言語モデル（LLM）の利用を制限することへの懸念が提起されています。 / AIを活用した暗号解析の進展に伴い、フロンティアAIラボや政府主導で制限の動きが強まっています。 / 安全性への懸念は正当であるものの、過度な制限は学術的な暗号研究の妨げになるという主張が述べられています。 (Source: Hacker News)</description>
       <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する</title>
-      <link>https://zenn.dev/dataheroes/articles/6977e495d6e046</link>
-      <guid isPermaLink="false">https://zenn.dev/dataheroes/articles/6977e495d6e046</guid>
-      <description>[Score: 75] SnowflakeのSemantic Viewを活用したセマンティックレイヤーの構築と運用について解説している。 / Semantic Studioによる対話型の定義作成と、dbtおよびGitHub ActionsによるCI/CDの組み合わせを提案する。 / 開発時の試行錯誤のしやすさと、本番定義の品質担保（DataOps）の両立を図る手法を紹介している。 [実務示唆: Semantic Studioで素早く定義を試作しつつ、本番の定義はdbtとCI/CDを用いてレビューとテストで管理する。] [GitHub: kaz3284/dbt_project_example] (Source: Zenn)</description>
-      <pubDate>Tue, 08 Dec 2026 01:07:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き</title>
-      <link>https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39</link>
-      <guid isPermaLink="false">https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39</guid>
-      <description>[Score: 74] 2026年9月のCommon Crawlから作成した新しい日本語テキストデータセットがHugging Faceで公開された。 / ModernBERTを用いて品質や話題のカテゴリータグが付与されており、継続事前学習（CPT）の目的に応じてフィルタリング可能。 / 約6700万件の文書を含み、用途ごとにフォルダや列で分けてダウンロード効率を高めている。 [実務示唆: 日本語の大規模LLM事前学習を行う際は、用途に合わせてフィルタリングされた新しいタグ付きデータセットを活用すると効率的である。] (Source: Zenn)</description>
-      <pubDate>Mon, 07 Dec 2026 23:30:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:18:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:05:31 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -49,11 +49,39 @@
       <pubDate>Tue, 08 Dec 2026 01:07:19 +0000</pubDate>
     </item>
     <item>
+      <title>本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと</title>
+      <link>https://zenn.dev/herobushi/articles/bf39dff1d07e9c</link>
+      <guid isPermaLink="false">https://zenn.dev/herobushi/articles/bf39dff1d07e9c</guid>
+      <description>[Score: 72] Databricks上のマネージドPostgresであるLakebaseを本番環境で運用した際の知見や教訓のまとめです。 / Terraformを用いたインフラ構築や設定変更において、ドキュメントに直接書かれていないつまずきポイントが存在します。 / 設定値や実測値、Neonベースと推測される特性を踏まえた導入時の注意点が解説されています。 [実務示唆: Databricks LakebaseをTerraformで導入する際は、通常のPostgresとは異なる挙動や制限に注意する。] (Source: Zenn)</description>
+      <pubDate>Wed, 09 Dec 2026 01:43:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIブラウザタスクのマルチステップ処理を7ターン/39秒から1ターン/7秒へ高速化する</title>
+      <link>https://dev.to/wasabi_hu_d2b4b4d9b9f6bda/stop-optimizing-only-milliseconds-per-call-cutting-multi-step-ai-browser-tasks-from-7-turns-39s-1oha</link>
+      <guid isPermaLink="false">https://dev.to/wasabi_hu_d2b4b4d9b9f6bda/stop-optimizing-only-milliseconds-per-call-cutting-multi-step-ai-browser-tasks-from-7-turns-39s-1oha</guid>
+      <description>[Score: 70] ブラウザMCPサーバーのマルチステップワークフローにおけるボトルネックを分析し、タスクの実行を大幅に高速化する手法を紹介しています。 / 個別のミリ秒単位の最適化ではなく、LLMのターン数を削減することが全体のレイテンシ短縮に直結することを実証しています。 / Rustを用いてTokioなどの新規クレートに依存せず、軽量かつ高速なカーネルレベルのターン圧縮アクセラレータを実装しています。 [実務示唆: AIエージェントのパフォーマンス向上には、個別ツールのレイテンシ削減よりもLLMのターン数削減が効果的です。] [GitHub: wasabi_hu_d2b4b4d9b9f6bda/sessfork-mcp] (Source: Dev.to)</description>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題</title>
       <link>https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 68] 社内交流用シャッフルランチの抽選・グループ分けを自動化するBotを開発・運用した事例。 / グループ分け自体のアルゴリズム実装はコード全体の約12%にすぎないことを指摘している。 / 残り約88%を占める周辺機能や運用継続のために直面した6つの課題について解説している。 [実務示唆: 小規模な自動化ツールでも運用を継続するためには、アルゴリズム以外の周辺機能の設計が重要です。] (Source: Qiita)</description>
       <pubDate>Mon, 07 Dec 2026 22:10:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>いつでも Gmail から脱出できるようにメールをバックアップしておく</title>
+      <link>https://eng-blog.iij.ad.jp/archives/38324</link>
+      <guid isPermaLink="false">https://eng-blog.iij.ad.jp/archives/38324</guid>
+      <description>[Score: 68] Gmailからいつでも移行できるように、自前の環境でメールデータをバックアップする方法の解説。 / Dovecotなどのメールサーバー関連ツールの導入や設定手順について言及している。 / Dovecotのバージョンによる設定ファイルの変更点や、Let's Encryptによる証明書管理に注意が必要。 [実務示唆: Dovecotやimapsync等のツールを用いて、自前でメールデータのバックアップ環境を構築する。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 08 Dec 2026 07:05:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>コーポレートで管理しているSaaS、NWログ監視基盤を内製した話</title>
+      <link>https://zenn.dev/genda_jp/articles/3498fce22b887d</link>
+      <guid isPermaLink="false">https://zenn.dev/genda_jp/articles/3498fce22b887d</guid>
+      <description>[Score: 67] SaaSやネットワークのログを保管・可視化する仕組みが不足していたため、Cloudflareを活用したログ監視基盤を内製した事例です。 / Cloudflare WorkersやR2、Grafana等を組み合わせて低コストかつ迅速に構築を実現しています。 / ローカルLLMを用いたログ解析機能なども組み込み、運用の効率化や誰が何をしたかの追跡を可能にしています。 [実務示唆: ログ監視基盤を内製する場合はCloudflare等のサーバーレス技術を活用することで低コストかつ迅速に構築できる。] (Source: Zenn)</description>
+      <pubDate>Tue, 08 Dec 2026 14:01:01 +0000</pubDate>
     </item>
     <item>
       <title>プレレンダー設定の動作確認方法: クローラーとしてページをフェッチしてHTMLを読み込む</title>
