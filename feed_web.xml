@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:16:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:18:04 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/rexmacwindows.html</guid>
       <description>[Score: 100] HashiCorp共同創業者によるターミナルマルチプレクサ「Rex」のMac版が正式リリースされ、各OS向けに展開が開始されました。 / Ghosttyのコア技術を活用し、アプリを終了してもセッションが維持され別端末から復元できる強力な機能を備えています。 / AIエージェントの動作状態を通知する新プロトコルにも対応しており、マルチデバイスでの開発効率化に貢献します。 [実務示唆: マルチデバイス間でセッションを継続できるRexを導入し、AIエージェントを活用した開発ワークフローを効率化しよう。] (Source: Publickey)</description>
       <pubDate>Sun, 06 Dec 2026 16:01:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
+      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
+      <description>[Score: 85] Datadog社は、PostgreSQL向けのGo製プロキシ「PG Proxy」をオープンソースとして公開しました。 / コネクションプーリングやロードバランシング、ヘルスチェックなどの機能を1つのプロキシに統合しています。 / 社内の本番環境でも使用されており、月間4兆件の処理実績を持つスケーラブルな設計が特徴です。 [実務示唆: PostgreSQLの大規模運用で複数ツールの管理に苦労している場合、機能が統合された「PG Proxy」の導入を検討しましょう。] (Source: Publickey)</description>
+      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
     </item>
     <item>
       <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
@@ -21,11 +28,11 @@
       <pubDate>Sun, 06 Dec 2026 15:58:21 +0000</pubDate>
     </item>
     <item>
-      <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
-      <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awspostgresql.html</guid>
-      <description>[Score: 82] AWSはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開した。 / Gitのようにデータベースのブランチを作成でき、Copy-on-Write方式により迅速な複製と独立したエンドポイント利用が可能になる。 / TTLによる自動削除も設定可能で、多数のAIエージェントや開発者が並列でテストを行うユースケースに便利である。 [実務示唆: Aurora PostgreSQLの新ブランチ機能を活用し、AIエージェントや複数環境でのテスト用DB作成を効率化しましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
+      <title>Aurora PostgreSQL のデータベースブランチと Lambda Web Functions で PR ごとのプレビュー環境を作る</title>
+      <link>https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</link>
+      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</guid>
+      <description>[Score: 82] Aurora PostgreSQLのデータベースブランチ機能とLambda Web Functionsを組み合わせた構成を紹介する。 / PRごとにコードとデータベースを分離したプレビュー環境を自動構築・削除する仕組みを実装している。 / マイグレーションの競合を防ぎつつ本番に近いデータでテストを行う実用的なアプローチを検証している。 [実務示唆: AuroraのデータベースブランチとLambdaを組み合わせて、PRごとに独立したプレビュー環境を構築すると安全にテストできる。] [GitHub: aws-samples/lambda-web-pr-previews] (Source: Zenn)</description>
+      <pubDate>Tue, 08 Dec 2026 03:20:38 +0000</pubDate>
     </item>
     <item>
       <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに</title>
@@ -35,11 +42,39 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
+      <title>Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する</title>
+      <link>https://zenn.dev/dataheroes/articles/6977e495d6e046</link>
+      <guid isPermaLink="false">https://zenn.dev/dataheroes/articles/6977e495d6e046</guid>
+      <description>[Score: 75] SnowflakeのSemantic Viewを活用したセマンティックレイヤーの構築と運用について解説している。 / Semantic Studioによる対話型の定義作成と、dbtおよびGitHub ActionsによるCI/CDの組み合わせを提案する。 / 開発時の試行錯誤のしやすさと、本番定義の品質担保（DataOps）の両立を図る手法を紹介している。 [実務示唆: Semantic Studioで素早く定義を試作しつつ、本番の定義はdbtとCI/CDを用いてレビューとテストで管理する。] [GitHub: kaz3284/dbt_project_example] (Source: Zenn)</description>
+      <pubDate>Tue, 08 Dec 2026 01:07:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題</title>
+      <link>https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 68] 社内交流用シャッフルランチの抽選・グループ分けを自動化するBotを開発・運用した事例。 / グループ分け自体のアルゴリズム実装はコード全体の約12%にすぎないことを指摘している。 / 残り約88%を占める周辺機能や運用継続のために直面した6つの課題について解説している。 [実務示唆: 小規模な自動化ツールでも運用を継続するためには、アルゴリズム以外の周辺機能の設計が重要です。] (Source: Qiita)</description>
+      <pubDate>Mon, 07 Dec 2026 22:10:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>プレレンダー設定の動作確認方法: クローラーとしてページをフェッチしてHTMLを読み込む</title>
+      <link>https://dev.to/markus_delossantos_4f2ae/how-to-test-that-your-prerender-setup-works-fetch-the-page-as-a-crawler-and-read-the-html-4e3</link>
+      <guid isPermaLink="false">https://dev.to/markus_delossantos_4f2ae/how-to-test-that-your-prerender-setup-works-fetch-the-page-as-a-crawler-and-read-the-html-4e3</guid>
+      <description>[Score: 65] プレレンダー設定が正しく機能しているか確認するには、クローラーのユーザーエージェントを指定してページをリクエストします。 / 通常のブラウザでの訪問ではミドルウェアが動作しないため、curlコマンド等でUser-Agentを偽装して検証を行う必要があります。 / 正しく設定されていれば、返される生HTMLに静的化されたバージョンが含まれていることを確認できます。 [実務示唆: curlでUser-Agentをクローラーに偽装してHTMLを取得し、プレレンダーのミドルウェアが正しく動作しているか検証しましょう。] (Source: Dev.to)</description>
+      <pubDate>Wed, 09 Dec 2026 00:06:41 +0000</pubDate>
+    </item>
+    <item>
       <title>Microsoft Copilotが作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
       <link>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 62] Microsoft Copilotに生成してもらうHTMLに出力結果をインタラクティブにする工夫を加える手法を紹介しています。 / 単なる情報の提示だけでなく、ボタンによる判定、自動計算、直接編集といった機能を付与するプロンプト例が挙げられています。 / AIとのやり取りを効率化し、実用的な作業をブラウザ上で完結させるアイデアが示されています。 [実務示唆: AIにコードを生成させる際は、単なるテキストではなくUIや計算機能を持つHTMLを出力させ、作業を効率化しよう。] (Source: Qiita)</description>
       <pubDate>Sun, 06 Dec 2026 07:42:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>CSVファイルを使った無料版The Events Calendarへの定期イベントシリーズのインポート方法</title>
+      <link>https://dev.to/markus_delossantos_4f2ae/importing-a-weekly-event-series-into-the-free-the-events-calendar-with-a-csv-file-4j31</link>
+      <guid isPermaLink="false">https://dev.to/markus_delossantos_4f2ae/importing-a-weekly-event-series-into-the-free-the-events-calendar-with-a-csv-file-4j31</guid>
+      <description>[Score: 58] 無料版のThe Events Calendarでは有料版のような自動の定期イベント機能が利用できません。 / そのため、シリーズの各日付を個別の行としてCSVファイルに用意し、一括インポートする回避策が解説されています。 / 会場や主催者の名称を既存のWordPressデータと完全に一致させることで、スムーズな登録が可能になります。 [実務示唆: 無料のThe Events Calendarで定期イベントを登録する際は、各日付を1行ずつ分けたCSVを作成し、会場名等を完全一致させてインポートする。] (Source: Dev.to)</description>
+      <pubDate>Wed, 09 Dec 2026 00:06:08 +0000</pubDate>
     </item>
   </channel>
 </rss>

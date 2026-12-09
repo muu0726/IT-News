@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:16:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:18:04 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -14,39 +14,39 @@
       <pubDate>Sun, 06 Dec 2026 16:01:51 +0000</pubDate>
     </item>
     <item>
-      <title>21年前から存在したLinuxカーネルの欠陥により細工されたIPv6パケットでファイアウォールバイパスが可能に</title>
-      <link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
-      <guid isPermaLink="false">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
-      <description>[Score: 88] LinuxカーネルのIPv6接続追跡サブシステムに、ステートフルファイアウォールをバイパスできる重大な脆弱性CVE-2026-139281が発見されました。 / IPv6拡張ヘッダーの処理におけるオフセット計算のラップアラウンドが原因で、2006年のカーネル2.6.15から存在していました。 / 認証不要で悪用可能なため、内部サービスへの不正アクセスを防ぐために早急なパッチ適用が推奨されています。 [実務示唆: IPv6を使用しているLinux環境では、Netfilterの接続追跡に影響するCVE-2026-139281のパッチを早急に適用してください。] (Source: Hacker News)</description>
-      <pubDate>Mon, 07 Dec 2026 21:20:41 +0000</pubDate>
+      <title>AIの現状、2026年</title>
+      <link>https://openrouter.ai/state-of-ai/2026</link>
+      <guid isPermaLink="false">https://openrouter.ai/state-of-ai/2026</guid>
+      <description>[Score: 88] OpenRouterが2026年のトークン利用状況に関するデータを公開しました。 / 1年間で処理されたトークン数が爆発的に増加し、自律型エージェントがトラフィックの大部分を占めるようになりました。 / エージェントによるツール呼び出しやコンテキストの再読み込みなど、人間のチャット利用とは異なるAIの活用が進んでいます。 [実務示唆: AIエージェントによる自律的なタスク実行と頻繁なツール呼び出しを前提としたAPI設計やコスト管理を行う。] (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 17:00:16 +0000</pubDate>
     </item>
     <item>
-      <title>Linuxカーネルに非特権ユーザーによるTCPポートハイジャックの脆弱性が報告される</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
-      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
-      <description>[Score: 85] LinuxカーネルのTCP実装において、非特権ユーザーがTCPポートをハイジャックできる脆弱性CVE-2026-143532が報告されました。 / この脆弱性はバージョン4.11から7.4-rc3までの幅広いカーネルバージョンに影響を与えます。 / 詳細な情報やパッチの適用状況についてオープンソースセキュリティのメーリングリストで共有されています。 [実務示唆: 対象となるLinuxカーネルを使用しているシステムでは、速やかにセキュリティアップデートやパッチ適用を確認してください。] (Source: Hacker News)</description>
-      <pubDate>Mon, 07 Dec 2026 21:06:26 +0000</pubDate>
+      <title>Nano Banana 3</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
+      <description>[Score: 85] Google DeepMindが開発した最新の画像生成モデル「Nano Banana 3」が発表されました。 / 画像内の特定のオブジェクトを個別に認識して分離し、他の部分を維持したまま詳細な編集が可能です。 / GeminiアプリやGoogle AI Studio、Adobe、Figmaなどのツールで本日から順次利用開始されます。 [実務示唆: AdobeやFigma等のツールで利用可能なNano Banana 3を導入し、画像編集の効率化を検討する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
     </item>
     <item>
-      <title>HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針</title>
-      <link>https://blog.flatt.tech/entry/hashicorp_repo_compromise</link>
-      <guid isPermaLink="false">https://blog.flatt.tech/entry/hashicorp_repo_compromise</guid>
-      <description>[Score: 85] HashiCorpの自動化用botアカウントが乗っ取られ発生したサプライチェーン攻撃の経緯をまとめています。 / 公開データや公式アドバイザリをもとに攻撃手法や影響範囲の整理を行っています。 / 日本のソフトウェアコミュニティに向けた技術的概略と対応方針を解説しています。 [実務示唆: サプライチェーン攻撃のリスクに備え、公式アドバイザリを確認し必要な認証情報のローテーションを実施しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 07 Dec 2026 18:06:42 +0000</pubDate>
+      <title>エージェントハーネスの脱アンチパターンについて</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <guid isPermaLink="false">https://claude.dev/blog/unhobbling-agent-harnesses/</guid>
+      <description>[Score: 85] AIモデルの能力向上に伴い、古いベストプラクティスがコストを増大させるアンチパターンになっていることを解説。 / 以前のモデル向けに追加されていた「ダブルチェック」などの指示が不要になりつつある。 / 不要な検証リトルの指示を削除することで、パフォーマンスを維持したままコストを削減できる。 [実務示唆: 最新の高性能モデルを使用する際は、不要になった冗長な検証指示をプロンプトから削除しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 08 Dec 2026 19:20:05 +0000</pubDate>
     </item>
     <item>
-      <title>ZoomのカスタムビデオコーデックにおけるゼロデイRCEの発見</title>
-      <link>https://mrbruh.com/zoom/</link>
-      <guid isPermaLink="false">https://mrbruh.com/zoom/</guid>
-      <description>[Score: 85] Linux版ZoomバイナリからIDA Proを用いた解析を開始した。 / 複数プラットフォームのモジュール化されたライブラリから機能構造を特定した。 / 4日間の調査で未パッチのゼロデイRCEを発見した。 [実務示唆: 大規模なモノリシックバイナリを解析する際は、他プラットフォームのモジュール構造を活用すると効率的である。] (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 01:32:55 +0000</pubDate>
+      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
+      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
+      <description>[Score: 85] Datadog社は、PostgreSQL向けのGo製プロキシ「PG Proxy」をオープンソースとして公開しました。 / コネクションプーリングやロードバランシング、ヘルスチェックなどの機能を1つのプロキシに統合しています。 / 社内の本番環境でも使用されており、月間4兆件の処理実績を持つスケーラブルな設計が特徴です。 [実務示唆: PostgreSQLの大規模運用で複数ツールの管理に苦労している場合、機能が統合された「PG Proxy」の導入を検討しましょう。] (Source: Publickey)</description>
+      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
     </item>
     <item>
-      <title>GhostAction後のシークレットローテーションでも、wfx-lootはクラウドにバックドアを残す</title>
-      <link>https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5</link>
-      <guid isPermaLink="false">https://dev.to/julesrobineau/you-rotated-your-secrets-after-ghostaction-wfx-loot-left-a-door-in-your-cloud-4ba5</guid>
-      <description>[Score: 85] GitHub Actionsのワークフローを狙った攻撃により、シークレットのローテーションだけでは防げないクラウド上のバックドアの存在を警告。 / AWSの信頼ポリシーの書き換えやAzureのフェデレーション認証情報の追加など、攻撃者が残した痕跡を検出するコマンドを紹介。 / シークレット漏洩インシデント発生後におけるクラウド環境の網羅的な確認の必要性を解説している。 [実務示唆: シークレットローテーション後もAWSの信頼ポリシーやAzureの認証情報を監査しバックドアを確認しよう。] (Source: Dev.to)</description>
-      <pubDate>Tue, 08 Dec 2026 07:03:00 +0000</pubDate>
+      <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
+      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
+      <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
+      <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
     </item>
     <item>
       <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
@@ -56,11 +56,11 @@
       <pubDate>Sun, 06 Dec 2026 15:58:21 +0000</pubDate>
     </item>
     <item>
-      <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
-      <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awspostgresql.html</guid>
-      <description>[Score: 82] AWSはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開した。 / Gitのようにデータベースのブランチを作成でき、Copy-on-Write方式により迅速な複製と独立したエンドポイント利用が可能になる。 / TTLによる自動削除も設定可能で、多数のAIエージェントや開発者が並列でテストを行うユースケースに便利である。 [実務示唆: Aurora PostgreSQLの新ブランチ機能を活用し、AIエージェントや複数環境でのテスト用DB作成を効率化しましょう。] (Source: Publickey)</description>
-      <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
+      <title>Copilot Fusion：コーディングエージェントで1位、コストは3分の1</title>
+      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+      <description>[Score: 82] GitHub Copilot Fusionは、コーディングエージェントのタスクごとにモデルやワークフローを自動選択する機能です。 / Artificial Analysis Coding Agent Indexで1位を獲得し、コストを大幅に削減しています。 / Project HydraFusionを前身とし、すべてのCopilotプランで一般提供が開始されています。 [実務示唆: タスクの難易度に応じてモデルや推論コストを動的に切り替えるエージェント機能を導入して効率化を図る。] [GitHub: ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
     </item>
     <item>
       <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
@@ -77,25 +77,25 @@
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Cohere Transcribe 2：オープンウェイトの音声認識モデル</title>
-      <link>https://cohere.com/blog/transcribe-2</link>
-      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
-      <description>[Score: 82] Cohereが最新の音声認識モデル「Transcribe 2」および「Transcribe 2 Nano」を発表しました。 / オープンウェイトで公開され、高い単語誤り率（WER）の削減や多言語対応を実現しています。 / Apache 2.0ライセンスの下で提供され、オンプレミスやクラウド環境など柔軟な導入が可能です。 [実務示唆: 高精度なオープンウェイト音声認識が必要なシステムにおいて、モデルの重みをダウンロードして検討する。] (Source: Hacker News)</description>
-      <pubDate>Mon, 07 Dec 2026 19:49:54 +0000</pubDate>
+      <title>Aurora PostgreSQL のデータベースブランチと Lambda Web Functions で PR ごとのプレビュー環境を作る</title>
+      <link>https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</link>
+      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</guid>
+      <description>[Score: 82] Aurora PostgreSQLのデータベースブランチ機能とLambda Web Functionsを組み合わせた構成を紹介する。 / PRごとにコードとデータベースを分離したプレビュー環境を自動構築・削除する仕組みを実装している。 / マイグレーションの競合を防ぎつつ本番に近いデータでテストを行う実用的なアプローチを検証している。 [実務示唆: AuroraのデータベースブランチとLambdaを組み合わせて、PRごとに独立したプレビュー環境を構築すると安全にテストできる。] [GitHub: aws-samples/lambda-web-pr-previews] (Source: Zenn)</description>
+      <pubDate>Tue, 08 Dec 2026 03:20:38 +0000</pubDate>
     </item>
     <item>
-      <title>GoogleとMozillaが楕円曲線暗号方式「P-256」のCA証明書を信頼するのをやめる方針を表明</title>
-      <link>https://gigazine.net/news/20261207-google-mozilla-p-256/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261207-google-mozilla-p-256/</guid>
-      <description>[Score: 82] GoogleとMozillaは耐量子暗号への移行を見据え、2027年3月にP-256のCA証明書の信頼を停止すると発表しました。 / 対象はCAの署名にP-256を使用している場合で、エンドポイントがP-256でもCAがP-384等であれば影響はありません。 / ウェブサイト運営者はP-384や耐量子暗号に対応した証明書への更新が求められます。 [実務示唆: 2027年3月までにCA証明書にP-256を使用しているWebサイトは上位の暗号方式への更新が必要か確認しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 07 Dec 2026 14:02:50 +0000</pubDate>
+      <title>徳丸本第3版発刊のお知らせ</title>
+      <link>https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 82] 定番のセキュリティ書籍「体系的に学ぶ 安全なWebアプリケーションの作り方」が第3版として発刊される。 / 第3版では引き続きPHPをメインのサンプル言語に採用しつつ、サービス固有の脅威分析を重視している。 / 企画段階からのセキュリティ要件定義や、脆弱性への迅速な対応方法について解説している。 [実務示唆: Webアプリケーション開発における上流工程からのリスク分析手法を徳丸本第3版で学びましょう。] (Source: Qiita)</description>
+      <pubDate>Tue, 08 Dec 2026 07:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>Copilot Fusion：コーディングエージェントで1位、コストは3分の1</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-      <description>[Score: 82] GitHub Copilot Fusionは、コーディングエージェントのタスクごとにモデルやワークフローを自動選択する機能です。 / Artificial Analysis Coding Agent Indexで1位を獲得し、コストを大幅に削減しています。 / Project HydraFusionを前身とし、すべてのCopilotプランで一般提供が開始されています。 [実務示唆: タスクの難易度に応じてモデルや推論コストを動的に切り替えるエージェント機能を導入して効率化を図る。] [GitHub: ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost] (Source: GitHub Blog)</description>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
+      <title>2027年における8x H200・B200・H100の月額クラスターコスト：DeepSeek-R1および70B-671B LLMのセルフホスティング</title>
+      <link>https://dev.to/fastgpu/8x-h200-vs-8x-b200-vs-8x-h100-monthly-cluster-cost-2027-self-hosting-deepseek-r1-70b-671b-llms-jem</link>
+      <guid isPermaLink="false">https://dev.to/fastgpu/8x-h200-vs-8x-b200-vs-8x-h100-monthly-cluster-cost-2027-self-hosting-deepseek-r1-70b-671b-llms-jem</guid>
+      <description>[Score: 82] AIチームがAPIプロトタイプからオープンウェイトのフロンティアモデルのセルフホスティングに移行する際の調達単位について解説しています。 / DeepSeek-V3やDeepSeek-R1などの大規模モデルを動かすための8基のGPUを備えたNVLink HGXサーバーのコストが主題です。 / 実際のクラウド環境におけるデータに基づいた月額の運用コストの比較が行われています。 [実務示唆: 大規模言語モデルをセルフホスティングする際は、8-GPU HGXサーバーの最新クラウドコストを事前に正確に試算する。] (Source: Dev.to)</description>
+      <pubDate>Wed, 09 Dec 2026 00:05:50 +0000</pubDate>
     </item>
     <item>
       <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに</title>
@@ -105,6 +105,13 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
+      <title>Vega</title>
+      <link>https://www.nianticspatial.com/blog/vega</link>
+      <guid isPermaLink="false">https://www.nianticspatial.com/blog/vega</guid>
+      <description>[Score: 80] Nianticが物理AIのための基盤モデル「Vega」を発表しました。 / 現実世界をメートル単位で高速に再構築し、機械の正確な位置特定を従来よりも高速かつ大規模に実現します。 / 都市レベルの空間再構築や、困難な条件下での高精度な視覚的測位マップの構築をサポートします。 [実務示唆: 物理AIや空間インテリジェンスを活用した迅速な現場検証・位置特定プロセスの導入を検討する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 19:19:10 +0000</pubDate>
+    </item>
+    <item>
       <title>より多くのエージェント、より少ない死角：GitHub Copilotコードレビューの内部</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
@@ -112,39 +119,32 @@
       <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAIが公開した「mcpfs」：MCPツールをファイルシステム化してコンテキスト問題を解決</title>
-      <link>https://dev.to/sarantoon/openai-epid-mcpfs-epliiynekhruuengmuue-mcp-aihepnaifl-aelwmanaekpayhaa-context-aidcchringaekhaihn-4945</link>
-      <guid isPermaLink="false">https://dev.to/sarantoon/openai-epid-mcpfs-epliiynekhruuengmuue-mcp-aihepnaifl-aelwmanaekpayhaa-context-aidcchringaekhaihn-4945</guid>
-      <description>[Score: 78] OpenAIがRustで開発した「mcpfs」は、MCPサーバーのツール群をLinuxの読み取り専用ファイルシステムとして公開します。 / 大量のツールの定義やスキーマを最初からコンテキストに含めず、エージェントがlsやcatコマンドで必要なときだけ探索するプログレッシブ・ディスクロージャーを実現します。 / Linux FUSEやvhost-user virtio-fsを用いてマウントし、ツール群をスクリプトのように呼び出すことが可能です。 [実務示唆: 大量の外部ツールをAIエージェントに連携させる際は、コンテキスト圧迫を防ぐためにファイルシステム等を用いた遅延ロードの仕組みを検討しましょう。] [GitHub: openai/mcpfs] (Source: Dev.to)</description>
-      <pubDate>Tue, 08 Dec 2026 03:00:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>ABC予想もAIで証明か、リーマン予想を解いた米数学者がXに投稿</title>
-      <link>https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html</link>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html</guid>
-      <description>[Score: 78] リーマン予想を証明した米数学者が、AnthropicのClaudeを駆使してABC予想などを証明したと主張した。 / 数学の証明の正しさを検証するソフト「Lean」のコードも公開されているが、証明部分は省略されている。 / 専門家による検証や数学界の合意形成にはまだ時間がかかる見込みである。 [実務示唆: AIを活用した数学の難問証明においては、生成された結果の形式的な検証手法と専門家による査読が不可欠である。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 08 Dec 2026 04:14:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
-      <link>https://zenn.dev/dalab/articles/574b7fd4c42313</link>
-      <guid isPermaLink="false">https://zenn.dev/dalab/articles/574b7fd4c42313</guid>
-      <description>[Score: 75] RTX 3060等のミドルレンジGPUと32GB RAMの環境で、新旧のローカルLLM計14モデルの日本語指示追従性能を比較検証。 / GPUのみ・CPUオフロード・SSDストリーミングの3つの実行方式を用いて、2025年と2026年公開モデルの進化を分析。 / GGUF形式の量子化モデルを使用し、NeoAI-InstructBenchによる自動判定で精度を評価している。 [実務示唆: ミドルレンジGPU環境でローカルLLMを運用する際の新旧モデル性能差を実際の検証データから把握できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 07 Dec 2026 05:45:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>布シミュレーション向けの学習型反復ソルバー「Neural Deformable Optimizer」</title>
-      <link>https://zhoujingyu.com/nedo/</link>
-      <guid isPermaLink="false">https://zhoujingyu.com/nedo/</guid>
-      <description>[Score: 75] 布シミュレーションのための学習型反復ソルバーであるNeural Deformable Optimizer（NeDO）が発表されました。 / 教師ソルバーやシミュレーションデータを使用せず、増分ポテンシャル自体を学習ロスとして完全教師なしで訓練されています。 / 従来の数値ソルバーと比較して高速かつ高精度であり、自己交差のない安定したシミュレーションを実現します。 [実務示唆: 複雑な物理シミュレーションやクロスシミュレーションにおいて、学習ベースの最適化手法の導入を検討してみましょう。] (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 02:03:23 +0000</pubDate>
-    </item>
-    <item>
       <title>OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化</title>
       <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
       <description>[Score: 75] SalesforceとOpenAIは提携を強化し、ChatGPTにヘッドレスのSalesforceを統合した「ChatGPTforce」を発表しました。 / AIエージェントのdotsを通じて、営業担当者が画面を開かずに顧客の動向把握や見積もり作成を行えるようになります。 / Salesforceの既存権限や承認プロセスを維持したまま、効率的なワークフローの実行が可能になります。 [実務示唆: AIエージェントを活用した業務自動化を導入する際は、既存のCRM権限やワークフローとの統合を検討しましょう。] (Source: Publickey)</description>
       <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>暗号化された心の叫び：暗号研究におけるLLM利用の制限は悪影響をもたらす</title>
+      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
+      <description>[Score: 75] 暗号学の研究において大規模言語モデル（LLM）の利用を制限することへの懸念が提起されています。 / AIを活用した暗号解析の進展に伴い、フロンティアAIラボや政府主導で制限の動きが強まっています。 / 安全性への懸念は正当であるものの、過度な制限は学術的な暗号研究の妨げになるという主張が述べられています。 (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する</title>
+      <link>https://zenn.dev/dataheroes/articles/6977e495d6e046</link>
+      <guid isPermaLink="false">https://zenn.dev/dataheroes/articles/6977e495d6e046</guid>
+      <description>[Score: 75] SnowflakeのSemantic Viewを活用したセマンティックレイヤーの構築と運用について解説している。 / Semantic Studioによる対話型の定義作成と、dbtおよびGitHub ActionsによるCI/CDの組み合わせを提案する。 / 開発時の試行錯誤のしやすさと、本番定義の品質担保（DataOps）の両立を図る手法を紹介している。 [実務示唆: Semantic Studioで素早く定義を試作しつつ、本番の定義はdbtとCI/CDを用いてレビューとテストで管理する。] [GitHub: kaz3284/dbt_project_example] (Source: Zenn)</description>
+      <pubDate>Tue, 08 Dec 2026 01:07:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き</title>
+      <link>https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39</link>
+      <guid isPermaLink="false">https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39</guid>
+      <description>[Score: 74] 2026年9月のCommon Crawlから作成した新しい日本語テキストデータセットがHugging Faceで公開された。 / ModernBERTを用いて品質や話題のカテゴリータグが付与されており、継続事前学習（CPT）の目的に応じてフィルタリング可能。 / 約6700万件の文書を含み、用途ごとにフォルダや列で分けてダウンロード効率を高めている。 [実務示唆: 日本語の大規模LLM事前学習を行う際は、用途に合わせてフィルタリングされた新しいタグ付きデータセットを活用すると効率的である。] (Source: Zenn)</description>
+      <pubDate>Mon, 07 Dec 2026 23:30:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
