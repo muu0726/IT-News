@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:31:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:59:20 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -119,6 +119,13 @@
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
+      <title>Android上でiOSのユーザー空間をアプリとして実行する「iDroid」</title>
+      <link>https://github.com/tiann/iDroid</link>
+      <guid isPermaLink="false">https://github.com/tiann/iDroid</guid>
+      <description>[Score: 75] iDroidは変更を加えていないiOSファームウェアのユーザー空間をAndroid上で実行する試みです。 / ARM64 CPU上でネイティブ動作し、CPUのエミュレーションやハイパーバイザーを使用せず専用のikernelを用います。 / Appleのソフトウェアを含まず、初回セットアップ時にサーバーからファームウェアをダウンロードして起動します。 [実務示唆: Android端末上でiOSのユーザー空間をネイティブ動作させる仕組みやビルドスクリプトの構造をリポジトリから確認できる。] [GitHub: tiann/iDroid] (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 04:39:10 +0000</pubDate>
+    </item>
+    <item>
       <title>Progateの演習環境はブラウザーの中の自作OSで動いている</title>
       <link>https://zenn.dev/progate/articles/progate-browser-os-overview</link>
       <guid isPermaLink="false">https://zenn.dev/progate/articles/progate-browser-os-overview</guid>
@@ -133,18 +140,11 @@
       <pubDate>Thu, 10 Dec 2026 04:26:10 +0000</pubDate>
     </item>
     <item>
-      <title>インターネットには新しい鍵が必要だが、NSAに選ばせてはならない</title>
-      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-      <guid isPermaLink="false">https://soghoian.net/blog/internet-needs-new-locks/</guid>
-      <description>[Score: 70] AIが既存の暗号技術の弱点を露呈させたことで、企業や政府は暗号の移行を迫られています。 / しかし、米国NSAが推奨する移行先リストは、独立した暗号学者から最も信頼されている選択肢とは異なる場合があります。 / 専門家や企業はNSAの助言だけに頼らず、独立した暗号学者が推奨する安全なオプションを慎重に選ぶべきだと指摘されています。 [実務示唆: ポスト量子暗号への移行時はNSAの推奨だけでなく独立した暗号学者の意見も参照するべきである。] (Source: Hacker News)</description>
-      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>pstack 完全ガイド — AIエージェントに自分の仕事を証明させるスキル集の中身と使い方</title>
-      <link>https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/</link>
-      <guid isPermaLink="false">https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/</guid>
-      <description>[Score: 70] AIエージェントによるコード生成の量産化に対し、品質を担保するためのスキルセット「pstack」について解説しています。 / Reactコアチームの開発者が公開したもので、厳密なエージェントワークフローにより並列化と高品質化を目指します。 / ソースコードの構造を読み解き、エージェントが書いたコードの検証可能性を高めるアプローチが紹介されています。 [実務示唆: AIエージェントの出力増大に対して、厳密なワークフローや検証可能な仕組みを導入して品質を管理すること。] [GitHub: cursor/plugins] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 09 Dec 2026 16:09:36 +0000</pubDate>
+      <title>完全にAIに実装を任せるようになるまで</title>
+      <link>https://zenn.dev/morikauche/articles/200afa8ab676ee</link>
+      <guid isPermaLink="false">https://zenn.dev/morikauche/articles/200afa8ab676ee</guid>
+      <description>[Score: 72] モバイルエンジニアがカウシェに入社してからAIを開発に導入し、実装を任せるようになるまでの変化を綴っています。 / 最初は細かい指示を出して自分でコードを書く状態でしたが、コードの整理とAIへの慣れによって任せる範囲が広がりました。 / AI自体の信用ではなく、「AIがやらかしたときに止まる仕組み（ハーネス）」を構築することが重要であると述べています。 [実務示唆: AIに実装を任せる際は、単にモデルを信用するのではなく、ガードレールとなる仕組みを徐々に構築して安全性を担保する。] (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

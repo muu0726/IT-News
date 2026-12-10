@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:31:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:59:20 +0000</lastBuildDate>
     <item>
       <title>Copilot Fusion：コーディングエージェントで1位、コストは3分の1</title>
       <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
@@ -40,6 +40,20 @@
       <guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540</guid>
       <description>[Score: 75] VRAM 16GBのGPUで動くローカルLLM（Gemma 4）を使い、システム内部で障害の一次対応を行わせる検証記事です。 / テレメトリやログの持ち出しに制約がある環境を想定し、システム内部・境界・外部の3つに役割を分けた構成を提案しています。 / ローカルLLMに異常検知や証拠の集約を担わせることで、セキュリティ要件を満たしつつ自律的な運用を目指す試みです。 [実務示唆: 外部通信に制約があるシステムでは、ローカルLLMと人間による承認を組み合わせた境界設計が有効です。] (Source: Zenn)</description>
       <pubDate>Wed, 09 Dec 2026 04:21:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>完全にAIに実装を任せるようになるまで</title>
+      <link>https://zenn.dev/morikauche/articles/200afa8ab676ee</link>
+      <guid isPermaLink="false">https://zenn.dev/morikauche/articles/200afa8ab676ee</guid>
+      <description>[Score: 72] モバイルエンジニアがカウシェに入社してからAIを開発に導入し、実装を任せるようになるまでの変化を綴っています。 / 最初は細かい指示を出して自分でコードを書く状態でしたが、コードの整理とAIへの慣れによって任せる範囲が広がりました。 / AI自体の信用ではなく、「AIがやらかしたときに止まる仕組み（ハーネス）」を構築することが重要であると述べています。 [実務示唆: AIに実装を任せる際は、単にモデルを信用するのではなく、ガードレールとなる仕組みを徐々に構築して安全性を担保する。] (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026 Agentic AI on the Edge ハッカソン専門レポート</title>
+      <link>https://dev.to/cavedu/2026-agentic-ai-on-the-edge-hei-ke-song-zhuan-ti-bao-gao-gj4</link>
+      <guid isPermaLink="false">https://dev.to/cavedu/2026-agentic-ai-on-the-edge-hei-ke-song-zhuan-ti-bao-gao-gj4</guid>
+      <description>[Score: 72] 「Agentic AI on the Edge」をテーマにしたハッカソンの決賽レポートと入賞チームの傾向解説です。 / 医療、製造、飲食などの現場の課題に対し、エッジデバイス上でAIエージェントを自律動作させる取り組みが紹介されています。 / モデルのメモリ制約や構造化出力、ローカルでのRAGやツール呼び出し、現場での安全対策の重要性が強調されています。 [実務示唆: エッジAI開発では、単なるモデル性能だけでなく実環境でのエラー処理やデータフローの制御設計が重要となる。] (Source: Dev.to)</description>
+      <pubDate>Thu, 10 Dec 2026 09:45:37 +0000</pubDate>
     </item>
     <item>
       <title>pstack 完全ガイド — AIエージェントに自分の仕事を証明させるスキル集の中身と使い方</title>
@@ -95,13 +109,6 @@
       <link>https://arxiv.org/abs/2612.11765</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.11765</guid>
       <description>[Score: 50] 制約されたインタラクションの下で動作する、エージェント駆動型のRTL（レジスタ転送レベル）最適化に関する研究論文のページです。 / arXivに登録されたプレプリントの紹介であり、具体的なベンチマーク結果や手法のコードは含まれていません。 / arXivLabsのプロジェクト方針やプラットフォームの共有価値について記載されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>信頼性の高い送電網の運用と保守に向けたグラフ基盤マルチモーダルエージェント</title>
-      <link>https://arxiv.org/abs/2612.11766</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11766</guid>
-      <description>[Score: 50] 送電網の運用と保守を信頼性高く行うための、グラフ構造に基づいたマルチモーダルAIエージェントに関する研究論文の案内ページです。 / arXiv上のプレプリントであり、具体的なモデル構造や実験結果の詳細は提示されていません。 / arXivLabsのコミュニティ参加方針やプライバシーポリシーに言及しています。 (Source: arXiv cs.AI)</description>
       <pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>

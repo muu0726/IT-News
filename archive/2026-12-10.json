@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T13:30:43.029028+09:00",
-  "total_count": 42,
-  "success_count": 42,
+  "generated_at": "2026-12-10T18:56:36.201399+09:00",
+  "total_count": 64,
+  "success_count": 64,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -53,7 +53,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": true,
-      "hatena_count": 102
+      "hatena_count": 167
     },
     {
       "title": "Cisco Secure Email Gateway: 認証不要のルートRCE脆弱性が積極的悪用中",
@@ -86,8 +86,8 @@
       "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
       "source": "Hacker News",
       "published": "2026-12-10T01:10:32+00:00",
-      "hn_score": 92,
-      "hn_comments": 15,
+      "hn_score": 170,
+      "hn_comments": 37,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -129,7 +129,7 @@
       "new_at": "2026-12-09T09:17:10.909007+09:00",
       "first_seen": "2026-12-09T09:17:10.909007+09:00",
       "is_hot": false,
-      "hatena_count": 43,
+      "hatena_count": 44,
       "is_prev_seen": true
     },
     {
@@ -155,7 +155,7 @@
       "new_at": "2026-12-09T09:17:10.909007+09:00",
       "first_seen": "2026-12-09T09:17:10.909007+09:00",
       "is_hot": false,
-      "hatena_count": 73,
+      "hatena_count": 74,
       "is_prev_seen": true
     },
     {
@@ -314,8 +314,8 @@
       "url": "https://github.com/facebookresearch/universal-brain",
       "source": "Hacker News",
       "published": "2026-12-10T02:39:35+00:00",
-      "hn_score": 54,
-      "hn_comments": 19,
+      "hn_score": 220,
+      "hn_comments": 126,
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -360,7 +360,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 7
+      "hatena_count": 10
     },
     {
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
@@ -384,7 +384,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 3
     },
     {
       "title": "GitHubセキュリティバグ報奨金プログラムの12年",
@@ -411,6 +411,33 @@
       "hatena_count": 1
     },
     {
+      "title": "Android上でiOSのユーザー空間をアプリとして実行する「iDroid」",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "Hacker News",
+      "published": "2026-12-10T04:39:10+00:00",
+      "hn_score": 250,
+      "hn_comments": 92,
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "iDroidは変更を加えていないiOSファームウェアのユーザー空間をAndroid上で実行する試みです。\nARM64 CPU上でネイティブ動作し、CPUのエミュレーションやハイパーバイザーを使用せず専用のikernelを用います。\nAppleのソフトウェアを含まず、初回セットアップ時にサーバーからファームウェアをダウンロードして起動します。",
+      "actionable_takeaway": "Android端末上でiOSのユーザー空間をネイティブ動作させる仕組みやビルドスクリプトの構造をリポジトリから確認できる。",
+      "github_repo": "tiann/iDroid",
+      "tags": [
+        "Android",
+        "iOS",
+        "エミュレーション"
+      ],
+      "category": "モバイル",
+      "score": 75,
+      "score_reason": "技術的にユニークで注目度の高いオープンソースプロジェクトであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Progateの演習環境はブラウザーの中の自作OSで動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
       "source": "Zenn",
@@ -432,7 +459,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 6
+      "hatena_count": 13
     },
     {
       "title": "Gradleを使わずにWebゲームからAndroid APKをビルドする方法",
@@ -459,12 +486,60 @@
       "hatena_count": 0
     },
     {
+      "title": "完全にAIに実装を任せるようになるまで",
+      "url": "https://zenn.dev/morikauche/articles/200afa8ab676ee",
+      "source": "Zenn",
+      "published": "2026-12-10T01:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "モバイルエンジニアがカウシェに入社してからAIを開発に導入し、実装を任せるようになるまでの変化を綴っています。\n最初は細かい指示を出して自分でコードを書く状態でしたが、コードの整理とAIへの慣れによって任せる範囲が広がりました。\nAI自体の信用ではなく、「AIがやらかしたときに止まる仕組み（ハーネス）」を構築することが重要であると述べています。",
+      "actionable_takeaway": "AIに実装を任せる際は、単にモデルを信用するのではなく、ガードレールとなる仕組みを徐々に構築して安全性を担保する。",
+      "tags": [
+        "生成AI",
+        "開発手法",
+        "AIコーディング"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AI開発における実用的なプロセスの変化とガードレールの重要性を伝えているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "2026 Agentic AI on the Edge ハッカソン専門レポート",
+      "url": "https://dev.to/cavedu/2026-agentic-ai-on-the-edge-hei-ke-song-zhuan-ti-bao-gao-gj4",
+      "source": "Dev.to",
+      "published": "2026-12-10T09:45:37+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "「Agentic AI on the Edge」をテーマにしたハッカソンの決賽レポートと入賞チームの傾向解説です。\n医療、製造、飲食などの現場の課題に対し、エッジデバイス上でAIエージェントを自律動作させる取り組みが紹介されています。\nモデルのメモリ制約や構造化出力、ローカルでのRAGやツール呼び出し、現場での安全対策の重要性が強調されています。",
+      "actionable_takeaway": "エッジAI開発では、単なるモデル性能だけでなく実環境でのエラー処理やデータフローの制御設計が重要となる。",
+      "tags": [
+        "AIエージェント",
+        "エッジAI",
+        "ハッカソン"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "エッジ環境でのAIエージェント実装における実践的な課題と現場のニーズが詳細にレポートされているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "インターネットには新しい鍵が必要だが、NSAに選ばせてはならない",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News",
       "published": "2026-12-09T18:16:47+00:00",
-      "hn_score": 860,
-      "hn_comments": 336,
+      "hn_score": 1077,
+      "hn_comments": 422,
       "body_fetched": true,
       "reading_min": 17,
       "source_basis": "body",
@@ -507,7 +582,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 103
+      "hatena_count": 122
     },
     {
       "title": "GitHub可用性レポート：2026年11月",
@@ -531,6 +606,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "Linuxにおけるメモリ階層、スワップ、zramとzswapの解説",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "source": "Hacker News",
+      "published": "2026-12-08T13:18:55+00:00",
+      "hn_score": 159,
+      "hn_comments": 45,
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "Linuxシステムにおけるメモリの仕組みやメモリ管理、OOMキラーの動作について解説しています。\n多くの管理者がメモリを単一のブロックと考えがちですが、実際には様々なページやキャッシュに分かれています。\nシステムがメモリを使い果たした際の挙動や、Linuxがメモリをどのように扱っているかを理解する重要性を説いています。",
+      "actionable_takeaway": "Linuxサーバーのメモリ枯渇やOOMキラーの動作原理を理解し、適切なメモリ管理や最適化の検討に活かす。",
+      "tags": [
+        "Linux",
+        "メモリ管理",
+        "インフラ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "Linuxのメモリ管理に関する実用的な解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "SignalDB 2.0リリース：もはやインメモリデータベースだけの枠を超えて",
+      "url": "https://dev.to/maxnowack/signaldb-20-is-out-and-its-no-longer-just-an-in-memory-database-490j",
+      "source": "Dev.to",
+      "published": "2026-12-10T09:46:11+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "SignalDBのバージョン2.0および2.1のリリースに関する背景と変更点の解説記事です。\nv1では全データをメモリ上に読み込み同期的に処理していましたが、大規模アプリでのパフォーマンス低下やプラットフォームの制約が課題でした。\nv2ではこれらの課題に対応するため、同期クエリの制約や巨大なコレクションの扱い方などアーキテクチャの刷新が行われています。",
+      "actionable_takeaway": "クライアントサイドの状態管理やデータベース選定において、大規模データや非同期処理の制約を確認する。",
+      "tags": [
+        "データベース",
+        "JavaScript",
+        "状態管理"
+      ],
+      "category": "プログラミング言語",
+      "score": 70,
+      "score_reason": "OSSライブラリのメジャーアップデートに関する設計判断が分かりやすく解説されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -607,6 +732,148 @@
       "hatena_count": 0
     },
     {
+      "title": "e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
+      "url": "https://zenn.dev/ubie_dev/articles/d247e898e01050",
+      "source": "Zenn",
+      "published": "2026-12-09T14:02:46+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "e2eフレームワークの新機能「Services」により、外部サービス（メール、OAuth、Slackなど）をエミュレートしてテストできる。\n開発サーバーとテスト用サービスを一括起動できる点が利便性を高める。\nResendのエミュレーターを例に、サービス起動と検証関数の登録方法を紹介。",
+      "actionable_takeaway": "e2e Servicesを活用すれば、テスト環境で外部依存を簡単にエミュレートでき、CI/CDパイプラインの安定性が向上する。",
+      "tags": [
+        "e2e",
+        "testing",
+        "emulate"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "中規模アップデートで実務に直接影響する機能追加。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 6
+    },
+    {
+      "title": "ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順",
+      "url": "https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-09T09:16:06+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "ExastroでPlaybookを実行する際に必要な設定項目をAIアシスタントが自動で提案し、登録作業を省く手順を解説しています。\n自然言語で作業を依頼すると、AIが部品選定・登録・実行までを進め、エラー時には原因と対処案を提示します。\nこれにより、従来の手動登録にかかる時間と教育コストを大幅に削減できると述べられています。",
+      "actionable_takeaway": "Exastroを導入している組織は、AIアシスタントを活用し、Playbook作成・実行の自動化を進めることで、運用担当者の負担を軽減できる。",
+      "tags": [
+        "Exastro",
+        "AIアシスタント",
+        "Playbook"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "中規模な自動化機能の導入で実務に有益だが、業界全体への影響は限定的",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊",
+      "url": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-04T07:34:59+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "AIの急速な進化に伴い、制御不能やサイバー攻撃のリスクが懸念される。\n日経BOOKSと技術プロダクツユニットの編集部長が、AIに関する基礎知識とリスクを学べる9冊を紹介。\n特に『クロード・ミュトスの衝撃』は、最新AIモデルの脆弱性と対策を解説している。",
+      "actionable_takeaway": "AI開発者は、AIの安全性と倫理的利用に関する知識を深め、リスク評価を実務に組み込むべきである。",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "教育"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "AIのリスクと安全性に関する実務的な知識を提供する記事で、一般的な解説に留まるため通常記事の範囲に入る。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 109
+    },
+    {
+      "title": "naqlink：ブラウザを持つあらゆるデバイスとフォルダを共有するツール",
+      "url": "https://dev.to/ahmedsamy31/naqlink-share-a-folder-with-any-device-that-has-a-browser-d79",
+      "source": "Dev.to",
+      "published": "2026-12-10T09:46:37+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "追加のアプリやアカウント、外部サーバーを経由せずにPCのフォルダを共有できるローカルツールです。\nQRコードやアドレスを読み込むだけで、スマホやタブレット等のブラウザから標準的なファイル操作が可能です。\n動画や音声の再生位置記憶、SRT字幕のWebVTT自動変換に対応し、スクリーンリーダーもサポートします。",
+      "actionable_takeaway": "外部クラウドを使わずに手元の端末間でファイルやメディアを手軽に共有したい開発者におすすめです。",
+      "tags": [
+        "ローカルネットワーク",
+        "ファイル共有",
+        "ブラウザ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "ローカル環境での手軽なファイル共有を実現する実用的なツール解説であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Myla: Leanハードウェア上でのMoE推論の収益最大化",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Mylaはリソース制約のあるMoE推論に最適化されたフレームワークです。\nLeanハードウェア上での効率的な計算を実現します。\n詳細はarXivで公開されています。",
+      "tags": [
+        "MoE",
+        "推論",
+        "リソース制約"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "中規模アップデートで実務に有益な技術解説に該当",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "git-signoff: エージェント駆動研究に人間の責任を取り戻す",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "git-signoffはエージェント駆動研究における人間の責任追跡を可能にします。\nGitのコミットに署名情報を付与する仕組みです。\n論文はarXivで公開されています。",
+      "tags": [
+        "git",
+        "署名",
+        "エージェント駆動"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "実務に直接影響する重要ニュースに該当",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "MarkItDown: PDF、Word、Excel、スライドをLLM向けMarkdownに変換するツール",
       "url": "https://dev.to/m_t_ramkrushna/markitdown-turn-pdfs-word-excel-and-slides-into-llm-ready-markdown-thursday-ai-tool-24pa",
       "source": "Dev.to",
@@ -636,8 +903,8 @@
       "url": "https://olo-desktop.com/",
       "source": "Hacker News",
       "published": "2026-12-09T21:29:44+00:00",
-      "hn_score": 288,
-      "hn_comments": 155,
+      "hn_score": 429,
+      "hn_comments": 211,
       "body_fetched": true,
       "reading_min": 10,
       "source_basis": "body",
@@ -655,7 +922,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "TerraformでURL Mapから外したバックエンドサービスを削除できない理由",
@@ -703,7 +970,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 297
+      "hatena_count": 369
     },
     {
       "title": "NASのスペース回収が止まっているように見えた件：実際は裏で静かに動いていた",
@@ -730,6 +997,81 @@
       "hatena_count": 0
     },
     {
+      "title": "Vevoが来年初頭での事業終了を発表、音楽りビデオはYouTubeで視聴可能",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "source": "Hacker News",
+      "published": "2026-12-09T01:34:33+00:00",
+      "hn_score": 70,
+      "hn_comments": 40,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "音楽ビデオのホスティングおよび配信プラットフォームとして機能してきたVevoが、来年初頭に事業を終了します。\n会社自体は解散しますが、Vevoがこれまでに配信してきたすべての音楽ビデオはYouTube上で引き続き視聴可能です。\nGoogleと大手レコード会社の合弁会社として17年前に設立され、長年にわたり音楽動画の流通ハブとして大きな役割を果たしてきました。",
+      "tags": [
+        "YouTube",
+        "音楽配信",
+        "メディア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "業界の歴史的なプラットフォームの終了を伝えるニュースだが、実務への直接的影響は薄いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "再生中の音声をライブStrudelコードに変換する「Toaster」",
+      "url": "https://toaster.locust.lol",
+      "source": "Hacker News",
+      "published": "2026-12-08T03:48:29+00:00",
+      "hn_score": 91,
+      "hn_comments": 15,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Toasterは、PCやMacで再生されている音声をリアルタイムで聴き取り、Strudelコードに変換するツールです。\nドラムの16ステップグリッド、テンポ、ベース、コード、キー、リード線などをライブでスケッチとして書き出します。\n音声はすべてデバイス内で処理され外部には送信されず、デスクトップアプリとして利用可能です。",
+      "actionable_takeaway": "デスクトップで再生中の音楽からリアルタイムにStrudelコードを生成する仕組みを試すことができる。",
+      "tags": [
+        "音楽",
+        "ライブコーディング",
+        "Strudel"
+      ],
+      "category": "その他",
+      "score": 65,
+      "score_reason": "ユニークな個人開発のツールとして面白いが、実務への影響は限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "アンカーポイントとパスコマンド：SVGパスを手動および視覚的に編集する",
+      "url": "https://dev.to/svgmaker-io/anchor-points-and-path-commands-editing-an-svg-path-by-hand-and-visually-2old",
+      "source": "Dev.to",
+      "published": "2026-12-10T09:45:35+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "SVGのpath要素のd属性に含まれる主要な5つのコマンドについての解説記事です。\nMやC、L、Zなどのコマンドの絶対座標と相対座標、制御点によるベジェ曲線の仕組みを説明しています。\n正確な微調整はコードで行い、大きな形状の変更はビジュアルエディタのドラッグ操作で行う使い分けを紹介しています。",
+      "actionable_takeaway": "SVGのパスデータ構造を理解し、コード編集とビジュアル編集を適切に使い分けて効率的にSVGを最適化する。",
+      "tags": [
+        "SVG",
+        "フロントエンド",
+        "グラフィックス"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 65,
+      "score_reason": "SVGパスの基本構造と実用的な編集アプローチを学べる分かりやすい技術解説であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能",
       "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
       "source": "はてなブックマーク",
@@ -751,7 +1093,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 96
+      "hatena_count": 143
     },
     {
       "title": "AI時代2030、AI前提組織の新しい働き方とは",
@@ -774,6 +1116,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "プロモーションコードなし、15%の返品手数料：元AppleエンジニアがShopifyで4,450ドルのコーヒーグラインダーを売る方法",
+      "url": "https://dev.to/weswoodtc/zero-promo-codes-and-a-15-restocking-fee-how-ex-apple-engineers-sell-4450-coffee-grinders-on-a-4n20",
+      "source": "Dev.to",
+      "published": "2026-12-10T09:45:37+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "重量のある高価格な精密家電を世界中に直販する際のビジネスモデルと工夫を紹介しています。\n電圧の違いや高額な送料・返品リスク、クーポンに依存しないブランディングの手法が解説されています。\nApple出身の創業者による洗練されたストアデザインや、あえて試用済みの状態を見せる独自のアプローチが特徴です。",
+      "actionable_takeaway": "高単価なハードウェアECにおいて、無駄な割引に頼らないブランド構築とUX設計の参考にする。",
+      "tags": [
+        "Shopify",
+        "EC",
+        "ビジネス"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 62,
+      "score_reason": "ハードウェア直販のマーケティングとEC戦略に関する興味深い事例記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -803,6 +1169,123 @@
       "topic_group": 1,
       "topic_size": 2,
       "is_prev_seen": true
+    },
+    {
+      "title": "生成AIを使ってちゃんとテックブログを書く方法",
+      "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+      "source": "Zenn",
+      "published": "2026-12-10T03:00:08+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "雑誌連載やテックブログの執筆を通じて、生成AIをどのように活用してまともな記事を書いているかのまとめです。\n記事執筆のプロセスを企画・調査・構成の前半3工程と、機械的な後半4工程に分けて分析しています。\nモヤモヤしたアイデアから企画を立ち上げ、既存の議論やパンチラインを整理する手法について解説しています。",
+      "actionable_takeaway": "記事執筆の全工程を分解し、企画・調査・構成といった上流の思考プロセスに生成AIをどう組み込むかを学ぶ。",
+      "tags": [
+        "生成AI",
+        "執筆",
+        "テックブログ"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "執筆ノウハウに関する個人のまとめ記事であり、標準的な内容のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
+      "title": "『言語化のきっかけ』を言語化する",
+      "url": "https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-09T10:04:33+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "直感を育むために、日常の小さな違和感を言語化する方法を紹介。\n他人の話し方や自分の言葉遣いを観察し、気づきを深掘りするプロセスを示す。\n日報に「学び・気づき」欄を設け、AIで候補を生成して書き漏れを減らす試みも紹介。",
+      "tags": [
+        "自己分析",
+        "言語化",
+        "直感"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "一般的な自己啓発記事で、技術的インパクトは限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-10T02:47:46+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AmazonはKindleのソフトウェアアップデートでコレクション機能を廃止し、タグ機能を導入した。\n既存のコレクションは自動的にタグへ移行され、Windows/Macアプリではまだ反映されていない。\nタグ付けは自動化されておらず、コレクションと同等の価値があるかは今後の評価次第。",
+      "actionable_takeaway": "Kindleユーザーは、タグ機能への移行を確認し、既存のコレクションをタグに変換して整理する必要がある。",
+      "tags": [
+        "Kindle",
+        "タグ",
+        "ユーザー体験"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "KindleのUI変更に関する情報で、特定の技術的インパクトは限定的なため通常記事の範囲に入る。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 82
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsは、協力者がarXivの新機能を直接ウェブサイト上で開発・共有できるフレームワークです。\n個人・組織はオープンネス、コミュニティ、卓越性、ユーザーデータプライバシーの価値を受け入れています。\narXivはこれらの価値を共有するパートナーとのみ協力します。",
+      "tags": [
+        "arXivLabs",
+        "オープンソース",
+        "研究インフラ"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "記事は一般的な情報共有に留まり、特定の技術的インパクトは限定的であるため、通常記事の範囲に収まる。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsは、協力者がarXivの新機能を直接ウェブサイト上で開発・共有できるフレームワークです。\n個人・組織はオープンネス、コミュニティ、卓越性、ユーザーデータプライバシーの価値を受け入れています。\narXivはこれらの価値を共有するパートナーとのみ協力します。",
+      "tags": [
+        "arXivLabs",
+        "データ生成",
+        "ベンチマーク"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "記事は一般的な情報共有に留まり、特定の技術的インパクトは限定的であるため、通常記事の範囲に収まる。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "技術力という枷にハマった学生エンジニアへ",
@@ -899,7 +1382,7 @@
       "new_at": "2026-12-10T13:30:43.029028+09:00",
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
-      "hatena_count": 139
+      "hatena_count": 169
     },
     {
       "title": "2536 of 4451: 単体では何も証明しなかったカウント数についての考察",
@@ -949,6 +1432,28 @@
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
+      "url": "https://www.cygames.co.jp/news/id-25214/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-10T06:26:25+00:00",
+      "body_fetched": false,
+      "source_basis": "excerpt",
+      "summary": "Cygamesは、NHNテコラス社が管理するサーバーへの不正アクセスが確認されたため、12月7日から緊急メンテナンスを実施しています。\n同社は12月8日以降にデータ漏えいの有無を調査し、影響範囲を把握する予定です。\nユーザーへの影響を最小限に抑えるため、サービス停止やデータ保護対策を講じるとともに、再発防止策を検討しています。",
+      "tags": [
+        "データ漏えい",
+        "緊急メンテナンス",
+        "ゲーム運営"
+      ],
+      "category": "セキュリティ",
+      "score": 55,
+      "score_reason": "データ漏えいは重要だが、特定のゲームタイトルに限定されており、業界全体への影響は限定的",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 126
     },
     {
       "title": "ヘルスケア向け信頼できるLLM：臨床的安全性、共感性、迎合性のベンチマーク",
@@ -1051,22 +1556,44 @@
       "first_seen": "2026-12-10T13:30:43.029028+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "NeuralSoundとMoisesの2ステム音楽分離に関する制御ベンチマーク",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのフレームワークおよびコミュニティのオープン性、データプライバシーに関する方針についての説明ページです。\n音楽ソース分離におけるNeuralSoundとMoisesのベンチマーク記事のメタデータが含まれています。\n本文の詳細なベンチマーク結果や具体的な数値データは提示されていません。",
+      "tags": [
+        "音楽分離",
+        "ベンチマーク",
+        "音声処理"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "本文の大部分がarXivのプラットフォーム説明であり、肝心のベンチマークデータが含まれていないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-10T18:56:36.201399+09:00",
+      "first_seen": "2026-12-10T18:56:36.201399+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
     "edition": "夕刊",
-    "generated_at": "2026-12-10T13:30:43.029028+09:00",
+    "generated_at": "2026-12-10T18:56:36.201399+09:00",
     "summary_lines": [
-      "米ガートナーが2026年以降のソフトウェアエンジニアリングトレンドを発表し、AIによるSDLCの再構築を指摘した。",
-      "CiscoやFortinetの主要製品における重大な脆弱性が相次いで確認され、積極的な悪用に対する警戒が強まっている。",
-      "TypeScript 7の実運用検証やMetaの新しい脳デバイス対応モデルなど、最新の開発技術やAI研究も活発に進展している。"
+      "米ガートナーが2026年以降のソフトウェアエンジニアリングトレンドを発表しAIによるSDLCの再構築を指摘しました。",
+      "CiscoやFortinetの主要製品における深刻な脆弱性が相次いで確認され積極的な悪用に対する警戒が急務となっています。",
+      "TypeScript 7の実運用検証やMetaの新たな脳デバイス対応AIモデルなど開発とAI分野の最新動向にも注目が集まっています。"
     ],
     "focus_tags": [
       "AI",
       "セキュリティ",
       "脆弱性",
-      "SDLC",
-      "TypeScript"
+      "SDLC"
     ]
   }
 }
