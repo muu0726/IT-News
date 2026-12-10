@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:05:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:31:31 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -21,20 +21,6 @@
       <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
     </item>
     <item>
-      <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
-      <link>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</guid>
-      <description>[Score: 82] VercelはNext.js 16.5をリリースし、Turbopackの高速化に加え、実験的機能としてGo言語によるAPIルートの実装が可能になりました。 / AIエージェントの普及に伴い、言語の適材適所が重要視される中で、コンパイル言語の高い処理効率とメモリ効率が評価されています。 / 今後はサーバ機能自体のGo言語移行も計画されており、パフォーマンスの向上が期待されます。 [実務示唆: Next.js 16.5の実験的機能を用いて、パフォーマンスが求められるAPIエンドポイントをGo言語で実装してみよう。] (Source: Publickey)</description>
-      <pubDate>Sun, 06 Dec 2026 15:58:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aurora PostgreSQL のデータベースブランチと Lambda Web Functions で PR ごとのプレビュー環境を作る</title>
-      <link>https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</link>
-      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview</guid>
-      <description>[Score: 82] Aurora PostgreSQLのデータベースブランチ機能とLambda Web Functionsを組み合わせた構成を紹介する。 / PRごとにコードとデータベースを分離したプレビュー環境を自動構築・削除する仕組みを実装している。 / マイグレーションの競合を防ぎつつ本番に近いデータでテストを行う実用的なアプローチを検証している。 [実務示唆: AuroraのデータベースブランチとLambdaを組み合わせて、PRごとに独立したプレビュー環境を構築すると安全にテストできる。] [GitHub: aws-samples/lambda-web-pr-previews] (Source: Zenn)</description>
-      <pubDate>Tue, 08 Dec 2026 03:20:38 +0000</pubDate>
-    </item>
-    <item>
       <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに</title>
       <link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</guid>
@@ -42,67 +28,60 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
-      <title>Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する</title>
-      <link>https://zenn.dev/dataheroes/articles/6977e495d6e046</link>
-      <guid isPermaLink="false">https://zenn.dev/dataheroes/articles/6977e495d6e046</guid>
-      <description>[Score: 75] SnowflakeのSemantic Viewを活用したセマンティックレイヤーの構築と運用について解説している。 / Semantic Studioによる対話型の定義作成と、dbtおよびGitHub ActionsによるCI/CDの組み合わせを提案する。 / 開発時の試行錯誤のしやすさと、本番定義の品質担保（DataOps）の両立を図る手法を紹介している。 [実務示唆: Semantic Studioで素早く定義を試作しつつ、本番の定義はdbtとCI/CDを用いてレビューとテストで管理する。] [GitHub: kaz3284/dbt_project_example] (Source: Zenn)</description>
-      <pubDate>Tue, 08 Dec 2026 01:07:19 +0000</pubDate>
+      <title>Progateの演習環境はブラウザーの中の自作OSで動いている</title>
+      <link>https://zenn.dev/progate/articles/progate-browser-os-overview</link>
+      <guid isPermaLink="false">https://zenn.dev/progate/articles/progate-browser-os-overview</guid>
+      <description>[Score: 72] Progateの演習環境をブラウザー内で動作する自作のOSベースの仕組みへとリニューアルした。 / サーバー側のVMに依存していた従来方式の課題を解決するため、ブラウザー内で完結する環境を構築している。 / Service WorkerやWasmを活用し、ターミナルやエディターなどをすべてブラウザ内で動作させている。 [実務示唆: Service WorkerやWasmを用いて、サーバーレスでブラウザ内に高度な実行・学習環境を構築する手法を学ぶ。] (Source: Zenn)</description>
+      <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
     </item>
     <item>
-      <title>本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと</title>
-      <link>https://zenn.dev/herobushi/articles/bf39dff1d07e9c</link>
-      <guid isPermaLink="false">https://zenn.dev/herobushi/articles/bf39dff1d07e9c</guid>
-      <description>[Score: 72] Databricks上のマネージドPostgresであるLakebaseを本番環境で運用した際の知見や教訓のまとめです。 / Terraformを用いたインフラ構築や設定変更において、ドキュメントに直接書かれていないつまずきポイントが存在します。 / 設定値や実測値、Neonベースと推測される特性を踏まえた導入時の注意点が解説されています。 [実務示唆: Databricks LakebaseをTerraformで導入する際は、通常のPostgresとは異なる挙動や制限に注意する。] (Source: Zenn)</description>
-      <pubDate>Wed, 09 Dec 2026 01:43:28 +0000</pubDate>
+      <title>GitHub可用性レポート：2026年11月</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>AIブラウザタスクのマルチステップ処理を7ターン/39秒から1ターン/7秒へ高速化する</title>
-      <link>https://dev.to/wasabi_hu_d2b4b4d9b9f6bda/stop-optimizing-only-milliseconds-per-call-cutting-multi-step-ai-browser-tasks-from-7-turns-39s-1oha</link>
-      <guid isPermaLink="false">https://dev.to/wasabi_hu_d2b4b4d9b9f6bda/stop-optimizing-only-milliseconds-per-call-cutting-multi-step-ai-browser-tasks-from-7-turns-39s-1oha</guid>
-      <description>[Score: 70] ブラウザMCPサーバーのマルチステップワークフローにおけるボトルネックを分析し、タスクの実行を大幅に高速化する手法を紹介しています。 / 個別のミリ秒単位の最適化ではなく、LLMのターン数を削減することが全体のレイテンシ短縮に直結することを実証しています。 / Rustを用いてTokioなどの新規クレートに依存せず、軽量かつ高速なカーネルレベルのターン圧縮アクセラレータを実装しています。 [実務示唆: AIエージェントのパフォーマンス向上には、個別ツールのレイテンシ削減よりもLLMのターン数削減が効果的です。] [GitHub: wasabi_hu_d2b4b4d9b9f6bda/sessfork-mcp] (Source: Dev.to)</description>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <title>開発環境から実行したバッチで本番DBを全消しした話</title>
+      <link>https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 68] 社会人2年目の頃に、開発用Webサーバーから実行したバッチによって本番DBを誤って全消ししてしまった体験談です。 / 本番DBと検証用DBが同じサーバー上に混在していたことや、バッチ内に本番DBを削除する処理が直接書かれていたことが原因でした。 / ダブルチェック体制や過去の実績過信による思い込みが招いたトラブルとして、インフラ構成やコード管理の教訓を伝えています。 [実務示唆: 本番環境と検証環境のDBサーバーを完全に分離し、バッチの処理内容を必ず事前に確認すること。] (Source: Qiita)</description>
+      <pubDate>Mon, 07 Dec 2026 22:05:07 +0000</pubDate>
     </item>
     <item>
-      <title>シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題</title>
-      <link>https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] 社内交流用シャッフルランチの抽選・グループ分けを自動化するBotを開発・運用した事例。 / グループ分け自体のアルゴリズム実装はコード全体の約12%にすぎないことを指摘している。 / 残り約88%を占める周辺機能や運用継続のために直面した6つの課題について解説している。 [実務示唆: 小規模な自動化ツールでも運用を継続するためには、アルゴリズム以外の周辺機能の設計が重要です。] (Source: Qiita)</description>
-      <pubDate>Mon, 07 Dec 2026 22:10:01 +0000</pubDate>
+      <title>Tauri、Rust、Reactを用いたCloudflare R2用デスクトップクライアントの開発</title>
+      <link>https://dev.to/jutionck/building-a-cloudflare-r2-desktop-client-with-tauri-rust-and-react-1ibk</link>
+      <guid isPermaLink="false">https://dev.to/jutionck/building-a-cloudflare-r2-desktop-client-with-tauri-rust-and-react-1ibk</guid>
+      <description>[Score: 68] Cloudflare R2をダッシュボードではなくファイルマネージャー感覚で操作するためのクライアント「r2rack」の開発について解説しています。 / ホステッドバックエンドを持たず、TauriとRustを用いてR2と直接通信する仕組みを採用しています。 / メモリへのファイル全体読み込みを避け、ストリーム処理や並行数制限によって巨大なバックアップ転送を効率化しています。 [実務示唆: TauriとRustを組み合わせてメモリ効率の良い重いファイル転送処理を持つデスクトップアプリを構築すること。] (Source: Dev.to)</description>
+      <pubDate>Thu, 10 Dec 2026 04:27:23 +0000</pubDate>
     </item>
     <item>
-      <title>いつでも Gmail から脱出できるようにメールをバックアップしておく</title>
-      <link>https://eng-blog.iij.ad.jp/archives/38324</link>
-      <guid isPermaLink="false">https://eng-blog.iij.ad.jp/archives/38324</guid>
-      <description>[Score: 68] Gmailからいつでも移行できるように、自前の環境でメールデータをバックアップする方法の解説。 / Dovecotなどのメールサーバー関連ツールの導入や設定手順について言及している。 / Dovecotのバージョンによる設定ファイルの変更点や、Let's Encryptによる証明書管理に注意が必要。 [実務示唆: Dovecotやimapsync等のツールを用いて、自前でメールデータのバックアップ環境を構築する。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 08 Dec 2026 07:05:10 +0000</pubDate>
+      <title>Olo – BeOSの精神を受け継ぐLinux向けデスクトップ環境</title>
+      <link>https://olo-desktop.com/</link>
+      <guid isPermaLink="false">https://olo-desktop.com/</guid>
+      <description>[Score: 65] OloはBeOSのウィンドウモデルをベースにしつつ、コーディングエージェントやリモートホスト向けの機能を内蔵したLinux向けデスクトップ環境です。 / 全てのウィンドウが名前付きコントロールのツリー構造を持ち、外部のエージェントがCLI経由で直接操作できるよう設計されています。 / 120Hzでのフレームバジェットを考慮した高速な動作や、様々なタイルレイアウトを備えています。 [実務示唆: Linux環境でAIエージェントと統合しやすいデスクトップ環境を探している場合に検証の価値がある。] (Source: Hacker News)</description>
+      <pubDate>Wed, 09 Dec 2026 21:29:44 +0000</pubDate>
     </item>
     <item>
-      <title>コーポレートで管理しているSaaS、NWログ監視基盤を内製した話</title>
-      <link>https://zenn.dev/genda_jp/articles/3498fce22b887d</link>
-      <guid isPermaLink="false">https://zenn.dev/genda_jp/articles/3498fce22b887d</guid>
-      <description>[Score: 67] SaaSやネットワークのログを保管・可視化する仕組みが不足していたため、Cloudflareを活用したログ監視基盤を内製した事例です。 / Cloudflare WorkersやR2、Grafana等を組み合わせて低コストかつ迅速に構築を実現しています。 / ローカルLLMを用いたログ解析機能なども組み込み、運用の効率化や誰が何をしたかの追跡を可能にしています。 [実務示唆: ログ監視基盤を内製する場合はCloudflare等のサーバーレス技術を活用することで低コストかつ迅速に構築できる。] (Source: Zenn)</description>
-      <pubDate>Tue, 08 Dec 2026 14:01:01 +0000</pubDate>
+      <title>TerraformでURL Mapから外したバックエンドサービスを削除できない理由</title>
+      <link>https://zenn.dev/mochilike/articles/be1e28b553c22f</link>
+      <guid isPermaLink="false">https://zenn.dev/mochilike/articles/be1e28b553c22f</guid>
+      <description>[Score: 65] TerraformでCloud Load Balancingのバックエンドサービスを削除する際のエラーの原因を解説している。 / URL Mapからの参照解除とバックエンドサービスの削除を同じapplyで行うと、順序の問題でエラーが発生する。 / 依存関係のグラフ構築の仕組みと、create_before_destroy等の対処法について検証している。 [実務示唆: Terraformでリソースの削除と依存関係の切り離しを同時に行う際は、適用順序のエラーに注意する。] (Source: Zenn)</description>
+      <pubDate>Wed, 09 Dec 2026 10:02:12 +0000</pubDate>
     </item>
     <item>
-      <title>プレレンダー設定の動作確認方法: クローラーとしてページをフェッチしてHTMLを読み込む</title>
-      <link>https://dev.to/markus_delossantos_4f2ae/how-to-test-that-your-prerender-setup-works-fetch-the-page-as-a-crawler-and-read-the-html-4e3</link>
-      <guid isPermaLink="false">https://dev.to/markus_delossantos_4f2ae/how-to-test-that-your-prerender-setup-works-fetch-the-page-as-a-crawler-and-read-the-html-4e3</guid>
-      <description>[Score: 65] プレレンダー設定が正しく機能しているか確認するには、クローラーのユーザーエージェントを指定してページをリクエストします。 / 通常のブラウザでの訪問ではミドルウェアが動作しないため、curlコマンド等でUser-Agentを偽装して検証を行う必要があります。 / 正しく設定されていれば、返される生HTMLに静的化されたバージョンが含まれていることを確認できます。 [実務示唆: curlでUser-Agentをクローラーに偽装してHTMLを取得し、プレレンダーのミドルウェアが正しく動作しているか検証しましょう。] (Source: Dev.to)</description>
-      <pubDate>Wed, 09 Dec 2026 00:06:41 +0000</pubDate>
+      <title>NASのスペース回収が止まっているように見えた件：実際は裏で静かに動いていた</title>
+      <link>https://dev.to/hoelee/space-reclamation-wasnt-stuck-it-was-waiting-for-tomorrow-at-0929-30fa</link>
+      <guid isPermaLink="false">https://dev.to/hoelee/space-reclamation-wasnt-stuck-it-was-waiting-for-tomorrow-at-0929-30fa</guid>
+      <description>[Score: 65] NASのストレージ管理画面でスペース回収が実行中ステータスのまま変わらない問題に直面した。 / 調査の結果、ステータス表示は単なるスケジュール設定であり、スナップショットやごみ箱の削除によって実際に容量が回収されていた。 / 朝夕の単純な空き容量の比較では、日中の新規書き込み分が相殺されてしまうため誤解が生じやすい。 /  [実務示唆: NASのストレージ管理では、単なる空き容量の比較だけでなくスナップショットやごみ箱の容量消費も合わせて確認する。] (Source: Dev.to)</description>
+      <pubDate>Thu, 10 Dec 2026 04:25:05 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft Copilotが作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
-      <link>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 62] Microsoft Copilotに生成してもらうHTMLに出力結果をインタラクティブにする工夫を加える手法を紹介しています。 / 単なる情報の提示だけでなく、ボタンによる判定、自動計算、直接編集といった機能を付与するプロンプト例が挙げられています。 / AIとのやり取りを効率化し、実用的な作業をブラウザ上で完結させるアイデアが示されています。 [実務示唆: AIにコードを生成させる際は、単なるテキストではなくUIや計算機能を持つHTMLを出力させ、作業を効率化しよう。] (Source: Qiita)</description>
-      <pubDate>Sun, 06 Dec 2026 07:42:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>CSVファイルを使った無料版The Events Calendarへの定期イベントシリーズのインポート方法</title>
-      <link>https://dev.to/markus_delossantos_4f2ae/importing-a-weekly-event-series-into-the-free-the-events-calendar-with-a-csv-file-4j31</link>
-      <guid isPermaLink="false">https://dev.to/markus_delossantos_4f2ae/importing-a-weekly-event-series-into-the-free-the-events-calendar-with-a-csv-file-4j31</guid>
-      <description>[Score: 58] 無料版のThe Events Calendarでは有料版のような自動の定期イベント機能が利用できません。 / そのため、シリーズの各日付を個別の行としてCSVファイルに用意し、一括インポートする回避策が解説されています。 / 会場や主催者の名称を既存のWordPressデータと完全に一致させることで、スムーズな登録が可能になります。 [実務示唆: 無料のThe Events Calendarで定期イベントを登録する際は、各日付を1行ずつ分けたCSVを作成し、会場名等を完全一致させてインポートする。] (Source: Dev.to)</description>
-      <pubDate>Wed, 09 Dec 2026 00:06:08 +0000</pubDate>
+      <title>それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html</guid>
+      <description>[Score: 64] 海外アカウントが日本人のふりをしてインプレッションを稼ぐ投稿対策として、発信元を表示するブラウザー拡張機能「X-Posed」を紹介する記事です。 / 各ブラウザーに対応し、ユーザー名の横に所在国や接続元を示すバッジを表示する機能について解説しています。 / さらに、特定地域のポストを隠したりハイライト表示したりするフィルター機能の使い方も説明されています。 [実務示唆: ブラウザー拡張機能「X-Posed」を活用してXの投稿やアカウントの所在国情報を確認し、情報を見極める。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 09 Dec 2026 23:32:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,27 +5,27 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:05:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:31:31 +0000</lastBuildDate>
+    <item>
+      <title>Cisco Secure Email Gateway: 認証不要のルートRCE脆弱性が積極的悪用中</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</link>
+      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</guid>
+      <description>[Score: 93] Cisco AsyncOSソフトウェアのAnti-Spamエンジンにおけるメールヘッダ解析の不備により、リモートから任意のコード実行が可能になる脆弱性が存在します。 / 細工されたメールを送信することで、攻撃者は基盤OS上でroot権限によるコマンド実行を行える危険性があります。 / Ciscoはこの問題に対して影響度をCriticalと評価し、修正済みソフトウェアの適用を呼びかけています。 [実務示唆: Cisco Secure Email Gatewayの管理者は直ちに提供されているソフトウェアアップデートを適用すべきである。] (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 00:10:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fortinet、FortiManagerの認証バイパス脆弱性（CVSS 9.6）が実際に悪用されていることを確認</title>
+      <link>https://www.fortiguard.com/psirt/FG-IR-26-290</link>
+      <guid isPermaLink="false">https://www.fortiguard.com/psirt/FG-IR-26-290</guid>
+      <description>[Score: 92] FortiManagerおよびFortiAnalyzerにおける不適切な認証に起因する脆弱性により、認証されていない攻撃者がコマンドを実行できる恐れがあります。 / 本脆弱性はすでに野外で悪用が確認されており、特定のIPアドレスや不審なファイルなどの侵害指標が報告されています。 / ベンダーが提供するアクセス制限や回避策を適用して不正アクセスを防ぐ必要があります。 [実務示唆: FortiManagerを利用中の組織は速やかに設定を確認し、信頼されたホストからのアクセス制限や回避策を適用するべきである。] (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 01:10:32 +0000</pubDate>
+    </item>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
       <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
       <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIがより多くのコードを書く時代にいかに安全に構築するか</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <description>[Score: 82] AIが生成するコードの増加に伴い、脆弱性やシークレットの露出リスクが高まっている。 / GitHubは、ビルド時のセキュリティチェックやプルリクエストでのレビューを統合し、継続的な脆弱性検出を支援する。 / 1月から10月の間に検出された脆弱性の増加を踏まえ、開発の各段階でセキュリティを組み込む重要性を指摘している。 [実務示唆: AI生成コードを安全にデプロイするため、開発プロセス全体に自動化されたセキュリティ分析ツールを統合しましょう。] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>プライベート脆弱性報告がGitHubのオープンソースセキュリティを再構築している</title>
-      <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
-      <description>[Score: 82] GitHubのプライベート脆弱性報告（PVR）機能が、オープンソースプロジェクトのセキュリティを強化している現状を報告しています。 / 2026年には85,000件以上のプライベート脆弱性報告が提出され、その利用が記録的な規模で拡大していることがデータで示されています。 / PVRの採用増加はオープンソースセキュリティにとって良いことである一方、メンテナーが急増する報告を評価する運用上の課題も生じていると指摘しています。 [実務示唆: オープンソースプロジェクトのメンテナーは、プライベート脆弱性報告の増加に対応するための効率的なトリアージ体制を検討すべきである。] (Source: GitHub Blog)</description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
       <title>徳丸本第3版発刊のお知らせ</title>
@@ -35,32 +35,32 @@
       <pubDate>Tue, 08 Dec 2026 07:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>Chromeが設定署名をP-256からハイブリッド耐量子暗号ML-DSAとP-256へ切り替え</title>
-      <link>https://twitter.com/paulmillr/status/2129049156719427881</link>
-      <guid isPermaLink="false">https://twitter.com/paulmillr/status/2129049156719427881</guid>
-      <description>[Score: 82] Google Chromeが設定の署名方式を変更しました。 / 従来のP-256から、耐量子暗号であるML-DSAとP-256を組み合わせたハイブリッド方式に移行しています。 / 量子コンピューターの脅威を見据えた暗号アルゴリズムの近代化の一環となっています。 [実務示唆: ブラウザおよびセキュリティ領域において耐量子暗号のハイブリッド移行が進んでおり、動向を注視する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 07:26:42 +0000</pubDate>
+      <title>.NET Frameworkの脆弱性により認証なしでコード実行が可能に</title>
+      <link>https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</link>
+      <guid isPermaLink="false">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</guid>
+      <description>[Score: 82] .NET FrameworkおよびASP.NET、IISに関連する脆弱性が存在することが示されている。 / この脆弱性を悪用することで、認証を受けていない攻撃者が任意のコードを実行できる恐れがある。 / システムの速やかな更新や影響範囲の確認が推奨される。 [実務示唆: 対象となる.NET Framework環境のセキュリティパッチ適用状況を確認し、迅速に対応する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 09 Dec 2026 21:03:04 +0000</pubDate>
     </item>
     <item>
-      <title>暗号化された心の叫び：暗号研究におけるLLM利用の制限は悪影響をもたらす</title>
-      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-      <description>[Score: 75] 暗号学の研究において大規模言語モデル（LLM）の利用を制限することへの懸念が提起されています。 / AIを活用した暗号解析の進展に伴い、フロンティアAIラボや政府主導で制限の動きが強まっています。 / 安全性への懸念は正当であるものの、過度な制限は学術的な暗号研究の妨げになるという主張が述べられています。 (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+      <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
+      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
+      <description>[Score: 75] 2026年はGitHubのバグ報奨金プログラムにとって、最高額の報奨金やプログラムの再構築など変化の多い年となった。 / 2014年の開始以来、セキュリティ研究者との連携による脆弱性の発見と修正が進められてきた。 / 2026年3月にはWizの研究者によってgit push処理パイプラインにおける重大なリモートコード実行の脆弱性が発見され、迅速に対応された。 /  [実務示唆: 外部セキュリティ研究者との協調的開示プロセスを活用し、自社システムにおける重大な脆弱性の早期発見に備える。] (Source: GitHub Blog)</description>
+      <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
-      <title>SOC2レポート取得にまつわるあれこれ</title>
-      <link>https://zenn.dev/eugenek9969/articles/829a7441120ab6</link>
-      <guid isPermaLink="false">https://zenn.dev/eugenek9969/articles/829a7441120ab6</guid>
-      <description>[Score: 70] SOC2レポート取得に向けて動き始めてから運用に至るまでの実体験や知見が共有されています。 / GRCツールの活用や日本国内における監査費用の傾向、証跡管理の重要性に言及しています。 / AICPAによる2027年版の改訂案など、今後のセキュリティ基準の動向についても触れられています。 [実務示唆: SOC2取得時はGRCツールを活用して日々の運用から証跡を確実に残す仕組みを整えておく。] (Source: Zenn)</description>
-      <pubDate>Mon, 07 Dec 2026 16:16:50 +0000</pubDate>
+      <title>インターネットには新しい鍵が必要だが、NSAに選ばせてはならない</title>
+      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+      <guid isPermaLink="false">https://soghoian.net/blog/internet-needs-new-locks/</guid>
+      <description>[Score: 70] AIが既存の暗号技術の弱点を露呈させたことで、企業や政府は暗号の移行を迫られています。 / しかし、米国NSAが推奨する移行先リストは、独立した暗号学者から最も信頼されている選択肢とは異なる場合があります。 / 専門家や企業はNSAの助言だけに頼らず、独立した暗号学者が推奨する安全なオプションを慎重に選ぶべきだと指摘されています。 [実務示唆: ポスト量子暗号への移行時はNSAの推奨だけでなく独立した暗号学者の意見も参照するべきである。] (Source: Hacker News)</description>
+      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
     </item>
     <item>
-      <title>いとこの中1の子供にPCを貸したら、管理者パスワード変更、セキュリティ系全停止、ブート順変更など、想像をはるかに超える状態で返ってきた</title>
-      <link>https://togetter.com/li/2780511</link>
-      <guid isPermaLink="false">https://togetter.com/li/2780511</guid>
-      <description>[Score: 65] 他人にPCを貸したところ、管理者パスワードの変更やセキュリティ機能の停止など予期せぬ変更を受けて戻ってきた事例。 / 子供が特定の制限を回避するために様々な設定変更を行ったのではないかと推測されている。 / 貸出時にはゲストアカウントの使用や適切な権限絞り込みの重要性が改めて指摘されている。 [実務示唆: 他者にPCを貸与する際は、必ずゲストアカウントの使用や権限の制限を行った上で渡すようにする。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 09 Dec 2026 00:45:16 +0000</pubDate>
+      <title>にゃるら氏のDiscord鯖の件</title>
+      <link>https://anond.hatelabo.jp/20261210013218</link>
+      <guid isPermaLink="false">https://anond.hatelabo.jp/20261210013218</guid>
+      <description>[Score: 58] Discord上で参加していた特定のサーバーがポリシー違反と判定され、通知やペナルティを受けたユーザーの体験談です。 / 「違反コンテンツを主旨としたサーバーからの退出」が求められる中、放置していたサーバーが処分の対象となった経緯が綴られています。 / 利用していないコミュニティや不要なサーバーに所属し続けるリスクと、定期的な整理の重要性が言及されています。 [実務示唆: 利用していないDiscordサーバーや放置しているコミュニティは定期的に退出・整理するべき。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 09 Dec 2026 16:33:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
