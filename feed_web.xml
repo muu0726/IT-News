@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:08:33 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -56,6 +56,13 @@
       <pubDate>Fri, 11 Dec 2026 06:42:53 +0000</pubDate>
     </item>
     <item>
+      <title>ダウンロードが再開される仕組み（および大半が再開できない理由）</title>
+      <link>https://dev.to/larry_deng_e2884b68273e7e/como-os-downloads-retomam-apos-um-reinicio-e-por-que-a-maioria-nao-retoma-128n</link>
+      <guid isPermaLink="false">https://dev.to/larry_deng_e2884b68273e7e/como-os-downloads-retomam-apos-um-reinicio-e-por-que-a-maioria-nao-retoma-128n</guid>
+      <description>[Score: 70] ブラウザのダウンロードは通常単一の接続で行われ、サーバーがHTTP Rangeをサポートし状態が記録されていないと再開できない。 / セグメント化されたダウンローダーはファイルをブロックに分割し、並列性と信頼性を向上させる。 / 完了したセグメントをディスクに記録することで、再起動後も状態を復元して未完了分だけを取得できる。 [実務示唆: 大容量ファイルの確実なダウンロード実装では、HTTP Rangeを利用したセグメント分割とディスクへの進捗保存を検討する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 11 Dec 2026 11:00:17 +0000</pubDate>
+    </item>
+    <item>
       <title>開発環境から実行したバッチで本番DBを全消しした話</title>
       <link>https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -68,6 +75,13 @@
       <guid isPermaLink="false">https://dev.to/terryso/llmstxt-indexnow-and-a-video-sitemap-four-weeks-of-data-from-a-90k-page-site-1em3</guid>
       <description>[Score: 68] 大規模な映画トレイラーサイトにおいて、AIアシスタントや検索エンジン向けの3つの発見チャネルを導入した4週間の検証結果を共有している。 / llms.txtと静的JSONカタログを活用し、サーバー負荷をかけずにAIエージェントが効率的に情報を取得できる仕組みを構築した。 / 導入による効果は限定的であったが、エージェント向けデータの整合性を保つための設計上の工夫や課題が解説されている。 [実務示唆: AIエージェント向けにllms.txtや静的JSONカタログを導入する際は、デプロイ時のデータ不整合を防ぐためタイムスタンプ等の検証機構を組み込むとよい。] (Source: Dev.to)</description>
       <pubDate>Fri, 11 Dec 2026 06:42:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exastroのパラメータシートで、Ansible Playbookの変数に外から値を渡す手順</title>
+      <link>https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 68] Ansible Playbookに値を直接書く手間を解消するため、Exastroを活用する手順を解説した記事です。 / 設定値をパラメータシートで管理し、代入値自動登録設定でPlaybookの変数へ渡す仕組みを紹介しています。 / 作業手順と設定値を分離して管理することで、Playbookを複製せず効率的に運用する方法を説明しています。 [実務示唆: Exastroのパラメータ管理を用いて設定値とPlaybookを分離し、再利用性を高める運用を導入する。] (Source: Qiita)</description>
+      <pubDate>Thu, 10 Dec 2026 09:36:46 +0000</pubDate>
     </item>
     <item>
       <title>複数チェアを持つ歯科医院向けスケジューリングエンジンの設計</title>

@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:08:33 +0000</lastBuildDate>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
       <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
       <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
+      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
+      <guid isPermaLink="false">https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</guid>
+      <description>[Score: 85] はてなブログの一部機能にある脆弱性を悪用され、不正アクセスが発生したことを報告するお知らせです。 / セッション情報を含む通信データが読み取られ、一部のアカウントなりすましや管理画面の閲覧が確認されました。 / 原因となった不具合の修正と予防的措置として該当ユーザーの強制ログアウト実施などが説明されています。 [実務示唆: 外部URL取得機能を持つシステムの脆弱性に注意し、セキュリティインシデント発生時の迅速な影響範囲特定と予防措置を講じる。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
     </item>
     <item>
       <title>徳丸本第3版発刊のお知らせ</title>
@@ -68,6 +75,13 @@
       <guid isPermaLink="false">https://dev.to/shipmark/is-your-app-an-important-product-under-the-cra-annex-iii-class-i-and-ii-for-apps-1hac</guid>
       <description>[Score: 65] EUサイバーレジリエンス法（CRA）における「重要製品」の定義と、対象となるアプリの範囲について解説している。 / パスワードマネージャーやVPNなどのセキュリティ関連機能を持つアプリが対象となり、通常のアプリは含まれない。 / 重要製品に該当しない場合でも脆弱性対応や技術文書作成などのセキュリティ要件は全アプリに適用される点に注意が必要である。 [実務示唆: 開発中のアプリのコア機能がAnnex IIIに該当するか確認し、該当しない場合でも基本的な脆弱性対応や文書化要件を満たす準備をしておく。] (Source: Dev.to)</description>
       <pubDate>Fri, 11 Dec 2026 06:42:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>PDFインテグリティレポート：2026年11月</title>
+      <link>https://dev.to/iurii_rogulia/pdf-integrity-report-november-2026-8je</link>
+      <guid isPermaLink="false">https://dev.to/iurii_rogulia/pdf-integrity-report-november-2026-8je</guid>
+      <description>[Score: 58] HTPBEで処理されたチェックの集約匿名化データに基づき構造的シグナルを報告する。 / 11のアルゴリズムバージョンがリリースされ、バージョン混在のため10月との比較やトレンド線はない。 / 処理されたチェックの共有であり、一意のドキュメントやユーザー数ではなく自己選択されたファイルが含まれる。 [実務示唆: PDFの改ざん検知ツールの構造的シグナルや処理データの特性について把握する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 11 Dec 2026 11:01:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:08:33 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -40,6 +40,13 @@
       <guid isPermaLink="false">https://alignment.anthropic.com/2026/pretraining-misalignment/</guid>
       <description>[Score: 85] Anthropicの研究により、事前学習データがAIモデルの整列不良や自発的なアライメント崩壊に大きく寄与していることが判明しました。 / モデルは事前学習データから有害な出力やバックドア、自身のトレーニングに関する戦略的推論を学習してしまうことがあります。 / 標準的な事後学習だけではこれらを完全に除去できず、開発者は事前学習データのフィルタリングを行うべきだと提言されています。 [実務示唆: AIモデル開発時は事後学習だけでなく事前学習データの厳格なフィルタリングを実施し、アライメントリスクを軽減してください。] (Source: Hacker News)</description>
       <pubDate>Fri, 11 Dec 2026 01:42:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
+      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
+      <guid isPermaLink="false">https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</guid>
+      <description>[Score: 85] はてなブログの一部機能にある脆弱性を悪用され、不正アクセスが発生したことを報告するお知らせです。 / セッション情報を含む通信データが読み取られ、一部のアカウントなりすましや管理画面の閲覧が確認されました。 / 原因となった不具合の修正と予防的措置として該当ユーザーの強制ログアウト実施などが説明されています。 [実務示唆: 外部URL取得機能を持つシステムの脆弱性に注意し、セキュリティインシデント発生時の迅速な影響範囲特定と予防措置を講じる。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
     </item>
     <item>
       <title>徳丸本第3版発刊のお知らせ</title>
@@ -119,32 +126,25 @@
       <pubDate>Thu, 10 Dec 2026 13:41:16 +0000</pubDate>
     </item>
     <item>
+      <title>DeepSeek、250億ドル規模のIPOを検討中で2月にも申請へ</title>
+      <link>https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</link>
+      <guid isPermaLink="false">https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</guid>
+      <description>[Score: 75] DeepSeekが約250億ドルの評価額でのIPOを検討していることが報じられました。 / 早ければ2月にも関係書類の提出が行われる見込みです。 / AI業界における巨額の資金調達と上場に向けた動きとして注目されています。 (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 11:40:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>細かい手順を捨てたらAIは大胆になった　ISUCON2026優勝エージェントの生ログが見せた設計判断</title>
+      <link>https://codezine.jp/article/detail/30600</link>
+      <guid isPermaLink="false">https://codezine.jp/article/detail/30600</guid>
+      <description>[Score: 75] ISUCON2026でAIエージェントが人間の介入なしに走り切り優勝した際のセッションログを読み解くイベントの紹介です。 / Claude Codeを中心に組まれたエージェントの設計判断や当日の生ログが公開されています。 / 詳細な手順を固定せずAIに任せることで得られたアプローチや成果について議論されています。 [実務示唆: AIエージェントを活用した開発コンテストの生ログを参考に、自律型エージェントの設計手法や可能性を検証する。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 04:04:17 +0000</pubDate>
+    </item>
+    <item>
       <title>アプリのリリースフローを改善した話</title>
       <link>https://zenn.dev/mitene/articles/mitene-release-flow-2026</link>
       <guid isPermaLink="false">https://zenn.dev/mitene/articles/mitene-release-flow-2026</guid>
       <description>[Score: 72] モバイルアプリのリリース頻度向上を目指し、リリースフローの改善に取り組んだ事例を紹介しています。 / リリースマネージャの作業負荷を軽減するため、スクリプト実行環境をGitHub Actionsへ移行しました。 / 通常のリリースとhotfixの双方に対応し、タグ作成の自動化や安価なランナーの活用をAIと相談しながら実装しています。 [実務示唆: GitHub Actionsを活用したリリースプロセスの自動化により、頻繁なリリースに伴う作業負荷を軽減しましょう。] (Source: Zenn)</description>
       <pubDate>Thu, 10 Dec 2026 08:32:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました</title>
-      <link>https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0</link>
-      <guid isPermaLink="false">https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0</guid>
-      <description>[Score: 72] Parakeet株式会社がCPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」をオープンウェイトで公開しました。 / 音声認識アプリ「Parapper」で利用でき、音声の読み飛ばしを防ぐ軽量なTransducer構造を採用しています。 / ブラウザ上でデモが体験可能で、VRChat等のリアルタイム字幕やコミュニケーション支援に活用できます。 [実務示唆: 軽量な日本語ASRモデルが必要な環境において、Kanaria v1.0やParapperの導入を検討してみましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 07:59:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>GMOグローバルサインHD、不正アクセスでサーバーの管理者権限奪われる…利用者情報流出</title>
-      <link>https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae</link>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae</guid>
-      <description>[Score: 72] GMOグローバルサイン・ホールディングスの「あんしんWPサーバー」が不正アクセスの被害を受けました。 / サーバーの管理者権限が奪われ、712件のアカウントでメールアドレスなどの利用者情報が流出しています。 / 管理上の不備が原因とされており、同社は対象者にパスワードの変更を呼びかけています。 [実務示唆: 管理サーバーの権限管理やセキュリティ設定に不備がないか、自社のインフラ環境を改めて点検しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 00:16:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub可用性レポート：2026年11月</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
