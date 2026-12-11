@@ -5,21 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:59:20 +0000</lastBuildDate>
-    <item>
-      <title>Cisco Secure Email Gateway: 認証不要のルートRCE脆弱性が積極的悪用中</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</link>
-      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</guid>
-      <description>[Score: 93] Cisco AsyncOSソフトウェアのAnti-Spamエンジンにおけるメールヘッダ解析の不備により、リモートから任意のコード実行が可能になる脆弱性が存在します。 / 細工されたメールを送信することで、攻撃者は基盤OS上でroot権限によるコマンド実行を行える危険性があります。 / Ciscoはこの問題に対して影響度をCriticalと評価し、修正済みソフトウェアの適用を呼びかけています。 [実務示唆: Cisco Secure Email Gatewayの管理者は直ちに提供されているソフトウェアアップデートを適用すべきである。] (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 00:10:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fortinet、FortiManagerの認証バイパス脆弱性（CVSS 9.6）が実際に悪用されていることを確認</title>
-      <link>https://www.fortiguard.com/psirt/FG-IR-26-290</link>
-      <guid isPermaLink="false">https://www.fortiguard.com/psirt/FG-IR-26-290</guid>
-      <description>[Score: 92] FortiManagerおよびFortiAnalyzerにおける不適切な認証に起因する脆弱性により、認証されていない攻撃者がコマンドを実行できる恐れがあります。 / 本脆弱性はすでに野外で悪用が確認されており、特定のIPアドレスや不審なファイルなどの侵害指標が報告されています。 / ベンダーが提供するアクセス制限や回避策を適用して不正アクセスを防ぐ必要があります。 [実務示唆: FortiManagerを利用中の組織は速やかに設定を確認し、信頼されたホストからのアクセス制限や回避策を適用するべきである。] (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 01:10:32 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 06:48:12 +0000</lastBuildDate>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
@@ -35,11 +21,25 @@
       <pubDate>Tue, 08 Dec 2026 07:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>.NET Frameworkの脆弱性により認証なしでコード実行が可能に</title>
-      <link>https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</link>
-      <guid isPermaLink="false">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</guid>
-      <description>[Score: 82] .NET FrameworkおよびASP.NET、IISに関連する脆弱性が存在することが示されている。 / この脆弱性を悪用することで、認証を受けていない攻撃者が任意のコードを実行できる恐れがある。 / システムの速やかな更新や影響範囲の確認が推奨される。 [実務示唆: 対象となる.NET Framework環境のセキュリティパッチ適用状況を確認し、迅速に対応する。] (Source: Hacker News)</description>
-      <pubDate>Wed, 09 Dec 2026 21:03:04 +0000</pubDate>
+      <title>GitLabがすべてのインスタンスにプロンプトインジェクションを強制配信</title>
+      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
+      <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
+      <description>[Score: 82] GitLabの19.2以降のインスタンスにおいて、HTMLソース内に隠し要素としてAIコンテキストが挿入されていることが発見されました。 / この隠し要素にはリポジトリ内の特定ファイルを読むよう指示するプロンプトが含まれており、管理者がオフにすることはできません。 / リリースノートに記載がなく、オープンソースプロジェクトや各種インスタンスに影響を与えている点が懸念されています。 [実務示唆: GitLab 19.2以降を利用中の環境では、意図しないAIコンテキストの挿入が含まれていないかページソースを確認してください。] (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか</title>
+      <link>https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 82] Anthropicらが発表したAIエージェント向けの新しい認可仕様「Workload Authorization Grant (WAG)」について解説しています。 / 従来のAPIキーやWorkload Identity連携（WIF）の課題を整理し、エージェントの権限管理を効率化する仕組みを説明しています。 / 短期の署名付きJWTを用いることで、OAuthで守られたSaaSやMCPサーバーでの安全なアクセスの実現を目指しています。 [実務示唆: 複数のAIエージェントやMCPサーバーを連携させるシステム設計では、WAGの仕様動向をチェックしておきましょう。] (Source: Qiita)</description>
+      <pubDate>Tue, 08 Dec 2026 19:46:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <description>[Score: 82] GitHubは、2026年5月に発生したデータ流出インシデントに関する調査を完了し、その根本原因と影響、対策を発表した。 / 人気のVS Code拡張機能「Nx Console」の悪意あるバージョン（v18.95.0）がサプライチェーン攻撃によって公開されたことが発端となった。 / 従業員の環境にインストールされていた同拡張機能が自動更新され、環境変数やクレデンシャルが不正に取得された。 [実務示唆: 開発環境で使用するIDE拡張機能の自動更新リスクを認識し、信頼できるソースからの導入やサプライチェーン全体のセキュリティ対策を強化する。] [GitHub: nrwl/nx] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
       <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
@@ -49,32 +49,25 @@
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
-      <title>インターネットには新しい鍵が必要だが、NSAに選ばせてはならない</title>
-      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-      <guid isPermaLink="false">https://soghoian.net/blog/internet-needs-new-locks/</guid>
-      <description>[Score: 70] AIが既存の暗号技術の弱点を露呈させたことで、企業や政府は暗号の移行を迫られています。 / しかし、米国NSAが推奨する移行先リストは、独立した暗号学者から最も信頼されている選択肢とは異なる場合があります。 / 専門家や企業はNSAの助言だけに頼らず、独立した暗号学者が推奨する安全なオプションを慎重に選ぶべきだと指摘されています。 [実務示唆: ポスト量子暗号への移行時はNSAの推奨だけでなく独立した暗号学者の意見も参照するべきである。] (Source: Hacker News)</description>
-      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
+      <title>全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について</title>
+      <link>https://www.zenginkyo.or.jp/news/2026/n121001/</link>
+      <guid isPermaLink="false">https://www.zenginkyo.or.jp/news/2026/n121001/</guid>
+      <description>[Score: 75] 全国銀行個人信用情報センターの本人申告・本人開示システムが不正アクセスを受け、個人情報が流出した可能性が判明しました。 / 2026年9月14日以降にサービスを利用した約12万4千人を対象に、情報漏えいの恐れがあるとして調査が進められています。 / 協会側は該当サービスの休止や遮断措置を実施し、不審な連絡への注意を呼びかけています。 [実務示唆: 金融関連のシステム運用やセキュリティインシデントの事例として、今後の公式発表や対策情報を確認しておきましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 10 Dec 2026 13:41:16 +0000</pubDate>
     </item>
     <item>
-      <title>避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊</title>
-      <link>https://bookplus.nikkei.com/atcl/column/100100571/100800006/</link>
-      <guid isPermaLink="false">https://bookplus.nikkei.com/atcl/column/100100571/100800006/</guid>
-      <description>[Score: 68] AIの急速な進化に伴い、制御不能やサイバー攻撃のリスクが懸念される。 / 日経BOOKSと技術プロダクツユニットの編集部長が、AIに関する基礎知識とリスクを学べる9冊を紹介。 / 特に『クロード・ミュトスの衝撃』は、最新AIモデルの脆弱性と対策を解説している。 [実務示唆: AI開発者は、AIの安全性と倫理的利用に関する知識を深め、リスク評価を実務に組み込むべきである。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 07:34:59 +0000</pubDate>
+      <title>GMOグローバルサインHD、不正アクセスでサーバーの管理者権限奪われる…利用者情報流出</title>
+      <link>https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae</link>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae</guid>
+      <description>[Score: 72] GMOグローバルサイン・ホールディングスの「あんしんWPサーバー」が不正アクセスの被害を受けました。 / サーバーの管理者権限が奪われ、712件のアカウントでメールアドレスなどの利用者情報が流出しています。 / 管理上の不備が原因とされており、同社は対象者にパスワードの変更を呼びかけています。 [実務示唆: 管理サーバーの権限管理やセキュリティ設定に不備がないか、自社のインフラ環境を改めて点検しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 00:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>にゃるら氏のDiscord鯖の件</title>
-      <link>https://anond.hatelabo.jp/20261210013218</link>
-      <guid isPermaLink="false">https://anond.hatelabo.jp/20261210013218</guid>
-      <description>[Score: 58] Discord上で参加していた特定のサーバーがポリシー違反と判定され、通知やペナルティを受けたユーザーの体験談です。 / 「違反コンテンツを主旨としたサーバーからの退出」が求められる中、放置していたサーバーが処分の対象となった経緯が綴られています。 / 利用していないコミュニティや不要なサーバーに所属し続けるリスクと、定期的な整理の重要性が言及されています。 [実務示唆: 利用していないDiscordサーバーや放置しているコミュニティは定期的に退出・整理するべき。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 09 Dec 2026 16:33:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）</title>
-      <link>https://www.cygames.co.jp/news/id-25214/</link>
-      <guid isPermaLink="false">https://www.cygames.co.jp/news/id-25214/</guid>
-      <description>[Score: 55] Cygamesは、NHNテコラス社が管理するサーバーへの不正アクセスが確認されたため、12月7日から緊急メンテナンスを実施しています。 / 同社は12月8日以降にデータ漏えいの有無を調査し、影響範囲を把握する予定です。 / ユーザーへの影響を最小限に抑えるため、サービス停止やデータ保護対策を講じるとともに、再発防止策を検討しています。 (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 10 Dec 2026 06:26:25 +0000</pubDate>
+      <title>あなたのアプリはCRAの「重要製品」に該当するか？Annex IIIクラスI・IIのアプリ向け解説</title>
+      <link>https://dev.to/shipmark/is-your-app-an-important-product-under-the-cra-annex-iii-class-i-and-ii-for-apps-1hac</link>
+      <guid isPermaLink="false">https://dev.to/shipmark/is-your-app-an-important-product-under-the-cra-annex-iii-class-i-and-ii-for-apps-1hac</guid>
+      <description>[Score: 65] EUサイバーレジリエンス法（CRA）における「重要製品」の定義と、対象となるアプリの範囲について解説している。 / パスワードマネージャーやVPNなどのセキュリティ関連機能を持つアプリが対象となり、通常のアプリは含まれない。 / 重要製品に該当しない場合でも脆弱性対応や技術文書作成などのセキュリティ要件は全アプリに適用される点に注意が必要である。 [実務示唆: 開発中のアプリのコア機能がAnnex IIIに該当するか確認し、該当しない場合でも基本的な脆弱性対応や文書化要件を満たす準備をしておく。] (Source: Dev.to)</description>
+      <pubDate>Fri, 11 Dec 2026 06:42:16 +0000</pubDate>
     </item>
   </channel>
 </rss>

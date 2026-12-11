@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:59:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:48:12 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -28,11 +28,18 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
-      <title>Progateの演習環境はブラウザーの中の自作OSで動いている</title>
-      <link>https://zenn.dev/progate/articles/progate-browser-os-overview</link>
-      <guid isPermaLink="false">https://zenn.dev/progate/articles/progate-browser-os-overview</guid>
-      <description>[Score: 72] Progateの演習環境をブラウザー内で動作する自作のOSベースの仕組みへとリニューアルした。 / サーバー側のVMに依存していた従来方式の課題を解決するため、ブラウザー内で完結する環境を構築している。 / Service WorkerやWasmを活用し、ターミナルやエディターなどをすべてブラウザ内で動作させている。 [実務示唆: Service WorkerやWasmを用いて、サーバーレスでブラウザ内に高度な実行・学習環境を構築する手法を学ぶ。] (Source: Zenn)</description>
-      <pubDate>Wed, 09 Dec 2026 05:18:37 +0000</pubDate>
+      <title>2026年に技術横断チームで起きた変化</title>
+      <link>https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</link>
+      <guid isPermaLink="false">https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</guid>
+      <description>[Score: 75] AIエージェントの普及に伴うフロントエンド基盤チームの優先順位やアプローチの変化について解説しています。 / 脆弱性対応の重要性が増す中、Dependabot等を用いた検知やRenovateによる自動化を進めています。 / メトリクスを自前で収集・可視化し、リポジトリに蓄積してAIから洞察を得る取り組みを紹介しています。 [実務示唆: 依存パッケージの自動アップデートやメトリクスのリポジトリ管理を進め、開発生産性を向上させましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 22:48:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>アプリのリリースフローを改善した話</title>
+      <link>https://zenn.dev/mitene/articles/mitene-release-flow-2026</link>
+      <guid isPermaLink="false">https://zenn.dev/mitene/articles/mitene-release-flow-2026</guid>
+      <description>[Score: 72] モバイルアプリのリリース頻度向上を目指し、リリースフローの改善に取り組んだ事例を紹介しています。 / リリースマネージャの作業負荷を軽減するため、スクリプト実行環境をGitHub Actionsへ移行しました。 / 通常のリリースとhotfixの双方に対応し、タグ作成の自動化や安価なランナーの活用をAIと相談しながら実装しています。 [実務示唆: GitHub Actionsを活用したリリースプロセスの自動化により、頻繁なリリースに伴う作業負荷を軽減しましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 08:32:38 +0000</pubDate>
     </item>
     <item>
       <title>GitHub可用性レポート：2026年11月</title>
@@ -42,11 +49,11 @@
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>Linuxにおけるメモリ階層、スワップ、zramとzswapの解説</title>
-      <link>https://blog.bosscher.ch/posts/linux_memory_hierarchy/</link>
-      <guid isPermaLink="false">https://blog.bosscher.ch/posts/linux_memory_hierarchy/</guid>
-      <description>[Score: 70] Linuxシステムにおけるメモリの仕組みやメモリ管理、OOMキラーの動作について解説しています。 / 多くの管理者がメモリを単一のブロックと考えがちですが、実際には様々なページやキャッシュに分かれています。 / システムがメモリを使い果たした際の挙動や、Linuxがメモリをどのように扱っているかを理解する重要性を説いています。 [実務示唆: Linuxサーバーのメモリ枯渇やOOMキラーの動作原理を理解し、適切なメモリ管理や最適化の検討に活かす。] (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 13:18:55 +0000</pubDate>
+      <title>43MBのChrome拡張機能を決定論的なMCPサーバーに置き換える</title>
+      <link>https://dev.to/wjddidi1/replacing-a-43-mb-chrome-extension-with-a-deterministic-mcp-server-for-launch-copy-43b7</link>
+      <guid isPermaLink="false">https://dev.to/wjddidi1/replacing-a-43-mb-chrome-extension-with-a-deterministic-mcp-server-for-launch-copy-43b7</guid>
+      <description>[Score: 70] ページ内エディタとONNXモデルを含む43MBのChrome拡張機能を、軽量なMCPサーバーへ移行した事例です。 / DOMの変更に弱いブラウザ拡張のルールエンジンをTypeScript製のstdio MCPサーバーとして再構築しました。 / LLMのAPIキー不要で、ホスト側エージェントのモデルを利用してローカルでルールを強制する仕組みを実現しています。 [実務示唆: ブラウザ拡張機能で依存関係やバンドルサイズに悩んでいる場合、ロジックをMCPサーバーとして切り出す構成を検討してみましょう。] (Source: Dev.to)</description>
+      <pubDate>Fri, 11 Dec 2026 06:42:53 +0000</pubDate>
     </item>
     <item>
       <title>開発環境から実行したバッチで本番DBを全消しした話</title>
@@ -56,60 +63,25 @@
       <pubDate>Mon, 07 Dec 2026 22:05:07 +0000</pubDate>
     </item>
     <item>
-      <title>Tauri、Rust、Reactを用いたCloudflare R2用デスクトップクライアントの開発</title>
-      <link>https://dev.to/jutionck/building-a-cloudflare-r2-desktop-client-with-tauri-rust-and-react-1ibk</link>
-      <guid isPermaLink="false">https://dev.to/jutionck/building-a-cloudflare-r2-desktop-client-with-tauri-rust-and-react-1ibk</guid>
-      <description>[Score: 68] Cloudflare R2をダッシュボードではなくファイルマネージャー感覚で操作するためのクライアント「r2rack」の開発について解説しています。 / ホステッドバックエンドを持たず、TauriとRustを用いてR2と直接通信する仕組みを採用しています。 / メモリへのファイル全体読み込みを避け、ストリーム処理や並行数制限によって巨大なバックアップ転送を効率化しています。 [実務示唆: TauriとRustを組み合わせてメモリ効率の良い重いファイル転送処理を持つデスクトップアプリを構築すること。] (Source: Dev.to)</description>
-      <pubDate>Thu, 10 Dec 2026 04:27:23 +0000</pubDate>
+      <title>llms.txt、IndexNow、動画用サイトマップ：9万ページのサイトでの4週間のデータ検証</title>
+      <link>https://dev.to/terryso/llmstxt-indexnow-and-a-video-sitemap-four-weeks-of-data-from-a-90k-page-site-1em3</link>
+      <guid isPermaLink="false">https://dev.to/terryso/llmstxt-indexnow-and-a-video-sitemap-four-weeks-of-data-from-a-90k-page-site-1em3</guid>
+      <description>[Score: 68] 大規模な映画トレイラーサイトにおいて、AIアシスタントや検索エンジン向けの3つの発見チャネルを導入した4週間の検証結果を共有している。 / llms.txtと静的JSONカタログを活用し、サーバー負荷をかけずにAIエージェントが効率的に情報を取得できる仕組みを構築した。 / 導入による効果は限定的であったが、エージェント向けデータの整合性を保つための設計上の工夫や課題が解説されている。 [実務示唆: AIエージェント向けにllms.txtや静的JSONカタログを導入する際は、デプロイ時のデータ不整合を防ぐためタイムスタンプ等の検証機構を組み込むとよい。] (Source: Dev.to)</description>
+      <pubDate>Fri, 11 Dec 2026 06:42:35 +0000</pubDate>
     </item>
     <item>
-      <title>e2e ServicesでメールもOAuthもSlackもテストしちゃおう</title>
-      <link>https://zenn.dev/ubie_dev/articles/d247e898e01050</link>
-      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/d247e898e01050</guid>
-      <description>[Score: 68] e2eフレームワークの新機能「Services」により、外部サービス（メール、OAuth、Slackなど）をエミュレートしてテストできる。 / 開発サーバーとテスト用サービスを一括起動できる点が利便性を高める。 / Resendのエミュレーターを例に、サービス起動と検証関数の登録方法を紹介。 [実務示唆: e2e Servicesを活用すれば、テスト環境で外部依存を簡単にエミュレートでき、CI/CDパイプラインの安定性が向上する。] (Source: Zenn)</description>
-      <pubDate>Wed, 09 Dec 2026 14:02:46 +0000</pubDate>
+      <title>複数チェアを持つ歯科医院向けスケジューリングエンジンの設計</title>
+      <link>https://dev.to/khanhmicroads/designing-a-scheduling-engine-for-multi-chair-dental-clinics-4cd3</link>
+      <guid isPermaLink="false">https://dev.to/khanhmicroads/designing-a-scheduling-engine-for-multi-chair-dental-clinics-4cd3</guid>
+      <description>[Score: 67] 歯科医院の予約システムにおいて、チェア・衛生士・歯科医などの各リソースを個別の予約としてモデル化する手法を解説しています。 / 単一のトランザクション内でリソースごとの予約を行い、PostgreSQLの機能を活用して重複や競合を防ぎます。 / 枝葉の業務ルールやシフト情報を分離し、堅牢なスケジュール管理を実現するためのスキーマ設計を提示しています。 [実務示唆: 複合的なリソースの重複予約を厳密に制御する必要がある場合、PostgreSQLのGiST除外制約を活用してトランザクションを保護しましょう。] (Source: Dev.to)</description>
+      <pubDate>Fri, 11 Dec 2026 06:43:26 +0000</pubDate>
     </item>
     <item>
-      <title>ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順</title>
-      <link>https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] ExastroでPlaybookを実行する際に必要な設定項目をAIアシスタントが自動で提案し、登録作業を省く手順を解説しています。 / 自然言語で作業を依頼すると、AIが部品選定・登録・実行までを進め、エラー時には原因と対処案を提示します。 / これにより、従来の手動登録にかかる時間と教育コストを大幅に削減できると述べられています。 [実務示唆: Exastroを導入している組織は、AIアシスタントを活用し、Playbook作成・実行の自動化を進めることで、運用担当者の負担を軽減できる。] (Source: Qiita)</description>
-      <pubDate>Wed, 09 Dec 2026 09:16:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>naqlink：ブラウザを持つあらゆるデバイスとフォルダを共有するツール</title>
-      <link>https://dev.to/ahmedsamy31/naqlink-share-a-folder-with-any-device-that-has-a-browser-d79</link>
-      <guid isPermaLink="false">https://dev.to/ahmedsamy31/naqlink-share-a-folder-with-any-device-that-has-a-browser-d79</guid>
-      <description>[Score: 68] 追加のアプリやアカウント、外部サーバーを経由せずにPCのフォルダを共有できるローカルツールです。 / QRコードやアドレスを読み込むだけで、スマホやタブレット等のブラウザから標準的なファイル操作が可能です。 / 動画や音声の再生位置記憶、SRT字幕のWebVTT自動変換に対応し、スクリーンリーダーもサポートします。 [実務示唆: 外部クラウドを使わずに手元の端末間でファイルやメディアを手軽に共有したい開発者におすすめです。] (Source: Dev.to)</description>
-      <pubDate>Thu, 10 Dec 2026 09:46:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Myla: Leanハードウェア上でのMoE推論の収益最大化</title>
-      <link>https://arxiv.org/abs/2612.13878</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13878</guid>
-      <description>[Score: 68] Mylaはリソース制約のあるMoE推論に最適化されたフレームワークです。 / Leanハードウェア上での効率的な計算を実現します。 / 詳細はarXivで公開されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>git-signoff: エージェント駆動研究に人間の責任を取り戻す</title>
-      <link>https://arxiv.org/abs/2612.13894</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13894</guid>
-      <description>[Score: 68] git-signoffはエージェント駆動研究における人間の責任追跡を可能にします。 / Gitのコミットに署名情報を付与する仕組みです。 / 論文はarXivで公開されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Olo – BeOSの精神を受け継ぐLinux向けデスクトップ環境</title>
-      <link>https://olo-desktop.com/</link>
-      <guid isPermaLink="false">https://olo-desktop.com/</guid>
-      <description>[Score: 65] OloはBeOSのウィンドウモデルをベースにしつつ、コーディングエージェントやリモートホスト向けの機能を内蔵したLinux向けデスクトップ環境です。 / 全てのウィンドウが名前付きコントロールのツリー構造を持ち、外部のエージェントがCLI経由で直接操作できるよう設計されています。 / 120Hzでのフレームバジェットを考慮した高速な動作や、様々なタイルレイアウトを備えています。 [実務示唆: Linux環境でAIエージェントと統合しやすいデスクトップ環境を探している場合に検証の価値がある。] (Source: Hacker News)</description>
-      <pubDate>Wed, 09 Dec 2026 21:29:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>TerraformでURL Mapから外したバックエンドサービスを削除できない理由</title>
-      <link>https://zenn.dev/mochilike/articles/be1e28b553c22f</link>
-      <guid isPermaLink="false">https://zenn.dev/mochilike/articles/be1e28b553c22f</guid>
-      <description>[Score: 65] TerraformでCloud Load Balancingのバックエンドサービスを削除する際のエラーの原因を解説している。 / URL Mapからの参照解除とバックエンドサービスの削除を同じapplyで行うと、順序の問題でエラーが発生する。 / 依存関係のグラフ構築の仕組みと、create_before_destroy等の対処法について検証している。 [実務示唆: Terraformでリソースの削除と依存関係の切り離しを同時に行う際は、適用順序のエラーに注意する。] (Source: Zenn)</description>
-      <pubDate>Wed, 09 Dec 2026 10:02:12 +0000</pubDate>
+      <title>エヴァンゲリオン風UI</title>
+      <link>https://www.ff.bio/ui/evangelion</link>
+      <guid isPermaLink="false">https://www.ff.bio/ui/evangelion</guid>
+      <description>[Score: 65] アラーム、テレメトリ、コントロールルーム向けのアクセシブルなReactコンポーネントが41種類提供されています。 / 3つのテーマが用意されており、MITライセンスの下で簡単にコピーしてプロジェクトに組み込むことができます。 / 作中の雰囲気を再現した計器類やモニター表示をWebアプリケーションに実装可能です。 [実務示唆: ダッシュボードやコントロールルーム系のUIにエヴァンゲリオン風のデザインを取り入れたい場合に活用してください。] (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 18:28:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
