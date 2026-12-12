@@ -5,41 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:08:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:44:51 +0000</lastBuildDate>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
       <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
       <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
-      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
-      <guid isPermaLink="false">https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</guid>
-      <description>[Score: 85] はてなブログの一部機能にある脆弱性を悪用され、不正アクセスが発生したことを報告するお知らせです。 / セッション情報を含む通信データが読み取られ、一部のアカウントなりすましや管理画面の閲覧が確認されました。 / 原因となった不具合の修正と予防的措置として該当ユーザーの強制ログアウト実施などが説明されています。 [実務示唆: 外部URL取得機能を持つシステムの脆弱性に注意し、セキュリティインシデント発生時の迅速な影響範囲特定と予防措置を講じる。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>徳丸本第3版発刊のお知らせ</title>
-      <link>https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 82] 定番のセキュリティ書籍「体系的に学ぶ 安全なWebアプリケーションの作り方」が第3版として発刊される。 / 第3版では引き続きPHPをメインのサンプル言語に採用しつつ、サービス固有の脅威分析を重視している。 / 企画段階からのセキュリティ要件定義や、脆弱性への迅速な対応方法について解説している。 [実務示唆: Webアプリケーション開発における上流工程からのリスク分析手法を徳丸本第3版で学びましょう。] (Source: Qiita)</description>
-      <pubDate>Tue, 08 Dec 2026 07:13:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitLabがすべてのインスタンスにプロンプトインジェクションを強制配信</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
-      <description>[Score: 82] GitLabの19.2以降のインスタンスにおいて、HTMLソース内に隠し要素としてAIコンテキストが挿入されていることが発見されました。 / この隠し要素にはリポジトリ内の特定ファイルを読むよう指示するプロンプトが含まれており、管理者がオフにすることはできません。 / リリースノートに記載がなく、オープンソースプロジェクトや各種インスタンスに影響を与えている点が懸念されています。 [実務示唆: GitLab 19.2以降を利用中の環境では、意図しないAIコンテキストの挿入が含まれていないかページソースを確認してください。] (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか</title>
-      <link>https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 82] Anthropicらが発表したAIエージェント向けの新しい認可仕様「Workload Authorization Grant (WAG)」について解説しています。 / 従来のAPIキーやWorkload Identity連携（WIF）の課題を整理し、エージェントの権限管理を効率化する仕組みを説明しています。 / 短期の署名付きJWTを用いることで、OAuthで守られたSaaSやMCPサーバーでの安全なアクセスの実現を目指しています。 [実務示唆: 複数のAIエージェントやMCPサーバーを連携させるシステム設計では、WAGの仕様動向をチェックしておきましょう。] (Source: Qiita)</description>
-      <pubDate>Tue, 08 Dec 2026 19:46:34 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -56,32 +28,46 @@
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
-      <title>全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について</title>
-      <link>https://www.zenginkyo.or.jp/news/2026/n121001/</link>
-      <guid isPermaLink="false">https://www.zenginkyo.or.jp/news/2026/n121001/</guid>
-      <description>[Score: 75] 全国銀行個人信用情報センターの本人申告・本人開示システムが不正アクセスを受け、個人情報が流出した可能性が判明しました。 / 2026年9月14日以降にサービスを利用した約12万4千人を対象に、情報漏えいの恐れがあるとして調査が進められています。 / 協会側は該当サービスの休止や遮断措置を実施し、不審な連絡への注意を呼びかけています。 [実務示唆: 金融関連のシステム運用やセキュリティインシデントの事例として、今後の公式発表や対策情報を確認しておきましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:16 +0000</pubDate>
+      <title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
+      <link>https://zenn.dev/mediba/articles/75b93e3cbd04a2</link>
+      <guid isPermaLink="false">https://zenn.dev/mediba/articles/75b93e3cbd04a2</guid>
+      <description>[Score: 75] 脆弱性公開時に影響を自社リポジトリ単位で自動判定し業務フローへ繋ぐエージェントの運用事例を紹介しています。 / LLMを用いて構成を読み込ませ、CVEごとに本当に影響があるかを根拠付きで判断する仕組みを構築しています。 / 単なるパッチ適用ではなく、チームのセキュリティリテラシー向上と業務フローの定着を目指しています。 [実務示唆: 脆弱性検知ツールとLLMを組み合わせた影響判定フローを導入し、対応の属人化を防ぐ。] (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 07:39:11 +0000</pubDate>
     </item>
     <item>
-      <title>GMOグローバルサインHD、不正アクセスでサーバーの管理者権限奪われる…利用者情報流出</title>
-      <link>https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae</link>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae</guid>
-      <description>[Score: 72] GMOグローバルサイン・ホールディングスの「あんしんWPサーバー」が不正アクセスの被害を受けました。 / サーバーの管理者権限が奪われ、712件のアカウントでメールアドレスなどの利用者情報が流出しています。 / 管理上の不備が原因とされており、同社は対象者にパスワードの変更を呼びかけています。 [実務示唆: 管理サーバーの権限管理やセキュリティ設定に不備がないか、自社のインフラ環境を改めて点検しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 00:16:07 +0000</pubDate>
+      <title>タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か</title>
+      <link>https://mainichi.jp/articles/20261211/k00/00m/020/360000c</link>
+      <guid isPermaLink="false">https://mainichi.jp/articles/20261211/k00/00m/020/360000c</guid>
+      <description>[Score: 75] 全国銀行協会は運営する信用情報センターのシステムで、不正アクセスによる個人情報流出の恐れを発表しました。 / 流出の可能性がある約12万人の大多数は、カーシェア等の情報流出後に悪用防止申請を行った利用者でした。 / 全銀協は謝罪し、原因究明と再発防止に取り組む方針を示しています。 [実務示唆: 個人情報の漏えい対策や信用情報の開示申請を行う際は、関連システムのセキュリティ動向にも注意を払う。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 14:51:12 +0000</pubDate>
     </item>
     <item>
-      <title>あなたのアプリはCRAの「重要製品」に該当するか？Annex IIIクラスI・IIのアプリ向け解説</title>
-      <link>https://dev.to/shipmark/is-your-app-an-important-product-under-the-cra-annex-iii-class-i-and-ii-for-apps-1hac</link>
-      <guid isPermaLink="false">https://dev.to/shipmark/is-your-app-an-important-product-under-the-cra-annex-iii-class-i-and-ii-for-apps-1hac</guid>
-      <description>[Score: 65] EUサイバーレジリエンス法（CRA）における「重要製品」の定義と、対象となるアプリの範囲について解説している。 / パスワードマネージャーやVPNなどのセキュリティ関連機能を持つアプリが対象となり、通常のアプリは含まれない。 / 重要製品に該当しない場合でも脆弱性対応や技術文書作成などのセキュリティ要件は全アプリに適用される点に注意が必要である。 [実務示唆: 開発中のアプリのコア機能がAnnex IIIに該当するか確認し、該当しない場合でも基本的な脆弱性対応や文書化要件を満たす準備をしておく。] (Source: Dev.to)</description>
-      <pubDate>Fri, 11 Dec 2026 06:42:16 +0000</pubDate>
+      <title>あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？</title>
+      <link>https://zenn.dev/417/articles/masakazu-random-chat-law-20261211</link>
+      <guid isPermaLink="false">https://zenn.dev/417/articles/masakazu-random-chat-law-20261211</guid>
+      <description>[Score: 72] 1対1のランダム匿名チャットにおける電気通信事業法や関連法令の適用要件を解説しています。 / 総務省のマニュアルや警察庁の解釈基準に基づき、媒介性や収益事業の有無による違いを整理しています。 / 無料の個人運営であっても事業該当性や要件の当てはめについて法的解釈を検証しています。 [実務示唆: 個人開発のチャットサービス等でも無料や非営利にかかわらず法令上の定義を確認し適法性を精査する。] (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 11:48:55 +0000</pubDate>
     </item>
     <item>
-      <title>PDFインテグリティレポート：2026年11月</title>
-      <link>https://dev.to/iurii_rogulia/pdf-integrity-report-november-2026-8je</link>
-      <guid isPermaLink="false">https://dev.to/iurii_rogulia/pdf-integrity-report-november-2026-8je</guid>
-      <description>[Score: 58] HTPBEで処理されたチェックの集約匿名化データに基づき構造的シグナルを報告する。 / 11のアルゴリズムバージョンがリリースされ、バージョン混在のため10月との比較やトレンド線はない。 / 処理されたチェックの共有であり、一意のドキュメントやユーザー数ではなく自己選択されたファイルが含まれる。 [実務示唆: PDFの改ざん検知ツールの構造的シグナルや処理データの特性について把握する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 11 Dec 2026 11:01:21 +0000</pubDate>
+      <title>2Shellの価値は / She said, “Don’t make others suffer for your personal clout.”</title>
+      <link>https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry</link>
+      <guid isPermaLink="false">https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry</guid>
+      <description>[Score: 70] セキュリティエンジニアが、近年の脆弱性命名ブームやSNSでの脅威情報共有について言及しています。 / 2025年以降「2Shell」や「4Shell」と名付けられた脆弱性が急増している実態を指摘しています。 / 深刻さの誇張や、攻撃成立条件の軽視といったSNS上の脅威情報のあり方に一石を投じる内容です。 [実務示唆: 脆弱性情報を確認する際は、キャッチーな名称だけでなく影響範囲や攻撃成立条件を冷静に精査する。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 23:04:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>WordPressのログインセキュリティ：二要素認証とブルートフォース対策</title>
+      <link>https://dev.to/shiv_parmar/wordpress-login-security-2fa-amp-brute-force-shiv-parmar-1p0g</link>
+      <guid isPermaLink="false">https://dev.to/shiv_parmar/wordpress-login-security-2fa-amp-brute-force-shiv-parmar-1p0g</guid>
+      <description>[Score: 68] WordPressサイトにおける2FAと高度なブルートフォース攻撃対策の重要性を解説しています。 / AI駆動のボットネットや自動クレデンシャルスタッフィングなどの現代の脅威を取り上げています。 / ログインエンドポイントを保護するための包括的なアプローチと実践的ステップを紹介しています。 [実務示唆: WordPressのログイン画面には必ず二要素認証を導入し、自動化された認証情報侵害の試みを防ぎましょう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 06:38:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>TRACE法案に関するメモ</title>
+      <link>https://neilmacintyre.com/posts/trace-act/</link>
+      <guid isPermaLink="false">https://neilmacintyre.com/posts/trace-act/</guid>
+      <description>[Score: 62] 外国懸念国が開発したモデル重みやエージェントループのホスティング企業に対する規制法案です。 / ダウンロードやアップロードの記録を最長2年間保持することを義務付ける内容となっています。 / 中国などの国家支援型ハッカーによる自動攻撃への対策を目的として提案されています。 [実務示唆: オープンソースAIや外部モデルの配布・利用に関する今後の法規制の動向に注視する必要があります。] (Source: Hacker News)</description>
+      <pubDate>Sat, 12 Dec 2026 05:16:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

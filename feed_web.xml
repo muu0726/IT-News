@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:08:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:44:51 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -21,6 +21,13 @@
       <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
     </item>
     <item>
+      <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
+      <link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
+      <guid isPermaLink="false">https://zenn.dev/turing_motors/articles/60be102bac7cb4</guid>
+      <description>[Score: 82] チューリング株式会社が構築する1000GPU超の国内最大級の自社GPUクラスタについて解説しています。 / 自動運転AIの開発における計算量の急増と、スタートアップが大規模クラスタを持つ背景を紹介しています。 / NVIDIA HGX B300やAMD MI355Xを搭載し、理論演算性能で富岳を上回る規模となっています。 [実務示唆: 大規模なAI開発や自動運転分野における計算基盤のトレンドとハードウェアの進化規模を把握する。] (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:06 +0000</pubDate>
+    </item>
+    <item>
       <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに</title>
       <link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</guid>
@@ -28,18 +35,11 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
-      <title>2026年に技術横断チームで起きた変化</title>
-      <link>https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</link>
-      <guid isPermaLink="false">https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</guid>
-      <description>[Score: 75] AIエージェントの普及に伴うフロントエンド基盤チームの優先順位やアプローチの変化について解説しています。 / 脆弱性対応の重要性が増す中、Dependabot等を用いた検知やRenovateによる自動化を進めています。 / メトリクスを自前で収集・可視化し、リポジトリに蓄積してAIから洞察を得る取り組みを紹介しています。 [実務示唆: 依存パッケージの自動アップデートやメトリクスのリポジトリ管理を進め、開発生産性を向上させましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 22:48:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>アプリのリリースフローを改善した話</title>
-      <link>https://zenn.dev/mitene/articles/mitene-release-flow-2026</link>
-      <guid isPermaLink="false">https://zenn.dev/mitene/articles/mitene-release-flow-2026</guid>
-      <description>[Score: 72] モバイルアプリのリリース頻度向上を目指し、リリースフローの改善に取り組んだ事例を紹介しています。 / リリースマネージャの作業負荷を軽減するため、スクリプト実行環境をGitHub Actionsへ移行しました。 / 通常のリリースとhotfixの双方に対応し、タグ作成の自動化や安価なランナーの活用をAIと相談しながら実装しています。 [実務示唆: GitHub Actionsを活用したリリースプロセスの自動化により、頻繁なリリースに伴う作業負荷を軽減しましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 08:32:38 +0000</pubDate>
+      <title>ポスト量子マーチャント・ボルトがArcメインネットで稼働開始：その仕組みと保護されない範囲</title>
+      <link>https://dev.to/axivpay/our-post-quantum-merchant-vault-is-live-on-arc-mainnet-how-it-works-and-what-it-does-not-protect-2f3h</link>
+      <guid isPermaLink="false">https://dev.to/axivpay/our-post-quantum-merchant-vault-is-live-on-arc-mainnet-how-it-works-and-what-it-does-not-protect-2f3h</guid>
+      <description>[Score: 72] Axiv PayがArcメインネット上でポスト量子耐性を持つ決済インフラのマーチャントボルトを公開しました。 / 出金や鍵の回復にはFIPS 205のSLH-DSA署名が要求され、チェーン上で検証されます。 / 買い手側のウォレット署名やブリッジ、チェーンのコンセンサスなどは保護範囲外であると明記されています。 [実務示唆: ポスト量子暗号を導入したスマートコントラクトを利用する際は、システムの保護範囲と未監査のリスクを確認する。] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 06:38:44 +0000</pubDate>
     </item>
     <item>
       <title>GitHub可用性レポート：2026年11月</title>
@@ -49,53 +49,25 @@
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>43MBのChrome拡張機能を決定論的なMCPサーバーに置き換える</title>
-      <link>https://dev.to/wjddidi1/replacing-a-43-mb-chrome-extension-with-a-deterministic-mcp-server-for-launch-copy-43b7</link>
-      <guid isPermaLink="false">https://dev.to/wjddidi1/replacing-a-43-mb-chrome-extension-with-a-deterministic-mcp-server-for-launch-copy-43b7</guid>
-      <description>[Score: 70] ページ内エディタとONNXモデルを含む43MBのChrome拡張機能を、軽量なMCPサーバーへ移行した事例です。 / DOMの変更に弱いブラウザ拡張のルールエンジンをTypeScript製のstdio MCPサーバーとして再構築しました。 / LLMのAPIキー不要で、ホスト側エージェントのモデルを利用してローカルでルールを強制する仕組みを実現しています。 [実務示唆: ブラウザ拡張機能で依存関係やバンドルサイズに悩んでいる場合、ロジックをMCPサーバーとして切り出す構成を検討してみましょう。] (Source: Dev.to)</description>
-      <pubDate>Fri, 11 Dec 2026 06:42:53 +0000</pubDate>
+      <title>Gemini活用で自動テストの事前準備を効率化するWebアプリを作ってみた</title>
+      <link>https://qiita.com/u-n-o/items/93777f534625bcd3b372?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/u-n-o/items/93777f534625bcd3b372?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] 自動テストのテストデータ作成に時間がかかる課題を解決するため、GeminiとGASのHTML ServiceでWebアプリを構築した事例。 / スプレッドシート上での運用ではUIの限界やロード時間の問題が発生したため、GAS内にHTMLを配置して改善を図った。 / AIを活用して迅速に画面実装を行い、自動テストのトータルでの効率化を実現するプロセスを紹介している。 [実務示唆: スプレッドシートの運用限界はGASのHTML ServiceとAIの組み合わせで手軽にWebアプリ化して解決しましょう。] (Source: Qiita)</description>
+      <pubDate>Thu, 10 Dec 2026 22:12:01 +0000</pubDate>
     </item>
     <item>
-      <title>ダウンロードが再開される仕組み（および大半が再開できない理由）</title>
-      <link>https://dev.to/larry_deng_e2884b68273e7e/como-os-downloads-retomam-apos-um-reinicio-e-por-que-a-maioria-nao-retoma-128n</link>
-      <guid isPermaLink="false">https://dev.to/larry_deng_e2884b68273e7e/como-os-downloads-retomam-apos-um-reinicio-e-por-que-a-maioria-nao-retoma-128n</guid>
-      <description>[Score: 70] ブラウザのダウンロードは通常単一の接続で行われ、サーバーがHTTP Rangeをサポートし状態が記録されていないと再開できない。 / セグメント化されたダウンローダーはファイルをブロックに分割し、並列性と信頼性を向上させる。 / 完了したセグメントをディスクに記録することで、再起動後も状態を復元して未完了分だけを取得できる。 [実務示唆: 大容量ファイルの確実なダウンロード実装では、HTTP Rangeを利用したセグメント分割とディスクへの進捗保存を検討する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 11 Dec 2026 11:00:17 +0000</pubDate>
+      <title>オーストラリアの多言語ユーザー向けアプリローカライズ：実践チェックリスト</title>
+      <link>https://dev.to/worldwide_interpreter/localising-your-app-for-australias-multilingual-users-a-practical-checklist-1kb9</link>
+      <guid isPermaLink="false">https://dev.to/worldwide_interpreter/localising-your-app-for-australias-multilingual-users-a-practical-checklist-1kb9</guid>
+      <description>[Score: 65] オーストラリア市場向けアプリの多言語対応における実践的なチェックリストを提示しています。 / リソースファイルの分離、プレースホルダーの使用、ロケールに応じたフォーマットなどを解説しています。 / UIレイアウトの考慮やアクセシビリティの確保といった開発上の重要ポイントを網羅しています。 [実務示唆: アプリ開発の初期段階から文字列を外部化し、ロケール対応APIを活用して多言語化を実装しましょう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 06:38:34 +0000</pubDate>
     </item>
     <item>
-      <title>開発環境から実行したバッチで本番DBを全消しした話</title>
-      <link>https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] 社会人2年目の頃に、開発用Webサーバーから実行したバッチによって本番DBを誤って全消ししてしまった体験談です。 / 本番DBと検証用DBが同じサーバー上に混在していたことや、バッチ内に本番DBを削除する処理が直接書かれていたことが原因でした。 / ダブルチェック体制や過去の実績過信による思い込みが招いたトラブルとして、インフラ構成やコード管理の教訓を伝えています。 [実務示唆: 本番環境と検証環境のDBサーバーを完全に分離し、バッチの処理内容を必ず事前に確認すること。] (Source: Qiita)</description>
-      <pubDate>Mon, 07 Dec 2026 22:05:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>llms.txt、IndexNow、動画用サイトマップ：9万ページのサイトでの4週間のデータ検証</title>
-      <link>https://dev.to/terryso/llmstxt-indexnow-and-a-video-sitemap-four-weeks-of-data-from-a-90k-page-site-1em3</link>
-      <guid isPermaLink="false">https://dev.to/terryso/llmstxt-indexnow-and-a-video-sitemap-four-weeks-of-data-from-a-90k-page-site-1em3</guid>
-      <description>[Score: 68] 大規模な映画トレイラーサイトにおいて、AIアシスタントや検索エンジン向けの3つの発見チャネルを導入した4週間の検証結果を共有している。 / llms.txtと静的JSONカタログを活用し、サーバー負荷をかけずにAIエージェントが効率的に情報を取得できる仕組みを構築した。 / 導入による効果は限定的であったが、エージェント向けデータの整合性を保つための設計上の工夫や課題が解説されている。 [実務示唆: AIエージェント向けにllms.txtや静的JSONカタログを導入する際は、デプロイ時のデータ不整合を防ぐためタイムスタンプ等の検証機構を組み込むとよい。] (Source: Dev.to)</description>
-      <pubDate>Fri, 11 Dec 2026 06:42:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Exastroのパラメータシートで、Ansible Playbookの変数に外から値を渡す手順</title>
-      <link>https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] Ansible Playbookに値を直接書く手間を解消するため、Exastroを活用する手順を解説した記事です。 / 設定値をパラメータシートで管理し、代入値自動登録設定でPlaybookの変数へ渡す仕組みを紹介しています。 / 作業手順と設定値を分離して管理することで、Playbookを複製せず効率的に運用する方法を説明しています。 [実務示唆: Exastroのパラメータ管理を用いて設定値とPlaybookを分離し、再利用性を高める運用を導入する。] (Source: Qiita)</description>
-      <pubDate>Thu, 10 Dec 2026 09:36:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>複数チェアを持つ歯科医院向けスケジューリングエンジンの設計</title>
-      <link>https://dev.to/khanhmicroads/designing-a-scheduling-engine-for-multi-chair-dental-clinics-4cd3</link>
-      <guid isPermaLink="false">https://dev.to/khanhmicroads/designing-a-scheduling-engine-for-multi-chair-dental-clinics-4cd3</guid>
-      <description>[Score: 67] 歯科医院の予約システムにおいて、チェア・衛生士・歯科医などの各リソースを個別の予約としてモデル化する手法を解説しています。 / 単一のトランザクション内でリソースごとの予約を行い、PostgreSQLの機能を活用して重複や競合を防ぎます。 / 枝葉の業務ルールやシフト情報を分離し、堅牢なスケジュール管理を実現するためのスキーマ設計を提示しています。 [実務示唆: 複合的なリソースの重複予約を厳密に制御する必要がある場合、PostgreSQLのGiST除外制約を活用してトランザクションを保護しましょう。] (Source: Dev.to)</description>
-      <pubDate>Fri, 11 Dec 2026 06:43:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>エヴァンゲリオン風UI</title>
-      <link>https://www.ff.bio/ui/evangelion</link>
-      <guid isPermaLink="false">https://www.ff.bio/ui/evangelion</guid>
-      <description>[Score: 65] アラーム、テレメトリ、コントロールルーム向けのアクセシブルなReactコンポーネントが41種類提供されています。 / 3つのテーマが用意されており、MITライセンスの下で簡単にコピーしてプロジェクトに組み込むことができます。 / 作中の雰囲気を再現した計器類やモニター表示をWebアプリケーションに実装可能です。 [実務示唆: ダッシュボードやコントロールルーム系のUIにエヴァンゲリオン風のデザインを取り入れたい場合に活用してください。] (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 18:28:53 +0000</pubDate>
+      <title>ポータブルMarkdown - PDFの代替手段</title>
+      <link>https://portablemarkdown.com</link>
+      <guid isPermaLink="false">https://portablemarkdown.com</guid>
+      <description>[Score: 60] スタイルやフォント、画像を同一ファイルに内包する.pmd形式のMarkdownファイルフォーマットです。 / どのマシンやブラウザでも同一のレイアウトでページ分割して表示することができます。 / ページは画像として描画され、テキストの選択や検索、読み上げにも対応しています。 [実務示唆: ドキュメント配布の新たな選択肢としてポータブルMarkdownの仕様やブラウザ実装を試してみましょう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 11 Dec 2026 21:32:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
