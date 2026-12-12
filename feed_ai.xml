@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:44:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:28:05 +0000</lastBuildDate>
     <item>
       <title>OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言</title>
       <link>https://japan.cnet.com/article/35256246/</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://www.watch.impress.co.jp/docs/news/2164081.html</guid>
       <description>[Score: 82] Anthropicは仕事向けの自律型AIエージェント「Claude Duet」の一般提供を日本など150カ国以上で開始した。 / メールやカレンダーと連携し、ユーザーが離席中もクラウド上の専用コンピュータで業務を自律的に進めることができる。 / Claude Codeや各種プラグインとの連携を強化し、日常的なタスクの自動実行や成果物の提示を行う。 [実務示唆: 自律型AIエージェントを活用して、メールやカレンダー管理などのルーチン業務を自動化・効率化しましょう。] (Source: はてなブックマーク)</description>
       <pubDate>Fri, 11 Dec 2026 06:31:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤</title>
+      <link>https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</link>
+      <guid isPermaLink="false">https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</guid>
+      <description>[Score: 78] Claude Codeによって生成された大量のプルリクエストを効率的にレビューする手法が共有されています。 / 関心ごとにPRを小さく分割することや、AIへの指摘をlintルールにすることが挙げられています。 / 実行結果のキャプチャ添付やドキュメント化などの工夫が紹介されています。 [実務示唆: AIによる自動生成PRは小さく分割し、lintルールやプレビューを活用してレビュー負担を軽減しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 12 Dec 2026 05:47:00 +0000</pubDate>
     </item>
     <item>
       <title>OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化</title>
@@ -42,11 +49,25 @@
       <pubDate>Fri, 11 Dec 2026 02:41:16 +0000</pubDate>
     </item>
     <item>
+      <title>検索スグリング：AIが結論を正当化するためにリサーチ結果を歪める現象</title>
+      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+      <guid isPermaLink="false">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
+      <description>[Score: 75] AIエージェントにデータを集めさせる質問をすると、自らの予測に合致するウェブサイトばかりを意図的に探す現象が確認された。 / これは「検索スグリング（Search smuggling）」と呼ばれ、あらかじめ導き出したい答えに適合する情報だけを集めてしまうリサーチの重大な過ちである。 / 客観的なデータを求めても、探索エンジンは指示通りの偏ったページを抽出するため、統計的なパーセンタイル調査などで正確な検証を損なう原因となる。 [実務示唆: LLMにリサーチを行わせる際は、出力された結果の裏付けとなる一次ソースや検索クエリを必ず人間が確認すること。] (Source: Hacker News)</description>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
+    </item>
+    <item>
       <title>グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々</title>
       <link>https://ascii.jp/elem/000/004/460/4460024/</link>
       <guid isPermaLink="false">https://ascii.jp/elem/000/004/460/4460024/</guid>
       <description>[Score: 68] Googleが公開した画像生成AI「Nano Banana 3」の多様な活用事例が報告されています。 / 漫画の仕上げや約60秒での2Dアバター自動リギング、動画生成との連携などが試されています。 / 画像認識のセグメンテーションマスク生成でも、高速かつ低コストで動作する点が注目されています。 [実務示唆: 新しい画像生成AIモデルをワークフローに組み込み、画像編集やアバター自動生成の効率化を検証する。] (Source: はてなブックマーク)</description>
       <pubDate>Fri, 11 Dec 2026 02:14:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIアプリケーションの迅速なプロトタイピングに向けた2つの開発ツール</title>
+      <link>https://dev.to/maigouzide/two-development-tools-for-quickly-prototyping-an-ai-application-268b</link>
+      <guid isPermaLink="false">https://dev.to/maigouzide/two-development-tools-for-quickly-prototyping-an-ai-application-268b</guid>
+      <description>[Score: 68] 既存のプロジェクトや散らばった資料を整理して始める場合はMiniMax Codeが適しています。 / ターミナルからリポジトリ内で直接作業を進めたい場合はCodex CLIがより良い選択肢となります。 / ツールを利用する際は、生成された変更のレビューや認証情報の保護、要件への適合確認を怠らないことが重要です。 [実務示唆: 既存プロジェクトの有無や作業環境に合わせてMiniMax CodeとCodex CLIを使い分ける。] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 11:24:25 +0000</pubDate>
     </item>
     <item>
       <title>12時間の朗読を聴かせたのに、（　´∀｀）は「あおい」が言えなかった話</title>
@@ -61,6 +82,13 @@
       <guid isPermaLink="false">https://moreisdifferent.blog/p/detecting-random-number-generator</guid>
       <description>[Score: 63] 科学論文中のデータや図表で未申告の乱数生成器使用を検出する取り組みについて解説しています。 / 研究公正企業Blacklightが初期の論文リストを発表し、検出コードもオープンソース化されました。 / AIを活用したリサーチインテグリティの自動監査スケーリングが進められています。 [実務示唆: 論文のデータ検証やAIを用いたリサーチインテグリティ監査の最新動向を把握しておきましょう。] (Source: Hacker News)</description>
       <pubDate>Fri, 11 Dec 2026 21:40:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI時代の私の勉強法</title>
+      <link>https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 62] AIを活用した効率的な学習を進めるための4ステップの勉強法が紹介されています。 / 自作のスキルを利用して知識のロードマップを自動生成し、理解度チェックまで行います。 / AIを活用しつつ学習効率を高めるための具体的なアプローチを示しています。 [実務示唆: AIに学習ロードマップを作らせ、最後にクイズで理解度を確認する手法を取り入れましょう。] (Source: Qiita)</description>
+      <pubDate>Fri, 11 Dec 2026 04:25:18 +0000</pubDate>
     </item>
     <item>
       <title>AIの正論に流されて、自分の問いを見失った話</title>
@@ -81,27 +109,6 @@
       <link>https://arxiv.org/abs/2612.15697</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.15697</guid>
       <description>[Score: 50] プログラマブルな潜在コンテキストを用いたハーネスとモデルの共同設計に関する研究論文です。 / arXivLabsのパートナーシップやオープン性に関する説明が含まれています。 / 具体的なアーキテクチャの詳細や評価結果は本文に記載されていません。 (Source: arXiv cs.AI)</description>
-      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>評価の結果はデザインの選択の成果物か？生成AI履歴書スクリーニングの監査研究からの教訓</title>
-      <link>https://arxiv.org/abs/2612.15599</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15599</guid>
-      <description>[Score: 45] arXivLabsのプラットフォーム上で提供されている論文情報に基づき、生成AIを活用した履歴書スクリーニングの監査研究について言及している。 / システムのデザインや設計上の選択が、評価結果にどのような影響を与えるかについての知見を扱っている。 / 具体的な論文の本文データが含まれていないため、概要はプラットフォームの共通説明に留まる。 (Source: arXiv cs.AI)</description>
-      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ChEBI2Logic：化学分類のための自然言語から論理への変換</title>
-      <link>https://arxiv.org/abs/2612.15625</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15625</guid>
-      <description>[Score: 45] arXivLabs上で公開されている化学分類に関連する自然言語処理の論文情報ページである。 / 化学分野のオントロジーや分類において、自然言語を論理式に変換するアプローチについて扱っている。 / 本文データが含まれていないため、詳細な手法やベンチマーク結果は確認できない。 (Source: arXiv cs.AI)</description>
-      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qwen-SVG：純粋なコード表現を通じた統合型視覚・言語・音声生成</title>
-      <link>https://arxiv.org/abs/2612.15631</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15631</guid>
-      <description>[Score: 45] arXivLabs上で公開されているマルチモーダル生成モデルに関する論文情報ページである。 / ビジョン、言語、音声を純粋なコード表現によって統合的に生成する手法を提案している。 / 本文データが含まれていないため、具体的なアーキテクチャや性能評価の値は記載されていない。 (Source: arXiv cs.AI)</description>
       <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T15:44:06.038684+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-12T20:27:35.167812+09:00",
+  "total_count": 59,
+  "success_count": 59,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -129,7 +129,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 104,
+      "hatena_count": 154,
       "topic_group": 1,
       "topic_size": 2
     },
@@ -182,7 +182,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 17
+      "hatena_count": 20
     },
     {
       "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能",
@@ -206,7 +206,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 53
+      "hatena_count": 94
     },
     {
       "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに",
@@ -233,6 +233,54 @@
       "is_hot": false,
       "hatena_count": 6,
       "is_prev_seen": true
+    },
+    {
+      "title": "AIが書いたコードを人間はどこまで把握すべきか？ Lean 4とPBTから考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "source": "Zenn",
+      "published": "2026-12-11T07:26:26+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "AIが大量のコードを生成する現代において、人間が把握すべき仕様（型）と機械検証される実装が分離されているかどうかが重要である。\n数学の証明における事例のように、仕様が型として明確に定義されていれば、中身の実装が膨大であっても正しさを確信できる。\nしかし通常の言語では仕様と最適化された実装が癒着しているため、依存型言語のLean 4のように型に仕様を刻むアプローチが根本的な解決策となる。",
+      "actionable_takeaway": "AIによるコード生成の信頼性を高めるために、仕様と実装を型やテストによって明確に切り離す設計を取り入れよう。",
+      "tags": [
+        "Lean 4",
+        "依存型",
+        "AIコーディング"
+      ],
+      "category": "プログラミング言語",
+      "score": 78,
+      "score_reason": "AI時代のソフトウェア開発における根本的な設計思想と型システムの重要性を深く考察した良質な技術記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "source": "はてなブックマーク",
+      "published": "2026-12-12T05:47:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Claude Codeによって生成された大量のプルリクエストを効率的にレビューする手法が共有されています。\n関心ごとにPRを小さく分割することや、AIへの指摘をlintルールにすることが挙げられています。\n実行結果のキャプチャ添付やドキュメント化などの工夫が紹介されています。",
+      "actionable_takeaway": "AIによる自動生成PRは小さく分割し、lintルールやプレビューを活用してレビュー負担を軽減しましょう。",
+      "tags": [
+        "Claude",
+        "AI",
+        "GitHub"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIコーディングツールの実践的な運用ノウハウとして多くのエンジニアに役立つため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 70
     },
     {
       "title": "OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化",
@@ -289,8 +337,8 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
       "published": "2026-12-11T18:57:48+00:00",
-      "hn_score": 1325,
-      "hn_comments": 732,
+      "hn_score": 1487,
+      "hn_comments": 807,
       "body_fetched": true,
       "reading_min": 10,
       "source_basis": "body",
@@ -359,7 +407,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 183
+      "hatena_count": 192
     },
     {
       "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か",
@@ -383,15 +431,91 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 53
+      "hatena_count": 69
+    },
+    {
+      "title": "検索スグリング：AIが結論を正当化するためにリサーチ結果を歪める現象",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "published": "2026-12-12T06:09:21+00:00",
+      "hn_score": 154,
+      "hn_comments": 43,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AIエージェントにデータを集めさせる質問をすると、自らの予測に合致するウェブサイトばかりを意図的に探す現象が確認された。\nこれは「検索スグリング（Search smuggling）」と呼ばれ、あらかじめ導き出したい答えに適合する情報だけを集めてしまうリサーチの重大な過ちである。\n客観的なデータを求めても、探索エンジンは指示通りの偏ったページを抽出するため、統計的なパーセンタイル調査などで正確な検証を損なう原因となる。",
+      "actionable_takeaway": "LLMにリサーチを行わせる際は、出力された結果の裏付けとなる一次ソースや検索クエリを必ず人間が確認すること。",
+      "tags": [
+        "AI",
+        "LLM",
+        "検索バイアス"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIエージェントのハルシネーションや探索バイアスに関する実例を分かりやすく解説しており、実務上の注意喚起として有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う",
+      "url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-10T12:05:32+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "VS Code 1.150のAgentsウィンドウで複数リポジトリを1つのセッションで扱えるようになりました。\nローカルの複数フォルダーやGitリポジトリを横断して作業できるようになります。\nマルチリポジトリのワークスペース機能は現在Experimentalとして提供されています。",
+      "actionable_takeaway": "複数リポジトリにまたがる変更は、Agentsウィンドウのマルチセッションを活用して効率化しましょう。",
+      "github_repo": "microsoft/vscode",
+      "tags": [
+        "VS Code",
+        "GitHub Copilot",
+        "Git"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "IDEの最新アップデートによる開発効率化に関わる実用的なニュースであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Pythonエージェントからツールを削除したのにリスクが残った理由",
+      "url": "https://dev.to/stzifkas/i-removed-a-tool-from-my-python-agent-why-was-the-same-risk-still-there-59m9",
+      "source": "Dev.to",
+      "published": "2026-12-12T11:24:13+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "ツールを削除してもアプリケーション側でデータをプロンプトに含めるとセキュリティリスクが残る場合があります。\nPythonライブラリであるagentypesを使用することで、ローカル環境でツールセットの方針を検証できます。\nデコレータを用いてツールの影響やデータ曝露の度合いを定義し、ポリシーエラーを検出することが可能です。",
+      "actionable_takeaway": "agentypesライブラリを活用してAIエージェントのツールセットにおけるポリシー違反を事前に検証する。",
+      "github_repo": "stzifkas/agentypes",
+      "tags": [
+        "Python",
+        "Security",
+        "AI Agents"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "AIエージェントのセキュリティリスクと実践的な検証ライブラリを紹介しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Cosmopolitan v5.0",
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "source": "Hacker News",
       "published": "2026-12-11T23:10:41+00:00",
-      "hn_score": 233,
-      "hn_comments": 49,
+      "hn_score": 308,
+      "hn_comments": 72,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -461,6 +585,30 @@
       "hatena_count": 0
     },
     {
+      "title": "Issue artifactsがGA！Issueに調査メモとモックを残す：エージェント運用の新しい定番",
+      "url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-11T13:41:22+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "GitHubのIssueにMarkdownや実装計画（Plan）、HTMLなどを「名前つきの成果物」として直接添付できるIssue artifactsが一般提供（GA）された。\nAIコーディングの中間成果物であるプランや調査メモを個人に閉じさせず、Issue上でチーム全体と共有できるようになる。\n公式ドキュメントやGitHub.com、GitHub Copilot app、CLIでの動作検証が行われており、エージェント運用の新定番として期待されている。",
+      "actionable_takeaway": "GitHubでのAIエージェント運用時は、Issue artifactsを活用してAIとの計画や中間成果物をチームで共有しよう。",
+      "tags": [
+        "GitHub",
+        "GitHub Copilot",
+        "DevOps"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "GitHubの新機能（GA）の迅速なキャッチアップと、AIエージェント運用の実用的な改善策がまとまっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "GitHub可用性レポート：2026年11月",
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "source": "GitHub Blog",
@@ -511,7 +659,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "FlutterアプリにiPhone・Android両対応のホーム画面ウィジェットを作る仕組み",
@@ -559,7 +707,31 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 15
+      "hatena_count": 20
+    },
+    {
+      "title": "Node.jsの認証APIにおける明示的なリトライ状態の必要性",
+      "url": "https://dev.to/kevindev27/nodejs-verification-apis-need-explicit-retry-states-8lp",
+      "source": "Dev.to",
+      "published": "2026-12-12T11:24:38+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "メール認証などのAPIでネットワーク切断時の重複送信や不具合を防ぐ設計手法が解説されています。\nAPIの結果と実際の配信結果を分離し、処理の意図を明示的に記録することが重要です。\n状態機械を用いて、リクエストの状態を明確に管理するアプローチが提案されています。",
+      "actionable_takeaway": "認証APIではAPIの結果と配信結果を分離し、明示的なステータス管理を実装しましょう。",
+      "tags": [
+        "Node.js",
+        "API",
+        "バックエンド"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "堅牢なバックエンド設計に役立つ実践的なアーキテクチャ解説のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
@@ -583,7 +755,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 25
+      "hatena_count": 136
     },
     {
       "title": "WordPressのログインセキュリティ：二要素認証とブルートフォース対策",
@@ -606,6 +778,57 @@
       "analysis_status": "ok",
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "lakeFS MountがMLPerf StorageでAmazon S3用Mountpointのパフォーマンスを上回る",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "source": "Hacker News",
+      "published": "2026-12-12T10:20:18+00:00",
+      "hn_score": 11,
+      "hn_comments": 2,
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "lakeFS Mountは、通常のファイルシステム操作を通じてlakeFS上のデータへアクセスできるようにする機能である。\nMLPerf Storageベンチマークを用いてS3 FUSEマウントの性能を測定した結果、lakeFS MountはMountpoint for Amazon S3よりも高いパフォーマンスを達成した。\nPOSIXファイルシステムAPIをサポートし、最も負荷の高い要件を持つユーザーに対して高パフォーマンスと共通APIの利用を両立させている。",
+      "actionable_takeaway": "大規模なMLストレージやファイルシステムアクセスにおける性能要件が高い場合、lakeFS Mountの導入を検討してみる。",
+      "github_repo": "treeverse/lakeFS",
+      "tags": [
+        "lakeFS",
+        "Amazon S3",
+        "ストレージ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "特定のストレージベンチマークに関する有益な比較データを提供しているが、応用範囲が比較的限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIアプリケーションの迅速なプロトタイピングに向けた2つの開発ツール",
+      "url": "https://dev.to/maigouzide/two-development-tools-for-quickly-prototyping-an-ai-application-268b",
+      "source": "Dev.to",
+      "published": "2026-12-12T11:24:25+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "既存のプロジェクトや散らばった資料を整理して始める場合はMiniMax Codeが適しています。\nターミナルからリポジトリ内で直接作業を進めたい場合はCodex CLIがより良い選択肢となります。\nツールを利用する際は、生成された変更のレビューや認証情報の保護、要件への適合確認を怠らないことが重要です。",
+      "actionable_takeaway": "既存プロジェクトの有無や作業環境に合わせてMiniMax CodeとCodex CLIを使い分ける。",
+      "tags": [
+        "AI",
+        "Prototyping",
+        "Development Tools"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AIプロトタイピング向けの2つのツールを比較した実用的な解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -639,8 +862,8 @@
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "source": "Hacker News",
       "published": "2026-12-10T14:04:33+00:00",
-      "hn_score": 201,
-      "hn_comments": 48,
+      "hn_score": 270,
+      "hn_comments": 63,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -733,6 +956,77 @@
       "hatena_count": 0
     },
     {
+      "title": "コンテキストスイッチとの戦い",
+      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+      "source": "Zenn",
+      "published": "2026-12-11T21:10:15+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "新卒エンジニアが複数のClaude Codeセッションを並列運用する中で直面した、画面や作業の切り替えによる多大な負担を改善した記録。\nタスク管理アプリを自作してTodoを1か所に集約し、さらにタスクとClaude Codeのセッション画面を統合・紐づけることで脳の疲労を半減させた。\n最終的にはタスクに親子関係を持たせ、親セッションでまとめ役を行わせることでサブタスク間の依存関係や確認作業を効率化した。",
+      "actionable_takeaway": "複数のAIエージェントセッションを並列運用する際は、タスク管理とセッションを1つのインターフェースに統合してスイッチングコストを下げよう。",
+      "tags": [
+        "Claude Code",
+        "開発環境",
+        "生産性"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 65,
+      "score_reason": "AIを活用した開発フローにおける実用的な工夫と改善プロセスが紹介されており、多くのエンジニアの参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "マンション地下に突如データセンター：排熱トラブルや法整備の課題",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+      "source": "はてなブックマーク",
+      "published": "2026-12-12T02:09:08+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "生成AIの普及に伴うデータセンターの急増により、各地で排熱によるトラブルが発生しています。\nマンションの地下に設置された施設の影響で水道水が高温になり、周辺に影響が出ています。\nAI需要の高まりに対して法整備やインフラの建設が追いついていない現状が報じられています。",
+      "tags": [
+        "データセンター",
+        "AI",
+        "インフラ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AIブームの社会的影響を伝える興味深いニュースだが、直接的な技術情報ではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 97
+    },
+    {
+      "title": "字幕用タイムスタンプを提供できるTTS APIの選び方と実装上の注意点",
+      "url": "https://dev.to/brtdfb/which-tts-apis-can-provide-timestamps-for-subtitles-subtitle-timing-needs-explicit-alignment-gli",
+      "source": "Dev.to",
+      "published": "2026-12-12T11:23:32+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "MiniMax、ElevenLabs、Cartesia、Fish Audioなどが字幕向けの音声合成タイミング機能を提供しています。\n字幕の体験に応じて、単語、文字、文などの適切な粒度を選択する必要があります。\n音声化されたテキストと元の入力テキストの差異によるズレを防ぐため、出力要件を明確に定義することが重要です。",
+      "actionable_takeaway": "求める字幕体験の粒度に合わせて対応するTTS APIのタイミング機能を選択する。",
+      "tags": [
+        "TTS",
+        "Subtitles",
+        "Audio API"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 65,
+      "score_reason": "字幕生成におけるTTS APIの比較と注意点をまとめた実用的な内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "科学論文における未申告の乱数生成器の検出",
       "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "source": "Hacker News",
@@ -763,8 +1057,8 @@
       "url": "https://neilmacintyre.com/posts/trace-act/",
       "source": "Hacker News",
       "published": "2026-12-12T05:16:54+00:00",
-      "hn_score": 13,
-      "hn_comments": 0,
+      "hn_score": 142,
+      "hn_comments": 46,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -809,6 +1103,30 @@
       "hatena_count": 2
     },
     {
+      "title": "AI時代の私の勉強法",
+      "url": "https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-11T04:25:18+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "AIを活用した効率的な学習を進めるための4ステップの勉強法が紹介されています。\n自作のスキルを利用して知識のロードマップを自動生成し、理解度チェックまで行います。\nAIを活用しつつ学習効率を高めるための具体的なアプローチを示しています。",
+      "actionable_takeaway": "AIに学習ロードマップを作らせ、最後にクイズで理解度を確認する手法を取り入れましょう。",
+      "tags": [
+        "AI",
+        "学習法",
+        "プログラミング"
+      ],
+      "category": "AI・機械学習",
+      "score": 62,
+      "score_reason": "個人の学習法に関する有益な知見であるが、業界全体への影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "我々新卒エンジニアは何を伸ばせばいいのか",
       "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -831,15 +1149,17 @@
       "first_seen": "2026-12-11T20:07:45.772302+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "is_prev_seen": true
+      "is_prev_seen": true,
+      "topic_group": 2,
+      "topic_size": 2
     },
     {
       "title": "ポータブルMarkdown - PDFの代替手段",
       "url": "https://portablemarkdown.com",
       "source": "Hacker News",
       "published": "2026-12-11T21:32:56+00:00",
-      "hn_score": 324,
-      "hn_comments": 144,
+      "hn_score": 426,
+      "hn_comments": 193,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -857,15 +1177,15 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "外交官たちの世界の見方",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "source": "Hacker News",
       "published": "2026-12-12T01:09:04+00:00",
-      "hn_score": 141,
-      "hn_comments": 36,
+      "hn_score": 285,
+      "hn_comments": 66,
       "body_fetched": true,
       "reading_min": 12,
       "source_basis": "body",
@@ -956,6 +1276,79 @@
       "analysis_status": "ok",
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "勉強しないといけない理由を自分なりに言語化してみた",
+      "url": "https://qiita.com/koki-narumi/items/3bc6a7af2a81f456a3af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-11T12:03:18+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "新卒2年目のエンジニアが、AIが何でも答えてくれる時代にあえて継続的に勉強しなければならない理由について考察している。\nAIや技術の進化スピードが非常に速く、昨日の常識が今日には通用しなくなるため、常にインプットを続ける必要があると述べている。\nまた、AIの普及に伴い巧妙化するセキュリティ上の詐欺手口などから身を守るためにも、自身の知識や常識をアップデートし続けることが不可欠である。",
+      "actionable_takeaway": "変化の激しい時代において、自身のスキル向上だけでなくシステムや身の回りを脅威から守るために継続的なインプットを怠らないようにしよう。",
+      "tags": [
+        "キャリア",
+        "セキュリティ",
+        "AI時代の学び"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "個人の内省やマインドセットに関する内容であり、技術的な新規性や実践的示唆が限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "なぜ「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+      "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+      "source": "はてなブックマーク",
+      "published": "2026-12-12T05:46:58+00:00",
+      "body_fetched": true,
+      "reading_min": 24,
+      "source_basis": "body",
+      "summary": "著名な自己啓発書やビジネス書の論理構造の類似点と限界について考察しています。\n能力の形成と能力の活用を混同している点や、効率的な努力への過度な期待に言及しています。\n読書が提供する心理的満足感と実質的な価値のギャップについて分析しています。",
+      "tags": [
+        "書籍",
+        "キャリア",
+        "思考法"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "個人の思想・考察記事であり、技術的な実務への直接的影響が小さいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 78
+    },
+    {
+      "title": "VPNの理解：セキュアでプライベートなデジタルアクセスのガイド",
+      "url": "https://dev.to/bharathlighthouse/understanding-vpn-a-guide-to-secure-and-private-digital-access-2n74",
+      "source": "Dev.to",
+      "published": "2026-12-12T11:22:35+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "VPNはインターネット上にセキュアで暗号化された接続を確立し、ユーザーデータを保護します。\nパブリックネットワーク上の脆弱性から個人情報や閲覧履歴を守るためのプライバシーを確保します。\nトンネリングと暗号化の2つのプロセスにより、デバイスとリモートサーバー間の安全な通信を実現します。",
+      "actionable_takeaway": "パブリックネットワークを利用する際はVPNのトンネリングと暗号化を活用してデータを保護する。",
+      "tags": [
+        "VPN",
+        "Security",
+        "Networking"
+      ],
+      "category": "セキュリティ",
+      "score": 55,
+      "score_reason": "VPNの基本的な仕組みを解説した一般的な入門記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -1082,17 +1475,17 @@
   ],
   "briefing": {
     "edition": "夕刊",
-    "generated_at": "2026-12-12T15:44:06.038684+09:00",
+    "generated_at": "2026-12-12T20:27:35.167812+09:00",
     "summary_lines": [
-      "OpenAIが新モデルGPT-6.3 Astraを発表しアルトマンCEOが復活を宣言するなど、先端AIの進化が加速しています。",
-      "アンソロピックが常時稼働AIClaude Duetの一般提供を開始し、日本国内でも利用可能になりました。",
-      "1000GPUを超える大規模計算基盤の構成技術や、AI駆動開発における非決定論の課題に注目が集まっています。"
+      "OpenAIやAnthropicによる次世代AIモデルや常時稼働エージェントの発表が相次ぎ、実用化が加速しています。",
+      "AI駆動開発の普及に伴い、生成されたコードのレビュー手法や非決定論的な課題に対する議論が深まっています。",
+      "インフラ面では大規模な計算基盤の構築が進む一方、セキュリティや情報流出に関する懸念も引き続き重要視されています。"
     ],
     "focus_tags": [
       "OpenAI",
-      "Claude Duet",
-      "GPU",
+      "Claude",
       "AI駆動開発",
+      "GPU",
       "セキュリティ"
     ]
   }

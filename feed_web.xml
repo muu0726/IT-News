@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:44:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:28:05 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -35,6 +35,13 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
+      <title>VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う</title>
+      <link>https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] VS Code 1.150のAgentsウィンドウで複数リポジトリを1つのセッションで扱えるようになりました。 / ローカルの複数フォルダーやGitリポジトリを横断して作業できるようになります。 / マルチリポジトリのワークスペース機能は現在Experimentalとして提供されています。 [実務示唆: 複数リポジトリにまたがる変更は、Agentsウィンドウのマルチセッションを活用して効率化しましょう。] [GitHub: microsoft/vscode] (Source: Qiita)</description>
+      <pubDate>Thu, 10 Dec 2026 12:05:32 +0000</pubDate>
+    </item>
+    <item>
       <title>ポスト量子マーチャント・ボルトがArcメインネットで稼働開始：その仕組みと保護されない範囲</title>
       <link>https://dev.to/axivpay/our-post-quantum-merchant-vault-is-live-on-arc-mainnet-how-it-works-and-what-it-does-not-protect-2f3h</link>
       <guid isPermaLink="false">https://dev.to/axivpay/our-post-quantum-merchant-vault-is-live-on-arc-mainnet-how-it-works-and-what-it-does-not-protect-2f3h</guid>
@@ -42,11 +49,32 @@
       <pubDate>Sat, 12 Dec 2026 06:38:44 +0000</pubDate>
     </item>
     <item>
+      <title>Issue artifactsがGA！Issueに調査メモとモックを残す：エージェント運用の新しい定番</title>
+      <link>https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 72] GitHubのIssueにMarkdownや実装計画（Plan）、HTMLなどを「名前つきの成果物」として直接添付できるIssue artifactsが一般提供（GA）された。 / AIコーディングの中間成果物であるプランや調査メモを個人に閉じさせず、Issue上でチーム全体と共有できるようになる。 / 公式ドキュメントやGitHub.com、GitHub Copilot app、CLIでの動作検証が行われており、エージェント運用の新定番として期待されている。 [実務示唆: GitHubでのAIエージェント運用時は、Issue artifactsを活用してAIとの計画や中間成果物をチームで共有しよう。] (Source: Qiita)</description>
+      <pubDate>Fri, 11 Dec 2026 13:41:22 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHub可用性レポート：2026年11月</title>
       <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
       <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
       <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Node.jsの認証APIにおける明示的なリトライ状態の必要性</title>
+      <link>https://dev.to/kevindev27/nodejs-verification-apis-need-explicit-retry-states-8lp</link>
+      <guid isPermaLink="false">https://dev.to/kevindev27/nodejs-verification-apis-need-explicit-retry-states-8lp</guid>
+      <description>[Score: 70] メール認証などのAPIでネットワーク切断時の重複送信や不具合を防ぐ設計手法が解説されています。 / APIの結果と実際の配信結果を分離し、処理の意図を明示的に記録することが重要です。 / 状態機械を用いて、リクエストの状態を明確に管理するアプローチが提案されています。 [実務示唆: 認証APIではAPIの結果と配信結果を分離し、明示的なステータス管理を実装しましょう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 11:24:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>lakeFS MountがMLPerf StorageでAmazon S3用Mountpointのパフォーマンスを上回る</title>
+      <link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link>
+      <guid isPermaLink="false">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</guid>
+      <description>[Score: 68] lakeFS Mountは、通常のファイルシステム操作を通じてlakeFS上のデータへアクセスできるようにする機能である。 / MLPerf Storageベンチマークを用いてS3 FUSEマウントの性能を測定した結果、lakeFS MountはMountpoint for Amazon S3よりも高いパフォーマンスを達成した。 / POSIXファイルシステムAPIをサポートし、最も負荷の高い要件を持つユーザーに対して高パフォーマンスと共通APIの利用を両立させている。 [実務示唆: 大規模なMLストレージやファイルシステムアクセスにおける性能要件が高い場合、lakeFS Mountの導入を検討してみる。] [GitHub: treeverse/lakeFS] (Source: Hacker News)</description>
+      <pubDate>Sat, 12 Dec 2026 10:20:18 +0000</pubDate>
     </item>
     <item>
       <title>Gemini活用で自動テストの事前準備を効率化するWebアプリを作ってみた</title>
@@ -61,6 +89,20 @@
       <guid isPermaLink="false">https://dev.to/worldwide_interpreter/localising-your-app-for-australias-multilingual-users-a-practical-checklist-1kb9</guid>
       <description>[Score: 65] オーストラリア市場向けアプリの多言語対応における実践的なチェックリストを提示しています。 / リソースファイルの分離、プレースホルダーの使用、ロケールに応じたフォーマットなどを解説しています。 / UIレイアウトの考慮やアクセシビリティの確保といった開発上の重要ポイントを網羅しています。 [実務示唆: アプリ開発の初期段階から文字列を外部化し、ロケール対応APIを活用して多言語化を実装しましょう。] (Source: Dev.to)</description>
       <pubDate>Sat, 12 Dec 2026 06:38:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>コンテキストスイッチとの戦い</title>
+      <link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
+      <guid isPermaLink="false">https://zenn.dev/s_yoshida/articles/context-switch-battle</guid>
+      <description>[Score: 65] 新卒エンジニアが複数のClaude Codeセッションを並列運用する中で直面した、画面や作業の切り替えによる多大な負担を改善した記録。 / タスク管理アプリを自作してTodoを1か所に集約し、さらにタスクとClaude Codeのセッション画面を統合・紐づけることで脳の疲労を半減させた。 / 最終的にはタスクに親子関係を持たせ、親セッションでまとめ役を行わせることでサブタスク間の依存関係や確認作業を効率化した。 [実務示唆: 複数のAIエージェントセッションを並列運用する際は、タスク管理とセッションを1つのインターフェースに統合してスイッチングコストを下げよう。] (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 21:10:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>字幕用タイムスタンプを提供できるTTS APIの選び方と実装上の注意点</title>
+      <link>https://dev.to/brtdfb/which-tts-apis-can-provide-timestamps-for-subtitles-subtitle-timing-needs-explicit-alignment-gli</link>
+      <guid isPermaLink="false">https://dev.to/brtdfb/which-tts-apis-can-provide-timestamps-for-subtitles-subtitle-timing-needs-explicit-alignment-gli</guid>
+      <description>[Score: 65] MiniMax、ElevenLabs、Cartesia、Fish Audioなどが字幕向けの音声合成タイミング機能を提供しています。 / 字幕の体験に応じて、単語、文字、文などの適切な粒度を選択する必要があります。 / 音声化されたテキストと元の入力テキストの差異によるズレを防ぐため、出力要件を明確に定義することが重要です。 [実務示唆: 求める字幕体験の粒度に合わせて対応するTTS APIのタイミング機能を選択する。] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 11:23:32 +0000</pubDate>
     </item>
     <item>
       <title>ポータブルMarkdown - PDFの代替手段</title>

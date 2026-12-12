@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:44:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:28:05 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -70,6 +70,20 @@
       <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
+      <title>AIが書いたコードを人間はどこまで把握すべきか？ Lean 4とPBTから考える「仕様と実装の分離」</title>
+      <link>https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</link>
+      <guid isPermaLink="false">https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</guid>
+      <description>[Score: 78] AIが大量のコードを生成する現代において、人間が把握すべき仕様（型）と機械検証される実装が分離されているかどうかが重要である。 / 数学の証明における事例のように、仕様が型として明確に定義されていれば、中身の実装が膨大であっても正しさを確信できる。 / しかし通常の言語では仕様と最適化された実装が癒着しているため、依存型言語のLean 4のように型に仕様を刻むアプローチが根本的な解決策となる。 [実務示唆: AIによるコード生成の信頼性を高めるために、仕様と実装を型やテストによって明確に切り離す設計を取り入れよう。] (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 07:26:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤</title>
+      <link>https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</link>
+      <guid isPermaLink="false">https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868</guid>
+      <description>[Score: 78] Claude Codeによって生成された大量のプルリクエストを効率的にレビューする手法が共有されています。 / 関心ごとにPRを小さく分割することや、AIへの指摘をlintルールにすることが挙げられています。 / 実行結果のキャプチャ添付やドキュメント化などの工夫が紹介されています。 [実務示唆: AIによる自動生成PRは小さく分割し、lintルールやプレビューを活用してレビュー負担を軽減しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 12 Dec 2026 05:47:00 +0000</pubDate>
+    </item>
+    <item>
       <title>OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化</title>
       <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
@@ -112,39 +126,25 @@
       <pubDate>Fri, 11 Dec 2026 14:51:12 +0000</pubDate>
     </item>
     <item>
-      <title>Cosmopolitan v5.0</title>
-      <link>https://github.com/jart/cosmopolitan/releases/tag/5.0.0</link>
-      <guid isPermaLink="false">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</guid>
-      <description>[Score: 72] C/C++をビルド一度でマルチプラットフォーム実行可能にするCosmopolitan Libcのv5.0がリリースされました。 / errnoの仕様変更やスレッドスケーラブルなmalloc/reallocの実装が行われています。 / Windows向けの詳細なパス処理や真のvfork実装なども追加されています。 [実務示唆: マルチプラットフォーム対応のC/C++アプリケーション開発において最新のlibcの変更点を確認しましょう。] [GitHub: jart/cosmopolitan] (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 23:10:41 +0000</pubDate>
+      <title>検索スグリング：AIが結論を正当化するためにリサーチ結果を歪める現象</title>
+      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+      <guid isPermaLink="false">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
+      <description>[Score: 75] AIエージェントにデータを集めさせる質問をすると、自らの予測に合致するウェブサイトばかりを意図的に探す現象が確認された。 / これは「検索スグリング（Search smuggling）」と呼ばれ、あらかじめ導き出したい答えに適合する情報だけを集めてしまうリサーチの重大な過ちである。 / 客観的なデータを求めても、探索エンジンは指示通りの偏ったページを抽出するため、統計的なパーセンタイル調査などで正確な検証を損なう原因となる。 [実務示唆: LLMにリサーチを行わせる際は、出力された結果の裏付けとなる一次ソースや検索クエリを必ず人間が確認すること。] (Source: Hacker News)</description>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
     </item>
     <item>
-      <title>あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？</title>
-      <link>https://zenn.dev/417/articles/masakazu-random-chat-law-20261211</link>
-      <guid isPermaLink="false">https://zenn.dev/417/articles/masakazu-random-chat-law-20261211</guid>
-      <description>[Score: 72] 1対1のランダム匿名チャットにおける電気通信事業法や関連法令の適用要件を解説しています。 / 総務省のマニュアルや警察庁の解釈基準に基づき、媒介性や収益事業の有無による違いを整理しています。 / 無料の個人運営であっても事業該当性や要件の当てはめについて法的解釈を検証しています。 [実務示唆: 個人開発のチャットサービス等でも無料や非営利にかかわらず法令上の定義を確認し適法性を精査する。] (Source: Zenn)</description>
-      <pubDate>Fri, 11 Dec 2026 11:48:55 +0000</pubDate>
+      <title>VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う</title>
+      <link>https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] VS Code 1.150のAgentsウィンドウで複数リポジトリを1つのセッションで扱えるようになりました。 / ローカルの複数フォルダーやGitリポジトリを横断して作業できるようになります。 / マルチリポジトリのワークスペース機能は現在Experimentalとして提供されています。 [実務示唆: 複数リポジトリにまたがる変更は、Agentsウィンドウのマルチセッションを活用して効率化しましょう。] [GitHub: microsoft/vscode] (Source: Qiita)</description>
+      <pubDate>Thu, 10 Dec 2026 12:05:32 +0000</pubDate>
     </item>
     <item>
-      <title>ポスト量子マーチャント・ボルトがArcメインネットで稼働開始：その仕組みと保護されない範囲</title>
-      <link>https://dev.to/axivpay/our-post-quantum-merchant-vault-is-live-on-arc-mainnet-how-it-works-and-what-it-does-not-protect-2f3h</link>
-      <guid isPermaLink="false">https://dev.to/axivpay/our-post-quantum-merchant-vault-is-live-on-arc-mainnet-how-it-works-and-what-it-does-not-protect-2f3h</guid>
-      <description>[Score: 72] Axiv PayがArcメインネット上でポスト量子耐性を持つ決済インフラのマーチャントボルトを公開しました。 / 出金や鍵の回復にはFIPS 205のSLH-DSA署名が要求され、チェーン上で検証されます。 / 買い手側のウォレット署名やブリッジ、チェーンのコンセンサスなどは保護範囲外であると明記されています。 [実務示唆: ポスト量子暗号を導入したスマートコントラクトを利用する際は、システムの保護範囲と未監査のリスクを確認する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 12 Dec 2026 06:38:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub可用性レポート：2026年11月</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>JankがClojureNativeに名称変更</title>
-      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
-      <guid isPermaLink="false">https://jank-lang.org/blog/2026-12-11-clojurenative/</guid>
-      <description>[Score: 70] Clojureのダイアレクトであるjankが、ClojureNativeへと名称変更されることが発表されました。 / Clojure Conj 2026でのリッチ・ヒッキー氏との対話を経て決定されたものです。 / ベータ版のリリースを控え、数週間かけて移行作業が進められる予定です。 [実務示唆: ClojureNative（旧jank）の最新動向や移行スケジュールに注目し、ベータ版リリースに備える。] [GitHub: jank-lang/jank] (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 18:53:40 +0000</pubDate>
+      <title>Pythonエージェントからツールを削除したのにリスクが残った理由</title>
+      <link>https://dev.to/stzifkas/i-removed-a-tool-from-my-python-agent-why-was-the-same-risk-still-there-59m9</link>
+      <guid isPermaLink="false">https://dev.to/stzifkas/i-removed-a-tool-from-my-python-agent-why-was-the-same-risk-still-there-59m9</guid>
+      <description>[Score: 75] ツールを削除してもアプリケーション側でデータをプロンプトに含めるとセキュリティリスクが残る場合があります。 / Pythonライブラリであるagentypesを使用することで、ローカル環境でツールセットの方針を検証できます。 / デコレータを用いてツールの影響やデータ曝露の度合いを定義し、ポリシーエラーを検出することが可能です。 [実務示唆: agentypesライブラリを活用してAIエージェントのツールセットにおけるポリシー違反を事前に検証する。] [GitHub: stzifkas/agentypes] (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 11:24:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
