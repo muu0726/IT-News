@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T14:21:57.381721+09:00",
-  "total_count": 37,
-  "success_count": 37,
+  "generated_at": "2026-12-13T18:16:51.042666+09:00",
+  "total_count": 52,
+  "success_count": 52,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -28,7 +28,7 @@
       "new_at": "2026-12-07T06:45:17.547898+09:00",
       "first_seen": "2026-12-07T06:45:17.547898+09:00",
       "is_hot": true,
-      "hatena_count": 70,
+      "hatena_count": 71,
       "is_prev_seen": true
     },
     {
@@ -78,7 +78,7 @@
       "new_at": "2026-12-09T09:17:10.909007+09:00",
       "first_seen": "2026-12-09T09:17:10.909007+09:00",
       "is_hot": false,
-      "hatena_count": 44,
+      "hatena_count": 46,
       "is_prev_seen": true
     },
     {
@@ -106,6 +106,30 @@
       "is_hot": false,
       "hatena_count": 77,
       "is_prev_seen": true
+    },
+    {
+      "title": "AIコーディングエージェントのルール、SKILL.mdワークフロー、MCP設定の構造化",
+      "url": "https://dev.to/gussform/structuring-ai-coding-agent-rules-skillmd-workflows-mcp-configs-billguard-stripe-billing-3f5",
+      "source": "Dev.to",
+      "published": "2026-12-13T09:06:32+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "単一の巨大なルールファイルによるコンテキストの肥大化を防ぎ、指示を効率的に分割・管理する手法を解説しています。\nYAMLフロントマット付きのモジュール型SKILL.mdや具体的な検証ゲートを活用したエージェントの制御方法を紹介しています。\nStripe Billingの連携を例に、クロスIDEに対応したセキュアなルールレイアウトとMCP設定の構築手順を示しています。",
+      "actionable_takeaway": "AIコーディングエージェントへの指示は単一ファイルに詰め込まず、SKILL.mdなどのモジュール形式に分割してコンテキスト効率と遵守率を向上させましょう。",
+      "tags": [
+        "AI",
+        "開発ツール",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "AIコーディングアシスタントの実用的な運用パターンと最新のワークフロー設計を深く提示しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
@@ -137,7 +161,7 @@
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
       "source": "Zenn",
-      "published": "2026-12-11T06:09:51+00:00",
+      "published": "2026-12-12T03:12:57+00:00",
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -155,7 +179,7 @@
       "new_at": "2026-12-12T15:44:06.038684+09:00",
       "first_seen": "2026-12-12T15:44:06.038684+09:00",
       "is_hot": true,
-      "hatena_count": 88,
+      "hatena_count": 119,
       "is_prev_seen": true
     },
     {
@@ -209,6 +233,30 @@
       "hatena_count": 0
     },
     {
+      "title": "PQC 移行の難しさと自前で持たない暗号化",
+      "url": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-11T01:25:42+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "量子コンピュータの実現を見据え、耐量子暗号（PQC）への移行が前倒しで求められる時代に突入しています。\n鍵交換をML-KEMに、署名をML-DSAに置き換える必要がありますが、暗号化が使われている箇所をすべて棚卸しすることは非常に困難です。\n通信系やデータ系、ファームウェアなど、広範なユースケースにおける移行の課題と現実的な対策について解説しています。",
+      "actionable_takeaway": "システム全体で暗号化が使われている箇所を早期に棚卸しし、PQC移行に向けたロードマップの策定を開始しましょう。",
+      "tags": [
+        "セキュリティ",
+        "暗号技術",
+        "PQC"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "セキュリティエンジニアやアーキテクトにとって直面する重要な移行課題をタイムリーに扱っているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 49
+    },
+    {
       "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに",
       "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
       "source": "Publickey",
@@ -258,6 +306,30 @@
       "is_hot": false,
       "hatena_count": 2,
       "is_prev_seen": true
+    },
+    {
+      "title": "SwiftUIの状態管理に関する面接の質問：@State、@Observable、@Environment",
+      "url": "https://dev.to/sachin6174/swiftui-state-management-interview-questions-state-observable-and-environment-1hhm",
+      "source": "Dev.to",
+      "published": "2026-12-13T09:06:49+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "SwiftUIにおけるプロパティラッパーや最新の@Observableモデル層、環境値の流れについて解説しています。\n@StateObjectと@ObservedObjectの違いや、それぞれの適切な所有権の持たせ方について具体例を交えて説明しています。\n不適切なプロパティラッパーの使用によってビューが再描画されるバグを防ぐための実践的な知識を提供しています。",
+      "actionable_takeaway": "ビューの所有権を持つ側では@State（または@StateObject）を使用し、外部から渡す場合は@ObservedObjectを正しく使い分けましょう。",
+      "tags": [
+        "SwiftUI",
+        "iOS",
+        "Swift"
+      ],
+      "category": "モバイル",
+      "score": 78,
+      "score_reason": "SwiftUI開発における典型的な落とし穴とモダンな状態管理を明確に解説しており実用性が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
@@ -410,6 +482,30 @@
       "hatena_count": 0
     },
     {
+      "title": "iOSシステム設計面接の回答方法と実例解説",
+      "url": "https://dev.to/sachin6174/ios-system-design-interview-how-to-answer-with-a-worked-example-k7a",
+      "source": "Dev.to",
+      "published": "2026-12-13T09:07:07+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "モバイルシステムの設計に関する面接問題に対する6つのステップからなるフレームワークを解説しています。\n要件の明確化やAPI・データモデルの定義、レイヤーの分割、エンドツーエンドのフロー確認が含まれます。\n一時停止や再開機能を持つファイルダウンローダーを具体例として、難所やトレードオフの議論方法を示しています。",
+      "actionable_takeaway": "モバイル設計面接では、まず要件定義とAPIモデルを固めた上で、レイヤー分割やオフライン対応などの難所を自発的に説明できるようにしましょう。",
+      "tags": [
+        "iOS",
+        "システム設計",
+        "キャリア"
+      ],
+      "category": "モバイル",
+      "score": 75,
+      "score_reason": "モバイルエンジニアの設計力向上や面接対策として非常に実践的で質の高い解説が含まれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Issue artifactsがGA！Issueに調査メモとモックを残す：エージェント運用の新しい定番",
       "url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -482,15 +578,65 @@
       "new_at": "2026-12-13T14:21:57.381721+09:00",
       "first_seen": "2026-12-13T14:21:57.381721+09:00",
       "is_hot": false,
-      "hatena_count": 62
+      "hatena_count": 78
+    },
+    {
+      "title": "eBPFとDWARFでPostgreSQL本番ビルドをトレースする",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "source": "Hacker News",
+      "published": "2026-12-13T08:54:24+00:00",
+      "hn_score": 3,
+      "hn_comments": 0,
+      "body_fetched": true,
+      "reading_min": 50,
+      "source_basis": "body",
+      "summary": "eBPFを用いたPostgreSQLのトレースは、デバッグビルドが必要だったが、DWARF情報で本番ビルドも可能に。\npg-lock-tracerは実行時のロック活動をリアルタイムで可視化できる。\n手法は他のユーザー空間プログラムにも応用できる。",
+      "actionable_takeaway": "eBPFとDWARFを組み合わせることで、最適化された本番ビルドのPostgreSQLをトレースでき、運用中のデバッグが容易になる。",
+      "tags": [
+        "PostgreSQL",
+        "eBPF",
+        "DWARF"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "本番環境でのデバッグ手法を提供し、エンジニアの実務に直接影響を与えるため、上位のスコアに位置付けた。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Swift Concurrency Interview Questions: async/await, Actors and Sendable",
+      "url": "https://dev.to/sachin6174/swift-concurrency-interview-questions-asyncawait-actors-and-sendable-1kp7",
+      "source": "Dev.to",
+      "published": "2026-12-13T09:06:17+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Swift 6ではawaitはスレッドをブロックせず、継続を保存して別スレッドで再開する。\nActorは可変状態をシリアライズし、同時実行を防止するが、再入可能で冗長な処理を防げない。\nSendableを満たすことで、データ競合を回避しつつ安全に並列処理が可能になる。",
+      "actionable_takeaway": "Swift開発者はActorを活用し、Sendableプロトコルを実装してデータ競合を防ぎつつ並列処理を安全に行うべきです。",
+      "tags": [
+        "Swift",
+        "Concurrency",
+        "Actors"
+      ],
+      "category": "プログラミング言語",
+      "score": 70,
+      "score_reason": "実務に直接影響する重要な技術解説であり、通常記事の範囲内であるため65-79点に設定した。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "アルツハイマー研究で画像再利用が発覚",
       "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
       "published": "2026-12-12T21:44:48+00:00",
-      "hn_score": 426,
-      "hn_comments": 194,
+      "hn_score": 508,
+      "hn_comments": 232,
       "body_fetched": true,
       "reading_min": 25,
       "source_basis": "body",
@@ -515,8 +661,8 @@
       "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
       "published": "2026-12-12T22:48:46+00:00",
-      "hn_score": 273,
-      "hn_comments": 144,
+      "hn_score": 362,
+      "hn_comments": 184,
       "body_fetched": true,
       "reading_min": 12,
       "source_basis": "body",
@@ -542,8 +688,8 @@
       "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
       "source": "Hacker News",
       "published": "2026-12-13T04:34:55+00:00",
-      "hn_score": 12,
-      "hn_comments": 1,
+      "hn_score": 86,
+      "hn_comments": 5,
       "body_fetched": true,
       "reading_min": 5,
       "source_basis": "body",
@@ -639,6 +785,105 @@
       "hatena_count": 0
     },
     {
+      "title": "メモリ安全なCとC++、コンパイル時にチェック",
+      "url": "https://safe-c-project.github.io/",
+      "source": "Hacker News",
+      "published": "2026-12-13T05:21:47+00:00",
+      "hn_score": 116,
+      "hn_comments": 46,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Safe C++はC++のコンパイルで検証可能なサブセットを採用し、raw new/deleteやポインタ算術を排除する。\nRAIIやstd::spanなどの安全な構造をコンパイラが強制し、エラーごとに修正案を提示する。\nCIで静的チェックを実行し、既存のISO C++コードへの移行を段階的に行える。",
+      "actionable_takeaway": "既存C/C++プロジェクトにSafe C++を導入し、CIで静的チェックを実行すれば、未検証コードを安全な構造へ段階的に置き換えられる。",
+      "github_repo": "safe-c-project/safe-c",
+      "tags": [
+        "C++",
+        "静的解析",
+        "メモリ安全"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "中規模アップデートで実践的ノウハウを提供しているため、標準的な良記事に該当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "[CTI] 脅威インテリジェンスの教科書を読んだ",
+      "url": "https://zenn.dev/anri99103/articles/736d6a116beb52",
+      "source": "Zenn",
+      "published": "2026-12-12T14:11:11+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "『脅威インテリジェンスの教科書』を読んだ感想をまとめた記事。\nモデル・概念・フレームワークが詳細に扱われ、専門分野への導線が整っている点が評価されている。\n生成AI時代でも理論的に有用で、今後も参照したいと述べられている。",
+      "actionable_takeaway": "脅威インテリジェンスの概念を実務に活かすため、まずは本書のフレームワークをチーム内で共有し、実際のインシデント対応に適用してみる。",
+      "tags": [
+        "脅威インテリジェンス",
+        "セキュリティ",
+        "書籍レビュー"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "一般的な書籍レビューであり、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+      "source": "Zenn",
+      "published": "2026-12-11T12:45:19+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "Rustの所有権システムの利点と学習曲線・AI生成コードの脆弱性などの弱点を指摘し、Scala Nativeへの移行を論じた記事。\n2026年時点でのRustの課題（借用検査、asyncの断片化、unsafe由来のCVE）を列挙している。\nAI時代におけるRustの安全性の二面性についても触れている。",
+      "actionable_takeaway": "Rustを採用する際は、借用検査の学習コストとAI生成コードの安全性を考慮し、必要に応じてScala Nativeや他言語の併用を検討する。",
+      "tags": [
+        "Rust",
+        "Scala Native",
+        "AI生成コード"
+      ],
+      "category": "プログラミング言語",
+      "score": 68,
+      "score_reason": "技術的な比較記事であり、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 7
+    },
+    {
+      "title": "スマートコントラクトの脆弱性：不安定な市場とコードの複雑さ",
+      "url": "https://dev.to/record0x/cwiyagjeomyi-haebuhag-bulgil-soge-deonjyeojin-seumateu-keonteuraegteu-3iba",
+      "source": "Dev.to",
+      "published": "2026-12-13T09:06:18+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "スマートコントラクトは一度デプロイすると修正が不可能で、コードの複雑さが検証を超えている。\n過去のハッキング事例では算術ミスやアクセス制御の欠陥が主因で、攻撃者はガス費を支払って永続的に損害を与える。\n特にポリネットワークやソラナの大規模ハッキングは、クロスチェーン検証の欠陥を突いた例として注目される。",
+      "actionable_takeaway": "スマートコントラクト開発では、形式的検証や自動監査ツールを導入し、コード変更前に徹底的なレビューを行うことが不可欠です。",
+      "tags": [
+        "スマートコントラクト",
+        "セキュリティ",
+        "DeFi"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "中規模アップデートと実践的ノウハウを含む記事で、業界への影響が高いが画期的発表ではないため65-79点に位置付けた。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "ObsidianのMarkdown書式をルール通りに自動整形するプラグイン「Linter」",
       "url": "https://goryugo.com/20261211/obsidian-linter/",
       "source": "はてなブックマーク",
@@ -660,7 +905,31 @@
       "new_at": "2026-12-13T14:21:57.381721+09:00",
       "first_seen": "2026-12-13T14:21:57.381721+09:00",
       "is_hot": false,
-      "hatena_count": 58
+      "hatena_count": 96
+    },
+    {
+      "title": "令和バブルと「好きなことで生きていく」時代の終焉",
+      "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T06:29:27+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "長期的な好景気や過剰流動性を背景とした近年のビジネスモデルやライフスタイルが再評価される時期を迎えています。\n景気後退局面においては、広告需要の減少に伴うクリエイターエコノミーやSaaS業界への影響が懸念されます。\nバブル期に形成された構造の巻き戻しが、労働市場や社会心理にどのような変化をもたらすかについて解説しています。",
+      "actionable_takeaway": "過剰流動性に依存したビジネスモデルや広告収益に偏った構造を見直し、収益基盤の多角化を進めましょう。",
+      "tags": [
+        "経済動向",
+        "クリエイターエコノミー",
+        "市場分析"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "市場環境の変化に対する示唆に富むコラムだが、技術的・実務的な直接的インパクトは限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 23
     },
     {
       "title": "#Zennfes Autumn 2026 登壇 (Lean 入門 + ローカルLLM)",
@@ -712,6 +981,31 @@
       "hatena_count": 0
     },
     {
+      "title": "AI時代の私の勉強法",
+      "url": "https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-11T04:25:18+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "AIを活用した効率的な学習を進めるための4ステップの勉強法が紹介されています。\n自作のスキルを利用して知識のロードマップを自動生成し、理解度チェックまで行います。\nAIを活用しつつ学習効率を高めるための具体的なアプローチを示しています。",
+      "actionable_takeaway": "AIに学習ロードマップを作らせ、最後にクイズで理解度を確認する手法を取り入れましょう。",
+      "tags": [
+        "AI",
+        "学習法",
+        "プログラミング"
+      ],
+      "category": "AI・機械学習",
+      "score": 62,
+      "score_reason": "個人の学習法に関する有益な知見であるが、業界全体への影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-12T20:27:35.167812+09:00",
+      "first_seen": "2026-12-12T20:27:35.167812+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "is_prev_seen": true
+    },
+    {
       "title": "Sunsamaという時間管理の考え方と仕事道具の自作",
       "url": "https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -757,7 +1051,55 @@
       "new_at": "2026-12-13T14:21:57.381721+09:00",
       "first_seen": "2026-12-13T14:21:57.381721+09:00",
       "is_hot": false,
-      "hatena_count": 133
+      "hatena_count": 250
+    },
+    {
+      "title": "オックスフォードハンドブック",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "source": "Hacker News",
+      "published": "2026-12-13T06:54:47+00:00",
+      "hn_score": 24,
+      "hn_comments": 8,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "オックスフォード大学出版が提供する学術シリーズ。\n各分野の専門家による包括的な解説が収録される。\nオンラインでアクセス可能なハンドブックコレクション。",
+      "tags": [
+        "Oxford",
+        "Handbooks",
+        "Academic"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 60,
+      "score_reason": "学術出版シリーズで一般的な情報提供に留まるため、通常記事の範囲内に収まる。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "開発チームの朝会に「雑談する時間」を作ってみた ― 朝の10分間から始めるチームビルディング",
+      "url": "https://qiita.com/kb14s/items/e9e697aa15e107d51c59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-11T22:09:32+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "リモートワーク中心の環境ではメンバー同士の人となりや価値観を知る機会が不足しがちです。\n朝会の最初の10分間を活用して近況や関心ごとを共有する「モーニングセッション」を導入しました。\nチームの一体感を育み、気軽に相談や意見交換ができる関係性を築くための取り組みを紹介しています。",
+      "actionable_takeaway": "朝会の冒頭に10分間の雑談時間を設けることで、リモートワーク環境下でもチームの心理的安全性と一体感を高められます。",
+      "tags": [
+        "チームビルディング",
+        "リモートワーク",
+        "コミュニケーション"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 60,
+      "score_reason": "チームビルディングの実践知として有益だが、一般的な組織改善の範囲に留まるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "勉強しないといけない理由を自分なりに言語化してみた",
@@ -834,7 +1176,7 @@
       "new_at": "2026-12-13T14:21:57.381721+09:00",
       "first_seen": "2026-12-13T14:21:57.381721+09:00",
       "is_hot": false,
-      "hatena_count": 178
+      "hatena_count": 212
     },
     {
       "title": "2026年オラクル面接プロセス：113件のレポートが示す実態",
@@ -865,8 +1207,8 @@
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
       "published": "2026-12-12T18:11:14+00:00",
-      "hn_score": 520,
-      "hn_comments": 494,
+      "hn_score": 553,
+      "hn_comments": 517,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -913,6 +1255,31 @@
       "hatena_count": 1
     },
     {
+      "title": "Ask HN: 何に楽観的ですか？",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "source": "Hacker News",
+      "published": "2026-12-13T04:16:47+00:00",
+      "hn_score": 60,
+      "hn_comments": 92,
+      "body_fetched": true,
+      "reading_min": 23,
+      "source_basis": "body",
+      "summary": "Hacker Newsで「何に楽観的か」をテーマにした質問が投稿された。\nコメントでは再生可能エネルギーの進展や地政学的影響について議論が行われた。\n投稿者はエネルギー技術の進歩がCO2排出削減に寄与すると楽観的に語った。",
+      "tags": [
+        "コミュニティ",
+        "ディスカッション",
+        "エネルギー"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "一般的なまとめ記事であり、特定の技術的インパクトは限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-13T18:16:51.042666+09:00",
+      "first_seen": "2026-12-13T18:16:51.042666+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "猫撫でシミュレーター",
       "url": "https://pet-the-cat.pages.dev/",
       "source": "Hacker News",
@@ -940,18 +1307,18 @@
   ],
   "briefing": {
     "edition": "夕刊",
-    "generated_at": "2026-12-13T14:21:57.381721+09:00",
+    "generated_at": "2026-12-13T18:16:51.042666+09:00",
     "summary_lines": [
-      "GitHub ActionsでのSecret scanningのGA化など、開発現場におけるセキュリティ対策と認証管理の重要性が高まっています。",
-      "PWAのインストールプロセス簡素化や、Speculative DecodingによるLLM推論高速化など、実用性を増すWebとAI技術の進化に注目が集まっています。",
-      "生成AIの学習における著作権保護の動きや、オープンソースでの数理論理証明自動化など、多様な領域で議論や成果が進展しています。"
+      "AIコーディングエージェントのルール設定や推論高速化手法など、開発効率とパフォーマンスを最大化する最新AI技術に高い関心が集まっています。",
+      "GitHub ActionsのSecret scanningが正式版になり、セキュリティ強化やPQC移行といったインフラ面の対策が急務となっています。",
+      "SwiftUIの状態管理やPWAのインストール簡略化など、モバイルおよびWebフロントエンドにおける実用的な機能改善が進展しています。"
     ],
     "focus_tags": [
-      "GitHub Actions",
-      "PWA",
-      "LLM",
+      "AI",
       "セキュリティ",
-      "生成AI"
+      "LLM",
+      "SwiftUI",
+      "GitHub Actions"
     ]
   }
 }

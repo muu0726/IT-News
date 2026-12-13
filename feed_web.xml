@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:17:58 +0000</lastBuildDate>
     <item>
       <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
       <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
@@ -56,11 +56,25 @@
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
+      <title>eBPFとDWARFでPostgreSQL本番ビルドをトレースする</title>
+      <link>https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</link>
+      <guid isPermaLink="false">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</guid>
+      <description>[Score: 70] eBPFを用いたPostgreSQLのトレースは、デバッグビルドが必要だったが、DWARF情報で本番ビルドも可能に。 / pg-lock-tracerは実行時のロック活動をリアルタイムで可視化できる。 / 手法は他のユーザー空間プログラムにも応用できる。 [実務示唆: eBPFとDWARFを組み合わせることで、最適化された本番ビルドのPostgreSQLをトレースでき、運用中のデバッグが容易になる。] (Source: Hacker News)</description>
+      <pubDate>Sun, 13 Dec 2026 08:54:24 +0000</pubDate>
+    </item>
+    <item>
       <title>S-Transistors、グラフェンベースのジョセフソン場効果トランジスタで99.86％のウェハーピリッドライン歩留まりを報告</title>
       <link>https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</link>
       <guid isPermaLink="false">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</guid>
       <description>[Score: 68] S-Transistorsは150mmピロットラインウェハでグラフェンベースのジョセフソン場効果トランジスタ（JoFET）の99.86％のデバイス歩留まりを報告した。 / CMOS互換の製造フローで作られ、低温量子制御アーキテクチャに統合できるよう設計されている。 / この高歩留まりは、量子制御回路の商業化に向けた重要な製造前提条件となる。 [実務示唆: 量子制御回路の設計者は、CMOS互換のグラフェンJoFETを低温環境でのスイッチングに活用できる可能性を検討すべき。] (Source: Hacker News)</description>
       <pubDate>Sun, 13 Dec 2026 01:03:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>メモリ安全なCとC++、コンパイル時にチェック</title>
+      <link>https://safe-c-project.github.io/</link>
+      <guid isPermaLink="false">https://safe-c-project.github.io/</guid>
+      <description>[Score: 68] Safe C++はC++のコンパイルで検証可能なサブセットを採用し、raw new/deleteやポインタ算術を排除する。 / RAIIやstd::spanなどの安全な構造をコンパイラが強制し、エラーごとに修正案を提示する。 / CIで静的チェックを実行し、既存のISO C++コードへの移行を段階的に行える。 [実務示唆: 既存C/C++プロジェクトにSafe C++を導入し、CIで静的チェックを実行すれば、未検証コードを安全な構造へ段階的に置き換えられる。] [GitHub: safe-c-project/safe-c] (Source: Hacker News)</description>
+      <pubDate>Sun, 13 Dec 2026 05:21:47 +0000</pubDate>
     </item>
     <item>
       <title>ObsidianのMarkdown書式をルール通りに自動整形するプラグイン「Linter」</title>

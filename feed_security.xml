@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:17:58 +0000</lastBuildDate>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
@@ -26,6 +26,13 @@
       <guid isPermaLink="false">https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 82] 2026年12月8日、GitHub Actionsのワークフローログを対象にしたSecret scanningアラートがGAになりました。 / 従来の既存マスキング機能とは異なり、ログから認証情報を自動削除するのではなく検出して通知する機能です。 / アラートを検知した場合は速やかに該当の資格情報をローテートする必要があります。 [実務示唆: Secret scanningのアラートは認証情報を消さないため、検知時は直ちにローテートを実施しよう。] (Source: Qiita)</description>
       <pubDate>Sat, 12 Dec 2026 14:28:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>PQC 移行の難しさと自前で持たない暗号化</title>
+      <link>https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html</link>
+      <guid isPermaLink="false">https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html</guid>
+      <description>[Score: 82] 量子コンピュータの実現を見据え、耐量子暗号（PQC）への移行が前倒しで求められる時代に突入しています。 / 鍵交換をML-KEMに、署名をML-DSAに置き換える必要がありますが、暗号化が使われている箇所をすべて棚卸しすることは非常に困難です。 / 通信系やデータ系、ファームウェアなど、広範なユースケースにおける移行の課題と現実的な対策について解説しています。 [実務示唆: システム全体で暗号化が使われている箇所を早期に棚卸しし、PQC移行に向けたロードマップの策定を開始しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 01:25:42 +0000</pubDate>
     </item>
     <item>
       <title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
@@ -54,6 +61,20 @@
       <guid isPermaLink="false">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</guid>
       <description>[Score: 68] EFM32マイクロコントローラを搭載したボッシュスマートホーム機器に対し、電磁障害注入（EM‑FI）を用いてデバッグインターフェースを再開し、ファームウェアを抽出する手法を紹介。 / 既に2021年に報告された脆弱性を再現し、デバッグロックを解除する際にフラッシュとSRAMが消去される点を回避。 / 実際にSeggerデバッガを接続し、SWD経由でデバッグを行う手順を示す。 [実務示唆: EM‑FIを活用したデバッグインターフェース再開手法を理解し、類似デバイスのファームウェア解析に応用できる。] [GitHub: vegantransistor/BoschSmartHome] (Source: Hacker News)</description>
       <pubDate>Sun, 13 Dec 2026 04:34:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CTI] 脅威インテリジェンスの教科書を読んだ</title>
+      <link>https://zenn.dev/anri99103/articles/736d6a116beb52</link>
+      <guid isPermaLink="false">https://zenn.dev/anri99103/articles/736d6a116beb52</guid>
+      <description>[Score: 68] 『脅威インテリジェンスの教科書』を読んだ感想をまとめた記事。 / モデル・概念・フレームワークが詳細に扱われ、専門分野への導線が整っている点が評価されている。 / 生成AI時代でも理論的に有用で、今後も参照したいと述べられている。 [実務示唆: 脅威インテリジェンスの概念を実務に活かすため、まずは本書のフレームワークをチーム内で共有し、実際のインシデント対応に適用してみる。] (Source: Zenn)</description>
+      <pubDate>Sat, 12 Dec 2026 14:11:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>スマートコントラクトの脆弱性：不安定な市場とコードの複雑さ</title>
+      <link>https://dev.to/record0x/cwiyagjeomyi-haebuhag-bulgil-soge-deonjyeojin-seumateu-keonteuraegteu-3iba</link>
+      <guid isPermaLink="false">https://dev.to/record0x/cwiyagjeomyi-haebuhag-bulgil-soge-deonjyeojin-seumateu-keonteuraegteu-3iba</guid>
+      <description>[Score: 68] スマートコントラクトは一度デプロイすると修正が不可能で、コードの複雑さが検証を超えている。 / 過去のハッキング事例では算術ミスやアクセス制御の欠陥が主因で、攻撃者はガス費を支払って永続的に損害を与える。 / 特にポリネットワークやソラナの大規模ハッキングは、クロスチェーン検証の欠陥を突いた例として注目される。 [実務示唆: スマートコントラクト開発では、形式的検証や自動監査ツールを導入し、コード変更前に徹底的なレビューを行うことが不可欠です。] (Source: Dev.to)</description>
+      <pubDate>Sun, 13 Dec 2026 09:06:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
