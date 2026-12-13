@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:28:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:23:17 +0000</lastBuildDate>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
@@ -21,11 +21,11 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
-      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
-      <description>[Score: 75] 2026年はGitHubのバグ報奨金プログラムにとって、最高額の報奨金やプログラムの再構築など変化の多い年となった。 / 2014年の開始以来、セキュリティ研究者との連携による脆弱性の発見と修正が進められてきた。 / 2026年3月にはWizの研究者によってgit push処理パイプラインにおける重大なリモートコード実行の脆弱性が発見され、迅速に対応された。 /  [実務示唆: 外部セキュリティ研究者との協調的開示プロセスを活用し、自社システムにおける重大な脆弱性の早期発見に備える。] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
+      <title>GitHub Actions ログの Secret scanning が GA！マスキングとの違いと初動対応</title>
+      <link>https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 82] 2026年12月8日、GitHub Actionsのワークフローログを対象にしたSecret scanningアラートがGAになりました。 / 従来の既存マスキング機能とは異なり、ログから認証情報を自動削除するのではなく検出して通知する機能です。 / アラートを検知した場合は速やかに該当の資格情報をローテートする必要があります。 [実務示唆: Secret scanningのアラートは認証情報を消さないため、検知時は直ちにローテートを実施しよう。] (Source: Qiita)</description>
+      <pubDate>Sat, 12 Dec 2026 14:28:33 +0000</pubDate>
     </item>
     <item>
       <title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
@@ -35,53 +35,25 @@
       <pubDate>Fri, 11 Dec 2026 07:39:11 +0000</pubDate>
     </item>
     <item>
-      <title>タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か</title>
-      <link>https://mainichi.jp/articles/20261211/k00/00m/020/360000c</link>
-      <guid isPermaLink="false">https://mainichi.jp/articles/20261211/k00/00m/020/360000c</guid>
-      <description>[Score: 75] 全国銀行協会は運営する信用情報センターのシステムで、不正アクセスによる個人情報流出の恐れを発表しました。 / 流出の可能性がある約12万人の大多数は、カーシェア等の情報流出後に悪用防止申請を行った利用者でした。 / 全銀協は謝罪し、原因究明と再発防止に取り組む方針を示しています。 [実務示唆: 個人情報の漏えい対策や信用情報の開示申請を行う際は、関連システムのセキュリティ動向にも注意を払う。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 14:51:12 +0000</pubDate>
+      <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
+      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
+      <description>[Score: 75] 2026年はGitHubのバグ報奨金プログラムにとって、最高額の報奨金やプログラムの再構築など変化の多い年となった。 / 2014年の開始以来、セキュリティ研究者との連携による脆弱性の発見と修正が進められてきた。 / 2026年3月にはWizの研究者によってgit push処理パイプラインにおける重大なリモートコード実行の脆弱性が発見され、迅速に対応された。 /  [実務示唆: 外部セキュリティ研究者との協調的開示プロセスを活用し、自社システムにおける重大な脆弱性の早期発見に備える。] (Source: GitHub Blog)</description>
+      <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
-      <title>Pythonエージェントからツールを削除したのにリスクが残った理由</title>
-      <link>https://dev.to/stzifkas/i-removed-a-tool-from-my-python-agent-why-was-the-same-risk-still-there-59m9</link>
-      <guid isPermaLink="false">https://dev.to/stzifkas/i-removed-a-tool-from-my-python-agent-why-was-the-same-risk-still-there-59m9</guid>
-      <description>[Score: 75] ツールを削除してもアプリケーション側でデータをプロンプトに含めるとセキュリティリスクが残る場合があります。 / Pythonライブラリであるagentypesを使用することで、ローカル環境でツールセットの方針を検証できます。 / デコレータを用いてツールの影響やデータ曝露の度合いを定義し、ポリシーエラーを検出することが可能です。 [実務示唆: agentypesライブラリを活用してAIエージェントのツールセットにおけるポリシー違反を事前に検証する。] [GitHub: stzifkas/agentypes] (Source: Dev.to)</description>
-      <pubDate>Sat, 12 Dec 2026 11:24:13 +0000</pubDate>
+      <title>Apacheの認証バイパス疑惑発生後のインシデントレスポンス</title>
+      <link>https://dev.to/andreagomez/incident-response-after-a-suspected-apache-authentication-bypass-21f</link>
+      <guid isPermaLink="false">https://dev.to/andreagomez/incident-response-after-a-suspected-apache-authentication-bypass-21f</guid>
+      <description>[Score: 75] CVE-2026-128881はApache HTTP Serverのmod_authn_socacheにおけるキャッシュ取得時の競合を引き起こす脆弱性。 / 対象はバージョン2.4.0から2.4.71までで、2.4.72で修正されており、確率的なBasicまたはDigest認証のバイパスが発生する可能性がある。 / インシデント調査ではサービス所有者や環境、バージョン、アクセス記録などの情報を適切に収集し、感度に応じた管理が求められる。 [実務示唆: Apacheの脆弱性疑惑発生時は、保護リソースへの不一致アクセスやワーカクラッシュのログを正確に記録・分析すること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 13 Dec 2026 05:16:54 +0000</pubDate>
     </item>
     <item>
-      <title>あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？</title>
-      <link>https://zenn.dev/417/articles/masakazu-random-chat-law-20261211</link>
-      <guid isPermaLink="false">https://zenn.dev/417/articles/masakazu-random-chat-law-20261211</guid>
-      <description>[Score: 72] 1対1のランダム匿名チャットにおける電気通信事業法や関連法令の適用要件を解説しています。 / 総務省のマニュアルや警察庁の解釈基準に基づき、媒介性や収益事業の有無による違いを整理しています。 / 無料の個人運営であっても事業該当性や要件の当てはめについて法的解釈を検証しています。 [実務示唆: 個人開発のチャットサービス等でも無料や非営利にかかわらず法令上の定義を確認し適法性を精査する。] (Source: Zenn)</description>
-      <pubDate>Fri, 11 Dec 2026 11:48:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>2Shellの価値は / She said, “Don’t make others suffer for your personal clout.”</title>
-      <link>https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry</link>
-      <guid isPermaLink="false">https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry</guid>
-      <description>[Score: 70] セキュリティエンジニアが、近年の脆弱性命名ブームやSNSでの脅威情報共有について言及しています。 / 2025年以降「2Shell」や「4Shell」と名付けられた脆弱性が急増している実態を指摘しています。 / 深刻さの誇張や、攻撃成立条件の軽視といったSNS上の脅威情報のあり方に一石を投じる内容です。 [実務示唆: 脆弱性情報を確認する際は、キャッチーな名称だけでなく影響範囲や攻撃成立条件を冷静に精査する。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 23:04:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>WordPressのログインセキュリティ：二要素認証とブルートフォース対策</title>
-      <link>https://dev.to/shiv_parmar/wordpress-login-security-2fa-amp-brute-force-shiv-parmar-1p0g</link>
-      <guid isPermaLink="false">https://dev.to/shiv_parmar/wordpress-login-security-2fa-amp-brute-force-shiv-parmar-1p0g</guid>
-      <description>[Score: 68] WordPressサイトにおける2FAと高度なブルートフォース攻撃対策の重要性を解説しています。 / AI駆動のボットネットや自動クレデンシャルスタッフィングなどの現代の脅威を取り上げています。 / ログインエンドポイントを保護するための包括的なアプローチと実践的ステップを紹介しています。 [実務示唆: WordPressのログイン画面には必ず二要素認証を導入し、自動化された認証情報侵害の試みを防ぎましょう。] (Source: Dev.to)</description>
-      <pubDate>Sat, 12 Dec 2026 06:38:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>TRACE法案に関するメモ</title>
-      <link>https://neilmacintyre.com/posts/trace-act/</link>
-      <guid isPermaLink="false">https://neilmacintyre.com/posts/trace-act/</guid>
-      <description>[Score: 62] 外国懸念国が開発したモデル重みやエージェントループのホスティング企業に対する規制法案です。 / ダウンロードやアップロードの記録を最長2年間保持することを義務付ける内容となっています。 / 中国などの国家支援型ハッカーによる自動攻撃への対策を目的として提案されています。 [実務示唆: オープンソースAIや外部モデルの配布・利用に関する今後の法規制の動向に注視する必要があります。] (Source: Hacker News)</description>
-      <pubDate>Sat, 12 Dec 2026 05:16:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>VPNの理解：セキュアでプライベートなデジタルアクセスのガイド</title>
-      <link>https://dev.to/bharathlighthouse/understanding-vpn-a-guide-to-secure-and-private-digital-access-2n74</link>
-      <guid isPermaLink="false">https://dev.to/bharathlighthouse/understanding-vpn-a-guide-to-secure-and-private-digital-access-2n74</guid>
-      <description>[Score: 55] VPNはインターネット上にセキュアで暗号化された接続を確立し、ユーザーデータを保護します。 / パブリックネットワーク上の脆弱性から個人情報や閲覧履歴を守るためのプライバシーを確保します。 / トンネリングと暗号化の2つのプロセスにより、デバイスとリモートサーバー間の安全な通信を実現します。 [実務示唆: パブリックネットワークを利用する際はVPNのトンネリングと暗号化を活用してデータを保護する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 12 Dec 2026 11:22:35 +0000</pubDate>
+      <title>電磁障害注入でスマートホームデバイスのファームウェアを抽出</title>
+      <link>https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</link>
+      <guid isPermaLink="false">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</guid>
+      <description>[Score: 68] EFM32マイクロコントローラを搭載したボッシュスマートホーム機器に対し、電磁障害注入（EM‑FI）を用いてデバッグインターフェースを再開し、ファームウェアを抽出する手法を紹介。 / 既に2021年に報告された脆弱性を再現し、デバッグロックを解除する際にフラッシュとSRAMが消去される点を回避。 / 実際にSeggerデバッガを接続し、SWD経由でデバッグを行う手順を示す。 [実務示唆: EM‑FIを活用したデバッグインターフェース再開手法を理解し、類似デバイスのファームウェア解析に応用できる。] [GitHub: vegantransistor/BoschSmartHome] (Source: Hacker News)</description>
+      <pubDate>Sun, 13 Dec 2026 04:34:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

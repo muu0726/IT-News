@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-06T06:45:18.642339+09:00",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
-  "article_count": 335,
-  "overview": "今週のIT業界では、AWSのre:Invent 2026をはじめとする大規模なクラウドおよびAI関連の発表が相次ぎ、インフラからアプリケーション層までの進化が際立ちました。特にAIエージェントの自律化やシステムへの組み込み、および量子コンピュータの台頭を見据えた耐量子暗号（PQC）への移行が急務として議論されています。さらに、オープンソースやセキュリティの分野でもAIの活用とリスク管理に関する重要なトピックが多く見られました。",
+  "generated_at": "2026-12-13T14:21:57.381721+09:00",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "article_count": 314,
+  "overview": "今週は、AIの自律化やSDLC再構築といった次世代の開発トレンドに関する発表が相次ぎました。同時に、主要なインフラやオープンソースツール、Linuxカーネルにおける深刻な脆弱性の報告が相次ぎ、セキュリティへの警戒感が高まっています。サプライチェーン攻撃やクラウド環境のバックドアなど、高度化するセキュリティ脅威への対応が急務となっています。",
   "trends": [
-    "AWS re:Invent 2026によるクラウド・AI基盤の刷新",
-    "AIエージェントの高度化と開発自動化（Software Factory）",
-    "ポスト量子暗号（PQC）およびセキュリティ対策の急務化",
-    "AIを活用したコード最適化とオープンウェイトモデルの台頭"
+    "AIエージェントの自律化とSDLCの再構築",
+    "Linuxカーネルおよび主要ツールの深刻な脆弱性",
+    "ソフトウェアサプライチェーン攻撃への警戒",
+    "耐量子暗号への移行の前倒し"
   ],
   "highlights": [
     {
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
-      "url": "https://www.publickey1.jp/blog/26/aiai_1.html",
-      "comment": "システムへの組み込みを前提とした月額固定の国産AIサービスとして、今後の国内インフラ展開に大きな影響を与えるため選定しました。"
+      "title": "米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想、AIによるSDLCの再構築を指摘",
+      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+      "comment": "AIの急速な進展によるSDLCの再構築と、新しい開発運用モデルへの移行が示唆されており業界への影響が大きいため。"
     },
     {
-      "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
-      "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
-      "comment": "AWSの主要なデータ分析基盤全体で共通言語が採用され、大幅な高速化とコスト削減を実現する重要なアーキテクチャ変更であるため選定しました。"
+      "title": "Cisco Secure Email Gateway: 認証不要のルートRCE脆弱性が積極的悪用中",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "comment": "認証不要でroot権限が奪われる重大な脆弱性が実際に悪用されており、早急な対策が必要とされるため。"
     },
     {
-      "title": "公開データベースで約20億件の認証情報が流出",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "comment": "過去最大級となる約20億件もの認証情報が流出し、企業のセキュリティ対策に甚大な影響を及ぼすインシデントであるため選定しました。"
+      "title": "21年前から存在したLinuxカーネルの欠陥により細工されたIPv6パケットでファイアウォールバイパスが可能に",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "comment": "長期間見過ごされてきた歴史的なカーネルの欠陥であり、インフラのセキュリティに深刻な影響を与えるため。"
     },
     {
-      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
-      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
-      "comment": "ソフトウェア開発やAIエージェントに特化した独自オープンウェイトモデルの登場により、開発者エコシステムに新たな選択肢が提供されるため選定しました。"
+      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
+      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+      "comment": "大規模実運用に裏付けられた高性能なDBプロキシが無償で公開され、インフラ設計の選択肢を広げるため。"
     },
     {
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "comment": "量子コンピュータ時代を見据えた暗号技術の移行が業界全体で急速に求められており、セキュリティの未来を左右する重大な動きであるため選定しました。"
+      "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針",
+      "url": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
+      "comment": "自動化botの乗っ取りを発端とするサプライチェーン攻撃の手法と、開発現場における実践的な対応指針が学べるため。"
     }
   ]
 }
