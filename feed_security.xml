@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:34:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:43:33 +0000</lastBuildDate>
     <item>
       <title>CVE-2026-146431: Dropbear SSHのタイミング攻撃によりECDSA秘密鍵の抽出が可能に</title>
       <link>https://nvd.nist.gov/vuln/detail/cve-2026-146431</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
       <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/14/2000003999/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/14/2000003999/</guid>
+      <description>[Score: 85] ヨドバシカメラは12月14日に外部サービス連携システムへの不正アクセスにより、1043万2119件の顧客メールアドレスが流出したと発表。 / メールアドレス以外の個人情報やクレジットカード情報は流出していないとされる。 / 同社はDMARCとBIMIの導入を進め、メールセキュリティ対策を強化するとともに、顧客への個別通知を実施。 [実務示唆: 組織は外部連携システムのアクセス権限を最小化し、DMARC/BIMIを導入してメール偽装を防止することで、顧客情報漏洩リスクを低減できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 14 Dec 2026 04:37:06 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -61,6 +68,20 @@
       <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/14/2000003985/</guid>
       <description>[Score: 72] ウォンテッドリーはWantedlyなどのサービスが不正アクセスを受けたことを発表しました。 / 被害拡大防止のため、WantedlyやWantedly Peopleなど全サービスが一時停止されています。 / 個人情報や機密情報への影響については現在調査中とされています。 [実務示唆: 利用中の外部サービスでセキュリティインシデントが発生した際は、公式のアナウンスに注意する。] (Source: はてなブックマーク)</description>
       <pubDate>Sun, 13 Dec 2026 22:31:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIエージェントに関する5つの失敗例</title>
+      <link>https://dev.to/dbalodia/5-mistakes-teams-make-with-ai-agents-4b0l</link>
+      <guid isPermaLink="false">https://dev.to/dbalodia/5-mistakes-teams-make-with-ai-agents-4b0l</guid>
+      <description>[Score: 70] AIエージェントはデモから実運用へ移行し、分散システムのような障害が発生しやすい。 / 主な失敗は権限の過剰付与、ログ不足、ステップ数制限の欠如などで、エージェントの挙動を追跡できない。 / 対策として最小権限、読み取り専用ツール、承認ステップ、実行回数制限、詳細ログの実装が推奨されている。 [実務示唆: AIエージェントを導入する際は、最小権限でツールを設定し、実行ログを詳細に残すことで障害時のトラブルシューティングを容易にする。] (Source: Dev.to)</description>
+      <pubDate>Mon, 14 Dec 2026 09:29:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>ノーマイのための暗号学 – キー、戦術、脅威の簡潔な入門</title>
+      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
+      <guid isPermaLink="false">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</guid>
+      <description>[Score: 68] 連邦政府がAI企業により暗号学の弱点が発見されたと発表した。 / 主に非対称暗号に関する報告で、対称暗号は影響を受けない可能性が高い。 / AESは量子攻撃に対しても耐性があるとされ、実務への直接的な脅威は限定的と見られる。 [実務示唆: 対称暗号（AES）を使用しているシステムは現時点で量子攻撃に対して安全であると考えて差し支えない。] (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 19:32:50 +0000</pubDate>
     </item>
     <item>
       <title>FinLedger向けに設計した暗号化ポータブルバックアップ形式「.finbak」の内部構造</title>

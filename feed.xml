@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:34:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:43:33 +0000</lastBuildDate>
     <item>
       <title>米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想、AIによるSDLCの再構築を指摘</title>
       <link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
@@ -21,6 +21,13 @@
       <pubDate>Mon, 14 Dec 2026 00:31:21 +0000</pubDate>
     </item>
     <item>
+      <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
+      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</link>
+      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</guid>
+      <description>[Score: 88] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 13 Dec 2026 08:08:22 +0000</pubDate>
+    </item>
+    <item>
       <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
       <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
@@ -33,6 +40,13 @@
       <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
       <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/14/2000003999/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/14/2000003999/</guid>
+      <description>[Score: 85] ヨドバシカメラは12月14日に外部サービス連携システムへの不正アクセスにより、1043万2119件の顧客メールアドレスが流出したと発表。 / メールアドレス以外の個人情報やクレジットカード情報は流出していないとされる。 / 同社はDMARCとBIMIの導入を進め、メールセキュリティ対策を強化するとともに、顧客への個別通知を実施。 [実務示唆: 組織は外部連携システムのアクセス権限を最小化し、DMARC/BIMIを導入してメール偽装を防止することで、顧客情報漏洩リスクを低減できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 14 Dec 2026 04:37:06 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -131,20 +145,6 @@
       <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
       <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>あなたのおっしゃるレビューってどの手法のことかしら (令和版)</title>
-      <link>https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57</link>
-      <guid isPermaLink="false">https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57</guid>
-      <description>[Score: 68] AIによるコーディングの浸透に伴い、ソフトウェア開発におけるレビューの定義やあり方に関する議論が増えています。 / しかし、開発者間で「レビュー」という言葉が指す具体的な活動や種別についての共通認識が曖昧な場合があります。 / JIS規格や歴史的な文献を参照し、ウォークスルーや形式的レビューなどの多様な種別と属性の違いを整理しています。 [実務示唆: チーム内でレビューの定義や種別に関する共通認識を持つことで、開発プロセスの議論を円滑に進められる。] (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
-      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</guid>
-      <description>[Score: 68] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 13 Dec 2026 15:09:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

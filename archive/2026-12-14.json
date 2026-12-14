@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T13:33:13.362825+09:00",
-  "total_count": 38,
-  "success_count": 38,
+  "generated_at": "2026-12-14T18:40:26.485801+09:00",
+  "total_count": 56,
+  "success_count": 56,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -57,6 +57,30 @@
       "hatena_count": 0
     },
     {
+      "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
+      "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+      "source": "はてなブックマーク",
+      "published": "2026-12-13T08:08:22+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。\nIPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。\nサーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。",
+      "actionable_takeaway": "日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。",
+      "tags": [
+        "ネットワーク",
+        "Cloudflare",
+        "個人開発"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 88,
+      "score_reason": "インフラエンジニア向けの有用なツール公開記事であり、サーバーレスのアーキテクチャにも言及しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T13:33:13.362825+09:00",
+      "first_seen": "2026-12-14T13:33:13.362825+09:00",
+      "is_hot": true,
+      "hatena_count": 283
+    },
+    {
       "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
       "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
       "source": "Publickey",
@@ -108,6 +132,30 @@
       "is_prev_seen": true
     },
     {
+      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-14T04:37:06+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "ヨドバシカメラは12月14日に外部サービス連携システムへの不正アクセスにより、1043万2119件の顧客メールアドレスが流出したと発表。\nメールアドレス以外の個人情報やクレジットカード情報は流出していないとされる。\n同社はDMARCとBIMIの導入を進め、メールセキュリティ対策を強化するとともに、顧客への個別通知を実施。",
+      "actionable_takeaway": "組織は外部連携システムのアクセス権限を最小化し、DMARC/BIMIを導入してメール偽装を防止することで、顧客情報漏洩リスクを低減できる。",
+      "tags": [
+        "データ漏洩",
+        "DMARC",
+        "BIMI"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "大規模な顧客メールアドレス流出は多数ユーザーに影響を与えるため、実務に直結する重要ニュースに該当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 126
+    },
+    {
       "title": "2026年5月のGitHubセキュリティインシデントに関する続報",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "source": "GitHub Blog",
@@ -155,7 +203,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 4
     },
     {
       "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表",
@@ -179,7 +227,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 24
+      "hatena_count": 26
     },
     {
       "title": "サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも",
@@ -203,7 +251,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 203
+      "hatena_count": 292
     },
     {
       "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
@@ -227,7 +275,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 31
+      "hatena_count": 34
     },
     {
       "title": "OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化",
@@ -301,7 +349,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 120
+      "hatena_count": 122
     },
     {
       "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
@@ -349,15 +397,15 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 66
+      "hatena_count": 161
     },
     {
       "title": "M4 Mac向けLinux（Vulkan 1.4対応）、M5発表間近、Gravity Linuxリリース",
       "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
       "published": "2026-12-13T19:39:58+00:00",
-      "hn_score": 420,
-      "hn_comments": 191,
+      "hn_score": 539,
+      "hn_comments": 237,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -375,7 +423,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "画像版Jevを試してみた【imajev】",
@@ -399,7 +447,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も",
@@ -423,7 +471,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 86
+      "hatena_count": 95
     },
     {
       "title": "GitHub可用性レポート：2026年11月",
@@ -452,6 +500,105 @@
       "is_prev_seen": true
     },
     {
+      "title": "SlateDB：Rustで実装されたオブジェクトストレージ向けのLSMツリー型ストレージエンジン",
+      "url": "https://github.com/slatedb/slatedb",
+      "source": "Hacker News",
+      "published": "2026-12-06T21:47:15+00:00",
+      "hn_score": 60,
+      "hn_comments": 12,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "SlateDBはRustで書かれた埋め込み型ストレージエンジンで、オブジェクトストレージ（S3、GCS、MinIOなど）にデータを保存する。\nLSMツリーの代わりにログ構造マージツリーを採用し、書き込みはMemTableをバッチ化してSSTにフラッシュする。\n読み取りはキャッシュやBloomフィルタを用いてローカルディスクで高速化する。",
+      "actionable_takeaway": "Rustプロジェクトでオブジェクトストレージをバックエンドに持つ場合、SlateDBを導入して書き込みバッチとキャッシュ戦略を活用すれば、耐久性とスケーラビリティを両立できる。",
+      "github_repo": "slatedb/slatedb",
+      "tags": [
+        "Rust",
+        "ストレージエンジン",
+        "オブジェクトストレージ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "新規のオブジェクトストレージ向けLSMツリー型エンジンで、実務に直接影響する技術的価値があるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "設計書のないシステムを紐解きながら、未経験の新人3人を育成した話",
+      "url": "https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-11T22:08:15+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "設計書が無い既存システムを担当するリーダーが、未経験新人3人と共にシステム把握と育成を同時進行した経験を共有。\n1か月で主要機能の把握とコードの特定方法を習得させ、半年で業務を任せられるようにした。\n新人のモチベーション向上と離職防止を意識した教育手法が紹介されている。",
+      "actionable_takeaway": "設計書が無い環境でも、システム把握と新人育成を並行して進めることで、短期間で業務を任せられる人材を育てられる。",
+      "tags": [
+        "バックエンド・インフラ",
+        "新人教育",
+        "ソフトウェア開発"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "実務的な教育手法とシステム理解の同時進行が示されており、エンジニアリングチームにとって有益だが、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる　世界中から衝撃の作例が続々",
+      "url": "https://ascii.jp/elem/000/004/460/4460479/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-14T01:45:38+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "OpenAIが12月11日に発表したGPT-6.3 Astraは、音声・動画を直接理解できる点が特徴で、3Dモデリングやシミュレーションも得意とする。\nPersistent（持続）モードにより最大24時間自律的に作業を継続し、検証・修正を繰り返すことが可能。\nベンチマークではコーディング能力で67.3％を記録し、API処理速度も25％向上している。",
+      "actionable_takeaway": "開発者はPersistentモードを活用し、長時間の自律的テストや修正を自動化することで、ゲームやシミュレーション開発の効率を大幅に向上できる。",
+      "tags": [
+        "AI",
+        "GPT",
+        "3Dモデリング"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "新モデルの機能拡張と実務に直結するPersistentモードが注目されるが、業界全体への影響は限定的であるため中規模アップデートに相当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 212
+    },
+    {
+      "title": "AIエージェントに関する5つの失敗例",
+      "url": "https://dev.to/dbalodia/5-mistakes-teams-make-with-ai-agents-4b0l",
+      "source": "Dev.to",
+      "published": "2026-12-14T09:29:39+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AIエージェントはデモから実運用へ移行し、分散システムのような障害が発生しやすい。\n主な失敗は権限の過剰付与、ログ不足、ステップ数制限の欠如などで、エージェントの挙動を追跡できない。\n対策として最小権限、読み取り専用ツール、承認ステップ、実行回数制限、詳細ログの実装が推奨されている。",
+      "actionable_takeaway": "AIエージェントを導入する際は、最小権限でツールを設定し、実行ログを詳細に残すことで障害時のトラブルシューティングを容易にする。",
+      "tags": [
+        "AIエージェント",
+        "権限管理",
+        "ログ"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "実務に直接影響する重要なベストプラクティスを提示しているため、上位スコアに位置付けた。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "あなたのおっしゃるレビューってどの手法のことかしら (令和版)",
       "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
       "source": "Zenn",
@@ -476,30 +623,6 @@
       "hatena_count": 2
     },
     {
-      "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
-      "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
-      "source": "はてなブックマーク",
-      "published": "2026-12-13T15:09:04+00:00",
-      "body_fetched": true,
-      "reading_min": 2,
-      "source_basis": "body",
-      "summary": "ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。\nIPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。\nサーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。",
-      "actionable_takeaway": "日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。",
-      "tags": [
-        "ネットワーク",
-        "Cloudflare",
-        "個人開発"
-      ],
-      "category": "バックエンド・インフラ",
-      "score": 68,
-      "score_reason": "インフラエンジニア向けの有用なツール公開記事であり、サーバーレスのアーキテクチャにも言及しているため。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-14T13:33:13.362825+09:00",
-      "first_seen": "2026-12-14T13:33:13.362825+09:00",
-      "is_hot": false,
-      "hatena_count": 212
-    },
-    {
       "title": "Azure SQL Serverlessが自動一時停止しない？7つの一般的な原因と修正方法",
       "url": "https://dev.to/lingamsuyambu/azure-sql-serverless-not-auto-pausing-7-common-causes-and-fixes-1a42",
       "source": "Dev.to",
@@ -520,6 +643,128 @@
       "analysis_status": "ok",
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ノーマイのための暗号学 – キー、戦術、脅威の簡潔な入門",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "Hacker News",
+      "published": "2026-12-10T19:32:50+00:00",
+      "hn_score": 26,
+      "hn_comments": 5,
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "連邦政府がAI企業により暗号学の弱点が発見されたと発表した。\n主に非対称暗号に関する報告で、対称暗号は影響を受けない可能性が高い。\nAESは量子攻撃に対しても耐性があるとされ、実務への直接的な脅威は限定的と見られる。",
+      "actionable_takeaway": "対称暗号（AES）を使用しているシステムは現時点で量子攻撃に対して安全であると考えて差し支えない。",
+      "tags": [
+        "暗号学",
+        "対称暗号",
+        "量子計算"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "一般的な暗号学の解説であり、実務への影響は限定的だが重要性は中程度。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+      "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-12T22:07:12+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "非エンジニアPdMがClaude Codeを導入し、仕様把握やモック作成を効率化した事例を紹介。\n自然言語で問いかけるだけでリポジトリを横断的に解析し、PdMとしての視点を深めた。\n実際に3つの実践例を挙げ、AIが単なる時短ツールではなく思考の深化に寄与したことを示す。",
+      "actionable_takeaway": "PdMはClaude Codeを活用して、非技術的視点から仕様を可視化し、プロダクト価値の定義を迅速化できる。",
+      "tags": [
+        "AI・機械学習",
+        "プロダクトマネジメント",
+        "ツール"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "実務に直接役立つツール活用事例であり、業界全体への影響は限定的だが、PdMにとって有益な情報である。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIエージェントがあなたのサイトを訪問したかどうかを判断する方法",
+      "url": "https://dev.to/axidort/how-to-tell-if-ai-agents-visit-your-website-3ha5",
+      "source": "Dev.to",
+      "published": "2026-12-14T09:30:40+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "AIアシスタントがサイトにアクセスしたかを確認するための3つのチェックを紹介しています。\nサーバーログとユーザーエージェントをフィルタリングし、JavaScriptが実行されない場合でも訪問を検知できます。\n実際に価格や在庫情報を取得できるかを測定することで、AIエージェントのパフォーマンスを評価できます。",
+      "actionable_takeaway": "サーバーログでGPTBotやClaudeBotなどのAIユーザーエージェントをフィルタリングし、実際にページを取得できているかを確認することで、AIアシスタントの利用状況を把握できる。",
+      "tags": [
+        "AI",
+        "Web",
+        "ログ分析"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "AIエージェントのアクセス検知は多くのサイト運営者にとって実務的に重要で、一般的な技術解説に該当するため、標準的な良記事のスコアに設定。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Grailバケット：250制限まで何個作れるか？",
+      "url": "https://dev.to/spanobserver/grail-buckets-how-many-can-you-create-before-the-250-limit-3b70",
+      "source": "Dev.to",
+      "published": "2026-12-14T09:30:20+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "DynatraceのGrailバケットはデフォルトで250個まで作成可能です。\n1,000バケットを超える場合はサポートに連絡が必要で、10GB/日あたり1バケットの増加が推奨されています。\nバケットは保持期間とアクセス範囲を示すため、無駄に作成すると永続的にコストが発生します。",
+      "actionable_takeaway": "バケットを作成する際は、保持期間とアクセス権を統合し、必要以上に分割しないよう設計することでリソースを最適化できる。",
+      "tags": [
+        "Dynatrace",
+        "監視",
+        "データ管理"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "Dynatraceのバケット制限に関する実務的なガイドは多くの運用担当者に有用で、標準的な良記事の範疇に入るためスコアを設定。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "巨大なJSONペイロードのメモリ効率の良いストリーミング処理：実装分析とアーキテクチャの罠",
+      "url": "https://dev.to/toai/memory-efficient-streaming-for-massive-json-payloads-implementation-analysis-and-architectural-3f8j",
+      "source": "Dev.to",
+      "published": "2026-12-14T09:29:29+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "巨大なJSONを標準手法で処理するとメモリ枯渇を引き起こすため、イテレーティブなパーサーの導入を検討した。\nijsonを用いたイベント駆動型のストリーミング処理によってメモリ使用量を抑えようとしたが、本番品質への到達には課題が残った。\n本稿では開発中に遭遇したエラーやPythonでのストリーミング処理における罠、およびそこから得られた教訓をまとめている。",
+      "actionable_takeaway": "巨大なJSONを扱う際は一括読み込みを避け、ijson等のストリーミングパーサーの導入を検討する。",
+      "tags": [
+        "Python",
+        "JSON",
+        "バックエンド"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "実務で役立つメモリ効率の良いJSON処理の実装上の課題と教訓を解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -651,8 +896,8 @@
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "Hacker News",
       "published": "2026-12-10T15:54:36+00:00",
-      "hn_score": 272,
-      "hn_comments": 125,
+      "hn_score": 357,
+      "hn_comments": 151,
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -744,15 +989,15 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "古代DNA分析により、ヨーロッパの現代犬種は中世以降に分化し始めたことが判明",
       "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
       "source": "Hacker News",
       "published": "2026-12-11T11:08:44+00:00",
-      "hn_score": 119,
-      "hn_comments": 53,
+      "hn_score": 170,
+      "hn_comments": 103,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -793,6 +1038,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Show HN: レーザーを鏡とポータルで導くロジックパズルゲーム",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "source": "Hacker News",
+      "published": "2026-12-11T15:41:03+00:00",
+      "hn_score": 80,
+      "hn_comments": 43,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "プレイヤーは鏡を回転させてレーザーをクリスタルへ導く。\n各レベルは星を最少タップで獲得することが目標。\n進捗はリンクで共有でき、報酬としてコインが得られる。",
+      "actionable_takeaway": "ゲーム開発者は、レベル設計とユーザーインタラクションの最適化に注力することで、プレイヤーのエンゲージメントを高められる。",
+      "tags": [
+        "ゲーム開発",
+        "レベル設計",
+        "ユーザーインタラクション"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "エンターテインメント系の紹介記事で、実務への直接的な影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "FDEは2027年に有望なキャリア選択か、単なる過熱した技術トレンドか？",
+      "url": "https://dev.to/abinav55/is-fde-a-viable-career-choice-in-2027-or-is-it-just-another-overhyped-tech-trend-128l",
+      "source": "Dev.to",
+      "published": "2026-12-14T09:30:04+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "ソフトウェアエンジニアがAIの進化により仕事が自動化されると感じ、AIに強い職種への転職を検討している。\n現在のAI技術の進展速度を踏まえ、将来の雇用市場でAIに強いスキルが求められる可能性を示唆。\n読者に対し、AIに対して耐性のあるキャリアパスを模索するよう促している。",
+      "actionable_takeaway": "AIが自動化できる業務を洗い出し、AIに強いスキル（データサイエンス、AI倫理、AI運用）を習得してキャリア転換を検討する。",
+      "tags": [
+        "AI",
+        "キャリア",
+        "自動化"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 60,
+      "score_reason": "一般的なキャリア相談記事で、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -854,8 +1149,8 @@
       "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
       "published": "2026-12-13T23:31:19+00:00",
-      "hn_score": 219,
-      "hn_comments": 42,
+      "hn_score": 397,
+      "hn_comments": 93,
       "body_fetched": true,
       "reading_min": 5,
       "source_basis": "body",
@@ -872,15 +1167,15 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "Ask HN: 皆さんは今何を作っていますか？（2026年12月）",
       "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "Hacker News",
       "published": "2026-12-13T19:58:37+00:00",
-      "hn_score": 201,
-      "hn_comments": 658,
+      "hn_score": 275,
+      "hn_comments": 906,
       "body_fetched": true,
       "reading_min": 60,
       "source_basis": "body",
@@ -945,22 +1240,165 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 68
+      "hatena_count": 212
+    },
+    {
+      "title": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
+      "url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
+      "source": "Zenn",
+      "published": "2026-12-13T15:00:05+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "松尾研究所のデータサイエンスチームが、スライド生成と文章執筆の品質評価を行うためのEval作成プロセスを紹介。\nOpus 5.5を用いて架空のラーメン店のスライドを生成し、アノテーションツールで改善点を収集。\n収集したデータをもとに評価器と生成器のSkillを構築し、LLMに対して評価指標を提示。",
+      "actionable_takeaway": "LLMを用いたコンテンツ生成の品質向上を図る際は、Evalを設計し、実際にアノテーションを行って評価指標を定義することで、モデルの出力を定量的に改善できる。",
+      "tags": [
+        "Eval",
+        "LLM評価",
+        "コンテンツ生成"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "Evalの実装例は業務での応用が期待できるが、一般的な読者には限定的な価値。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "自律的形式化における意味的忠実性の監査：アントロピックによるフェルマーの最終定理のLean機械化からの証拠",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのプラットフォームとコミュニティについての紹介が記載されている。\n個別の論文固有の本文や詳細なデータは提供されていない。\nそのため提供された情報に限定して要約を構成している。",
+      "tags": [
+        "AI・機械学習",
+        "形式手法",
+        "数学"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "本文のコンテンツが含まれておらず、arXivLabsのプレースホルダー情報のみのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "自動取引戦略ジェネレーターとしてのLLM",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのフレームワークとパートナーシップについての情報が掲載されている。\n特定の論文の内容や自動取引戦略に関する詳細は記載されていない。\nオープンさとプライバシーを重視するarXivLabsの仕組みに言及している。",
+      "tags": [
+        "AI・機械学習",
+        "金融",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "本文の情報がなく、定型的なarXivLabsの説明文のみであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "エンジニアリング標準のためのRAGにおける回答の正しさと言拠の出所の分離",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsの共同研究プラットフォームに関する説明が含まれている。\n具体的なRAGやエンジニアリング標準に関する論文の内容は記載されていない。\nコミュニティの価値観やプロジェクトへの参加方法について述べられている。",
+      "tags": [
+        "AI・機械学習",
+        "RAG",
+        "情報検索"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "具体的な研究内容の本文が存在せず、共通の定型文のみであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "正の緩和ポートに対する寄生虫のない3周波数則",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのコラボレーションおよび機能共有フレームワークについての記載がある。\n論文の具体的な物理法則や専門的内容はテキストに含まれていない。\nユーザーデータのプライバシーやオープンな協力体制を強調している。",
+      "tags": [
+        "AI・機械学習",
+        "物理学",
+        "回路"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "本文のデータが提供されておらず、arXivLabsの紹介のみのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "証明付き仮説検定：AIによる認証された統計的推論",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsを通じた新機能の開発や共有に関する説明が掲載されている。\nAIによる統計的推論の具体的な手法や詳細な本文データは含まれていない。\nパートナーシップやコミュニティへの貢献について言及されている。",
+      "tags": [
+        "AI・機械学習",
+        "統計",
+        "形式検証"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "内容が抽象的なサイト紹介の定型文のみであり、実質的な情報がないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-14T18:40:26.485801+09:00",
+      "first_seen": "2026-12-14T18:40:26.485801+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 2
     }
   ],
   "briefing": {
     "edition": "夕刊",
-    "generated_at": "2026-12-14T13:33:13.362825+09:00",
+    "generated_at": "2026-12-14T18:40:26.485801+09:00",
     "summary_lines": [
-      "Dropbear SSHの脆弱性やHashiCorpの不正アクセス検知などセキュリティ関連の重大なトピックが相次ぎました。",
-      "CIでのLLM利用においてコスト管理の重要性が浮き彫りになり、AIの活用と運用コストに関する議論が活発化しています。",
-      "Grafana Labsによるオブザーバビリティ特化型オープンウェイトAIモデルの公開など実用的なAI技術の発表が注目を集めました。"
+      "Dropbear SSHの脆弱性やヨドバシの大量データ漏洩など、重大なセキュリティインシデントが相次いで報告されています。",
+      "CIでのLLM利用においてコスト管理の重要性が浮き彫りになり、予期せぬ高額請求の事例が話題となりました。",
+      "Grafana Labsによるオブザーバビリティ特化型AIモデルの公開など、AI技術のインフラ運用への応用が進んでいます。"
     ],
     "focus_tags": [
       "セキュリティ",
-      "LLM",
       "脆弱性",
-      "AIエージェント",
+      "LLM",
+      "インシデント",
       "オブザーバビリティ"
     ]
   }
