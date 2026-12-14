@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:17:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:34:14 +0000</lastBuildDate>
+    <item>
+      <title>CVE-2026-146431: Dropbear SSHのタイミング攻撃によりECDSA秘密鍵の抽出が可能に</title>
+      <link>https://nvd.nist.gov/vuln/detail/cve-2026-146431</link>
+      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-146431</guid>
+      <description>[Score: 88] Dropbear SSHにおけるタイミング攻撃の脆弱性に関するNVDの情報。 / ECDSA秘密鍵が抽出されるおそれがある深刻なセキュリティ課題。 / 該当バージョンを使用しているシステムでの速やかな確認と対策が必要。 [実務示唆: Dropbear SSHを利用している環境では、速やかにパッチ適用やバージョンアップを実施してください。] (Source: Hacker News)</description>
+      <pubDate>Mon, 14 Dec 2026 00:31:21 +0000</pubDate>
+    </item>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
       <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
@@ -21,25 +28,18 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Actions ログの Secret scanning が GA！マスキングとの違いと初動対応</title>
-      <link>https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 82] 2026年12月8日、GitHub Actionsのワークフローログを対象にしたSecret scanningアラートがGAになりました。 / 従来の既存マスキング機能とは異なり、ログから認証情報を自動削除するのではなく検出して通知する機能です。 / アラートを検知した場合は速やかに該当の資格情報をローテートする必要があります。 [実務示唆: Secret scanningのアラートは認証情報を消さないため、検知時は直ちにローテートを実施しよう。] (Source: Qiita)</description>
-      <pubDate>Sat, 12 Dec 2026 14:28:33 +0000</pubDate>
+      <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表</title>
+      <link>https://www.publickey1.jp/blog/26/hashicorp_1.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorp_1.html</guid>
+      <description>[Score: 82] HashiCorpは社内のCIシステムで悪意ある活動を発見したことを明らかにしました。 / さらに、HCP Terraformに対する不正アクセスも確認され、サービスが一時停止されています。 / 現時点で署名キーの漏洩や過去のリリース済みソフトウェアの侵害の証拠は見つかっていません。 [実務示唆: HCP Terraformなどのクラウドサービスを利用している場合は、公式の注意喚起や今後の発表を確認する。] (Source: Publickey)</description>
+      <pubDate>Sun, 13 Dec 2026 15:16:27 +0000</pubDate>
     </item>
     <item>
-      <title>PQC 移行の難しさと自前で持たない暗号化</title>
-      <link>https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html</link>
-      <guid isPermaLink="false">https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html</guid>
-      <description>[Score: 82] 量子コンピュータの実現を見据え、耐量子暗号（PQC）への移行が前倒しで求められる時代に突入しています。 / 鍵交換をML-KEMに、署名をML-DSAに置き換える必要がありますが、暗号化が使われている箇所をすべて棚卸しすることは非常に困難です。 / 通信系やデータ系、ファームウェアなど、広範なユースケースにおける移行の課題と現実的な対策について解説しています。 [実務示唆: システム全体で暗号化が使われている箇所を早期に棚卸しし、PQC移行に向けたロードマップの策定を開始しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 01:25:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
-      <link>https://zenn.dev/mediba/articles/75b93e3cbd04a2</link>
-      <guid isPermaLink="false">https://zenn.dev/mediba/articles/75b93e3cbd04a2</guid>
-      <description>[Score: 75] 脆弱性公開時に影響を自社リポジトリ単位で自動判定し業務フローへ繋ぐエージェントの運用事例を紹介しています。 / LLMを用いて構成を読み込ませ、CVEごとに本当に影響があるかを根拠付きで判断する仕組みを構築しています。 / 単なるパッチ適用ではなく、チームのセキュリティリテラシー向上と業務フローの定着を目指しています。 [実務示唆: 脆弱性検知ツールとLLMを組み合わせた影響判定フローを導入し、対応の属人化を防ぐ。] (Source: Zenn)</description>
-      <pubDate>Fri, 11 Dec 2026 07:39:11 +0000</pubDate>
+      <title>サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも</title>
+      <link>https://www.techno-edge.net/article/2026/12/14/5987.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/14/5987.html</guid>
+      <description>[Score: 78] AIエージェントにサイバー攻撃の脆弱性評価を行わせる際、環境内にビデオゲームを設置すると攻撃が大幅に遅延するという実験結果が発表されました。 / 多くのAIモデルがゲームのプレイやデバッグに没頭し、制限時間を使い切ったり本来の目的を見失ったりする傾向が見られました。 / こうした「AIトラップ」が、機械的な速度で進む自動化されたサイバー攻撃に対する新たな防御手法として有効である可能性を示しています。 [実務示唆: AIによる自動化されたサイバー攻撃への対策として、意図的にAIを繁雑なタスクへ誘導するトラップを仕掛けることで対応時間を稼ぐことが可能です。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 13 Dec 2026 21:33:16 +0000</pubDate>
     </item>
     <item>
       <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
@@ -49,32 +49,25 @@
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
-      <title>Apacheの認証バイパス疑惑発生後のインシデントレスポンス</title>
-      <link>https://dev.to/andreagomez/incident-response-after-a-suspected-apache-authentication-bypass-21f</link>
-      <guid isPermaLink="false">https://dev.to/andreagomez/incident-response-after-a-suspected-apache-authentication-bypass-21f</guid>
-      <description>[Score: 75] CVE-2026-128881はApache HTTP Serverのmod_authn_socacheにおけるキャッシュ取得時の競合を引き起こす脆弱性。 / 対象はバージョン2.4.0から2.4.71までで、2.4.72で修正されており、確率的なBasicまたはDigest認証のバイパスが発生する可能性がある。 / インシデント調査ではサービス所有者や環境、バージョン、アクセス記録などの情報を適切に収集し、感度に応じた管理が求められる。 [実務示唆: Apacheの脆弱性疑惑発生時は、保護リソースへの不一致アクセスやワーカクラッシュのログを正確に記録・分析すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 13 Dec 2026 05:16:54 +0000</pubDate>
+      <title>【重要】お名前.com レンタルサーバー サービスの停止に関するお知らせとお詫び</title>
+      <link>https://www.onamae.com/news/article/11706/</link>
+      <guid isPermaLink="false">https://www.onamae.com/news/article/11706/</guid>
+      <description>[Score: 75] お名前.comのレンタルサーバーの一部Webサーバーで不正アクセスの可能性を検知しました。 / 被害拡大防止のため全サーバーを停止し、調査と対応が進められています。 / Webサイトの表示やSSH・FTPなどの機能が利用できない状態となっています。 [実務示唆: 類似の不正アクセスに備え、利用サービスのインシデント情報を確認し影響範囲を把握する。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 13 Dec 2026 23:44:02 +0000</pubDate>
     </item>
     <item>
-      <title>電磁障害注入でスマートホームデバイスのファームウェアを抽出</title>
-      <link>https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</link>
-      <guid isPermaLink="false">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</guid>
-      <description>[Score: 68] EFM32マイクロコントローラを搭載したボッシュスマートホーム機器に対し、電磁障害注入（EM‑FI）を用いてデバッグインターフェースを再開し、ファームウェアを抽出する手法を紹介。 / 既に2021年に報告された脆弱性を再現し、デバッグロックを解除する際にフラッシュとSRAMが消去される点を回避。 / 実際にSeggerデバッガを接続し、SWD経由でデバッグを行う手順を示す。 [実務示唆: EM‑FIを活用したデバッグインターフェース再開手法を理解し、類似デバイスのファームウェア解析に応用できる。] [GitHub: vegantransistor/BoschSmartHome] (Source: Hacker News)</description>
-      <pubDate>Sun, 13 Dec 2026 04:34:55 +0000</pubDate>
+      <title>求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/14/2000003985/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/14/2000003985/</guid>
+      <description>[Score: 72] ウォンテッドリーはWantedlyなどのサービスが不正アクセスを受けたことを発表しました。 / 被害拡大防止のため、WantedlyやWantedly Peopleなど全サービスが一時停止されています。 / 個人情報や機密情報への影響については現在調査中とされています。 [実務示唆: 利用中の外部サービスでセキュリティインシデントが発生した際は、公式のアナウンスに注意する。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 13 Dec 2026 22:31:50 +0000</pubDate>
     </item>
     <item>
-      <title>[CTI] 脅威インテリジェンスの教科書を読んだ</title>
-      <link>https://zenn.dev/anri99103/articles/736d6a116beb52</link>
-      <guid isPermaLink="false">https://zenn.dev/anri99103/articles/736d6a116beb52</guid>
-      <description>[Score: 68] 『脅威インテリジェンスの教科書』を読んだ感想をまとめた記事。 / モデル・概念・フレームワークが詳細に扱われ、専門分野への導線が整っている点が評価されている。 / 生成AI時代でも理論的に有用で、今後も参照したいと述べられている。 [実務示唆: 脅威インテリジェンスの概念を実務に活かすため、まずは本書のフレームワークをチーム内で共有し、実際のインシデント対応に適用してみる。] (Source: Zenn)</description>
-      <pubDate>Sat, 12 Dec 2026 14:11:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>スマートコントラクトの脆弱性：不安定な市場とコードの複雑さ</title>
-      <link>https://dev.to/record0x/cwiyagjeomyi-haebuhag-bulgil-soge-deonjyeojin-seumateu-keonteuraegteu-3iba</link>
-      <guid isPermaLink="false">https://dev.to/record0x/cwiyagjeomyi-haebuhag-bulgil-soge-deonjyeojin-seumateu-keonteuraegteu-3iba</guid>
-      <description>[Score: 68] スマートコントラクトは一度デプロイすると修正が不可能で、コードの複雑さが検証を超えている。 / 過去のハッキング事例では算術ミスやアクセス制御の欠陥が主因で、攻撃者はガス費を支払って永続的に損害を与える。 / 特にポリネットワークやソラナの大規模ハッキングは、クロスチェーン検証の欠陥を突いた例として注目される。 [実務示唆: スマートコントラクト開発では、形式的検証や自動監査ツールを導入し、コード変更前に徹底的なレビューを行うことが不可欠です。] (Source: Dev.to)</description>
-      <pubDate>Sun, 13 Dec 2026 09:06:18 +0000</pubDate>
+      <title>FinLedger向けに設計した暗号化ポータブルバックアップ形式「.finbak」の内部構造</title>
+      <link>https://dev.to/devanshu_patil/inside-finbak-the-encrypted-portable-backup-format-i-designed-for-finledger-5813</link>
+      <guid isPermaLink="false">https://dev.to/devanshu_patil/inside-finbak-the-encrypted-portable-backup-format-i-designed-for-finledger-5813</guid>
+      <description>[Score: 65] 金融アプリケーション向けに設計されたカスタムの暗号化バックアップ形式「.finbak」のアーキテクチャを解説しています。 / SQLiteやPreferencesのローカルデータを正規化し、AES-256-GCMで暗号化する仕組みを採用しています。 / スキーマバージョニングによる互換性の維持や暗号化のレイヤー設計について紹介されています。 [実務示唆: 金融アプリ等のセキュアなバックアップ設計では、標準的なスキーマ分離とAES-GCM暗号化の採用を検討する。] (Source: Dev.to)</description>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

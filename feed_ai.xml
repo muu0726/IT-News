@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:17:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:34:14 +0000</lastBuildDate>
     <item>
-      <title>AIコーディングエージェントのルール、SKILL.mdワークフロー、MCP設定の構造化</title>
-      <link>https://dev.to/gussform/structuring-ai-coding-agent-rules-skillmd-workflows-mcp-configs-billguard-stripe-billing-3f5</link>
-      <guid isPermaLink="false">https://dev.to/gussform/structuring-ai-coding-agent-rules-skillmd-workflows-mcp-configs-billguard-stripe-billing-3f5</guid>
-      <description>[Score: 85] 単一の巨大なルールファイルによるコンテキストの肥大化を防ぎ、指示を効率的に分割・管理する手法を解説しています。 / YAMLフロントマット付きのモジュール型SKILL.mdや具体的な検証ゲートを活用したエージェントの制御方法を紹介しています。 / Stripe Billingの連携を例に、クロスIDEに対応したセキュアなルールレイアウトとMCP設定の構築手順を示しています。 [実務示唆: AIコーディングエージェントへの指示は単一ファイルに詰め込まず、SKILL.mdなどのモジュール形式に分割してコンテキスト効率と遵守率を向上させましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 13 Dec 2026 09:06:32 +0000</pubDate>
+      <title>Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開</title>
+      <link>https://www.publickey1.jp/blog/26/grafana_labsaiai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/grafana_labsaiai.html</guid>
+      <description>[Score: 78] Grafana Labsはオブザーバビリティ特化のオープンウェイトAIモデル「Grafana O11y-1 Flash」を公開しました。 / Qwen3.8-27Bをベースにファインチューニングされており、ローカル環境での実行が可能です。 / MCPサーバ経由で接続することでダッシュボード構築やインシデント調査を自動化できます。 [実務示唆: Grafana O11y-1 Flashを活用して、ローカル環境でのダッシュボード構築やインシデント調査の自動化を試す。] (Source: Publickey)</description>
+      <pubDate>Sun, 13 Dec 2026 15:08:28 +0000</pubDate>
     </item>
     <item>
       <title>OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化</title>
@@ -21,53 +21,46 @@
       <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
     </item>
     <item>
-      <title>推論の高速化手法「Speculative Decoding」の仕組み</title>
-      <link>https://dev.to/internals_decoded/speculative-decoding-a-small-model-drafts-a-big-model-approves-1096</link>
-      <guid isPermaLink="false">https://dev.to/internals_decoded/speculative-decoding-a-small-model-drafts-a-big-model-approves-1096</guid>
-      <description>[Score: 75] 大規模言語モデル（LLM）の推論を高速化するSpeculative Decodingの仕組みについて解説。 / 小さなドラフトモデルが複数のトークンを生成し、大きなターゲットモデルが並列で検証を行う。 / メモリ帯域がボトルネックとなる環境において、モデルの重みを読み込むコストを効率化して速度を向上させる。 [実務示唆: LLMのサービング効率を高めるためにSpeculative Decodingの導入を検討してみましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 13 Dec 2026 05:18:10 +0000</pubDate>
+      <title>Antigravityのスウォーム開発環境にLeanの形式検証を導入する</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</link>
+      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</guid>
+      <description>[Score: 75] AIエージェントによるスウォーム開発における仕様書の抜け穴や矛盾を検出する仕組みとしてLeanの形式検証を導入しました。 / 自然言語の仕様を数式としてモデル化し、定理証明を用いてルール同士の整合性や検証を行うアプローチを解説しています。 / LLMと定理証明を組み合わせることで、AIの自律的な判断ミスや仕様の抜け漏れを防ぐ実用的な手法を提案しています。 [実務示唆: AIエージェントによるスウォーム開発では自然言語の仕様に抜け穴が生じやすいため、Leanなどの形式検証を用いて仕様の矛盾を機械的に検出すると効果的です。] (Source: Zenn)</description>
+      <pubDate>Sun, 13 Dec 2026 03:33:01 +0000</pubDate>
     </item>
     <item>
-      <title>生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ</title>
-      <link>https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html</link>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html</guid>
-      <description>[Score: 70] 韓国の出版業界団体が、生成AIの学習用としての書籍利用に正当な対価を確保するため専用仲介サイトを開設。 / 出版社がAI学習用書籍を登録し、著者の同意のもとでAI企業と価格交渉を行う仕組みを構築。 / 価格の目安として定価の最低30倍を掲げ、安価な取引が横行する現状に対抗する動きが出ている。 [実務示唆: AI学習における著作権と適正対価の動向に注目し、社内でのデータ利用ポリシーを確認しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 12 Dec 2026 15:19:54 +0000</pubDate>
+      <title>画像版Jevを試してみた【imajev】</title>
+      <link>https://zenn.dev/safie_inc/articles/e5c62da0b92006</link>
+      <guid isPermaLink="false">https://zenn.dev/safie_inc/articles/e5c62da0b92006</guid>
+      <description>[Score: 72] 状態と質問を受け取り型付きの判断と候補ごとのスコアを返すモデル「Jev」の画像版OSS「imajev」の検証記事です。 / 通常のVision-Language Modelと比較し、判断APIとしての出力形式や処理時間の違いを検証しています。 / imajev-4bモデルを用いて飲食店シーンのテーブル状態分類を行い、パフォーマンスを比較しています。 [実務示唆: 自由文生成ではなく型付きの判断とスコアを返すVLM派生モデルを導入することで、後続処理の効率化を図れる。] (Source: Zenn)</description>
+      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>今日から始める AI×bot</title>
-      <link>https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] 取引bot作成の第一歩として、勝っている人を観察しアプローチを学ぶ手法が紹介されています。 / Hyperliquidの公開APIを活用し、継続的に勝っている口座を機械的にピックアップする仕組みを構築しています。 / 単なる公式リーダーボードのランキングだけでなく約定履歴を突き合わせて隠れた実力者を探索しています。 [実務示唆: 取引bot開発では既存ランキングだけでなく約定履歴を組み合わせて継続的に勝つ口座を分析しよう。] (Source: Qiita)</description>
-      <pubDate>Sat, 12 Dec 2026 03:24:25 +0000</pubDate>
+      <title>MCPのフィルタリングはツールに依存し、TOONは形状に依存する</title>
+      <link>https://dev.to/thedaybreak0117/mcp-filtering-depends-on-the-tool-toon-depends-on-the-shape-3me2</link>
+      <guid isPermaLink="false">https://dev.to/thedaybreak0117/mcp-filtering-depends-on-the-tool-toon-depends-on-the-shape-3me2</guid>
+      <description>[Score: 65] 多くのMCPサーバーを接続した際にコンテキストウィンドウを圧迫する問題への対策を解説しています。 / 公式ドキュメントに基づき、ツール定義の絞り込み方やレコード形式の変更によるサイズへの影響を検証しています。 / 環境変数や設定ファイルを用いた効率的なツール管理のベストプラクティスを紹介しています。 [実務示唆: MCPサーバー接続時はツール定義の読み込み設定を最適化し、コンテキストウィンドウの消費を抑える。] (Source: Dev.to)</description>
+      <pubDate>Mon, 14 Dec 2026 04:29:32 +0000</pubDate>
     </item>
     <item>
-      <title>four: BlenderとPythonでコードのみから作成された60秒のアニメホラー短編</title>
-      <link>https://dev.to/apoorvdarshan/four-a-60-second-anime-horror-short-made-entirely-in-code-with-blender-and-python-57l8</link>
-      <guid isPermaLink="false">https://dev.to/apoorvdarshan/four-a-60-second-anime-horror-short-made-entirely-in-code-with-blender-and-python-57l8</guid>
-      <description>[Score: 68] Claude Fable 5.2がすべてのスクリプトを書き、Pythonを通じてBlenderをヘッドレスで駆動して作成した60秒のアニメホラー短編。 / モデルの手動作成やアニメーションを行わず、フレームごとの純粋関数としてスクリプトでビルドされている。 / ElevenLabsによる音声や効果音を組み合わせ、MacBook AirのGPUで約50分かけて約1,700レンダーを生成した。 [実務示唆: BlenderとPythonを組み合わせることで、完全なコードベースで映像作品の自動生成が可能になる実例である。] (Source: Dev.to)</description>
-      <pubDate>Sun, 13 Dec 2026 05:17:22 +0000</pubDate>
+      <title>AI slopを直すのは、自分がムカつくからか、相手のためか</title>
+      <link>https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 62] AIによる品質の低いアウトプットであるAI slopについて、中身のなさと文体の特徴に分けて考えるアプローチを提案しています。 / 自分しか読まない作業リポジトリでは文体のslopをあえて放置し、余計な指示やトークンの消費を抑える実用的な理由を解説しています。 / コンテキストの基盤を整えて中身の質を高めることが先決であるという、AIエージェント活用の現実的なスタンスを示しています。 [実務示唆: 自分用の作業ログなどではAIの文体修正コストをかけず、プロジェクトの背景やコンテキストの基盤整備にリソースを集中させましょう。] (Source: Qiita)</description>
+      <pubDate>Sat, 12 Dec 2026 07:38:05 +0000</pubDate>
     </item>
     <item>
-      <title>#Zennfes Autumn 2026 登壇 (Lean 入門 + ローカルLLM)</title>
-      <link>https://zenn.dev/microsoft/articles/261212-lean-at-zennfess</link>
-      <guid isPermaLink="false">https://zenn.dev/microsoft/articles/261212-lean-at-zennfess</guid>
-      <description>[Score: 62] Zennfes Autumn 2026でのLean言語およびローカルLLMを用いたデモ登壇のレポートです。 / 数学が苦手だった文系出身の著者が、AIを相手にした数学の疑問解決にハマった経緯が語られています。 / Mathlibを使わずに行うLeanでの偶数の足し算の証明コード例が解説されています。 [実務示唆: 形式手法や定理証明支援系に興味があるならLeanを使って簡単な数学の証明を試してみよう。] [GitHub: openai/NavierStokesAndEuler] (Source: Zenn)</description>
-      <pubDate>Sat, 12 Dec 2026 11:31:56 +0000</pubDate>
+      <title>AIの歴史 第18回: アテンションこそすべて、Transformerの登場</title>
+      <link>https://dev.to/suraj_nandan/the-history-of-ai-part-18-attention-is-all-you-need-the-transformer-46n4</link>
+      <guid isPermaLink="false">https://dev.to/suraj_nandan/the-history-of-ai-part-18-attention-is-all-you-need-the-transformer-46n4</guid>
+      <description>[Score: 60] RNNやCNNを使用せずアテンション機構のみで構成された画期的なアーキテクチャ「Transformer」の歴史を振り返ります。 / 2017年にGoogleの研究者らによって発表された論文は、翻訳タスクの効率化を大きく前進させました。 / その後、GPTやBERT、Claudeなどの現代のAIモデルの基盤となった経緯と影響力について解説しています。 [実務示唆: 現代の大規模言語モデルの根幹であるTransformerの歴史的背景と基本概念を把握しておく。] (Source: Dev.to)</description>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>AI時代の私の勉強法</title>
-      <link>https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 62] AIを活用した効率的な学習を進めるための4ステップの勉強法が紹介されています。 / 自作のスキルを利用して知識のロードマップを自動生成し、理解度チェックまで行います。 / AIを活用しつつ学習効率を高めるための具体的なアプローチを示しています。 [実務示唆: AIに学習ロードマップを作らせ、最後にクイズで理解度を確認する手法を取り入れましょう。] (Source: Qiita)</description>
-      <pubDate>Fri, 11 Dec 2026 04:25:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claudeの本当の使い方、24,000字で全部書いてみた</title>
-      <link>https://note.com/renovia/n/nee1cfee53f07</link>
-      <guid isPermaLink="false">https://note.com/renovia/n/nee1cfee53f07</guid>
-      <description>[Score: 60] リノビアパートナーズが建設業や日々の業務で活用するAIアシスタント「Claude」の実践ガイド。 / 基本的な使い方からアプリの導入、モデルの選択、料金プラン、各機能の活用方法までを解説。 / 日本語での対話や社内ルールの確認など、安全かつ効果的に業務改善へつなげるポイントを紹介。 [実務示唆: Claude Desktopアプリを導入し、チャットやコード生成機能を日々の業務に組み込んでみましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 12 Dec 2026 12:56:41 +0000</pubDate>
+      <title>SF小説を読むときMuseに宇宙船の3Dモデルを作ったら読書体験が最高になった</title>
+      <link>https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 55] SF小説『火星の人』のメカや宇宙船の描写を元に、AIツールを用いて3Dモデルを作成し読書体験を向上させた個人の体験談です。 / 文章だけでは把握しにくいメカの位置関係や構造を視覚化することで、SFの世界に入り込みやすくなった感想を述べています。 / ビジュアルシンカー的な脳内世界の構築に近づく体験が得られたという、ユニークなAI活用の試みを紹介しています。 [実務示唆: 読書時に情景のイメージが難しい小説のメカや世界観をAIで3Dモデル化すると、視覚的な理解が深まり読書体験が大きく向上します。] (Source: Qiita)</description>
+      <pubDate>Sat, 12 Dec 2026 17:07:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
