@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:02:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:43:03 +0000</lastBuildDate>
     <item>
       <title>PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱</title>
       <link>https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 90] PDF File Converter広告がデスクトップに出現し、検証で中国語コメントが表示された。 / 360 Total Securityが関与し、トロイの木馬検出が報告された。 / 不審な広告とVPNの自動起動が同時に発生し、セキュリティリスクが高まった。 [実務示唆: 不審な広告や未知のVPNが起動した場合は、即座にセキュリティソフトでスキャンし、不要なアプリをアンインストールする。] (Source: Qiita)</description>
       <pubDate>Mon, 14 Dec 2026 14:27:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ</title>
+      <link>https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</link>
+      <guid isPermaLink="false">https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</guid>
+      <description>[Score: 85] トレンドマイクロはMicrosoft IISの脆弱性「NemesIIS」を悪用した攻撃を受け、パートナーポータルに関する一部情報が漏洩したことを公表しました。 / 影響を受けたパートナーポータルのログイン用パスワードはすべてリセットされ、対象顧客には個別に連絡がなされています。 / 同じパスワードを他のサービスでも使用している場合は速やかな変更と不審なメールへの注意が呼びかけられています。 [実務示唆: 同一パスワードを複数サービスで使い回している場合は直ちに変更を実施してください。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 15 Dec 2026 08:56:15 +0000</pubDate>
     </item>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
@@ -21,11 +28,11 @@
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
     </item>
     <item>
-      <title>【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ</title>
-      <link>https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</link>
-      <guid isPermaLink="false">https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</guid>
-      <description>[Score: 85] トレンドマイクロはMicrosoft IISの脆弱性「NemesIIS」を悪用した攻撃を受け、パートナーポータルに関する一部情報が漏洩したことを公表しました。 / 影響を受けたパートナーポータルのログイン用パスワードはすべてリセットされ、対象顧客には個別に連絡がなされています。 / 同じパスワードを他のサービスでも使用している場合は速やかな変更と不審なメールへの注意が呼びかけられています。 [実務示唆: 同一パスワードを複数サービスで使い回している場合は直ちに変更を実施してください。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 15 Dec 2026 08:56:15 +0000</pubDate>
+      <title>CVE-2026-107105の修正チケットを閉じるための受け入れ基準</title>
+      <link>https://dev.to/facilishz/acceptance-criteria-for-closing-a-cve-2026-107105-remediation-ticket-1e0p</link>
+      <guid isPermaLink="false">https://dev.to/facilishz/acceptance-criteria-for-closing-a-cve-2026-107105-remediation-ticket-1e0p</guid>
+      <description>[Score: 85] CVE-2026-107105はTrellix HX Console 10.0.5以前で認証不要の権限バイパス。 / 修正には対象インスタンスの一覧、バージョン、ネットワーク経路、ハッシュなどの証拠が必要。 / NCSC-NLはホットフィックスを公開しているが、固定ビルドは未公開。 [実務示唆: 修正チケットを閉じる際は、対象インスタンスのバージョンとインストール証拠を必ず添付し、機能テストを実施してからクローズする。] (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 15:32:20 +0000</pubDate>
     </item>
     <item>
       <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表</title>
@@ -42,25 +49,11 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>Let's EncryptからP-384証明書を取得する方法</title>
-      <link>https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</link>
-      <guid isPermaLink="false">https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</guid>
-      <description>[Score: 80] Let's EncryptはすでにECDSA P-384証明書を発行しており、ACMEクライアントの設定を変更することで取得可能です。 / Googleが2027年3月からECDSA P-256のCA鍵の信頼を停止すると発表した背景から、各クライアントもデフォルトの移行を進めています。 / Let's Encryptの中間・ルート証明書はすでにP-384に対応しているため、サーバー側の鍵を適切に設定する必要があります。 [実務示唆: Chromeの証明書要件変更に備え、使用しているACMEクライアントの設定を確認しLet's EncryptのP-384証明書へ移行する。] (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 15:14:40 +0000</pubDate>
-    </item>
-    <item>
       <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
       <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
       <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
       <description>[Score: 75] 2026年はGitHubのバグ報奨金プログラムにとって、最高額の報奨金やプログラムの再構築など変化の多い年となった。 / 2014年の開始以来、セキュリティ研究者との連携による脆弱性の発見と修正が進められてきた。 / 2026年3月にはWizの研究者によってgit push処理パイプラインにおける重大なリモートコード実行の脆弱性が発見され、迅速に対応された。 /  [実務示唆: 外部セキュリティ研究者との協調的開示プロセスを活用し、自社システムにおける重大な脆弱性の早期発見に備える。] (Source: GitHub Blog)</description>
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年に向けたアラートとログ分析のためのAIツール5選：セキュリティオペレーションチームが検討すべき比較</title>
-      <link>https://dev.to/4e2d5e8a/security-operations-teams-consider-for-analyzing-alerts-and-logs-5-ai-tools-compared-for-2026-18nd</link>
-      <guid isPermaLink="false">https://dev.to/4e2d5e8a/security-operations-teams-consider-for-analyzing-alerts-and-logs-5-ai-tools-compared-for-2026-18nd</guid>
-      <description>[Score: 70] SOCチームはアラート・ログ分析にAIツールを導入する際、チャットインターフェースだけでなく調査深度や統合方法を重視すべき。 / 比較対象はAI SOCプラットフォーム、オートノマス調査ツール、ハイパーオートメーション、オープンソースSOAR、コーディングエージェント。 / 各ツールは調査深度、オートメーションモデル、統合アプローチ、デプロイ要件、アナリスト制御を比較する必要がある。 [実務示唆: SOCアナリストは、AIツール選定時に調査深度と統合アプローチを重視し、実際の運用負荷を最小化する。] (Source: Dev.to)</description>
-      <pubDate>Tue, 15 Dec 2026 10:51:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
