@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:02:15 +0000</lastBuildDate>
     <item>
       <title>米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想、AIによるSDLCの再構築を指摘</title>
       <link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
@@ -14,25 +14,18 @@
       <pubDate>Wed, 09 Dec 2026 15:50:49 +0000</pubDate>
     </item>
     <item>
-      <title>CVE-2026-146431: Dropbear SSHのタイミング攻撃によりECDSA秘密鍵の抽出が可能に</title>
-      <link>https://nvd.nist.gov/vuln/detail/cve-2026-146431</link>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-146431</guid>
-      <description>[Score: 88] Dropbear SSHにおけるタイミング攻撃の脆弱性に関するNVDの情報。 / ECDSA秘密鍵が抽出されるおそれがある深刻なセキュリティ課題。 / 該当バージョンを使用しているシステムでの速やかな確認と対策が必要。 [実務示唆: Dropbear SSHを利用している環境では、速やかにパッチ適用やバージョンアップを実施してください。] (Source: Hacker News)</description>
-      <pubDate>Mon, 14 Dec 2026 00:31:21 +0000</pubDate>
+      <title>PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱</title>
+      <link>https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 90] PDF File Converter広告がデスクトップに出現し、検証で中国語コメントが表示された。 / 360 Total Securityが関与し、トロイの木馬検出が報告された。 / 不審な広告とVPNの自動起動が同時に発生し、セキュリティリスクが高まった。 [実務示唆: 不審な広告や未知のVPNが起動した場合は、即座にセキュリティソフトでスキャンし、不要なアプリをアンインストールする。] (Source: Qiita)</description>
+      <pubDate>Mon, 14 Dec 2026 14:27:57 +0000</pubDate>
     </item>
     <item>
       <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
-      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</guid>
-      <description>[Score: 88] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: はてなブックマーク)</description>
+      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 88] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: Qiita)</description>
       <pubDate>Sun, 13 Dec 2026 08:08:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
-      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
-      <description>[Score: 85] Datadog社は、PostgreSQL向けのGo製プロキシ「PG Proxy」をオープンソースとして公開しました。 / コネクションプーリングやロードバランシング、ヘルスチェックなどの機能を1つのプロキシに統合しています。 / 社内の本番環境でも使用されており、月間4兆件の処理実績を持つスケーラブルな設計が特徴です。 [実務示唆: PostgreSQLの大規模運用で複数ツールの管理に苦労している場合、機能が統合された「PG Proxy」の導入を検討しましょう。] (Source: Publickey)</description>
-      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
     </item>
     <item>
       <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
@@ -42,25 +35,11 @@
       <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
     </item>
     <item>
-      <title>ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/14/2000003999/</link>
-      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/14/2000003999/</guid>
-      <description>[Score: 85] ヨドバシカメラは12月14日に外部サービス連携システムへの不正アクセスにより、1043万2119件の顧客メールアドレスが流出したと発表。 / メールアドレス以外の個人情報やクレジットカード情報は流出していないとされる。 / 同社はDMARCとBIMIの導入を進め、メールセキュリティ対策を強化するとともに、顧客への個別通知を実施。 [実務示唆: 組織は外部連携システムのアクセス権限を最小化し、DMARC/BIMIを導入してメール偽装を防止することで、顧客情報漏洩リスクを低減できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 14 Dec 2026 04:37:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
-      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-      <description>[Score: 82] GitHubは、2026年5月に発生したデータ流出インシデントに関する調査を完了し、その根本原因と影響、対策を発表した。 / 人気のVS Code拡張機能「Nx Console」の悪意あるバージョン（v18.95.0）がサプライチェーン攻撃によって公開されたことが発端となった。 / 従業員の環境にインストールされていた同拡張機能が自動更新され、環境変数やクレデンシャルが不正に取得された。 [実務示唆: 開発環境で使用するIDE拡張機能の自動更新リスクを認識し、信頼できるソースからの導入やサプライチェーン全体のセキュリティ対策を強化する。] [GitHub: nrwl/nx] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>週明けに出勤したら、CIのLLM料金が15万円になっていた</title>
-      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
-      <guid isPermaLink="false">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
-      <description>[Score: 82] 開発用プロジェクトでRenovateの脆弱性対応PRが原因となり、週末の約25時間でCIが約1,586回実行されました。 / LLMを使用するテストが大量に回り続けた結果、API呼び出し回数が約16.5万回に達し、高額な課金が発生しました。 / キャンペーン中の割引適用により約15万円で済んだものの、自動化ツールの暴走によるコストリスクが浮き彫りになりました。 [実務示唆: 依存関係更新PRなどの自動実行環境において、LLMを利用するテストの暴走を防ぐためのレートリミットやコスト監視が不可欠である。] (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
+      <title>【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ</title>
+      <link>https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</link>
+      <guid isPermaLink="false">https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</guid>
+      <description>[Score: 85] トレンドマイクロはMicrosoft IISの脆弱性「NemesIIS」を悪用した攻撃を受け、パートナーポータルに関する一部情報が漏洩したことを公表しました。 / 影響を受けたパートナーポータルのログイン用パスワードはすべてリセットされ、対象顧客には個別に連絡がなされています。 / 同じパスワードを他のサービスでも使用している場合は速やかな変更と不審なメールへの注意が呼びかけられています。 [実務示唆: 同一パスワードを複数サービスで使い回している場合は直ちに変更を実施してください。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 15 Dec 2026 08:56:15 +0000</pubDate>
     </item>
     <item>
       <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表</title>
@@ -70,11 +49,39 @@
       <pubDate>Sun, 13 Dec 2026 15:16:27 +0000</pubDate>
     </item>
     <item>
-      <title>サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも</title>
-      <link>https://www.techno-edge.net/article/2026/12/14/5987.html</link>
-      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/14/5987.html</guid>
-      <description>[Score: 78] AIエージェントにサイバー攻撃の脆弱性評価を行わせる際、環境内にビデオゲームを設置すると攻撃が大幅に遅延するという実験結果が発表されました。 / 多くのAIモデルがゲームのプレイやデバッグに没頭し、制限時間を使い切ったり本来の目的を見失ったりする傾向が見られました。 / こうした「AIトラップ」が、機械的な速度で進む自動化されたサイバー攻撃に対する新たな防御手法として有効である可能性を示しています。 [実務示唆: AIによる自動化されたサイバー攻撃への対策として、意図的にAIを繁雑なタスクへ誘導するトラップを仕掛けることで対応時間を稼ぐことが可能です。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 13 Dec 2026 21:33:16 +0000</pubDate>
+      <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <description>[Score: 82] GitHubは、2026年5月に発生したデータ流出インシデントに関する調査を完了し、その根本原因と影響、対策を発表した。 / 人気のVS Code拡張機能「Nx Console」の悪意あるバージョン（v18.95.0）がサプライチェーン攻撃によって公開されたことが発端となった。 / 従業員の環境にインストールされていた同拡張機能が自動更新され、環境変数やクレデンシャルが不正に取得された。 [実務示唆: 開発環境で使用するIDE拡張機能の自動更新リスクを認識し、信頼できるソースからの導入やサプライチェーン全体のセキュリティ対策を強化する。] [GitHub: nrwl/nx] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skydive</title>
+      <link>https://openai.com/index/meet-skydive/</link>
+      <guid isPermaLink="false">https://openai.com/index/meet-skydive/</guid>
+      <description>[Score: 82] Skydiveは言葉をアクションに変換し、コンピューターを思考のスピードで操作できる新しいデスクトップインターフェースです。 / ChatGPTの従来のcomputer use機能より10倍以上高速に、 macOSのデスクトップアプリ上で動作します。 / GPT-6モデルファミリーの進化により実現しており、ユーザーが創造的な決定を下す間にSkydiveが高速に実行を代行します。 [実務示唆: macOS版ChatGPTアプリで利用可能なSkydiveを活用して、コンピュータ上のデスクトップ操作や複雑なタスクの自動化を高速化する。] (Source: Hacker News)</description>
+      <pubDate>Mon, 14 Dec 2026 19:02:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
+      <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</guid>
+      <description>[Score: 82] AWS、Microsoft Azure、Google Cloudの主要ハイパースケーラー3社が、NATOの制限付き機密情報認証を相次いで取得しました。 / これにより、NATO加盟国の国防・防衛組織がクラウド上で軍事関連システムやAI分析基盤を利用可能になります。 / 米国のクラウド大手が防衛分野でのグローバル展開を加速させる重要なマイルストーンとなっています。 [実務示唆: 政府や防衛などの高セキュリティ領域における主要クラウドの採用動向とガバナンス要件を確認しましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 14 Dec 2026 15:32:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek-v4.1-Flash-1214</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
+      <guid isPermaLink="false">https://api-docs.deepseek.com/zh-cn/updates/</guid>
+      <description>[Score: 80] DeepSeek-V4.1-Flash-1214は、Nvidia GPUと昇腾950DTの联合訓練により最新バージョンへアップデートされました。 / 並列ツール呼び出しを駆使して長程の複雑なタスクを高速化し、自主的なコンピュータ操作能力が強化されています。 / API側でも検索やファイル入力などの機能が拡張され、開発者向けに独立したインターフェースも提供されています。 [実務示唆: DeepSeek-V4.1-Flash-1214のAPIを活用して、並列ツール呼び出しやコンピュータ自動操作機能を自社システムに組み込む。] (Source: Hacker News)</description>
+      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Let's EncryptからP-384証明書を取得する方法</title>
+      <link>https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</link>
+      <guid isPermaLink="false">https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</guid>
+      <description>[Score: 80] Let's EncryptはすでにECDSA P-384証明書を発行しており、ACMEクライアントの設定を変更することで取得可能です。 / Googleが2027年3月からECDSA P-256のCA鍵の信頼を停止すると発表した背景から、各クライアントもデフォルトの移行を進めています。 / Let's Encryptの中間・ルート証明書はすでにP-384に対応しているため、サーバー側の鍵を適切に設定する必要があります。 [実務示唆: Chromeの証明書要件変更に備え、使用しているACMEクライアントの設定を確認しLet's EncryptのP-384証明書へ移行する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 11 Dec 2026 15:14:40 +0000</pubDate>
     </item>
     <item>
       <title>Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開</title>
@@ -84,11 +91,11 @@
       <pubDate>Sun, 13 Dec 2026 15:08:28 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAIとSalesforceが提携し「ChatGPTforce」を発表、営業対応を自動化</title>
-      <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
-      <description>[Score: 75] SalesforceとOpenAIは提携を強化し、ChatGPTにヘッドレスのSalesforceを統合した「ChatGPTforce」を発表しました。 / AIエージェントのdotsを通じて、営業担当者が画面を開かずに顧客の動向把握や見積もり作成を行えるようになります。 / Salesforceの既存権限や承認プロセスを維持したまま、効率的なワークフローの実行が可能になります。 [実務示唆: AIエージェントを活用した業務自動化を導入する際は、既存のCRM権限やワークフローとの統合を検討しましょう。] (Source: Publickey)</description>
-      <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
+      <title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</guid>
+      <description>[Score: 78] Google ChromeやMicrosoft EdgeなどのChromium系ブラウザで「Web Install API」が利用可能になりました。 / Webサイト内に単体アプリとしてインストールするためのボタンを容易に設置できるようになります。 / サードパーティストア等からWebアプリのインストールを直接促すことが可能になり、PWAの利便性が向上します。 [実務示唆: Web Install APIを活用してPWAのインストール導線を自社ウェブアプリに実装してみましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 14 Dec 2026 15:29:38 +0000</pubDate>
     </item>
     <item>
       <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
@@ -98,46 +105,18 @@
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
     <item>
-      <title>リグレッションテストをほぼ自動化した話</title>
-      <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
-      <guid isPermaLink="false">https://zenn.dev/kauche/articles/8bf74bb1e73085</guid>
-      <description>[Score: 75] カウシェの開発チームにおいて、これまで手動で多大な時間をかけていたリグレッションテストの大部分を自動化しました。 / テストコードによる担保範囲の拡大やプラットフォーム間の重複テストの整理を行い、ボトルネックを解消しています。 / Claude Code等のAIツールを活用した開発プロセスの改善により、効率的なソフトウェアファクトリーの実現を目指しています。 [実務示唆: テストコードでの担保とAIツールを組み合わせることで、手動リグレッションテストのボトルネックを大幅に軽減できる。] (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 10:28:48 +0000</pubDate>
+      <title>GPT-6.3 Astraは動画作成と3Dモデリングで驚異的な性能を発揮する</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
+      <description>[Score: 75] OpenAIの新モデルGPT-6.3 Astraは、2D・3Dアニメーションやモデリングにおいて優れた才能を示しています。 / iOS版ChatGPTアプリでの実験では、「AIの悪趣味な動画」というプロンプトに対しコード生成と画像生成を組み合わせて見事に形にしました。 / Soraが退役した現在、Astraは内部でコードと静止画生成ツールを駆使して動的なアニメーションを実現しています。 [実務示唆: GPT-6.3 Astraの動画生成やモデリング機能を活用する際は、コード生成と画像生成モデルの組み合わせによる特性を理解してプロンプトを設計する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 15 Dec 2026 00:41:50 +0000</pubDate>
     </item>
     <item>
-      <title>Antigravityのスウォーム開発環境にLeanの形式検証を導入する</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</link>
-      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check</guid>
-      <description>[Score: 75] AIエージェントによるスウォーム開発における仕様書の抜け穴や矛盾を検出する仕組みとしてLeanの形式検証を導入しました。 / 自然言語の仕様を数式としてモデル化し、定理証明を用いてルール同士の整合性や検証を行うアプローチを解説しています。 / LLMと定理証明を組み合わせることで、AIの自律的な判断ミスや仕様の抜け漏れを防ぐ実用的な手法を提案しています。 [実務示唆: AIエージェントによるスウォーム開発では自然言語の仕様に抜け穴が生じやすいため、Leanなどの形式検証を用いて仕様の矛盾を機械的に検出すると効果的です。] (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 03:33:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>【重要】お名前.com レンタルサーバー サービスの停止に関するお知らせとお詫び</title>
-      <link>https://www.onamae.com/news/article/11706/</link>
-      <guid isPermaLink="false">https://www.onamae.com/news/article/11706/</guid>
-      <description>[Score: 75] お名前.comのレンタルサーバーの一部Webサーバーで不正アクセスの可能性を検知しました。 / 被害拡大防止のため全サーバーを停止し、調査と対応が進められています。 / Webサイトの表示やSSH・FTPなどの機能が利用できない状態となっています。 [実務示唆: 類似の不正アクセスに備え、利用サービスのインシデント情報を確認し影響範囲を把握する。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 13 Dec 2026 23:44:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>M4 Mac向けLinux（Vulkan 1.4対応）、M5発表間近、Gravity Linuxリリース</title>
-      <link>https://gravitylinux.org/blog/m4-release/</link>
-      <guid isPermaLink="false">https://gravitylinux.org/blog/m4-release/</guid>
-      <description>[Score: 72] M4クラスのMacおよびMacBook Neo向けにGravity Linuxのアルファ版がリリースされた。 / ディスプレイ出力やThunderboltなどの主要機能が動作する一方、指紋リーダー等に制限がある。 / macOSから特定のインストーラーコマンドを実行してインストール可能。 [実務示唆: M4 Mac上でLinuxの動作検証を行う際は、既知のハードウェア制限事項を確認してください。] (Source: Hacker News)</description>
-      <pubDate>Sun, 13 Dec 2026 19:39:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>画像版Jevを試してみた【imajev】</title>
-      <link>https://zenn.dev/safie_inc/articles/e5c62da0b92006</link>
-      <guid isPermaLink="false">https://zenn.dev/safie_inc/articles/e5c62da0b92006</guid>
-      <description>[Score: 72] 状態と質問を受け取り型付きの判断と候補ごとのスコアを返すモデル「Jev」の画像版OSS「imajev」の検証記事です。 / 通常のVision-Language Modelと比較し、判断APIとしての出力形式や処理時間の違いを検証しています。 / imajev-4bモデルを用いて飲食店シーンのテーブル状態分類を行い、パフォーマンスを比較しています。 [実務示唆: 自由文生成ではなく型付きの判断とスコアを返すVLM派生モデルを導入することで、後続処理の効率化を図れる。] (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/14/2000003985/</link>
-      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/14/2000003985/</guid>
-      <description>[Score: 72] ウォンテッドリーはWantedlyなどのサービスが不正アクセスを受けたことを発表しました。 / 被害拡大防止のため、WantedlyやWantedly Peopleなど全サービスが一時停止されています。 / 個人情報や機密情報への影響については現在調査中とされています。 [実務示唆: 利用中の外部サービスでセキュリティインシデントが発生した際は、公式のアナウンスに注意する。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 13 Dec 2026 22:31:50 +0000</pubDate>
+      <title>MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに</title>
+      <link>https://japan.cnet.com/article/35256377/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35256377/</guid>
+      <description>[Score: 75] MetaがAIモデルの学習用に紙の本を大量に購入し、背を裁断してスキャンしていたことが訴訟の社内資料から判明しました。 / 著作権侵害をめぐり、Anthropic等の他社と同様に米国のフェアユース規定を根拠に正当性を主張しています。 / 高品質なテキスト確保やモデル崩壊の防止を目的とした紙書籍の活用が、法的な争点となっています。 [実務示唆: AI開発におけるデータ収集手法やフェアユースを巡る司法判断の動向に引き続き注意しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 15 Dec 2026 08:35:44 +0000</pubDate>
     </item>
     <item>
       <title>GitHub可用性レポート：2026年11月</title>
@@ -145,6 +124,27 @@
       <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
       <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qualcommが次期フラッグシップスマホ向けチップをノートPCプロセッサのように構築</title>
+      <link>https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html</guid>
+      <description>[Score: 70] Qualcommの次期チップSM8A75は、LPDDR6のサポートをドロップし、チップ上にRAMを直接重ねない設計を採用しています。 / RAMをマザーボード上の別チップとして配置するチップオンボード設計により、パッケージ面積が大幅に増大しています。 / この基板スペースの拡大は、スマートフォン内部のバッテリー容量や他のハードウェア設計に影響を与える可能性があります。 [実務示唆: 次世代のスマホ向けチップのパッケージ設計変更に伴う基板占有面積やバッテリー容量への影響をハードウェア設計時に考慮する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 13 Dec 2026 04:18:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点</title>
+      <link>https://zenn.dev/watabe_h/articles/unity-content-directories-asset</link>
+      <guid isPermaLink="false">https://zenn.dev/watabe_h/articles/unity-content-directories-asset</guid>
+      <description>[Score: 70] Unity 6.6で導入されたContent DirectoriesはAssetBundleの代替として、アセットの自動ビルド・重複排除・即時解放を行う。 / 記事はContent Directoriesを単体APIで利用し、DLC対応やメモリ効率向上を検証した。 / 実装上のメリットと制約、現行バージョンでの動作状況をまとめている。 [実務示唆: Unity開発者は、DLCやメモリ制約があるプロジェクトでContent Directoriesを単体APIとして採用し、AssetBundleの手間を省くことを検討すべきである。] (Source: Zenn)</description>
+      <pubDate>Mon, 14 Dec 2026 15:04:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>ExastroのAIアシスタントでAnsible Playbookを既存部品から組み、レビュー対象を減らす手順</title>
+      <link>https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] Exastro AIアシスタントは既存Playbook部品を優先的に再利用し、生成AIがゼロから作成する場合よりレビュー対象を大幅に削減できる。 / 標準部品は300本以上登録され、説明・変数仕様・OS対応が整理されている。 / 実際に手順と数値でレビュー工数の差を示し、品質向上と作業効率化を実証している。 [実務示唆: Ansible環境でAIアシスタントを導入し、既存部品を活用することでレビュー工数を削減し、品質を安定させる。] (Source: Qiita)</description>
+      <pubDate>Mon, 14 Dec 2026 09:17:51 +0000</pubDate>
     </item>
   </channel>
 </rss>

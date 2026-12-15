@@ -5,34 +5,27 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:02:15 +0000</lastBuildDate>
     <item>
       <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
-      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca</guid>
-      <description>[Score: 88] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: はてなブックマーク)</description>
+      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 88] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: Qiita)</description>
       <pubDate>Sun, 13 Dec 2026 08:08:22 +0000</pubDate>
     </item>
     <item>
-      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
-      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
-      <description>[Score: 85] Datadog社は、PostgreSQL向けのGo製プロキシ「PG Proxy」をオープンソースとして公開しました。 / コネクションプーリングやロードバランシング、ヘルスチェックなどの機能を1つのプロキシに統合しています。 / 社内の本番環境でも使用されており、月間4兆件の処理実績を持つスケーラブルな設計が特徴です。 [実務示唆: PostgreSQLの大規模運用で複数ツールの管理に苦労している場合、機能が統合された「PG Proxy」の導入を検討しましょう。] (Source: Publickey)</description>
-      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
+      <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
+      <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</guid>
+      <description>[Score: 82] AWS、Microsoft Azure、Google Cloudの主要ハイパースケーラー3社が、NATOの制限付き機密情報認証を相次いで取得しました。 / これにより、NATO加盟国の国防・防衛組織がクラウド上で軍事関連システムやAI分析基盤を利用可能になります。 / 米国のクラウド大手が防衛分野でのグローバル展開を加速させる重要なマイルストーンとなっています。 [実務示唆: 政府や防衛などの高セキュリティ領域における主要クラウドの採用動向とガバナンス要件を確認しましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 14 Dec 2026 15:32:13 +0000</pubDate>
     </item>
     <item>
-      <title>週明けに出勤したら、CIのLLM料金が15万円になっていた</title>
-      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
-      <guid isPermaLink="false">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
-      <description>[Score: 82] 開発用プロジェクトでRenovateの脆弱性対応PRが原因となり、週末の約25時間でCIが約1,586回実行されました。 / LLMを使用するテストが大量に回り続けた結果、API呼び出し回数が約16.5万回に達し、高額な課金が発生しました。 / キャンペーン中の割引適用により約15万円で済んだものの、自動化ツールの暴走によるコストリスクが浮き彫りになりました。 [実務示唆: 依存関係更新PRなどの自動実行環境において、LLMを利用するテストの暴走を防ぐためのレートリミットやコスト監視が不可欠である。] (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>M4 Mac向けLinux（Vulkan 1.4対応）、M5発表間近、Gravity Linuxリリース</title>
-      <link>https://gravitylinux.org/blog/m4-release/</link>
-      <guid isPermaLink="false">https://gravitylinux.org/blog/m4-release/</guid>
-      <description>[Score: 72] M4クラスのMacおよびMacBook Neo向けにGravity Linuxのアルファ版がリリースされた。 / ディスプレイ出力やThunderboltなどの主要機能が動作する一方、指紋リーダー等に制限がある。 / macOSから特定のインストーラーコマンドを実行してインストール可能。 [実務示唆: M4 Mac上でLinuxの動作検証を行う際は、既知のハードウェア制限事項を確認してください。] (Source: Hacker News)</description>
-      <pubDate>Sun, 13 Dec 2026 19:39:58 +0000</pubDate>
+      <title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</guid>
+      <description>[Score: 78] Google ChromeやMicrosoft EdgeなどのChromium系ブラウザで「Web Install API」が利用可能になりました。 / Webサイト内に単体アプリとしてインストールするためのボタンを容易に設置できるようになります。 / サードパーティストア等からWebアプリのインストールを直接促すことが可能になり、PWAの利便性が向上します。 [実務示唆: Web Install APIを活用してPWAのインストール導線を自社ウェブアプリに実装してみましょう。] (Source: Publickey)</description>
+      <pubDate>Mon, 14 Dec 2026 15:29:38 +0000</pubDate>
     </item>
     <item>
       <title>GitHub可用性レポート：2026年11月</title>
@@ -42,53 +35,46 @@
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>SlateDB：Rustで実装されたオブジェクトストレージ向けのLSMツリー型ストレージエンジン</title>
-      <link>https://github.com/slatedb/slatedb</link>
-      <guid isPermaLink="false">https://github.com/slatedb/slatedb</guid>
-      <description>[Score: 70] SlateDBはRustで書かれた埋め込み型ストレージエンジンで、オブジェクトストレージ（S3、GCS、MinIOなど）にデータを保存する。 / LSMツリーの代わりにログ構造マージツリーを採用し、書き込みはMemTableをバッチ化してSSTにフラッシュする。 / 読み取りはキャッシュやBloomフィルタを用いてローカルディスクで高速化する。 [実務示唆: Rustプロジェクトでオブジェクトストレージをバックエンドに持つ場合、SlateDBを導入して書き込みバッチとキャッシュ戦略を活用すれば、耐久性とスケーラビリティを両立できる。] [GitHub: slatedb/slatedb] (Source: Hacker News)</description>
-      <pubDate>Sun, 06 Dec 2026 21:47:15 +0000</pubDate>
+      <title>ExastroのAIアシスタントでAnsible Playbookを既存部品から組み、レビュー対象を減らす手順</title>
+      <link>https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] Exastro AIアシスタントは既存Playbook部品を優先的に再利用し、生成AIがゼロから作成する場合よりレビュー対象を大幅に削減できる。 / 標準部品は300本以上登録され、説明・変数仕様・OS対応が整理されている。 / 実際に手順と数値でレビュー工数の差を示し、品質向上と作業効率化を実証している。 [実務示唆: Ansible環境でAIアシスタントを導入し、既存部品を活用することでレビュー工数を削減し、品質を安定させる。] (Source: Qiita)</description>
+      <pubDate>Mon, 14 Dec 2026 09:17:51 +0000</pubDate>
     </item>
     <item>
-      <title>設計書のないシステムを紐解きながら、未経験の新人3人を育成した話</title>
-      <link>https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] 設計書が無い既存システムを担当するリーダーが、未経験新人3人と共にシステム把握と育成を同時進行した経験を共有。 / 1か月で主要機能の把握とコードの特定方法を習得させ、半年で業務を任せられるようにした。 / 新人のモチベーション向上と離職防止を意識した教育手法が紹介されている。 [実務示唆: 設計書が無い環境でも、システム把握と新人育成を並行して進めることで、短期間で業務を任せられる人材を育てられる。] (Source: Qiita)</description>
-      <pubDate>Fri, 11 Dec 2026 22:08:15 +0000</pubDate>
+      <title>Copilot の Decision models を CLI と SDK で試した</title>
+      <link>https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] GitHub Copilot の Decision models が 2026年12月12日に公開された。 / このモデルはチャットを介さずに yes/no や多肢選択、スコアリング質問に確率付きで回答できる。 / 記事では CLI と SDK を使って実際に動作確認した内容を紹介している。 [実務示唆: Copilot の Decision models を活用すれば、Issue の分類やルーティング処理を高速化できる。] (Source: Qiita)</description>
+      <pubDate>Mon, 14 Dec 2026 13:17:31 +0000</pubDate>
     </item>
     <item>
-      <title>Azure SQL Serverlessが自動一時停止しない？7つの一般的な原因と修正方法</title>
-      <link>https://dev.to/lingamsuyambu/azure-sql-serverless-not-auto-pausing-7-common-causes-and-fixes-1a42</link>
-      <guid isPermaLink="false">https://dev.to/lingamsuyambu/azure-sql-serverless-not-auto-pausing-7-common-causes-and-fixes-1a42</guid>
-      <description>[Score: 68] Azure SQL Databaseのサーバーレス環境で自動一時停止が行われない原因と対処法を解説しています。 / アイドル状態であっても、開いたままのクエリウィンドウやコネクションプールの接続が維持されることが主な原因です。 / ヘルスチェックの間隔調整や不要な接続の切断によって課金を最適化する方法が示されています。 [実務示唆: Azure SQL Serverlessの自動一時停止を防ぐ常時接続やプールの設定を見直し、不要なアイドルセッションを閉じる。] (Source: Dev.to)</description>
-      <pubDate>Mon, 14 Dec 2026 04:30:00 +0000</pubDate>
+      <title>Mecari – 日本語の発音とピッチアクセント予測ツール</title>
+      <link>https://google.github.io/mecari/</link>
+      <guid isPermaLink="false">https://google.github.io/mecari/</guid>
+      <description>[Score: 68] Mecariは日本語の発音とピッチアクセントを予測するWebベースのツールです。 / 入力されたテキストに対し、仮名のトリビアル化やピッチアクセントの解析を行い、ふりがなを個別の漢字に合わせて表示します。 / Viterbiアルゴリズムを用いたラティス構築で高精度な発音情報を提供します。 [実務示唆: 日本語テキスト処理や音声合成プロジェクトで、Mecariを利用して発音情報を自動取得し、自然な音声合成を実現できる。] (Source: Hacker News)</description>
+      <pubDate>Sat, 12 Dec 2026 14:41:20 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントがあなたのサイトを訪問したかどうかを判断する方法</title>
-      <link>https://dev.to/axidort/how-to-tell-if-ai-agents-visit-your-website-3ha5</link>
-      <guid isPermaLink="false">https://dev.to/axidort/how-to-tell-if-ai-agents-visit-your-website-3ha5</guid>
-      <description>[Score: 68] AIアシスタントがサイトにアクセスしたかを確認するための3つのチェックを紹介しています。 / サーバーログとユーザーエージェントをフィルタリングし、JavaScriptが実行されない場合でも訪問を検知できます。 / 実際に価格や在庫情報を取得できるかを測定することで、AIエージェントのパフォーマンスを評価できます。 [実務示唆: サーバーログでGPTBotやClaudeBotなどのAIユーザーエージェントをフィルタリングし、実際にページを取得できているかを確認することで、AIアシスタントの利用状況を把握できる。] (Source: Dev.to)</description>
-      <pubDate>Mon, 14 Dec 2026 09:30:40 +0000</pubDate>
+      <title>Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?</title>
+      <link>https://zenn.dev/foxtail88/articles/what-is-new-cgo</link>
+      <guid isPermaLink="false">https://zenn.dev/foxtail88/articles/what-is-new-cgo</guid>
+      <description>[Score: 68] GoのcgoはCとGoを相互に利用するツールである。 / Go1.28ではCツールチェーンを不要にする実験的なcgoが提案されている。 / 記事は従来のcgoと新しいcgoの違いを整理し、実装の背景を解説している。 [実務示唆: Go開発者は、Cライブラリを利用する際にCツールチェーンが不要になる可能性を把握し、将来のビルド環境設計に備えるべきである。] (Source: Zenn)</description>
+      <pubDate>Mon, 14 Dec 2026 15:07:49 +0000</pubDate>
     </item>
     <item>
-      <title>Grailバケット：250制限まで何個作れるか？</title>
-      <link>https://dev.to/spanobserver/grail-buckets-how-many-can-you-create-before-the-250-limit-3b70</link>
-      <guid isPermaLink="false">https://dev.to/spanobserver/grail-buckets-how-many-can-you-create-before-the-250-limit-3b70</guid>
-      <description>[Score: 68] DynatraceのGrailバケットはデフォルトで250個まで作成可能です。 / 1,000バケットを超える場合はサポートに連絡が必要で、10GB/日あたり1バケットの増加が推奨されています。 / バケットは保持期間とアクセス範囲を示すため、無駄に作成すると永続的にコストが発生します。 [実務示唆: バケットを作成する際は、保持期間とアクセス権を統合し、必要以上に分割しないよう設計することでリソースを最適化できる。] (Source: Dev.to)</description>
-      <pubDate>Mon, 14 Dec 2026 09:30:20 +0000</pubDate>
+      <title>Sentryが倉庫ミスを暴露した：同じ89トークン、異なる在庫数</title>
+      <link>https://dev.to/heues/same-89-tokens-different-stock-counts-how-sentry-exposed-a-warehouse-mix-up-43i7</link>
+      <guid isPermaLink="false">https://dev.to/heues/same-89-tokens-different-stock-counts-how-sentry-exposed-a-warehouse-mix-up-43i7</guid>
+      <description>[Score: 68] Sentry Agent Tracing Challengeで、同じ89トークンを使った2つのリクエストが異なる在庫数を返すケースを検証した。 / ローカルSmolLM2-135M-InstructモデルとONNX Runtimeを用い、Python SDKでトレースを行い、ツール呼び出しの再利用を測定した。 / 実験は実際の顧客データを使わず、キャッシュを空にした状態で行い、モデルロードやネットワーク遅延を除外した。 [実務示唆: トレースデータを活用して、同一トークンでの在庫情報差異を検出し、在庫管理システムの整合性チェックを強化できる。] (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 10:52:48 +0000</pubDate>
     </item>
     <item>
-      <title>巨大なJSONペイロードのメモリ効率の良いストリーミング処理：実装分析とアーキテクチャの罠</title>
-      <link>https://dev.to/toai/memory-efficient-streaming-for-massive-json-payloads-implementation-analysis-and-architectural-3f8j</link>
-      <guid isPermaLink="false">https://dev.to/toai/memory-efficient-streaming-for-massive-json-payloads-implementation-analysis-and-architectural-3f8j</guid>
-      <description>[Score: 68] 巨大なJSONを標準手法で処理するとメモリ枯渇を引き起こすため、イテレーティブなパーサーの導入を検討した。 / ijsonを用いたイベント駆動型のストリーミング処理によってメモリ使用量を抑えようとしたが、本番品質への到達には課題が残った。 / 本稿では開発中に遭遇したエラーやPythonでのストリーミング処理における罠、およびそこから得られた教訓をまとめている。 [実務示唆: 巨大なJSONを扱う際は一括読み込みを避け、ijson等のストリーミングパーサーの導入を検討する。] (Source: Dev.to)</description>
-      <pubDate>Mon, 14 Dec 2026 09:29:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>GH-300（GitHub Copilot）合格体験記</title>
-      <link>https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 65] GitHub Copilotの認定資格であるGH-300に合格した際の試験範囲や学習のポイントを解説しています。 / ツールの使い方だけでなく、組織ポリシーやセキュリティ、プライバシー保護などを体系的に学ぶ重要性について述べています。 / 公式の学習ガイドに沿った学習を通じて、自己流の利用で抜けがちだった領域を網羅できるメリットを紹介しています。 [実務示唆: GitHub Copilot導入の際は公式認定資格の出題範囲をチェックリストとして活用し、セキュリティや組織ポリシーを体系的に学びましょう。] (Source: Qiita)</description>
-      <pubDate>Sun, 13 Dec 2026 14:16:27 +0000</pubDate>
+      <title>2026年版デザインモックアップをウェブページに変換するAIツール5選の比較</title>
+      <link>https://dev.to/r0sto3fz/turn-a-design-mockup-into-a-web-page-with-5-ai-tools-compared-for-2026-4i46</link>
+      <guid isPermaLink="false">https://dev.to/r0sto3fz/turn-a-design-mockup-into-a-web-page-with-5-ai-tools-compared-for-2026-4i46</guid>
+      <description>[Score: 65] デザインモックアップから動作するウェブページを生成するAIツールの選び方と活用ステージが解説されています。 / 単なる見た目の再現だけでなく、ビジュアル階層の解釈やコンポーネントの認識が重要視されます。 / デスクトップとモバイルのレスポンシブ対応や生成後のコード編集のしやすさがツール選定のポイントとなります。 [実務示唆: デザインからコードを生成するAIツールを選定する際はレスポンシブ対応と編集の柔軟性を評価しましょう。] (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 10:52:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
