@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:37:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:55:45 +0000</lastBuildDate>
     <item>
-      <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
-      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 88] ネットワークやサーバー運用の日常的な確認作業を効率化するため、7つのテーマに分かれた無料ツール集「確認さん」を開発しました。 / IPアドレスやDNSの伝播確認、EOLや脆弱性のチェックなどをスマホでも快適に使えるように実装しています。 / サーバーレス構成を採用することで運用コストや手間の発生を抑えた、個人開発の事例を紹介しています。 [実務示唆: 日々のインフラ運用の細かい確認作業は、Cloudflare等のサーバーレスを活用した専用ツールサイトを自作すると運用負荷を低く抑えられます。] (Source: Qiita)</description>
-      <pubDate>Sun, 13 Dec 2026 08:08:22 +0000</pubDate>
+      <title>E2EをAIに丸投げする前の整備</title>
+      <link>https://zenn.dev/levtech/articles/c022b2c9d5c019</link>
+      <guid isPermaLink="false">https://zenn.dev/levtech/articles/c022b2c9d5c019</guid>
+      <description>[Score: 92] E2EテストをAIに作成させる前に、規約を文書から静的解析や型チェックなどの機械検査へ移行する重要性が解説されている。 / PlaywrightとTypeScriptを用いた環境において、規約違反が後から発覚する問題点を指摘している。 / 検査が正しく機能しているかを担保しつつ、変更の影響範囲を限定するテスト設計のあり方が論じられている。 [実務示唆: AIにテストコードを生成させる前に、コーディング規約をlintや型定義で強制できる仕組みを先に構築する。] (Source: Zenn)</description>
+      <pubDate>Wed, 16 Dec 2026 03:00:06 +0000</pubDate>
     </item>
     <item>
       <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
@@ -21,53 +21,18 @@
       <pubDate>Mon, 14 Dec 2026 15:32:13 +0000</pubDate>
     </item>
     <item>
-      <title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
-      <link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</guid>
-      <description>[Score: 78] Google ChromeやMicrosoft EdgeなどのChromium系ブラウザで「Web Install API」が利用可能になりました。 / Webサイト内に単体アプリとしてインストールするためのボタンを容易に設置できるようになります。 / サードパーティストア等からWebアプリのインストールを直接促すことが可能になり、PWAの利便性が向上します。 [実務示唆: Web Install APIを活用してPWAのインストール導線を自社ウェブアプリに実装してみましょう。] (Source: Publickey)</description>
-      <pubDate>Mon, 14 Dec 2026 15:29:38 +0000</pubDate>
+      <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
+      <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</guid>
+      <description>[Score: 82] GitHubはプルリクエストに画像や図、グラフなどを添付できる「Pull request artifacts」をパブリックプレビュー公開しました。 / これにより、UIの変更前後の比較やパフォーマンス分析、アーキテクチャ図などをコミットに紐付けて提示できます。 / AIエージェントの普及によるコード量増大を背景に、レビューの効率化や情報の長期保存に役立つと期待されています。 [実務示唆: プルリクエスト作成時はArtifactsを活用してUI変更やパフォーマンスデータを視覚的に共有し、レビューを効率化しよう。] (Source: Publickey)</description>
+      <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
     </item>
     <item>
-      <title>Easy CMS 1.66：遅延結合（Deferred Join）により深いページの読み込み時間を5秒から1.3秒に短縮</title>
-      <link>https://dev.to/maritonx/easy-cms-166-deep-pages-by-number-from-5-s-to-13-s-with-a-deferred-join-41ja</link>
-      <guid isPermaLink="false">https://dev.to/maritonx/easy-cms-166-deep-pages-by-number-from-5-s-to-13-s-with-a-deferred-join-41ja</guid>
-      <description>[Score: 78] Easy CMS 1.66.0では、100万件のドキュメントを持つCMSの深いページネーションにおけるパフォーマンス改善が行われました。 / 遅延結合（Deferred Join）を採用し、まずIDだけをサブクエリで効率的に取得してから全体の行を読み込む方式に変更しています。 / これにより、OFFSETによる不要な行の全読み込みと破棄を防ぎ、インデックスのみのスキャンを実現しています。 [実務示唆: 大量データの深いページネーションでは、遅延結合（Deferred Join）を採用してクエリ速度を改善する。] (Source: Dev.to)</description>
-      <pubDate>Wed, 16 Dec 2026 09:18:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！</title>
-      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261216</link>
-      <guid isPermaLink="false">https://tech-blog.tabelog.com/entry/advent-calendar-20261216</guid>
-      <description>[Score: 74] AIの記憶を組織間で共有するためのリモートMCPサーバー「memory-mcp（通称 alaya）」の開発背景を紹介している。 / Claude Code等のセッションや一時コンテナ環境で失われがちな作業記憶をチーム間で即座に引き継ぐ仕組みを目指す。 / ドキュメント整備と個人のチャット記憶の中間に位置する、新しいナレッジ共有の形を提案している。 [実務示唆: MCPサーバーを活用してチームのAIエージェント間でコンテキストやナレッジをリアルタイムに共有する仕組みを検討しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 16 Dec 2026 02:42:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>ExastroのAIアシスタントでAnsible Playbookを既存部品から組み、レビュー対象を減らす手順</title>
-      <link>https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] Exastro AIアシスタントは既存Playbook部品を優先的に再利用し、生成AIがゼロから作成する場合よりレビュー対象を大幅に削減できる。 / 標準部品は300本以上登録され、説明・変数仕様・OS対応が整理されている。 / 実際に手順と数値でレビュー工数の差を示し、品質向上と作業効率化を実証している。 [実務示唆: Ansible環境でAIアシスタントを導入し、既存部品を活用することでレビュー工数を削減し、品質を安定させる。] (Source: Qiita)</description>
-      <pubDate>Mon, 14 Dec 2026 09:17:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Copilot の Decision models を CLI と SDK で試した</title>
-      <link>https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] GitHub Copilot の Decision models が 2026年12月12日に公開された。 / このモデルはチャットを介さずに yes/no や多肢選択、スコアリング質問に確率付きで回答できる。 / 記事では CLI と SDK を使って実際に動作確認した内容を紹介している。 [実務示唆: Copilot の Decision models を活用すれば、Issue の分類やルーティング処理を高速化できる。] (Source: Qiita)</description>
-      <pubDate>Mon, 14 Dec 2026 13:17:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub可用性レポート：2026年11月</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る</title>
-      <link>https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2</link>
-      <guid isPermaLink="false">https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2</guid>
-      <description>[Score: 70] Playwright と TypeScript を使い、1 つの内容定義からアプリ内ヘルプ、Markdown 手順書、スクリーンショットを自動生成する方法を紹介しています。 / 記事では、内容定義の型設計、状態再現、撮影と注釈、Markdown 生成の4ステップを実装例で解説しています。 / Playwright 1.66.0 などのバージョン情報も記載されています。 [実務示唆: 内容定義を型付きで管理し、Playwright スクリプトで自動撮影・注釈・Markdown 生成を行うことで、マニュアル更新の手間を大幅に削減できる。] (Source: Zenn)</description>
-      <pubDate>Mon, 14 Dec 2026 23:05:50 +0000</pubDate>
+      <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
+      <link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
+      <description>[Score: 75] HashiCorpは12月8日以降発生していた不正アクセスの調査を完了しHCP Terraformのサービスを復旧させた。 / ソフトウェアの署名鍵やリポジトリの整合性に問題はなく不正なリリースも確認されなかったと報告している。 / 同社は今回のインシデントを受けてHCP Terraformのセキュリティ強化策を実施したことを説明した。 [実務示唆: HashiCorp製品を利用している組織は、今回のインシデントに関する公式のアナウンスやセキュリティ設定の再確認を行うべきです。] (Source: Publickey)</description>
+      <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
     </item>
     <item>
       <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
@@ -77,39 +42,25 @@
       <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
     </item>
     <item>
-      <title>Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?</title>
-      <link>https://zenn.dev/foxtail88/articles/what-is-new-cgo</link>
-      <guid isPermaLink="false">https://zenn.dev/foxtail88/articles/what-is-new-cgo</guid>
-      <description>[Score: 68] GoのcgoはCとGoを相互に利用するツールである。 / Go1.28ではCツールチェーンを不要にする実験的なcgoが提案されている。 / 記事は従来のcgoと新しいcgoの違いを整理し、実装の背景を解説している。 [実務示唆: Go開発者は、Cライブラリを利用する際にCツールチェーンが不要になる可能性を把握し、将来のビルド環境設計に備えるべきである。] (Source: Zenn)</description>
-      <pubDate>Mon, 14 Dec 2026 15:07:49 +0000</pubDate>
+      <title>GitHub可用性レポート：2026年11月</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>ループエンジニアリングの原則</title>
-      <link>https://jonathannen.com/principles-of-loop-engineering/</link>
-      <guid isPermaLink="false">https://jonathannen.com/principles-of-loop-engineering/</guid>
-      <description>[Score: 68] AIが自律的に作業し、結果を評価し、修正を繰り返すためのループ設計を解説しています。 / 目標は測定可能で適応性のあるメタ安定性で、ローカル最大に陥らないようにします。 / PRのバックログが一定数を超えると自動的にループを一時停止させるバックプレッシャーの実装例を示しています。 [実務示唆: PRの開放数に上限を設け、バックログが増えすぎると自動でレビューを停止させることで衝突を防ぎ、開発フローを安定化させる。] (Source: Hacker News)</description>
-      <pubDate>Tue, 15 Dec 2026 11:35:41 +0000</pubDate>
+      <title>Xorg-Server 26.1.0リリース</title>
+      <link>https://lists.x.org/archives/xorg-announce/2026-December/003775.html</link>
+      <guid isPermaLink="false">https://lists.x.org/archives/xorg-announce/2026-December/003775.html</guid>
+      <description>[Score: 68] X.Orgは5年ぶりとなるメジャーバージョンアップとして「Xorg-Server 26.1.0」をリリースした。 / Xwayland以外の残りのサーバー（Xorg、Xephyr、Xnest、Xvfb、Xwin、Xquartz）が含まれている。 / ビルド時にはlibpciaccess 0.19以降の使用が推奨されており、長年のバグ修正や改善が統合されている。 [実務示唆: Linuxや関連環境でX11を利用しているシステムでは、最新の26.1.0へのアップデートと依存関係を確認する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 16 Dec 2026 19:55:58 +0000</pubDate>
     </item>
     <item>
-      <title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
-      <link>https://zenn.dev/calloc134/articles/react-side-effect-patterns</link>
-      <guid isPermaLink="false">https://zenn.dev/calloc134/articles/react-side-effect-patterns</guid>
-      <description>[Score: 68] React で useEffect を使う際は、外部システムとのやり取りのパターンを考慮することが重要です。 / 記事では、外部システムとのやり取りを目的別に2つの大分類、さらに5つのパターンに分けて解説しています。 / これにより、useEffect の使いどころを誤るケースを減らせると述べています。 [実務示唆: 外部システムとのやり取りを目的別に分類し、該当パターンに合わせて useEffect を実装することで、UI の同期や副作用の管理が正確に行える。] (Source: Zenn)</description>
-      <pubDate>Tue, 15 Dec 2026 10:41:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Software Factoryから考えるAI‑Nativeな開発組織のつくり方</title>
-      <link>https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org</link>
-      <guid isPermaLink="false">https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org</guid>
-      <description>[Score: 68] Software Factoryの概念と歴史を紹介し、AI技術の導入による開発プロセスの変化を解説する。 / Ubie社の実例を挙げ、基盤構築の課題と働き方の変容を示す。 / AI‑Native組織におけるBuilder・Architect・Agentの役割と情報流通の仕組みを提案する。 [実務示唆: AIツールを活用した開発フローを構築する際は、まず基盤の標準化とエージェント設計を優先し、機能のオン／オフをデプロイ不要で実現できる仕組みを導入すべき。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 15 Dec 2026 07:27:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>API移行がテストに合格しました。月末エクスポートは同じ意味を保てるでしょうか？</title>
-      <link>https://dev.to/andrii_kulyk_7dbac92baf9f/your-api-migration-passes-its-tests-will-the-month-end-export-still-mean-the-same-thing-2p05</link>
-      <guid isPermaLink="false">https://dev.to/andrii_kulyk_7dbac92baf9f/your-api-migration-passes-its-tests-will-the-month-end-export-still-mean-the-same-thing-2p05</guid>
-      <description>[Score: 68] プロバイダーがエンドポイントを廃止し、代替が日付・金額・取引IDを返す。 / テストはスキーマ合格だが、支払開始日と決済日を区別できるかが課題。 / 受信側のチームと連携し、レポートの期間判定を検証する手順を提案。 [実務示唆: API変更後は、受信側のレポートロジックを再確認し、欠損データを明示的に記録して運用リスクを低減する。] (Source: Dev.to)</description>
-      <pubDate>Tue, 15 Dec 2026 15:32:50 +0000</pubDate>
+      <title>Discord bot permissions: the number in the invite link, explained</title>
+      <link>https://dev.to/mamalubitlal/discord-bot-permissions-the-number-in-the-invite-link-explained-4774</link>
+      <guid isPermaLink="false">https://dev.to/mamalubitlal/discord-bot-permissions-the-number-in-the-invite-link-explained-4774</guid>
+      <description>[Score: 60] Discordボットの招待リンクに含まれる数値はすべての権限のビットフラグを合計したものである。 / 各権限には特定のビット位置が割り当てられており、必要な権限の値を足すことで招待用の数値を構築できる。 / 適切な権限を付与しないと403 Forbiddenエラーが発生するため、正確な計算が必要となる。 [実務示唆: Discordボットを導入する際は、招待リンクの権限数値を手動で計算・検証することで意図しない権限付与を防げます。] (Source: Dev.to)</description>
+      <pubDate>Wed, 16 Dec 2026 21:52:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

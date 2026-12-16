@@ -5,48 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:37:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:55:45 +0000</lastBuildDate>
     <item>
-      <title>PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱</title>
-      <link>https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 90] PDF File Converter広告がデスクトップに出現し、検証で中国語コメントが表示された。 / 360 Total Securityが関与し、トロイの木馬検出が報告された。 / 不審な広告とVPNの自動起動が同時に発生し、セキュリティリスクが高まった。 [実務示唆: 不審な広告や未知のVPNが起動した場合は、即座にセキュリティソフトでスキャンし、不要なアプリをアンインストールする。] (Source: Qiita)</description>
-      <pubDate>Mon, 14 Dec 2026 14:27:57 +0000</pubDate>
+      <title>iOSにおける「許可しない」タップをバイパスするカメラ権限の脆弱性</title>
+      <link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</link>
+      <guid isPermaLink="false">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</guid>
+      <description>[Score: 85] iOS等で「許可しない」をタップしても、アプリがライブカメラフレームにアクセスできてしまう脆弱性（CVE-2026-86990）が確認されました。 / PoCアプリは別の標準アプリ（Measure）のソースTokenを悪用し、その権限を流用してカメラアクセスを取得していました。 / Appleはこの問題を各OSのアップデートで修正しています。 [実務示唆: 対象となるApple製OSを使用している場合は速やかに最新バージョンへアップデートを行うこと。] (Source: Hacker News)</description>
+      <pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
     </item>
     <item>
-      <title>【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ</title>
-      <link>https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</link>
-      <guid isPermaLink="false">https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html</guid>
-      <description>[Score: 85] トレンドマイクロはMicrosoft IISの脆弱性「NemesIIS」を悪用した攻撃を受け、パートナーポータルに関する一部情報が漏洩したことを公表しました。 / 影響を受けたパートナーポータルのログイン用パスワードはすべてリセットされ、対象顧客には個別に連絡がなされています。 / 同じパスワードを他のサービスでも使用している場合は速やかな変更と不審なメールへの注意が呼びかけられています。 [実務示唆: 同一パスワードを複数サービスで使い回している場合は直ちに変更を実施してください。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 15 Dec 2026 08:56:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>gh secureを使ってわずか2分でリポジトリをセキュアにする方法</title>
-      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
-      <description>[Score: 85] gh secureは、公開リポジトリのコアセキュリティ設定を一度に有効化できる無料のGitHub CLI拡張機能です。 / 管理者が迷いがちな分岐保護や秘密情報のスキャン、Dependabot、コードスキャンなどを一括で構成できます。 / ソースコードを変更せず設定のみを安全に変更でき、--dry-runオプションで変更内容の事前プレビューも可能です。 [実務示唆: GitHub Security Labの拡張機能「gh secure」を導入し、リポジトリの主要なセキュリティ設定を効率的に有効化する。] [GitHub: GitHubSecurityLab/gh-secure] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107105の修正チケットを閉じるための受け入れ基準</title>
-      <link>https://dev.to/facilishz/acceptance-criteria-for-closing-a-cve-2026-107105-remediation-ticket-1e0p</link>
-      <guid isPermaLink="false">https://dev.to/facilishz/acceptance-criteria-for-closing-a-cve-2026-107105-remediation-ticket-1e0p</guid>
-      <description>[Score: 85] CVE-2026-107105はTrellix HX Console 10.0.5以前で認証不要の権限バイパス。 / 修正には対象インスタンスの一覧、バージョン、ネットワーク経路、ハッシュなどの証拠が必要。 / NCSC-NLはホットフィックスを公開しているが、固定ビルドは未公開。 [実務示唆: 修正チケットを閉じる際は、対象インスタンスのバージョンとインストール証拠を必ず添付し、機能テストを実施してからクローズする。] (Source: Dev.to)</description>
-      <pubDate>Tue, 15 Dec 2026 15:32:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>研究者がAppleの未対応を理由にiOSのゼロデイ脆弱性を公開</title>
-      <link>https://github.com/lostfnm/hotd0g</link>
-      <guid isPermaLink="false">https://github.com/lostfnm/hotd0g</guid>
-      <description>[Score: 85] iOS 15.0から27.3を対象としたサンドボックスエスケープ「Hotd0g」が公開されました。 / Appleからの応答がなかったため、ゼロデイとしてリリースされたものです。 / VoiceShortcutsとPhotosFileProviderのバグを連鎖させる手法が記述されています。 [実務示唆: 公開されたゼロデイ情報の詳細を確認し、対象iOS環境におけるサンドボックスの安全性やリスクを再評価する。] [GitHub: lostfnm/hotd0g] (Source: Hacker News)</description>
-      <pubDate>Tue, 15 Dec 2026 16:03:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表</title>
-      <link>https://www.publickey1.jp/blog/26/hashicorp_1.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorp_1.html</guid>
-      <description>[Score: 82] HashiCorpは社内のCIシステムで悪意ある活動を発見したことを明らかにしました。 / さらに、HCP Terraformに対する不正アクセスも確認され、サービスが一時停止されています。 / 現時点で署名キーの漏洩や過去のリリース済みソフトウェアの侵害の証拠は見つかっていません。 [実務示唆: HCP Terraformなどのクラウドサービスを利用している場合は、公式の注意喚起や今後の発表を確認する。] (Source: Publickey)</description>
-      <pubDate>Sun, 13 Dec 2026 15:16:27 +0000</pubDate>
+      <title>Redisが情報漏洩を確認：26の顧客データベースから8.4MBのバックアップが流出</title>
+      <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
+      <guid isPermaLink="false">https://redis.io/blog/security-incident-redis-development-systems-122026/</guid>
+      <description>[Score: 83] Redisは、開発システムとソフトウェアリリースがインシデントの影響を受けたことを明らかにしました。 / 攻撃者はGitHubのトークンを悪用して悪意あるワークフローを追加し、少数の認証情報と26のエントリーレベルデータベースのバックアップを取得しました。 / 公式は署名キーの置換やAWS KMSの導入など、セキュリティ対策を強化しています。 [実務示唆: パッケージリポジトリを使用している管理者は、公式の案内に従って署名キーの更新を実施する必要がある。] (Source: Hacker News)</description>
+      <pubDate>Wed, 16 Dec 2026 18:45:47 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -56,32 +28,11 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>AI攻撃ツールが技術的負債へのマージンコールを実行中</title>
-      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
-      <description>[Score: 82] AIを活用した自動ペネトレーションテストツール等がサイバー攻撃に悪用されています。 / ゼロデイ脆弱性ではなく、低レベルな設定ミスや認証情報の露出を迅速に突く手口が横行しています。 / オープンソースの派生ツールも含め、セキュリティリスクが急増しています。 [実務示唆: AIによる自動探索を防ぐため、システム内の細かな設定ミスや露出した認証情報の棚卸しと修正を急ぐ。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 03:26:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
-      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
-      <description>[Score: 75] 2026年はGitHubのバグ報奨金プログラムにとって、最高額の報奨金やプログラムの再構築など変化の多い年となった。 / 2014年の開始以来、セキュリティ研究者との連携による脆弱性の発見と修正が進められてきた。 / 2026年3月にはWizの研究者によってgit push処理パイプラインにおける重大なリモートコード実行の脆弱性が発見され、迅速に対応された。 /  [実務示唆: 外部セキュリティ研究者との協調的開示プロセスを活用し、自社システムにおける重大な脆弱性の早期発見に備える。] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>セキュリティバグを見つけるCコンパイラを自作した話</title>
-      <link>https://dev.to/divyakush/i-built-a-c-compiler-that-finds-security-bugs-gcc-fanalyzer-found-5-of-9-2pb4</link>
-      <guid isPermaLink="false">https://dev.to/divyakush/i-built-a-c-compiler-that-finds-security-bugs-gcc-fanalyzer-found-5-of-9-2pb4</guid>
-      <description>[Score: 75] セキュリティリンターが持つ課題を解決するため、安全性を考慮したCコンパイラ兼IDEを自作しました。 / 単純な名前の一致ではなく、攻撃者のデータが危険な操作に到達するかを追跡します。 / コンパイラが最適化のために構築する構造を活用し、正確な検証を実現しています。 [実務示唆: 名前ベースの静的解析の限界に対し、データフローを追跡するコンパイラベースの検証が有効である。] (Source: Dev.to)</description>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>素晴らしい発見 #1：TryHackMe と Hacksplaining</title>
-      <link>https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh</link>
-      <guid isPermaLink="false">https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh</guid>
-      <description>[Score: 58] サイバーセキュリティをゲーム感覚で楽しく学べる2つのウェブサイトを紹介しています。 / TryHackMeはブラウザ環境で実践的なハンズオンやチャレンジに取り組むことができます。 / Hacksplainingは一般的なWeb脆弱性の仕組みと対策をインタラクティブに学べます。 [実務示唆: TryHackMeやHacksplainingを活用することで、セキュリティの脆弱性と対策をゲーム感覚で実践的に学べる。] (Source: Dev.to)</description>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+      <title>Five curl requests that show whether your Supabase tables are open</title>
+      <link>https://dev.to/wyodeb/five-curl-requests-that-show-whether-your-supabase-tables-are-open-480n</link>
+      <guid isPermaLink="false">https://dev.to/wyodeb/five-curl-requests-that-show-whether-your-supabase-tables-are-open-480n</guid>
+      <description>[Score: 78] SupabaseのURLや公開鍵はフロントエンドのバンドルに含まれるため誰でも確認できる仕様になっている。 / Row Level Securityが正しく設定されていない場合にデータが露出するリスクについて解説している。 / curlコマンドを使用して自身のプロジェクトのテーブルが公開状態になっていないか確認する方法を提示する。 [実務示唆: Supabaseを利用する際は、公開鍵の仕様を前提として必ずテーブルのRow Level Securityポリシーを適切に設定しましょう。] (Source: Dev.to)</description>
+      <pubDate>Wed, 16 Dec 2026 21:52:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
