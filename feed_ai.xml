@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:43:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:47:11 +0000</lastBuildDate>
     <item>
       <title>Skydive</title>
       <link>https://openai.com/index/meet-skydive/</link>
@@ -21,6 +21,20 @@
       <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
     </item>
     <item>
+      <title>OpenPilot 1.0がリリース</title>
+      <link>https://blog.comma.ai/openpilot1.0/</link>
+      <guid isPermaLink="false">https://blog.comma.ai/openpilot1.0/</guid>
+      <description>[Score: 80] オープンソースの高度運転支援システム「openpilot」が1.0に到達しました。 / 1000万分の人間による運転データを用いたエンドツーエンドの学習モデルを採用しています。 / ステアリング、アクセル、ブレーキのすべてを単一のモデルで制御します。 [実務示唆: エンドツーエンドの機械学習モデルを採用した車載OSSの最新動向として、そのアーキテクチャや学習手法を確認する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 15 Dec 2026 19:14:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini Decision 2の発表</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
+      <description>[Score: 78] Google DeepMindが新しい意思決定モデル「Gemini Decision 2」を発表しました。 / マルチモーダルや長コンテキストのタスクにおいてより高速かつ高精度な処理を実現しています。 / 100万入力トークンあたり0.10ドルでGoogle AI Studio等から利用可能です。 [実務示唆: テキストや画像などのマルチモーダル入力を高速かつ安価にスコアリングできるDecisionモデルの導入を検討する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
+    </item>
+    <item>
       <title>GPT-6.3 Astraは動画作成と3Dモデリングで驚異的な性能を発揮する</title>
       <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
       <guid isPermaLink="false">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
@@ -28,11 +42,53 @@
       <pubDate>Tue, 15 Dec 2026 00:41:50 +0000</pubDate>
     </item>
     <item>
+      <title>LLMを活用した圧倒的に高速な可逆圧縮技術</title>
+      <link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+      <guid isPermaLink="false">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
+      <description>[Score: 75] AIエージェントのログ増加に伴い、テキスト圧縮の重要性が高まっています。 / Qwen3-0.6B-Baseのプルーニングや並列化の工夫により、実用的なLLMベースの圧縮パッケージを実現しました。 / 従来のH100で数時間から数週間かかっていた処理を大幅に高速化しています。 [実務示唆: 増大するエージェントログの保存・監査コスト対策として、LLMベースの高速可逆圧縮ツールの導入を検討する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 16 Dec 2026 01:42:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” 一体何が起きた？</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/16/2000004051/</guid>
+      <description>[Score: 75] プログラミング未経験の税理士がClaude Codeを使って仕訳データ作成システムを自作した事例。 / 開発後に不具合が相次ぎ、変更履歴が短期間で多数に上るなどの「保守地獄」に直面した。 / AIによる自動化の恩恵を受ける一方で、実務運用における継続的なメンテナンスの重要性が浮き彫りになった。 [実務示唆: AIで迅速にツールを自作する際は、稼働後の保守運用コストやメンテナンス体制を見越した設計を行いましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 16 Dec 2026 03:27:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
+      <description>[Score: 75] GitHub Copilot FusionはMicrosoftのAI for Good Labとの分析でエネルギー効率の改善が示されました。 / Terminal-Bench 4.1において、他モデルと比較して約41%少ないエネルギーでタスクを実行できました。 / 効率的なモデルで下書きを作成し強力なモデルで検証するオーケストレーションにより性能と省エネを両立しています。 [実務示唆: 複数モデルを組み合わせたオーケストレーション手法を活用することで、AIコーディングのコストとエネルギー消費を抑えられます。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」など生成AI技術5つを解説</title>
+      <link>https://www.techno-edge.net/article/2026/12/16/6029.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/16/6029.html</guid>
+      <description>[Score: 72] 自宅PCのVRAM 8GBなどで動作するオープンウェイトの音楽生成AI「ACE Music v1 Flash」を紹介している。 / 知識をブラウザゲーム形式で身につけさせる「Game-Anything」などの研究も取り上げている。 / アリババが開発したコードベースでマルチモーダルを生成する「Qwen-SVG」などの技術トレンドを解説している。 [実務示唆: ローカル環境で動作する最新の音楽生成AIやオープンウェイトモデルの動向をキャッチアップしておきましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 15 Dec 2026 22:50:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Foundryエージェントをアプリケーションに統合する方法</title>
+      <link>https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f</link>
+      <guid isPermaLink="false">https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f</guid>
+      <description>[Score: 70] Microsoft Foundryで構築したAIエージェントを通常のアプリケーションに統合する方法を解説しています。 / ReactやLaravel、モバイルアプリなどからAPIやSDK経由で接続する仕組みを説明しています。 / AIバックエンドとユーザーインターフェースを分離したアーキテクチャの重要性を示しています。 [実務示唆: Microsoft Foundryのエージェントは、APIやSDKを通じて既存のWebやモバイルアプリから容易に呼び出せる。] (Source: Dev.to)</description>
+      <pubDate>Wed, 16 Dec 2026 06:05:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Perplexity: エージェントAPIにブラウザ機能を追加</title>
       <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
       <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</guid>
       <description>[Score: 68] PerplexityはエージェントAPIにブラウザ機能を統合したことを発表した。 / これにより、AIエージェントがリアルタイムでウェブ情報を取得できるようになる。 / 新機能は開発者向けに公開され、APIドキュメントが更新された。 [実務示唆: 開発者はPerplexityのブラウザ機能を利用して、AIエージェントにリアルタイムウェブ検索を組み込むことができる。] (Source: Hacker News)</description>
       <pubDate>Tue, 15 Dec 2026 15:13:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜</title>
+      <link>https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] MetaのパーソナルAIエージェント「Muse」をセットアップし、プライベート環境の自動化を進めた体験談。 / アプリを閉じてもVM上で常駐して動き続ける常駐型AIエージェントの特徴について触れている。 / 私生活の雑務や細切れの作業を効率化するための具体的な設定やユースケースをまとめている。 [実務示唆: 常駐型AIエージェントを活用して、私生活の細かなルーティンワークや雑務の自動化を試してみましょう。] (Source: Qiita)</description>
+      <pubDate>Mon, 14 Dec 2026 23:25:18 +0000</pubDate>
     </item>
     <item>
       <title>ポジション: 本番環境の障害からエージェントが自己進化するための「Reflect-Abstract-Integrate」アーキテクチャの設計図</title>
@@ -49,11 +105,11 @@
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ProSGS: 確率的サブグリッドスケールクロージャによる時空間乱数生成</title>
-      <link>https://arxiv.org/abs/2612.19157</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.19157</guid>
-      <description>[Score: 57] 確率的サブグリッドスケールクロージャを用いた時空間乱数（乱流）生成手法に関する論文。 / ProSGSという新たな手法やモデルの提案が行われている。 / 具体的なアルゴリズムや数値実験の結果は本文から直接得られない。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+      <title>思考連鎖（CoT）の依存はモニタリング可能性を保証しない</title>
+      <link>https://arxiv.org/abs/2612.22997</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22997</guid>
+      <description>[Score: 58] AIモデルの思考連鎖（Chain-of-Thought）の挙動と監視可能性に関する論文です。 / CoTに依存しているからといって、モデルの動作が必ずしも安全に監視・検証できるわけではない点を論じています。 / AIの安全性や解釈性に関する重要な検証課題を提示しています。 (Source: arXiv cs.AI)</description>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

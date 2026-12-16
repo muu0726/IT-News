@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T00:40:03.092915+09:00",
-  "total_count": 41,
-  "success_count": 41,
+  "generated_at": "2026-12-16T15:46:06.676659+09:00",
+  "total_count": 71,
+  "success_count": 71,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -78,7 +78,7 @@
       "new_at": "2026-12-15T19:58:16.668288+09:00",
       "first_seen": "2026-12-15T19:58:16.668288+09:00",
       "is_hot": false,
-      "hatena_count": 260,
+      "hatena_count": 372,
       "is_prev_seen": true
     },
     {
@@ -128,6 +128,33 @@
       "analysis_status": "ok",
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "研究者がAppleの未対応を理由にiOSのゼロデイ脆弱性を公開",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "published": "2026-12-15T16:03:32+00:00",
+      "hn_score": 2026,
+      "hn_comments": 1045,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "iOS 15.0から27.3を対象としたサンドボックスエスケープ「Hotd0g」が公開されました。\nAppleからの応答がなかったため、ゼロデイとしてリリースされたものです。\nVoiceShortcutsとPhotosFileProviderのバグを連鎖させる手法が記述されています。",
+      "actionable_takeaway": "公開されたゼロデイ情報の詳細を確認し、対象iOS環境におけるサンドボックスの安全性やリスクを再評価する。",
+      "github_repo": "lostfnm/hotd0g",
+      "tags": [
+        "iOS",
+        "セキュリティ",
+        "ゼロデイ"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "iOSのサンドボックスエスケープに関するゼロデイ脆弱性の公開であり、実務的なセキュリティ影響が大きいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -207,7 +234,7 @@
       "new_at": "2026-12-14T13:33:13.362825+09:00",
       "first_seen": "2026-12-14T13:33:13.362825+09:00",
       "is_hot": false,
-      "hatena_count": 33,
+      "hatena_count": 35,
       "is_prev_seen": true
     },
     {
@@ -237,6 +264,32 @@
       "is_prev_seen": true
     },
     {
+      "title": "AI攻撃ツールが技術的負債へのマージンコールを実行中",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "published": "2026-12-16T03:26:39+00:00",
+      "hn_score": 121,
+      "hn_comments": 74,
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "AIを活用した自動ペネトレーションテストツール等がサイバー攻撃に悪用されています。\nゼロデイ脆弱性ではなく、低レベルな設定ミスや認証情報の露出を迅速に突く手口が横行しています。\nオープンソースの派生ツールも含め、セキュリティリスクが急増しています。",
+      "actionable_takeaway": "AIによる自動探索を防ぐため、システム内の細かな設定ミスや露出した認証情報の棚卸しと修正を急ぐ。",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "ペネトレーションテスト"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "AIを活用した自動攻撃の急増と実被害に警鐘を鳴らす記事であり、多くの組織のセキュリティ対策に直結するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "Hacker News",
@@ -264,6 +317,32 @@
       "is_prev_seen": true
     },
     {
+      "title": "OpenPilot 1.0がリリース",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "published": "2026-12-15T19:14:36+00:00",
+      "hn_score": 754,
+      "hn_comments": 286,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "オープンソースの高度運転支援システム「openpilot」が1.0に到達しました。\n1000万分の人間による運転データを用いたエンドツーエンドの学習モデルを採用しています。\nステアリング、アクセル、ブレーキのすべてを単一のモデルで制御します。",
+      "actionable_takeaway": "エンドツーエンドの機械学習モデルを採用した車載OSSの最新動向として、そのアーキテクチャや学習手法を確認する。",
+      "tags": [
+        "AI",
+        "自動運転",
+        "オープンソース"
+      ],
+      "category": "AI・機械学習",
+      "score": 80,
+      "score_reason": "長年開発されてきた主要なオープンソース運転支援システムのメジャーバージョン1.0リリースであり、注目度が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
       "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
       "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
       "source": "Publickey",
@@ -287,8 +366,58 @@
       "new_at": "2026-12-15T19:58:16.668288+09:00",
       "first_seen": "2026-12-15T19:58:16.668288+09:00",
       "is_hot": false,
-      "hatena_count": 123,
+      "hatena_count": 127,
       "is_prev_seen": true
+    },
+    {
+      "title": "Gemini Decision 2の発表",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "published": "2026-12-15T22:07:20+00:00",
+      "hn_score": 343,
+      "hn_comments": 99,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Google DeepMindが新しい意思決定モデル「Gemini Decision 2」を発表しました。\nマルチモーダルや長コンテキストのタスクにおいてより高速かつ高精度な処理を実現しています。\n100万入力トークンあたり0.10ドルでGoogle AI Studio等から利用可能です。",
+      "actionable_takeaway": "テキストや画像などのマルチモーダル入力を高速かつ安価にスコアリングできるDecisionモデルの導入を検討する。",
+      "tags": [
+        "AI",
+        "Gemini",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "主要なAIベンダーによる新しいモデルのアップデートであり、実務での活用検討に値するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 9
+    },
+    {
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-14T22:10:11+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "日本の労働生産性の低さと生産する付加価値額に関する独自の考察を展開している。\n労働投入量に対して高品質なものが安く売られており、付加価値が正しく評価されていないと指摘する。\nAIをシステム開発に導入する際の効果の捉え方について、単なる工期短縮ではなく付加価値側に目を向けるべきと述べている。",
+      "actionable_takeaway": "AI導入の効果を単なる工数削減だけでなく、生み出す付加価値の向上にどう結びつけるか再考してみましょう。",
+      "tags": [
+        "AI",
+        "労働生産性",
+        "ビジネス"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 78,
+      "score_reason": "独自の視点や考察が述べられているが、一般的な技術トピックや実務的な情報というよりは思想・コラム的な内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": true,
+      "hatena_count": 1
     },
     {
       "title": "GPT-6.3 Astraは動画作成と3Dモデリングで驚異的な性能を発揮する",
@@ -341,6 +470,201 @@
       "is_hot": false,
       "hatena_count": 1,
       "is_prev_seen": true
+    },
+    {
+      "title": "LLMを活用した圧倒的に高速な可逆圧縮技術",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "Hacker News",
+      "published": "2026-12-16T01:42:12+00:00",
+      "hn_score": 98,
+      "hn_comments": 34,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "AIエージェントのログ増加に伴い、テキスト圧縮の重要性が高まっています。\nQwen3-0.6B-Baseのプルーニングや並列化の工夫により、実用的なLLMベースの圧縮パッケージを実現しました。\n従来のH100で数時間から数週間かかっていた処理を大幅に高速化しています。",
+      "actionable_takeaway": "増大するエージェントログの保存・監査コスト対策として、LLMベースの高速可逆圧縮ツールの導入を検討する。",
+      "tags": [
+        "LLM",
+        "圧縮",
+        "AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "LLMを活用したテキスト圧縮という実用的なアプローチの解説で、エンジニアの関心を引く内容のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” 一体何が起きた？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T03:27:51+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "プログラミング未経験の税理士がClaude Codeを使って仕訳データ作成システムを自作した事例。\n開発後に不具合が相次ぎ、変更履歴が短期間で多数に上るなどの「保守地獄」に直面した。\nAIによる自動化の恩恵を受ける一方で、実務運用における継続的なメンテナンスの重要性が浮き彫りになった。",
+      "actionable_takeaway": "AIで迅速にツールを自作する際は、稼働後の保守運用コストやメンテナンス体制を見越した設計を行いましょう。",
+      "tags": [
+        "Claude Code",
+        "生成AI",
+        "業務効率化"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIコーディングツールを活用した開発のリアルな成功と苦難が描かれており、多くの開発者や実務者に示唆を与える内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 70
+    },
+    {
+      "title": "セキュリティバグを見つけるCコンパイラを自作した話",
+      "url": "https://dev.to/divyakush/i-built-a-c-compiler-that-finds-security-bugs-gcc-fanalyzer-found-5-of-9-2pb4",
+      "source": "Dev.to",
+      "published": "2026-12-16T06:30:00+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "セキュリティリンターが持つ課題を解決するため、安全性を考慮したCコンパイラ兼IDEを自作しました。\n単純な名前の一致ではなく、攻撃者のデータが危険な操作に到達するかを追跡します。\nコンパイラが最適化のために構築する構造を活用し、正確な検証を実現しています。",
+      "actionable_takeaway": "名前ベースの静的解析の限界に対し、データフローを追跡するコンパイラベースの検証が有効である。",
+      "tags": [
+        "C言語",
+        "コンパイラ",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "セキュリティ解析とコンパイラ設計のユニークなアプローチを扱っており技術的な示唆に富むため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "published": "2026-12-15T16:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "GitHub Copilot FusionはMicrosoftのAI for Good Labとの分析でエネルギー効率の改善が示されました。\nTerminal-Bench 4.1において、他モデルと比較して約41%少ないエネルギーでタスクを実行できました。\n効率的なモデルで下書きを作成し強力なモデルで検証するオーケストレーションにより性能と省エネを両立しています。",
+      "actionable_takeaway": "複数モデルを組み合わせたオーケストレーション手法を活用することで、AIコーディングのコストとエネルギー消費を抑えられます。",
+      "github_repo": "ai-and-ml/github-copilot",
+      "tags": [
+        "GitHub Copilot",
+        "AI",
+        "省エネルギー"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIコーディングツールの最新の効率性と省エネ性能に関する実用的な知見を提供しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T02:42:41+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "AIの記憶を組織間で共有するためのリモートMCPサーバー「memory-mcp（通称 alaya）」の開発背景を紹介している。\nClaude Code等のセッションや一時コンテナ環境で失われがちな作業記憶をチーム間で即座に引き継ぐ仕組みを目指す。\nドキュメント整備と個人のチャット記憶の中間に位置する、新しいナレッジ共有の形を提案している。",
+      "actionable_takeaway": "MCPサーバーを活用してチームのAIエージェント間でコンテキストやナレッジをリアルタイムに共有する仕組みを検討しましょう。",
+      "tags": [
+        "MCP",
+        "Claude Code",
+        "ナレッジ共有"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 74,
+      "score_reason": "MCPを活用した実用的なナレッジ共有の試みであり、AIエージェントの組織的活用に関心のあるエンジニアにとって有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 50
+    },
+    {
+      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
+      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
+      "source": "Zenn",
+      "published": "2026-12-15T23:06:30+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Go1.28で導入される型推論付き複合リテラル（type inferred composite literals）について解説しています。\n文脈から型を推論できる場合に型名を省略して値を定義できるようになります。\n可読性や検索性の低下といったデメリットとのトレードオフを考慮したコーディング方針の策定が重要です。",
+      "actionable_takeaway": "Go1.28以降では型推論付き複合リテラルの導入に伴い、チーム内で可読性を維持するためのコーディング規約を定めよう。",
+      "tags": [
+        "Go",
+        "言語仕様",
+        "プログラミング"
+      ],
+      "category": "プログラミング言語",
+      "score": 72,
+      "score_reason": "Go言語の新しい言語仕様の変更点と実務への影響を丁寧に解説している標準的な良記事のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」など生成AI技術5つを解説",
+      "url": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-15T22:50:44+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "自宅PCのVRAM 8GBなどで動作するオープンウェイトの音楽生成AI「ACE Music v1 Flash」を紹介している。\n知識をブラウザゲーム形式で身につけさせる「Game-Anything」などの研究も取り上げている。\nアリババが開発したコードベースでマルチモーダルを生成する「Qwen-SVG」などの技術トレンドを解説している。",
+      "actionable_takeaway": "ローカル環境で動作する最新の音楽生成AIやオープンウェイトモデルの動向をキャッチアップしておきましょう。",
+      "tags": [
+        "生成AI",
+        "音楽生成",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "複数の最新生成AI技術やオープンウェイトモデルの動向がコンパクトにまとめられており、トレンド把握に役立つため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 44
+    },
+    {
+      "title": "TypeScriptのPrependArgumentとAppendArgument：第一原理から関数トランスフォーマーを構築する",
+      "url": "https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7",
+      "source": "Dev.to",
+      "published": "2026-12-16T06:03:33+00:00",
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "関数のシグネチャを変更して引数を追加・拡張するカスタムTypeScriptユーティリティ型を解説しています。\nParameters、ReturnType、inferキーワードを組み合わせて型安全性を維持します。\nany型を使わずに、ラッパー経由で関数の型を正確に追跡する方法を紹介しています。",
+      "actionable_takeaway": "conditional typesとinferキーワードを活用して引数を追加するカスタム型を定義できる。",
+      "tags": [
+        "TypeScript",
+        "型システム",
+        "プログラミング"
+      ],
+      "category": "プログラミング言語",
+      "score": 72,
+      "score_reason": "TypeScriptの高度な型操作に関する実践的で有益な解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "ExastroのAIアシスタントでAnsible Playbookを既存部品から組み、レビュー対象を減らす手順",
@@ -464,7 +788,127 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 10
+    },
+    {
+      "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
+      "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
+      "source": "Zenn",
+      "published": "2026-12-15T15:38:50+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "決済画面のリニューアルプロジェクトにおいて、Gitコミットの95.3%でAIを活用した事例を紹介しています。\n既存の実装という正解が存在する移行プロジェクトでは、AIに仕様調査やテスト作成などを自律的に任せやすいと述べています。\nフルパリティ（既存挙動の再現）を優先した方針がAIとの相性が良かったと振り返っています。",
+      "actionable_takeaway": "既存システムの移行案件では、仕様の正解をAIに参照させながら段階的にタスクを分担させることで開発を効率化しよう。",
+      "tags": [
+        "AI",
+        "開発手法",
+        "フロントエンド"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 70,
+      "score_reason": "実際のプロジェクトにおけるAI活用の実例と知見が具体的に共有されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Android端末上のLinux(AVF)とClaude Codeで、PWAを作ってAPKまでビルドした話",
+      "url": "https://zenn.dev/reality_tech/articles/615bf45b19724e",
+      "source": "Zenn",
+      "published": "2026-12-15T15:00:07+00:00",
+      "body_fetched": true,
+      "reading_min": 17,
+      "source_basis": "body",
+      "summary": "Android 15以降のAVF（Android Virtualization Framework）上のLinux環境でClaude Codeを活用しています。\nスマホ端末1台のみでPWAの作成から署名済みAPKのビルドまでを完遂した記録です。\nメモリ4GBを割り当てたVM環境と WebViewAssetLoader を組み合わせて開発を行っています。",
+      "actionable_takeaway": "Android端末のLinux環境とAIエージェントを組み合わせることで、PCがない隙間時間でもモバイルアプリの開発・ビルドを行える。",
+      "tags": [
+        "Android",
+        "Linux",
+        "AIエージェント"
+      ],
+      "category": "モバイル",
+      "score": 70,
+      "score_reason": "モバイル端末単体でのAIを活用したユニークな開発環境構築の実践記録のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Unity 7 の ECS for All とその裏側",
+      "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
+      "source": "Zenn",
+      "published": "2026-12-15T15:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 20,
+      "source_basis": "body",
+      "summary": "Unity 7.0ベータ版におけるECS for All機能の概観と背景の変更点を解説している。\nGameObjectへのECSコンポーネントの直接アタッチや自動的なエンティティ生成が可能になる。\nホットパスのみをECSに逃すなど、GameObjectとの混在が容易になる仕組みが紹介されている。",
+      "actionable_takeaway": "Unity 7で追加されたGameObjectとECSの連携APIを活用し、部分的なパフォーマンス最適化を検討しましょう。",
+      "tags": [
+        "Unity",
+        "ECS",
+        "ゲーム開発"
+      ],
+      "category": "プログラミング言語",
+      "score": 70,
+      "score_reason": "Unityの新しいECS機能について具体的なコードやAPIを交えて解説されており、ゲーム開発者にとって実用的な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Microsoft Foundryエージェントをアプリケーションに統合する方法",
+      "url": "https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f",
+      "source": "Dev.to",
+      "published": "2026-12-16T06:05:00+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "Microsoft Foundryで構築したAIエージェントを通常のアプリケーションに統合する方法を解説しています。\nReactやLaravel、モバイルアプリなどからAPIやSDK経由で接続する仕組みを説明しています。\nAIバックエンドとユーザーインターフェースを分離したアーキテクチャの重要性を示しています。",
+      "actionable_takeaway": "Microsoft Foundryのエージェントは、APIやSDKを通じて既存のWebやモバイルアプリから容易に呼び出せる。",
+      "tags": [
+        "AI",
+        "Microsoft Foundry",
+        "API"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "クラウド上のAIエージェントを実アプリケーションに組み込む手順を実用的に解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Google Playポリシーの2027年期限：アプリオーナーが変更すべきこと",
+      "url": "https://dev.to/orientaltechsolutions/google-play-policy-deadlines-2027-what-app-owners-need-to-change-5f6h",
+      "source": "Dev.to",
+      "published": "2026-12-16T06:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "2027年早々に施行されるGoogle Playの新ポリシー変更について分かりやすく解説しています。\n連絡先や位置情報、サブスクリプション割引などに関する5つの変更が含まれています。\nメモリ使用量の制限やコードの最適化など、アプリ開発者が対応すべき要件をまとめています。",
+      "actionable_takeaway": "2027年1月および2月のGoogle Playポリシー変更に備え、連絡先権限やメモリ使用量を見直す必要がある。",
+      "tags": [
+        "Android",
+        "Google Play",
+        "モバイル"
+      ],
+      "category": "モバイル",
+      "score": 70,
+      "score_reason": "プラットフォームの重要規約変更に関するタイムリーで実務的な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
@@ -735,7 +1179,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 93
+      "hatena_count": 173
     },
     {
       "title": "API移行がテストに合格しました。月末エクスポートは同じ意味を保てるでしょうか？",
@@ -810,6 +1254,33 @@
       "hatena_count": 0
     },
     {
+      "title": "「魔法のような」シェル履歴管理：Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "source": "Hacker News",
+      "published": "2026-12-15T02:48:19+00:00",
+      "hn_score": 28,
+      "hn_comments": 6,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "シェル履歴をSQLiteデータベースに置き換えるオープンソースツールAtuinについて紹介しています。\nコマンドの実行コンテキストを記録し、高速かつ高度な検索やエンドツーエンド暗号化による同期機能を提供します。\nドットファイルの同期やデスクトップアプリなどのエコシステムも展開されています。",
+      "actionable_takeaway": "Atuinを導入してシェル履歴の検索性を高め、複数マシンの環境間で安全に同期させよう。",
+      "github_repo": "atuinsh/atuin",
+      "tags": [
+        "シェル",
+        "SQLite",
+        "オープンソース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "開発効率を向上させる便利なCLIツールに関する有益な紹介記事のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "ジョブがキューに残っている間に機能フラグをオフにする方法",
       "url": "https://dev.to/andrii_kulyk_7dbac92baf9f/turn-the-feature-flag-off-while-a-job-is-still-in-the-queue-4pof",
       "source": "Dev.to",
@@ -834,6 +1305,78 @@
       "hatena_count": 0
     },
     {
+      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
+      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
+      "source": "Zenn",
+      "published": "2026-12-15T15:00:08+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "AIの利用により仕事は速くなった一方で、精神的な負担や疲労が増加しているという違和感について考察しています。\nお互いがAIを使った成果物をレビューし合う「レビュアー化」が進行していることが原因の一つに挙げられています。\n社会的加速や認知的疲労の観点から、AI時代の働き方への向き合い方を模索しています。",
+      "actionable_takeaway": "AIによるレビューや判断の連続による認知的疲労に留意し、持続可能なチームのワークフローを見直そう。",
+      "tags": [
+        "AI",
+        "働き方",
+        "考察"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AI導入に伴う心理的・組織的課題に焦点を当てた思索的なエッセイのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
+      "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-14T23:25:18+00:00",
+      "body_fetched": true,
+      "reading_min": 27,
+      "source_basis": "body",
+      "summary": "MetaのパーソナルAIエージェント「Muse」をセットアップし、プライベート環境の自動化を進めた体験談。\nアプリを閉じてもVM上で常駐して動き続ける常駐型AIエージェントの特徴について触れている。\n私生活の雑務や細切れの作業を効率化するための具体的な設定やユースケースをまとめている。",
+      "actionable_takeaway": "常駐型AIエージェントを活用して、私生活の細かなルーティンワークや雑務の自動化を試してみましょう。",
+      "tags": [
+        "AIエージェント",
+        "自動化",
+        "Meta"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "個人向け常駐型AIエージェントの活用事例として興味深い内容であるが、限定的なツールや私生活の話題が中心であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T02:33:57+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "リフォーム事業を担当するエンジニアがマーケティングチームに深く入り込みました。\n現場の業務や用語を自ら体験し把握することで、課題の本質を見極めようとしています。\n口頭で回りがちな業務の仕組み化や効率化に向けた取り組みについて解説しています。",
+      "actionable_takeaway": "エンジニアが事業現場の業務や用語を自ら体験することで、課題の本質を見極めて仕組み化に繋げられる。",
+      "tags": [
+        "エンジニアリング",
+        "マーケティング",
+        "組織"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 62,
+      "score_reason": "開発手法や技術そのものというよりは、エンジニアの業務領域の広がりに関する体験談であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 59
+    },
+    {
       "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
       "url": "https://anond.hatelabo.jp/20261215161418",
       "source": "はてなブックマーク",
@@ -854,7 +1397,7 @@
       "new_at": "2026-12-15T19:58:16.668288+09:00",
       "first_seen": "2026-12-15T19:58:16.668288+09:00",
       "is_hot": false,
-      "hatena_count": 399,
+      "hatena_count": 612,
       "is_prev_seen": true
     },
     {
@@ -879,7 +1422,9 @@
       "first_seen": "2026-12-15T19:58:16.668288+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "is_prev_seen": true
+      "is_prev_seen": true,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
@@ -902,7 +1447,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 48
+      "hatena_count": 149
     },
     {
       "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
@@ -925,7 +1470,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "アルゴレイヴから量子コンピューティングまで：クリエイティブ・コーディングの現在",
@@ -978,6 +1523,78 @@
       "is_prev_seen": true
     },
     {
+      "title": "Rtingsがテスト中の不正操作を狙った同社名記載のテレビファームウェアを発見",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "published": "2026-12-16T00:26:59+00:00",
+      "hn_score": 492,
+      "hn_comments": 100,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Rtingsがテレビのテストにおける不正操作を示唆するファームウェアを発見しました。\nファームウェア内に同社の名称が記載されていたことが確認されています。\n詳細や背景については動画で解説されています。",
+      "tags": [
+        "ハードウェア",
+        "テレビ",
+        "ファームウェア"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 58,
+      "score_reason": "特定のメディアによる個別ハードウェアの調査レポートであり、業界全体への影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "素晴らしい発見 #1：TryHackMe と Hacksplaining",
+      "url": "https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh",
+      "source": "Dev.to",
+      "published": "2026-12-16T06:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "サイバーセキュリティをゲーム感覚で楽しく学べる2つのウェブサイトを紹介しています。\nTryHackMeはブラウザ環境で実践的なハンズオンやチャレンジに取り組むことができます。\nHacksplainingは一般的なWeb脆弱性の仕組みと対策をインタラクティブに学べます。",
+      "actionable_takeaway": "TryHackMeやHacksplainingを活用することで、セキュリティの脆弱性と対策をゲーム感覚で実践的に学べる。",
+      "tags": [
+        "セキュリティ",
+        "学習リソース",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 58,
+      "score_reason": "既存の学習プラットフォームの紹介が中心であり、新奇性や深い技術解説は限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "思考連鎖（CoT）の依存はモニタリング可能性を保証しない",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-16T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AIモデルの思考連鎖（Chain-of-Thought）の挙動と監視可能性に関する論文です。\nCoTに依存しているからといって、モデルの動作が必ずしも安全に監視・検証できるわけではない点を論じています。\nAIの安全性や解釈性に関する重要な検証課題を提示しています。",
+      "tags": [
+        "AI安全性",
+        "思考連鎖",
+        "解釈可能性"
+      ],
+      "category": "AI・機械学習",
+      "score": 58,
+      "score_reason": "AIの安全性評価に関する興味深い警鐘を含んでいますが、論文ベースのため通常スコアとしています。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "ProSGS: 確率的サブグリッドスケールクロージャによる時空間乱数生成",
       "url": "https://arxiv.org/abs/2612.19157",
       "source": "arXiv cs.AI",
@@ -1000,6 +1617,100 @@
       "is_hot": false,
       "hatena_count": 0,
       "is_prev_seen": true
+    },
+    {
+      "title": "閉ループ設計解析検証を備えた監査可能な機械設計のためのLLM駆動エビデンス制約付きマルチエージェントフレームワーク",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-16T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AI分野の論文としてarXivに登録された研究プレプリントです。\nLLMを活用したマルチエージェントによる機械設計の監査可能性や検証プロセスについて扱っています。\n本文ではarXivLabsの概要やプラットフォームの方針について言及されています。",
+      "tags": [
+        "LLM",
+        "マルチエージェント",
+        "機械設計"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "学術論文のプレプリントであり、現時点では一般的な動向の範囲に留まるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "SkillRefiner: 過去のエージェントトレースからのオフラインスキル洗練",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-16T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXiv cs.AIカテゴリに投稿されたエージェントのスキル向上に関する研究論文です。\n過去のエージェントの実行履歴を活用してスキルをオフラインで洗練させる手法を提案しています。\n論文の詳細なアプローチや実験結果についてはarXivのプラットフォーム上で公開されています。",
+      "tags": [
+        "AIエージェント",
+        "機械学習",
+        "研究"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "学術論文の紹介であり、直近のエンジニアリング実務への直接的な影響は限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "達成することのその先へ: エージェントが達成する成果と、知覚・行動方法の切り離し",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-16T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivで公開されたAIエージェントのアーキテクチャに関する論文です。\nエージェントがタスクを達成する「成果」と、その「知覚・行動プロセス」を分離するアプローチを議論しています。\n学術的な観点からエージェントの設計思想について検討が行われています。",
+      "tags": [
+        "AIエージェント",
+        "アーキテクチャ",
+        "研究"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "学術研究のプレプリントであり、具体的な実務適用にはさらなる検証が必要なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "ソルバーに推論させ、モデルに理解させる: 証明義務誘導型ブリッジ",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-16T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivに登録されたAIモデルとソルバーの連携に関する論文です。\nソルバーの推論能力と大規模言語モデルの理解力を結びつけるための手法について議論しています。\n推論の正確性を高めるためのブリッジングアプローチが提案されています。",
+      "tags": [
+        "推論",
+        "LLM",
+        "数理論理"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "学術的な研究論文のプレプリントであり、実務的な影響は将来的なものにとどまるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "ポーランド語のダイアクリティカル記号の使い方",
@@ -1025,20 +1736,46 @@
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "プライバシーおよびセキュリティ通知：Health100個人健康記録プライバシーポリシー",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "published": "2026-12-15T20:48:44+00:00",
+      "hn_score": 363,
+      "hn_comments": 103,
+      "body_fetched": true,
+      "source_basis": "body",
+      "summary": "Health100は健康記録や処方箋、予約情報を統合する健康アプリおよびWebプラットフォームです。\nAIヘルシーアシスタント機能であるHaioと連携しています。\n本ページではプライバシーポリシーについて通知しています。",
+      "tags": [
+        "プライバシー",
+        "ヘルスケア",
+        "ポリシー"
+      ],
+      "category": "その他",
+      "score": 40,
+      "score_reason": "個別のサービスにおけるプライバシーポリシーの告知ページであり、技術的な新規性や示唆がほとんどないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-16T15:46:06.676659+09:00",
+      "first_seen": "2026-12-16T15:46:06.676659+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-16T00:40:03.092915+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-16T15:46:06.676659+09:00",
     "summary_lines": [
-      "CVE-2026-107105の修正チケットが閉鎖に向けて受け入れ基準が策定され、権限バイパス脆弱性対策が進展。",
-      "RISC‑V命令セットがISO/IEC 26791として正式承認され、オープンCPUエコシステムの国際標準化が加速。",
-      "Playwrightを用いた操作マニュアル自動生成が実装段階に入り、TypeScriptでヘルプ・Markdown・画像を一括生成可能に。"
+      "Apple製OSのゼロデイ脆弱性公表やTrellix関連の修正基準策定など、セキュリティ分野での重大な動向が注目を集めています。",
+      "OpenPilot 1.0やGemini Decision 2の発表など、AIおよび機械学習技術の新たなマイルストーンが示されました。",
+      "生成AIの業務活用による効率化とそれに伴う保守の課題など、現場の実務における現実的な影響が議論されています。"
     ],
     "focus_tags": [
-      "CVE",
-      "RISC‑V",
-      "Playwright"
+      "ゼロデイ",
+      "AI",
+      "セキュリティ",
+      "生成AI",
+      "自動運転"
     ]
   }
 }

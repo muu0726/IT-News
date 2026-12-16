@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:43:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:47:11 +0000</lastBuildDate>
     <item>
       <title>PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱</title>
       <link>https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
@@ -35,6 +35,13 @@
       <pubDate>Tue, 15 Dec 2026 15:32:20 +0000</pubDate>
     </item>
     <item>
+      <title>研究者がAppleの未対応を理由にiOSのゼロデイ脆弱性を公開</title>
+      <link>https://github.com/lostfnm/hotd0g</link>
+      <guid isPermaLink="false">https://github.com/lostfnm/hotd0g</guid>
+      <description>[Score: 85] iOS 15.0から27.3を対象としたサンドボックスエスケープ「Hotd0g」が公開されました。 / Appleからの応答がなかったため、ゼロデイとしてリリースされたものです。 / VoiceShortcutsとPhotosFileProviderのバグを連鎖させる手法が記述されています。 [実務示唆: 公開されたゼロデイ情報の詳細を確認し、対象iOS環境におけるサンドボックスの安全性やリスクを再評価する。] [GitHub: lostfnm/hotd0g] (Source: Hacker News)</description>
+      <pubDate>Tue, 15 Dec 2026 16:03:32 +0000</pubDate>
+    </item>
+    <item>
       <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表</title>
       <link>https://www.publickey1.jp/blog/26/hashicorp_1.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorp_1.html</guid>
@@ -49,11 +56,32 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
+      <title>AI攻撃ツールが技術的負債へのマージンコールを実行中</title>
+      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
+      <description>[Score: 82] AIを活用した自動ペネトレーションテストツール等がサイバー攻撃に悪用されています。 / ゼロデイ脆弱性ではなく、低レベルな設定ミスや認証情報の露出を迅速に突く手口が横行しています。 / オープンソースの派生ツールも含め、セキュリティリスクが急増しています。 [実務示唆: AIによる自動探索を防ぐため、システム内の細かな設定ミスや露出した認証情報の棚卸しと修正を急ぐ。] (Source: Hacker News)</description>
+      <pubDate>Wed, 16 Dec 2026 03:26:39 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHubセキュリティバグ報奨金プログラムの12年</title>
       <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
       <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
       <description>[Score: 75] 2026年はGitHubのバグ報奨金プログラムにとって、最高額の報奨金やプログラムの再構築など変化の多い年となった。 / 2014年の開始以来、セキュリティ研究者との連携による脆弱性の発見と修正が進められてきた。 / 2026年3月にはWizの研究者によってgit push処理パイプラインにおける重大なリモートコード実行の脆弱性が発見され、迅速に対応された。 /  [実務示唆: 外部セキュリティ研究者との協調的開示プロセスを活用し、自社システムにおける重大な脆弱性の早期発見に備える。] (Source: GitHub Blog)</description>
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>セキュリティバグを見つけるCコンパイラを自作した話</title>
+      <link>https://dev.to/divyakush/i-built-a-c-compiler-that-finds-security-bugs-gcc-fanalyzer-found-5-of-9-2pb4</link>
+      <guid isPermaLink="false">https://dev.to/divyakush/i-built-a-c-compiler-that-finds-security-bugs-gcc-fanalyzer-found-5-of-9-2pb4</guid>
+      <description>[Score: 75] セキュリティリンターが持つ課題を解決するため、安全性を考慮したCコンパイラ兼IDEを自作しました。 / 単純な名前の一致ではなく、攻撃者のデータが危険な操作に到達するかを追跡します。 / コンパイラが最適化のために構築する構造を活用し、正確な検証を実現しています。 [実務示唆: 名前ベースの静的解析の限界に対し、データフローを追跡するコンパイラベースの検証が有効である。] (Source: Dev.to)</description>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>素晴らしい発見 #1：TryHackMe と Hacksplaining</title>
+      <link>https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh</link>
+      <guid isPermaLink="false">https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh</guid>
+      <description>[Score: 58] サイバーセキュリティをゲーム感覚で楽しく学べる2つのウェブサイトを紹介しています。 / TryHackMeはブラウザ環境で実践的なハンズオンやチャレンジに取り組むことができます。 / Hacksplainingは一般的なWeb脆弱性の仕組みと対策をインタラクティブに学べます。 [実務示唆: TryHackMeやHacksplainingを活用することで、セキュリティの脆弱性と対策をゲーム感覚で実践的に学べる。] (Source: Dev.to)</description>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
