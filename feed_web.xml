@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:47:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:37:17 +0000</lastBuildDate>
     <item>
       <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
       <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
@@ -26,6 +26,13 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</guid>
       <description>[Score: 78] Google ChromeやMicrosoft EdgeなどのChromium系ブラウザで「Web Install API」が利用可能になりました。 / Webサイト内に単体アプリとしてインストールするためのボタンを容易に設置できるようになります。 / サードパーティストア等からWebアプリのインストールを直接促すことが可能になり、PWAの利便性が向上します。 [実務示唆: Web Install APIを活用してPWAのインストール導線を自社ウェブアプリに実装してみましょう。] (Source: Publickey)</description>
       <pubDate>Mon, 14 Dec 2026 15:29:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Easy CMS 1.66：遅延結合（Deferred Join）により深いページの読み込み時間を5秒から1.3秒に短縮</title>
+      <link>https://dev.to/maritonx/easy-cms-166-deep-pages-by-number-from-5-s-to-13-s-with-a-deferred-join-41ja</link>
+      <guid isPermaLink="false">https://dev.to/maritonx/easy-cms-166-deep-pages-by-number-from-5-s-to-13-s-with-a-deferred-join-41ja</guid>
+      <description>[Score: 78] Easy CMS 1.66.0では、100万件のドキュメントを持つCMSの深いページネーションにおけるパフォーマンス改善が行われました。 / 遅延結合（Deferred Join）を採用し、まずIDだけをサブクエリで効率的に取得してから全体の行を読み込む方式に変更しています。 / これにより、OFFSETによる不要な行の全読み込みと破棄を防ぎ、インデックスのみのスキャンを実現しています。 [実務示唆: 大量データの深いページネーションでは、遅延結合（Deferred Join）を採用してクエリ速度を改善する。] (Source: Dev.to)</description>
+      <pubDate>Wed, 16 Dec 2026 09:18:49 +0000</pubDate>
     </item>
     <item>
       <title>阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！</title>
@@ -103,13 +110,6 @@
       <guid isPermaLink="false">https://dev.to/andrii_kulyk_7dbac92baf9f/your-api-migration-passes-its-tests-will-the-month-end-export-still-mean-the-same-thing-2p05</guid>
       <description>[Score: 68] プロバイダーがエンドポイントを廃止し、代替が日付・金額・取引IDを返す。 / テストはスキーマ合格だが、支払開始日と決済日を区別できるかが課題。 / 受信側のチームと連携し、レポートの期間判定を検証する手順を提案。 [実務示唆: API変更後は、受信側のレポートロジックを再確認し、欠損データを明示的に記録して運用リスクを低減する。] (Source: Dev.to)</description>
       <pubDate>Tue, 15 Dec 2026 15:32:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>国際化、ICU MessageFormat &amp; RTL Bidi Layout: 10項目の品質基準（Pillar #133）</title>
-      <link>https://dev.to/kanta13jp1/internationalization-icu-messageformat-rtl-bidi-layout-a-10-spec-quality-baseline-pillar-133-3o2n</link>
-      <guid isPermaLink="false">https://dev.to/kanta13jp1/internationalization-icu-messageformat-rtl-bidi-layout-a-10-spec-quality-baseline-pillar-133-3o2n</guid>
-      <description>[Score: 68] 複数形ルールやRTL文字列の不備がUIを破壊する。 / Pillar #133は10の主要仕様をHTTP 200でライブチェック。 / 日本語の詳細解説とワークスペースハブを公開。 [実務示唆: 国際化対応時は、ICU MessageFormatとRTLレイアウトを別々に検証し、10項目の基準を満たすように設計する。] (Source: Dev.to)</description>
-      <pubDate>Tue, 15 Dec 2026 15:32:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
