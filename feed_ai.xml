@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:55:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:46:57 +0000</lastBuildDate>
     <item>
       <title>Gemini Live 1およびGemini Live Duplex 1の発表</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
@@ -19,6 +19,27 @@
       <guid isPermaLink="false">https://zenn.dev/bita/articles/5b4537891fd9cb</guid>
       <description>[Score: 82] AIを活用してPythonで書かれた4,000行のAPIサーバーをTypeScriptへと短期間で移植した事例が紹介されている。 / BunがZigからRustへ移行した手法に着想を得て、テストオラクルを用いた差分テスト基盤を構築した。 / Claude Code等のAIツールと1,400個の生成シナリオを活用し、人間のレビューに頼らない自動移植を実現している。 [実務示唆: 大規模な言語移行を行う際は、差分テスト基盤を先に整備して自動検証ループを回すことで安全性を担保できる。] (Source: Zenn)</description>
       <pubDate>Wed, 16 Dec 2026 03:35:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に</title>
+      <link>https://ascii.jp/elem/000/004/455/4455142/</link>
+      <guid isPermaLink="false">https://ascii.jp/elem/000/004/455/4455142/</guid>
+      <description>[Score: 82] グーグルがMacおよびWindows向けのGeminiアプリのアップデートを発表し、パソコン操作機能を無料ユーザーに開放した。 / 日本を含む4カ国が対象となり、複数ソフトをまたぐ作業やApple純正アプリとの連携に対応している。 / 仮想画面上で動作するため、作業中もユーザーが普段どおりパソコンを使えるのが特徴である。 [実務示唆: 無料版で利用可能になったGeminiのPC操作機能を活用し、複数アプリにまたがる定型業務を自動化する。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 16 Dec 2026 08:14:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした</title>
+      <link>https://zenn.dev/naokimat/articles/31d156a8b7f3fe</link>
+      <guid isPermaLink="false">https://zenn.dev/naokimat/articles/31d156a8b7f3fe</guid>
+      <description>[Score: 78] Orcaのworktree作成時にClaudeやCodex、Geminiなどの複数AIエージェントを自動起動するスクリプトを紹介。 / 司令塔となるClaudeが他のエージェントに指示を振り、分業体制で開発を進められる環境を構築している。 / 手動で行っていた複数AIの立ち上げや連携の手間を削減し、快適なオーケストレーションを実現している。 [実務示唆: Orcaとカスタムスクリプトを組み合わせて複数のAIエージェントを自動起動し、開発効率を向上させる。] (Source: Zenn)</description>
+      <pubDate>Wed, 16 Dec 2026 21:35:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>ツールを使うAIエージェントの監査：権限、ログ、そして信頼する前に尋ねるべき質問</title>
+      <link>https://dev.to/tirumala_rao_42902c822616/auditing-an-ai-agent-that-uses-tools-permissions-logs-and-the-questions-to-ask-before-you-trust-it-1j6i</link>
+      <guid isPermaLink="false">https://dev.to/tirumala_rao_42902c822616/auditing-an-ai-agent-that-uses-tools-permissions-logs-and-the-questions-to-ask-before-you-trust-it-1j6i</guid>
+      <description>[Score: 78] AIエージェントがツールを使用する場合のセキュリティリスクと監査手法について解説している。 / システムプロンプトの指示と、実際に保持しているAPIキーや権限のギャップに注目すべきと指摘。 / データを変更する操作や外部への送信処理には人間による承認ゲートを設ける重要性を説いている。 [実務示唆: AIエージェントのプロンプト上の制約と実際に付与されている権限のギャップを確認し、データ変更には必ず承認を挟もう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 17 Dec 2026 05:39:03 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法</title>
@@ -89,27 +110,6 @@
       <guid isPermaLink="false">https://www.fast.ai/posts/2026-12-09-problem-finding/</guid>
       <description>[Score: 65] 現在のAIの発展軌道が、問題解決や人間の幸福に関する数十年分の研究成果を損ねているという論考が発表されました。 / 問題解決において最も難しいのは「解決策を見つけること」ではなく「正しい問題を見つけること」です。 / しかし、現在のAIモデルは明確な制約を持つ定義済みの問題を解くことに特化しています。 [実務示唆: AIに依存するだけでなく、課題の定義や問題発見のプロセスを自ら深めるアプローチを意識する。] (Source: Hacker News)</description>
       <pubDate>Wed, 16 Dec 2026 16:23:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>思考連鎖（CoT）の依存はモニタリング可能性を保証しない</title>
-      <link>https://arxiv.org/abs/2612.22997</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22997</guid>
-      <description>[Score: 58] AIモデルの思考連鎖（Chain-of-Thought）の挙動と監視可能性に関する論文です。 / CoTに依存しているからといって、モデルの動作が必ずしも安全に監視・検証できるわけではない点を論じています。 / AIの安全性や解釈性に関する重要な検証課題を提示しています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>閉ループ設計解析検証を備えた監査可能な機械設計のためのLLM駆動エビデンス制約付きマルチエージェントフレームワーク</title>
-      <link>https://arxiv.org/abs/2612.22966</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22966</guid>
-      <description>[Score: 55] AI分野の論文としてarXivに登録された研究プレプリントです。 / LLMを活用したマルチエージェントによる機械設計の監査可能性や検証プロセスについて扱っています。 / 本文ではarXivLabsの概要やプラットフォームの方針について言及されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SkillRefiner: 過去のエージェントトレースからのオフラインスキル洗練</title>
-      <link>https://arxiv.org/abs/2612.22969</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22969</guid>
-      <description>[Score: 55] arXiv cs.AIカテゴリに投稿されたエージェントのスキル向上に関する研究論文です。 / 過去のエージェントの実行履歴を活用してスキルをオフラインで洗練させる手法を提案しています。 / 論文の詳細なアプローチや実験結果についてはarXivのプラットフォーム上で公開されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T06:54:25.496594+09:00",
-  "total_count": 42,
-  "success_count": 42,
-  "error_count": 0,
+  "generated_at": "2026-12-17T14:45:28.219795+09:00",
+  "total_count": 67,
+  "success_count": 66,
+  "error_count": 1,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
     {
@@ -28,7 +28,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": true,
-      "hatena_count": 44
+      "hatena_count": 74
     },
     {
       "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由",
@@ -52,7 +52,7 @@
       "new_at": "2026-12-16T18:36:46.929147+09:00",
       "first_seen": "2026-12-16T18:36:46.929147+09:00",
       "is_hot": false,
-      "hatena_count": 424,
+      "hatena_count": 574,
       "is_prev_seen": true
     },
     {
@@ -60,8 +60,8 @@
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "source": "Hacker News",
       "published": "2026-12-16T19:19:40+00:00",
-      "hn_score": 181,
-      "hn_comments": 51,
+      "hn_score": 393,
+      "hn_comments": 112,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -80,6 +80,107 @@
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "Linuxカーネル v4.20以降に影響する特権昇格脆弱性「Dirty Wrap」",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "published": "2026-12-17T00:04:32+00:00",
+      "hn_score": 255,
+      "hn_comments": 89,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "CVE-2026-145930はkTLSモジュールの脆弱性で、未特権ユーザーがroot権限へ昇格できる。\n影響範囲は6つの主要ディストリビューションで確認され、コンテナからホストへの昇格も可能。\n修正は2026-12-14にリリースされた安定ブランチで提供されている。",
+      "actionable_takeaway": "全てのLinuxベースシステムは、最新版のカーネルに更新し、kTLSモジュールを無効化するかパッチ適用を優先すべき。",
+      "tags": [
+        "Linux",
+        "特権昇格",
+        "kTLS"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "全カーネルに影響し、root権限取得が可能な重大脆弱性である。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "PgBouncer 1.26.2 は10件のCVEを修正、'MD5' パスワードでのログイン問題も解消",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "Hacker News",
+      "published": "2026-12-17T01:12:08+00:00",
+      "hn_score": 109,
+      "hn_comments": 13,
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "PgBouncer 1.26.2 がリリースされ、10件のCVEが修正された。\n特に、'MD5' パスワードでのログインに関する脆弱性が解消された。\nこのアップデートは認証時のSQL実行脆弱性を含む複数の問題を修正した。",
+      "actionable_takeaway": "PgBouncer を利用している環境は、直ちに1.26.2へアップグレードし、脆弱性の影響を受ける設定を見直すべきです。",
+      "tags": [
+        "PgBouncer",
+        "CVE",
+        "データベース"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "複数のCVEを修正し、認証時の脆弱性を解消したため、多くのエンジニアに直接影響を与える重要ニュースに該当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "PHPに今月も致命的な脆弱性、日本時間17日夜にセキュリティリリースへ（サポート中の全バージョンが対象）",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T01:27:53+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "PHPセキュリティチームがサポート中の全バージョンを対象としたセキュリティリリースを行うと事前告知した。\n最大で4段階中最高の「Critical」と評価された脆弱性が含まれており、3カ月連続での致命的脆弱性への対応となる。\nPHP 8.2のセキュリティサポートが2026年末で終了することもあり、迅速なアップグレード準備が推奨されている。",
+      "actionable_takeaway": "PHPのセキュリティリリースに備え、公開され次第速やかにアップデートを適用できるよう準備する。",
+      "tags": [
+        "PHP",
+        "セキュリティ",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "全サポートバージョンに影響するCriticalな脆弱性修正に関する速報であり、実務への影響度が大きいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 85
+    },
+    {
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個人情報保護委員会の指導で判明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T23:48:31+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "タイムズカー等の不正アクセスによる個人情報漏えいを巡り、個人情報保護委員会が行政指導を行った。\nWebサーバのサポート終了フレームワークにあった脆弱性が約4年間放置されていた。\n脆弱性診断の結果や修正コストを理由に対応を後回しにしたことが主な原因とされている。",
+      "actionable_takeaway": "脆弱性診断の結果が低くてもサポート終了フレームワークの放置は重大なリスクになるため、迅速に改修計画を立てよう。",
+      "tags": [
+        "セキュリティ",
+        "脆弱性",
+        "インシデント",
+        "コンプライアンス"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "実社会の重大なセキュリティインシデントとガバナンス上の問題点を扱っており、業界全体への警鐘となるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 63
     },
     {
       "title": "Redisが情報漏洩を確認：26の顧客データベースから8.4MBのバックアップが流出",
@@ -105,7 +206,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
@@ -157,7 +258,7 @@
       "new_at": "2026-12-11T15:47:11.707692+09:00",
       "first_seen": "2026-12-11T15:47:11.707692+09:00",
       "is_hot": false,
-      "hatena_count": 7,
+      "hatena_count": 8,
       "is_prev_seen": true
     },
     {
@@ -232,7 +333,31 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 86
+    },
+    {
+      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T08:14:33+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "グーグルがMacおよびWindows向けのGeminiアプリのアップデートを発表し、パソコン操作機能を無料ユーザーに開放した。\n日本を含む4カ国が対象となり、複数ソフトをまたぐ作業やApple純正アプリとの連携に対応している。\n仮想画面上で動作するため、作業中もユーザーが普段どおりパソコンを使えるのが特徴である。",
+      "actionable_takeaway": "無料版で利用可能になったGeminiのPC操作機能を活用し、複数アプリにまたがる定型業務を自動化する。",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Google"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "主要なAIサービスの大型機能が無料開放されるニュースであり、業界全体や多くのユーザーに直接影響するため重要度を高めにした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 316
     },
     {
       "title": "確信した。「日本人はAIに対する考え方を間違えている」",
@@ -309,6 +434,55 @@
       "hatena_count": 0
     },
     {
+      "title": "Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした",
+      "url": "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
+      "source": "Zenn",
+      "published": "2026-12-16T21:35:07+00:00",
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "Orcaのworktree作成時にClaudeやCodex、Geminiなどの複数AIエージェントを自動起動するスクリプトを紹介。\n司令塔となるClaudeが他のエージェントに指示を振り、分業体制で開発を進められる環境を構築している。\n手動で行っていた複数AIの立ち上げや連携の手間を削減し、快適なオーケストレーションを実現している。",
+      "actionable_takeaway": "Orcaとカスタムスクリプトを組み合わせて複数のAIエージェントを自動起動し、開発効率を向上させる。",
+      "tags": [
+        "AI",
+        "Git",
+        "自動化"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIエージェントを活用した実践的なワークフロー改善の好例であり、開発者に有益なため高めのスコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ツールを使うAIエージェントの監査：権限、ログ、そして信頼する前に尋ねるべき質問",
+      "url": "https://dev.to/tirumala_rao_42902c822616/auditing-an-ai-agent-that-uses-tools-permissions-logs-and-the-questions-to-ask-before-you-trust-it-1j6i",
+      "source": "Dev.to",
+      "published": "2026-12-17T05:39:03+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AIエージェントがツールを使用する場合のセキュリティリスクと監査手法について解説している。\nシステムプロンプトの指示と、実際に保持しているAPIキーや権限のギャップに注目すべきと指摘。\nデータを変更する操作や外部への送信処理には人間による承認ゲートを設ける重要性を説いている。",
+      "actionable_takeaway": "AIエージェントのプロンプト上の制約と実際に付与されている権限のギャップを確認し、データ変更には必ず承認を挟もう。",
+      "tags": [
+        "AIエージェント",
+        "セキュリティ",
+        "監査",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIエージェントの実運用におけるセキュリティとガバナンスの重要な視点を提供しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "今すぐLeanを使ってください",
       "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -364,8 +538,8 @@
       "url": "https://annas-archive.gl/",
       "source": "Hacker News",
       "published": "2026-12-16T18:58:40+00:00",
-      "hn_score": 1435,
-      "hn_comments": 327,
+      "hn_score": 2729,
+      "hn_comments": 671,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -431,7 +605,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 12
+      "hatena_count": 90
     },
     {
       "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
@@ -454,6 +628,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
+      "title": "Angular Signal Forms でフォーム送信をシンプルに実装",
+      "url": "https://zenn.dev/kohets/articles/cf3a0b66670055",
+      "source": "Zenn",
+      "published": "2026-12-16T22:00:05+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Angular v22で安定版となったSignal Formsを用いたフォーム送信処理の実装方法を解説する記事。\n従来のReactive Formsと比べ、submit()関数やFormRootを活用して送信処理をシンプルに書けることを示している。\nログインフォームの具体例を通じて、段階的な書き換え手順を紹介している。",
+      "actionable_takeaway": "Angularで新しいSignal Formsを導入し、フォーム送信まわりのボイラープレートコードを削減する。",
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "フロントエンド"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 75,
+      "score_reason": "Angularの最新機能に関する実践的な解説記事であり、実務に役立つため標準的な良記事とした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -528,7 +726,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 13,
+      "hatena_count": 14,
       "is_prev_seen": true
     },
     {
@@ -634,12 +832,118 @@
       "hatena_count": 0
     },
     {
+      "title": "カナダ、プライバシー破壊的Bill C-22を可決、企業が撤退を表明",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "published": "2026-12-16T23:44:46+00:00",
+      "hn_score": 945,
+      "hn_comments": 382,
+      "body_fetched": true,
+      "reading_min": 60,
+      "source_basis": "body",
+      "summary": "カナダ政府がBill C-22を可決し、裁判所の許可なしにデジタルサービスに監視機能を組み込むことを許可した。\n企業は個人情報を最大6か月保存し、位置情報や通信履歴を追跡できる。\nVPNプロバイダーWindscribeはコンプライアンス拒否を表明し、撤退を決定した。",
+      "actionable_takeaway": "企業はBill C-22の要件に準拠できない場合、カナダ市場から撤退を検討する必要がある。",
+      "tags": [
+        "プライバシー",
+        "監視",
+        "カナダ法規制"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "国内法規制が企業活動に直接影響を与える重要ニュースである。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 3,
+      "topic_size": 2
+    },
+    {
+      "title": "Windscribe、カナダを離れる決定",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "published": "2026-12-16T22:05:48+00:00",
+      "hn_score": 248,
+      "hn_comments": 28,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Bill C-22（法的アクセス法）の施行により、Windscribeはユーザーメタデータを最大6か月保存し、公開を黙示する義務が課せられた。\n同社はプライバシー保護を維持するため、カナダから撤退し拠点を移転することを決定した。\nこの動きはVPN業界における法規制とプライバシー保護のジレンマを示す。",
+      "actionable_takeaway": "VPN運営者は法的要件を考慮し、ユーザープライバシー保護を維持するために拠点移転を検討すべき。",
+      "tags": [
+        "VPN",
+        "プライバシー",
+        "法規制"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "プライバシー保護と法規制の関係に関する実務的影響が大きい。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 3,
+      "topic_size": 2
+    },
+    {
+      "title": "今年使ったGo周りの技術スタック",
+      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+      "source": "Zenn",
+      "published": "2026-12-17T01:01:59+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "この記事では、2026年にGoで頻繁に使用したライブラリやツールをまとめている。\nEcho v5のProblem Details対応や、ORMとしてBun、ロガーにlog/slog、エラー処理にcockroachdb/errorsを採用した点が紹介されている。\nさらに、テストヘルパーとしてtestify、E2Eテストにrunnを利用していることが述べられている。",
+      "actionable_takeaway": "Go開発者は、Echo v5のProblem Details機能やBun ORM、log/slogロガーを検討し、プロジェクトのニーズに合わせて採用を検討するとよい。",
+      "tags": [
+        "Go",
+        "Echo",
+        "Bun"
+      ],
+      "category": "プログラミング言語",
+      "score": 70,
+      "score_reason": "実務でのライブラリ選定に役立つ情報を提供しているため、一般的な実践的ノウハウに該当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Macが熱い原因を調べていたらOSSのバグにたどり着いた話",
+      "url": "https://tech.speee.jp/entry/mac-heat-lima-bug",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T02:37:43+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "開発中のMacが頻繁に発熱する原因を調査したところ、Limaのバグに到達した。\nRancher Desktopの仮想マシンがファイルを更新し続け、セキュリティアプリ等を刺激していた。\n問題の調査からOSSのIssue報告、修正PRの動作確認に至るプロセスを解説している。",
+      "actionable_takeaway": "開発環境の異常なCPU高負荷は、ファイル共有やVM関連のOSSの不具合が原因の可能性があるため詳細を確認しよう。",
+      "github_repo": "lima-vm/lima",
+      "tags": [
+        "Docker",
+        "Lima",
+        "macOS",
+        "OSS"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "開発環境におけるトラブルシューティングのプロセスとOSSコントリビューションの好例。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 68
+    },
+    {
       "title": "Own Your Phoneイニシアチブ",
       "url": "https://www.ownyourphone.org/",
       "source": "Hacker News",
       "published": "2026-12-16T19:58:25+00:00",
-      "hn_score": 288,
-      "hn_comments": 71,
+      "hn_score": 910,
+      "hn_comments": 264,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -707,7 +1011,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 3
     },
     {
       "title": "AIエージェント時代を生き延びるために自分がやっていること",
@@ -731,7 +1035,55 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 32
+      "hatena_count": 103
+    },
+    {
+      "title": "WordPress 7.0 AI クライアント：設定ガイド 2026",
+      "url": "https://dev.to/shiv_parmar/wordpress-70-ai-client-setup-guide-2026-shiv-parmar-24co",
+      "source": "Dev.to",
+      "published": "2026-12-17T05:37:10+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "WordPress 7.0 で導入された AI クライアントは、サイトと ChatGPT などの AI アシスタントを安全に接続する仕組みです。\n設定は Settings → AI から行い、認証トークンと権限スコープを指定します。\n導入手順は約 15 分で完了し、サーバーが準備されていればすぐに利用可能です。",
+      "actionable_takeaway": "WordPress 7.0 以降のサイトでは、AI クライアントを設定して権限スコープを細かく管理することで、外部 AI との安全な連携を実現できる。",
+      "tags": [
+        "WordPress",
+        "AI",
+        "セキュリティ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "WordPress コアの新機能であり、開発者にとって実務的に重要だが、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AI クローラーがライブスコアサイトを攻撃したときに学んだこと",
+      "url": "https://dev.to/hasibulmawla/what-i-learned-when-ai-crawlers-started-hitting-my-live-scores-site-44md",
+      "source": "Dev.to",
+      "published": "2026-12-17T05:37:05+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "ScoreHub のライブサッカースコアサイトで、AI 検索クローラーが 24 時間で 44,000 回のリクエストを送信しました。\n検索クローラーは許可しつつ、クローラーディレイを設定して負荷を軽減しました。\nキャッシュルールを導入し、重要ページの応答時間を改善しました。",
+      "actionable_takeaway": "AI クローラーのアクセスを分類し、検索クローラーには crawl-delay を設定し、キャッシュを活用することでサーバー負荷を低減できる。",
+      "tags": [
+        "AI",
+        "クラウドフレア",
+        "パフォーマンス"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "AI クローラー対策は実務的に重要だが、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
@@ -834,7 +1186,55 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 110
+      "hatena_count": 125
+    },
+    {
+      "title": "今年計算機に使った費用が100万円くらいになってしまった話",
+      "url": "https://zenn.dev/fufufukakaka/articles/1a58f70c776555",
+      "source": "Zenn",
+      "published": "2026-12-16T20:22:47+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Kaggleなどのコンペティション参加のためにクラウドGPUやCPUのレンタル費用を計算した結果、100万円を超えた体験談。\nGPUとCPUのコストパフォーマンスの逆転現象や、強化学習コンペでのレンタルしっぱなしによるコスト膨張を振り返っている。\n試行錯誤を通じて、より効率的なリソース運用を模索した反省が綴られている。",
+      "actionable_takeaway": "クラウドのGPU/CPUインスタンス選定やレンタル期間を慎重に管理し、予期せぬコスト爆発を防ぐ。",
+      "tags": [
+        "Kaggle",
+        "GPU",
+        "インフラ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "機械学習コンペティションにおけるコスト管理のリアルな失敗談として有益だが、限定的なトピックであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった",
+      "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T03:25:53+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "スクラムの振り返りでファシリテーターを務めた若手エンジニアの経験と気づきを紹介。\n「自分が議論を進めなければならない」という思い込みを手放すことで議論が円滑に。\n「次のアクションを決める」を会議のゴールに据えた実践的な工夫を解説している。",
+      "actionable_takeaway": "会議では「自分が進めなきゃ」を手放し、次のアクション決定をゴールに据えよう。",
+      "tags": [
+        "スクラム",
+        "ファシリテーション",
+        "アジャイル"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "チーム開発やファシリテーションにおける実践的な気づきが分かりやすくまとめられているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 123
     },
     {
       "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
@@ -881,6 +1281,103 @@
       "analysis_status": "ok",
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "アルポゲとAnthropicの反科学的行動を非難する",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "source": "Hacker News",
+      "published": "2026-12-17T04:20:49+00:00",
+      "hn_score": 48,
+      "hn_comments": 23,
+      "body_fetched": true,
+      "reading_min": 28,
+      "source_basis": "body",
+      "summary": "数学コミュニティはLevent AlpögeとAnthropicの反科学的行動を非難すべきと主張する。\nAlpögeの不透明な行為やLeanコードの悪意ある混乱を批判し、共同研究を停止するよう呼びかける。\nOpenAIや大手研究所への批判も含め、科学的正統性の維持を訴える。",
+      "tags": [
+        "科学倫理",
+        "コミュニティガイドライン",
+        "Lean"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "一般的なコミュニティ批判記事で、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
+      "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
+      "source": "Zenn",
+      "published": "2026-12-16T23:00:07+00:00",
+      "body_fetched": true,
+      "reading_min": 23,
+      "source_basis": "body",
+      "summary": "平成13年生まれのエンジニアが、2001年当時の技術環境を再現して人工無脳によるChatGPT風チャットボットを作成した記事。\n当時はPerl CGIやPHP 4が主流で、テーブルレイアウトや文字コードの混在など独特の苦労があった。\n同世代には当時の様子を伝え、当時を知る世代には懐かしさを感じさせる内容となっている。",
+      "actionable_takeaway": "レトロな開発環境や技術の変遷を振り返ることで、現在のWeb技術の進化を再認識できる。",
+      "tags": [
+        "Perl",
+        "PHP",
+        "歴史"
+      ],
+      "category": "プログラミング言語",
+      "score": 60,
+      "score_reason": "技術的なノウハウというよりはエッセイ・歴史探訪的な内容のため通常スコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "GBase 8aにおけるプライマリ・レプリカ間の不整合からの自動回復テスト",
+      "url": "https://dev.to/michaelfv/testing-automatic-recovery-from-primary-replica-inconsistency-in-gbase-8a-2f5o",
+      "source": "Dev.to",
+      "published": "2026-12-17T05:39:00+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "分散データベースGBase 8aのプライマリ・レプリカ間で発生する不整合の原因と対策を解説している。\nパラメータの不一致やハードウェア・仮想環境の問題などによってデータ乖離が生じる場合がある。\n不整合を自動検出・修復するためのパラメータ設定とテスト結果について記録している。",
+      "actionable_takeaway": "データベースのレプリカ間不整合を防ぐため、ノード間のパラメータを常に一致させ、自動修復パラメータを適切に活用しよう。",
+      "tags": [
+        "データベース",
+        "GBase",
+        "レプリケーション",
+        "インフラ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 60,
+      "score_reason": "特定の商用・国産データベース製品に特化したニッチな内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "教育タスクにおけるLLMの数学能力はパフォーマンスに影響するか？",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsはarXiv上で新機能を開発・共有できるフレームワークです。\n個人・組織はオープン性・コミュニティ・卓越性・データプライバシーを重視します。\nプロジェクトのアイデアはarXivLabsで検討できます。",
+      "tags": [
+        "arXivLabs",
+        "LLM",
+        "教育タスク"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "記事内容が限定的で、一般的な情報提供に留まるため通常記事に該当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -980,7 +1477,9 @@
       "first_seen": "2026-12-16T15:46:06.676659+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "is_prev_seen": true
+      "is_prev_seen": true,
+      "topic_group": 2,
+      "topic_size": 2
     },
     {
       "title": "SkillRefiner: 過去のエージェントトレースからのオフラインスキル洗練",
@@ -1055,22 +1554,135 @@
       "is_hot": false,
       "hatena_count": 0,
       "is_prev_seen": true
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "RSIGraphは、スケーラブルなグラフ推論のための再帰的自己改善プランナーを提案する研究です。\n論文は、グラフベースのタスクでの計画生成と自己改善の手法を示しています。\n詳細はarXivで公開されています。",
+      "tags": [
+        "Graph Reasoning",
+        "Planner",
+        "AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "一般的なAI研究であり、特定の実務影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "本研究は、臨床予測におけるエージェント型LLMの校正手法を検討しています。\n臨床データを用いた実験結果と、校正手法の有効性を報告しています。\n論文はarXivで公開されています。",
+      "tags": [
+        "LLM",
+        "Clinical Prediction",
+        "Calibration"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "臨床応用を示唆するが、実務への直接的な影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Javaコレクションフレームワークの基礎",
+      "url": "https://dev.to/narasimma/java-collection-framework-3eg5",
+      "source": "Dev.to",
+      "published": "2026-12-17T05:38:19+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Javaにおけるデータの保存と管理を柔軟に行うためのコレクションフレームワークの基礎を解説。\n要素の順序保持や重複を許すListインターフェースとその実装であるArrayListを取り上げている。\n具体的なコード例を用いて、データの追加や削除、取得方法をわかりやすく説明している。",
+      "actionable_takeaway": "固定長の配列ではなくJavaコレクションフレームワークを活用して柔軟なデータ管理を実装しよう。",
+      "tags": [
+        "Java",
+        "プログラミング",
+        "コレクションフレームワーク"
+      ],
+      "category": "プログラミング言語",
+      "score": 50,
+      "score_reason": "入門者向けの基本的な内容であり、新規性や技術的深度が限られているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: バッチ応答に含まれず",
+      "analysis_status": "error",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "伸縮性エレクトロニクスの逆構造設計に向けたエンドツーエンドのエージェント型AI「AIDE」",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのプラットフォーム紹介と、協力者向けの機能開発に関する共通の方針について記載されている。\nオープンさ、コミュニティ、卓越性、ユーザーデータのプライバシーというarXivの価値観が共有されている。\nプロジェクトのアイデアを持つ個人や組織に向けたarXivLabsへの参加案内が行われている。",
+      "tags": [
+        "arXiv",
+        "AI",
+        "プラットフォーム"
+      ],
+      "category": "その他",
+      "score": 40,
+      "score_reason": "記事の本文がarXivLabsの一般的な説明文のみであり、タイトルにある具体的なAI研究の内容が含まれていないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-17T14:45:28.219795+09:00",
+      "first_seen": "2026-12-17T14:45:28.219795+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 2,
+      "topic_size": 2
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-17T06:54:25.496594+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-17T14:45:28.219795+09:00",
     "summary_lines": [
-      "AIを活用したコード移植やE2Eテストの効率化に関する実践的な知見やツール展開が注目を集めています",
-      "iOSのカメラ権限バイパスやRedisの情報漏洩などセキュリティインシデントに関する報告が相次いでいます",
-      "GitHubの新機能やGeminiの音声関連アップデートなど開発者向けの発表が多数公開されました"
+      "本日はiOSやLinuxカーネル、PHPなど広範なセキュリティ脆弱性に関する重要ニュースが集中しました。",
+      "AIを活用したコード移植やE2Eテストの効率化など、開発現場における自動化の潮流が加速しています。",
+      "GitHubの新機能やデータベースのアップデートなど、開発者向けのインフラ改善も相次いで発表されました。"
     ],
     "focus_tags": [
       "セキュリティ",
+      "脆弱性",
       "AI開発",
-      "TypeScript",
       "GitHub",
-      "iOS"
+      "TypeScript"
     ]
   }
 }

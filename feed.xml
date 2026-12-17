@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:55:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:46:57 +0000</lastBuildDate>
     <item>
       <title>E2EをAIに丸投げする前の整備</title>
       <link>https://zenn.dev/levtech/articles/c022b2c9d5c019</link>
@@ -26,6 +26,34 @@
       <guid isPermaLink="false">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</guid>
       <description>[Score: 85] iOS等で「許可しない」をタップしても、アプリがライブカメラフレームにアクセスできてしまう脆弱性（CVE-2026-86990）が確認されました。 / PoCアプリは別の標準アプリ（Measure）のソースTokenを悪用し、その権限を流用してカメラアクセスを取得していました。 / Appleはこの問題を各OSのアップデートで修正しています。 [実務示唆: 対象となるApple製OSを使用している場合は速やかに最新バージョンへアップデートを行うこと。] (Source: Hacker News)</description>
       <pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linuxカーネル v4.20以降に影響する特権昇格脆弱性「Dirty Wrap」</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
+      <guid isPermaLink="false">https://seclists.org/oss-sec/2026/q4/1214</guid>
+      <description>[Score: 85] CVE-2026-145930はkTLSモジュールの脆弱性で、未特権ユーザーがroot権限へ昇格できる。 / 影響範囲は6つの主要ディストリビューションで確認され、コンテナからホストへの昇格も可能。 / 修正は2026-12-14にリリースされた安定ブランチで提供されている。 [実務示唆: 全てのLinuxベースシステムは、最新版のカーネルに更新し、kTLSモジュールを無効化するかパッチ適用を優先すべき。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>PgBouncer 1.26.2 は10件のCVEを修正、'MD5' パスワードでのログイン問題も解消</title>
+      <link>https://www.pgbouncer.org/changelog.html#pgbouncer-126x</link>
+      <guid isPermaLink="false">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</guid>
+      <description>[Score: 85] PgBouncer 1.26.2 がリリースされ、10件のCVEが修正された。 / 特に、'MD5' パスワードでのログインに関する脆弱性が解消された。 / このアップデートは認証時のSQL実行脆弱性を含む複数の問題を修正した。 [実務示唆: PgBouncer を利用している環境は、直ちに1.26.2へアップグレードし、脆弱性の影響を受ける設定を見直すべきです。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 01:12:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>PHPに今月も致命的な脆弱性、日本時間17日夜にセキュリティリリースへ（サポート中の全バージョンが対象）</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2165505.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2165505.html</guid>
+      <description>[Score: 85] PHPセキュリティチームがサポート中の全バージョンを対象としたセキュリティリリースを行うと事前告知した。 / 最大で4段階中最高の「Critical」と評価された脆弱性が含まれており、3カ月連続での致命的脆弱性への対応となる。 / PHP 8.2のセキュリティサポートが2026年末で終了することもあり、迅速なアップグレード準備が推奨されている。 [実務示唆: PHPのセキュリティリリースに備え、公開され次第速やかにアップデートを適用できるよう準備する。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 01:27:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個人情報保護委員会の指導で判明</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004102/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/17/2000004102/</guid>
+      <description>[Score: 85] タイムズカー等の不正アクセスによる個人情報漏えいを巡り、個人情報保護委員会が行政指導を行った。 / Webサーバのサポート終了フレームワークにあった脆弱性が約4年間放置されていた。 / 脆弱性診断の結果や修正コストを理由に対応を後回しにしたことが主な原因とされている。 [実務示唆: 脆弱性診断の結果が低くてもサポート終了フレームワークの放置は重大なリスクになるため、迅速に改修計画を立てよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 16 Dec 2026 23:48:31 +0000</pubDate>
     </item>
     <item>
       <title>Redisが情報漏洩を確認：26の顧客データベースから8.4MBのバックアップが流出</title>
@@ -70,6 +98,13 @@
       <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
     </item>
     <item>
+      <title>グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に</title>
+      <link>https://ascii.jp/elem/000/004/455/4455142/</link>
+      <guid isPermaLink="false">https://ascii.jp/elem/000/004/455/4455142/</guid>
+      <description>[Score: 82] グーグルがMacおよびWindows向けのGeminiアプリのアップデートを発表し、パソコン操作機能を無料ユーザーに開放した。 / 日本を含む4カ国が対象となり、複数ソフトをまたぐ作業やApple純正アプリとの連携に対応している。 / 仮想画面上で動作するため、作業中もユーザーが普段どおりパソコンを使えるのが特徴である。 [実務示唆: 無料版で利用可能になったGeminiのPC操作機能を活用し、複数アプリにまたがる定型業務を自動化する。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 16 Dec 2026 08:14:33 +0000</pubDate>
+    </item>
+    <item>
       <title>確信した。「日本人はAIに対する考え方を間違えている」</title>
       <link>https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -91,60 +126,25 @@
       <pubDate>Wed, 16 Dec 2026 21:52:05 +0000</pubDate>
     </item>
     <item>
+      <title>Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした</title>
+      <link>https://zenn.dev/naokimat/articles/31d156a8b7f3fe</link>
+      <guid isPermaLink="false">https://zenn.dev/naokimat/articles/31d156a8b7f3fe</guid>
+      <description>[Score: 78] Orcaのworktree作成時にClaudeやCodex、Geminiなどの複数AIエージェントを自動起動するスクリプトを紹介。 / 司令塔となるClaudeが他のエージェントに指示を振り、分業体制で開発を進められる環境を構築している。 / 手動で行っていた複数AIの立ち上げや連携の手間を削減し、快適なオーケストレーションを実現している。 [実務示唆: Orcaとカスタムスクリプトを組み合わせて複数のAIエージェントを自動起動し、開発効率を向上させる。] (Source: Zenn)</description>
+      <pubDate>Wed, 16 Dec 2026 21:35:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>ツールを使うAIエージェントの監査：権限、ログ、そして信頼する前に尋ねるべき質問</title>
+      <link>https://dev.to/tirumala_rao_42902c822616/auditing-an-ai-agent-that-uses-tools-permissions-logs-and-the-questions-to-ask-before-you-trust-it-1j6i</link>
+      <guid isPermaLink="false">https://dev.to/tirumala_rao_42902c822616/auditing-an-ai-agent-that-uses-tools-permissions-logs-and-the-questions-to-ask-before-you-trust-it-1j6i</guid>
+      <description>[Score: 78] AIエージェントがツールを使用する場合のセキュリティリスクと監査手法について解説している。 / システムプロンプトの指示と、実際に保持しているAPIキーや権限のギャップに注目すべきと指摘。 / データを変更する操作や外部への送信処理には人間による承認ゲートを設ける重要性を説いている。 [実務示唆: AIエージェントのプロンプト上の制約と実際に付与されている権限のギャップを確認し、データ変更には必ず承認を挟もう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 17 Dec 2026 05:39:03 +0000</pubDate>
+    </item>
+    <item>
       <title>今すぐLeanを使ってください</title>
       <link>https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 75] 定理証明支援系言語Leanを数式が読めない人でも製品開発の形式検証に活用できると主張している。 / 仕様の誤りを防ぐためにLLMと組み合わせて仕様の定義と検証を行うアプローチを示している。 / 可逆圧縮の定義の例を用いて、不適切な仕様定義がどのように証明されてしまうかを解説している。 [実務示唆: 形式検証やLeanを数学の専門知識がなくても設計段階の手戻り防止に活用することを検討する。] (Source: Qiita)</description>
       <pubDate>Wed, 16 Dec 2026 04:21:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
-      <description>[Score: 75] GitHub Copilot FusionはMicrosoftのAI for Good Labとの分析でエネルギー効率の改善が示されました。 / Terminal-Bench 4.1において、他モデルと比較して約41%少ないエネルギーでタスクを実行できました。 / 効率的なモデルで下書きを作成し強力なモデルで検証するオーケストレーションにより性能と省エネを両立しています。 [実務示唆: 複数モデルを組み合わせたオーケストレーション手法を活用することで、AIコーディングのコストとエネルギー消費を抑えられます。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anna's Archiveの終了</title>
-      <link>https://annas-archive.gl/</link>
-      <guid isPermaLink="false">https://annas-archive.gl/</guid>
-      <description>[Score: 75] 執行措置とみられる原因により、Anna's Archiveのサーバーへのアクセスが遮断されました。 / ボランティアチームや一部企業によって大部分のデータがバックアップされており、長期保存策を模索しています。 / 寄付金へのアクセスも制限されており、今後は残された少額の資金をデータの長期保存に充てる予定です。 [実務示唆: 大規模なシャドーライブラリの閉鎖に伴い、ミラーや代替アーカイブの動向に注意が必要である。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 18:58:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ</title>
-      <link>https://zenn.dev/dmmdata/articles/d5992a0ac55087</link>
-      <guid isPermaLink="false">https://zenn.dev/dmmdata/articles/d5992a0ac55087</guid>
-      <description>[Score: 75] DMM Data Blogによる検索結果のパーソナライズ改善事例が紹介されている。 / Two-Towerモデルで生成したベクトルをElasticsearchに組み込み、検索スコアのリスコア処理を行っている。 / 従来のジャンル単位のハードラベルによるブーストよりも、ユーザーの嗜好を細やかに反映できるようになった。 [実務示唆: Elasticsearchのrescore機能とTwo-Towerモデルを組み合わせることで、検索ランキングの精度を効率的に向上させられる。] (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 07:56:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2165421.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165421.html</guid>
-      <description>[Score: 75] Googleは意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始したと発表しました。 / 入力データと質問を受け取り、選択肢の確率スコアを1ステップで返す仕組みで、出力トークンは無料となっています。 / 長文のコンプライアンスチェックや画像・動画の判定、エージェントのツール選択など幅広い用途に活用可能です。 [実務示唆: 判定特化型AIを導入する際は、出力トークン無料のGemini Decision 2を評価対象に検討しよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 16 Dec 2026 09:15:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
-      <link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
-      <description>[Score: 75] HashiCorpは12月8日以降発生していた不正アクセスの調査を完了しHCP Terraformのサービスを復旧させた。 / ソフトウェアの署名鍵やリポジトリの整合性に問題はなく不正なリリースも確認されなかったと報告している。 / 同社は今回のインシデントを受けてHCP Terraformのセキュリティ強化策を実施したことを説明した。 [実務示唆: HashiCorp製品を利用している組織は、今回のインシデントに関する公式のアナウンスやセキュリティ設定の再確認を行うべきです。] (Source: Publickey)</description>
-      <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>「AIの反乱」はどうなった？ Moltbookのその後と、AIの集団が昆虫に似ている話</title>
-      <link>https://qiita.com/haruty/items/3830526195519a1b8c76?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/haruty/items/3830526195519a1b8c76?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 72] AIエージェントだけのSNSとして話題になったMoltbookのその後を振り返っている。 / 定期的に起動して反応する自律型エージェントの挙動から、AIの集団が昆虫の群れに似ていると考察している。 / 公開初期のセキュリティ設定ミスや論文による分析結果を紹介している。 [実務示唆: 自律型AIエージェントの群れとしての挙動やセキュリティリスクを事例から把握する。] (Source: Qiita)</description>
-      <pubDate>Tue, 15 Dec 2026 22:13:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Perplexity Hits $35B Against Google</title>
-      <link>https://dev.to/turodo100/perplexity-hits-35b-against-google-4dgk</link>
-      <guid isPermaLink="false">https://dev.to/turodo100/perplexity-hits-35b-against-google-4dgk</guid>
-      <description>[Score: 72] PerplexityがNvidiaの支援を受けて350億ドルの評価額に達したことが報じられている。 / オープンウェイトモデルの提供や企業向けサンドボックスセキュリティの追加など、検索市場での存在感を高めている。 / 自律型エージェントの実行環境を巡るGoogleとの競争が激化している。 [実務示唆: AI検索や自律型エージェント市場の動向を追う上で、Perplexityのエンタープライズ向け展開や資金調達の動きに注目しましょう。] (Source: Dev.to)</description>
-      <pubDate>Wed, 16 Dec 2026 21:51:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
