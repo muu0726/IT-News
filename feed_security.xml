@@ -5,48 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:46:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:46:42 +0000</lastBuildDate>
     <item>
-      <title>iOSにおける「許可しない」タップをバイパスするカメラ権限の脆弱性</title>
-      <link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</link>
-      <guid isPermaLink="false">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</guid>
-      <description>[Score: 85] iOS等で「許可しない」をタップしても、アプリがライブカメラフレームにアクセスできてしまう脆弱性（CVE-2026-86990）が確認されました。 / PoCアプリは別の標準アプリ（Measure）のソースTokenを悪用し、その権限を流用してカメラアクセスを取得していました。 / Appleはこの問題を各OSのアップデートで修正しています。 [実務示唆: 対象となるApple製OSを使用している場合は速やかに最新バージョンへアップデートを行うこと。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Linuxカーネル v4.20以降に影響する特権昇格脆弱性「Dirty Wrap」</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
-      <guid isPermaLink="false">https://seclists.org/oss-sec/2026/q4/1214</guid>
-      <description>[Score: 85] CVE-2026-145930はkTLSモジュールの脆弱性で、未特権ユーザーがroot権限へ昇格できる。 / 影響範囲は6つの主要ディストリビューションで確認され、コンテナからホストへの昇格も可能。 / 修正は2026-12-14にリリースされた安定ブランチで提供されている。 [実務示唆: 全てのLinuxベースシステムは、最新版のカーネルに更新し、kTLSモジュールを無効化するかパッチ適用を優先すべき。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>PgBouncer 1.26.2 は10件のCVEを修正、'MD5' パスワードでのログイン問題も解消</title>
-      <link>https://www.pgbouncer.org/changelog.html#pgbouncer-126x</link>
-      <guid isPermaLink="false">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</guid>
-      <description>[Score: 85] PgBouncer 1.26.2 がリリースされ、10件のCVEが修正された。 / 特に、'MD5' パスワードでのログインに関する脆弱性が解消された。 / このアップデートは認証時のSQL実行脆弱性を含む複数の問題を修正した。 [実務示唆: PgBouncer を利用している環境は、直ちに1.26.2へアップグレードし、脆弱性の影響を受ける設定を見直すべきです。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 01:12:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>PHPに今月も致命的な脆弱性、日本時間17日夜にセキュリティリリースへ（サポート中の全バージョンが対象）</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2165505.html</link>
-      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2165505.html</guid>
-      <description>[Score: 85] PHPセキュリティチームがサポート中の全バージョンを対象としたセキュリティリリースを行うと事前告知した。 / 最大で4段階中最高の「Critical」と評価された脆弱性が含まれており、3カ月連続での致命的脆弱性への対応となる。 / PHP 8.2のセキュリティサポートが2026年末で終了することもあり、迅速なアップグレード準備が推奨されている。 [実務示唆: PHPのセキュリティリリースに備え、公開され次第速やかにアップデートを適用できるよう準備する。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 01:27:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個人情報保護委員会の指導で判明</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004102/</link>
-      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/17/2000004102/</guid>
-      <description>[Score: 85] タイムズカー等の不正アクセスによる個人情報漏えいを巡り、個人情報保護委員会が行政指導を行った。 / Webサーバのサポート終了フレームワークにあった脆弱性が約4年間放置されていた。 / 脆弱性診断の結果や修正コストを理由に対応を後回しにしたことが主な原因とされている。 [実務示唆: 脆弱性診断の結果が低くてもサポート終了フレームワークの放置は重大なリスクになるため、迅速に改修計画を立てよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 16 Dec 2026 23:48:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Redisが情報漏洩を確認：26の顧客データベースから8.4MBのバックアップが流出</title>
-      <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
-      <guid isPermaLink="false">https://redis.io/blog/security-incident-redis-development-systems-122026/</guid>
-      <description>[Score: 83] Redisは、開発システムとソフトウェアリリースがインシデントの影響を受けたことを明らかにしました。 / 攻撃者はGitHubのトークンを悪用して悪意あるワークフローを追加し、少数の認証情報と26のエントリーレベルデータベースのバックアップを取得しました。 / 公式は署名キーの置換やAWS KMSの導入など、セキュリティ対策を強化しています。 [実務示唆: パッケージリポジトリを使用している管理者は、公式の案内に従って署名キーの更新を実施する必要がある。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 18:45:47 +0000</pubDate>
+      <title>RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中</title>
+      <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
+      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-127227</guid>
+      <description>[Score: 92] NVDのデータベースにRedHatのKeycloakに関する脆弱性の詳細ページが掲載されました。 / 深刻度を示すCVSSスコアは9.6と非常に高い数値が付けられています。 / 現在、この脆弱性を突いた攻撃が積極的に行われている状態です。 [実務示唆: Keycloakを使用している環境では速やかに脆弱性情報を確認しパッチ適用や対策を行うこと。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 20:44:55 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -56,32 +21,32 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>Five curl requests that show whether your Supabase tables are open</title>
-      <link>https://dev.to/wyodeb/five-curl-requests-that-show-whether-your-supabase-tables-are-open-480n</link>
-      <guid isPermaLink="false">https://dev.to/wyodeb/five-curl-requests-that-show-whether-your-supabase-tables-are-open-480n</guid>
-      <description>[Score: 78] SupabaseのURLや公開鍵はフロントエンドのバンドルに含まれるため誰でも確認できる仕様になっている。 / Row Level Securityが正しく設定されていない場合にデータが露出するリスクについて解説している。 / curlコマンドを使用して自身のプロジェクトのテーブルが公開状態になっていないか確認する方法を提示する。 [実務示唆: Supabaseを利用する際は、公開鍵の仕様を前提として必ずテーブルのRow Level Securityポリシーを適切に設定しましょう。] (Source: Dev.to)</description>
-      <pubDate>Wed, 16 Dec 2026 21:52:05 +0000</pubDate>
+      <title>20日間のTLSの罠：Windowsは2027年2月23日にECDSA P-256ルート証明書を失効へ（ChromeやEdgeより先行）</title>
+      <link>https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</link>
+      <guid isPermaLink="false">https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</guid>
+      <description>[Score: 82] Windowsは2027年2月23日に特定のECDSA P-256ルート証明書の信頼を削除します。 / ブラウザ側よりも20日早く変更が適用されるため、ネイティブアプリ等でTLS検証エラーが発生するリスクがあります。 / 証明書の葉だけでなく、チェーン全体の発行者を監査して事前に確認する必要があります。 [実務示唆: Windows環境や.NETサービスを持つシステムでは、2027年2月の変更に向けてTLS証明書チェーン全体を監査してください。] (Source: Dev.to)</description>
+      <pubDate>Thu, 17 Dec 2026 21:36:30 +0000</pubDate>
     </item>
     <item>
-      <title>カナダ、プライバシー破壊的Bill C-22を可決、企業が撤退を表明</title>
-      <link>https://news.ycombinator.com/item?id=50927980</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927980</guid>
-      <description>[Score: 70] カナダ政府がBill C-22を可決し、裁判所の許可なしにデジタルサービスに監視機能を組み込むことを許可した。 / 企業は個人情報を最大6か月保存し、位置情報や通信履歴を追跡できる。 / VPNプロバイダーWindscribeはコンプライアンス拒否を表明し、撤退を決定した。 [実務示唆: 企業はBill C-22の要件に準拠できない場合、カナダ市場から撤退を検討する必要がある。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 23:44:46 +0000</pubDate>
+      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
+      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
+      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
+      <description>[Score: 75] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 12:46:58 +0000</pubDate>
     </item>
     <item>
-      <title>Windscribe、カナダを離れる決定</title>
-      <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
-      <guid isPermaLink="false">https://windscribe.com/blog/windscribe-is-leaving-canada/</guid>
-      <description>[Score: 70] Bill C-22（法的アクセス法）の施行により、Windscribeはユーザーメタデータを最大6か月保存し、公開を黙示する義務が課せられた。 / 同社はプライバシー保護を維持するため、カナダから撤退し拠点を移転することを決定した。 / この動きはVPN業界における法規制とプライバシー保護のジレンマを示す。 [実務示唆: VPN運営者は法的要件を考慮し、ユーザープライバシー保護を維持するために拠点移転を検討すべき。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 22:05:48 +0000</pubDate>
+      <title>カナダの法執行アクセス法案C-22の可決は世代的な間違い</title>
+      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
+      <guid isPermaLink="false">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</guid>
+      <description>[Score: 68] カナダ下院がプライバシー保護の修正案を却下し、法執行アクセス法案（Bill C-22）を可決しました。 / 電子サービスプロバイダーにユーザーの動向記録を義務付け、永久に秘密の命令を発行する権限を政府に与えます。 / セキュリティ専門家やテクノロジー企業からの強い警告にもかかわらず通過しました。 [実務示唆: カナダ向けサービスを提供する場合は新法によるユーザーのプライバシー要件への影響を確認する。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate>
     </item>
     <item>
-      <title>AI クローラーがライブスコアサイトを攻撃したときに学んだこと</title>
-      <link>https://dev.to/hasibulmawla/what-i-learned-when-ai-crawlers-started-hitting-my-live-scores-site-44md</link>
-      <guid isPermaLink="false">https://dev.to/hasibulmawla/what-i-learned-when-ai-crawlers-started-hitting-my-live-scores-site-44md</guid>
-      <description>[Score: 68] ScoreHub のライブサッカースコアサイトで、AI 検索クローラーが 24 時間で 44,000 回のリクエストを送信しました。 / 検索クローラーは許可しつつ、クローラーディレイを設定して負荷を軽減しました。 / キャッシュルールを導入し、重要ページの応答時間を改善しました。 [実務示唆: AI クローラーのアクセスを分類し、検索クローラーには crawl-delay を設定し、キャッシュを活用することでサーバー負荷を低減できる。] (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 05:37:05 +0000</pubDate>
+      <title>Member First, Grant Second: A Screen-Order Triage for AI Models</title>
+      <link>https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8</link>
+      <guid isPermaLink="false">https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8</guid>
+      <description>[Score: 62] MonkeyAIにおけるメンバー作成とチームモデル付与の管理画面での手順について解説しています。 / メンバーのレコードが事前に存在し、適切な権限付与パスが届いているかを確認する手順を説明しています。 / モデルエディターの認可設定フィールドがどのように動作するかを観察するためのトリアージ手法をまとめています。 [実務示唆: 管理画面でのアクセス権限トラブル時は、メンバー作成とモデル付与の順序と前提条件を順に確認する。] (Source: Dev.to)</description>
+      <pubDate>Thu, 17 Dec 2026 21:36:59 +0000</pubDate>
     </item>
   </channel>
 </rss>

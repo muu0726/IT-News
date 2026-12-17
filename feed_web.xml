@@ -5,27 +5,34 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:46:57 +0000</lastBuildDate>
-    <item>
-      <title>E2EをAIに丸投げする前の整備</title>
-      <link>https://zenn.dev/levtech/articles/c022b2c9d5c019</link>
-      <guid isPermaLink="false">https://zenn.dev/levtech/articles/c022b2c9d5c019</guid>
-      <description>[Score: 92] E2EテストをAIに作成させる前に、規約を文書から静的解析や型チェックなどの機械検査へ移行する重要性が解説されている。 / PlaywrightとTypeScriptを用いた環境において、規約違反が後から発覚する問題点を指摘している。 / 検査が正しく機能しているかを担保しつつ、変更の影響範囲を限定するテスト設計のあり方が論じられている。 [実務示唆: AIにテストコードを生成させる前に、コーディング規約をlintや型定義で強制できる仕組みを先に構築する。] (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 03:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
-      <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</guid>
-      <description>[Score: 82] AWS、Microsoft Azure、Google Cloudの主要ハイパースケーラー3社が、NATOの制限付き機密情報認証を相次いで取得しました。 / これにより、NATO加盟国の国防・防衛組織がクラウド上で軍事関連システムやAI分析基盤を利用可能になります。 / 米国のクラウド大手が防衛分野でのグローバル展開を加速させる重要なマイルストーンとなっています。 [実務示唆: 政府や防衛などの高セキュリティ領域における主要クラウドの採用動向とガバナンス要件を確認しましょう。] (Source: Publickey)</description>
-      <pubDate>Mon, 14 Dec 2026 15:32:13 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 21:46:42 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</guid>
       <description>[Score: 82] GitHubはプルリクエストに画像や図、グラフなどを添付できる「Pull request artifacts」をパブリックプレビュー公開しました。 / これにより、UIの変更前後の比較やパフォーマンス分析、アーキテクチャ図などをコミットに紐付けて提示できます。 / AIエージェントの普及によるコード量増大を背景に、レビューの効率化や情報の長期保存に役立つと期待されています。 [実務示唆: プルリクエスト作成時はArtifactsを活用してUI変更やパフォーマンスデータを視覚的に共有し、レビューを効率化しよう。] (Source: Publickey)</description>
       <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Electronに別れを告げる：Rune上でのネイティブデスクトップとウェブ</title>
+      <link>https://opencode.ai/changelog/v2.6.0</link>
+      <guid isPermaLink="false">https://opencode.ai/changelog/v2.6.0</guid>
+      <description>[Score: 78] OpenCode DesktopがElectronを廃止し、Rust on Runeへ移行したことを発表しました。 / 最大100倍高速化され、CPU・GPUの消費量やインストーラーのサイズが大幅に削減されています。 / さらに、ゼロビルドのプレーンJavaScriptプラグインや自動コンパクション機能なども追加されています。 [実務示唆: デスクトップアプリのパフォーマンス改善としてRustやネイティブ技術への移行を検討する。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
+      <link>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</link>
+      <guid isPermaLink="false">https://zenn.dev/aishift/articles/4cca1dab7c3ee6</guid>
+      <description>[Score: 78] HCP Terraformのサービス停止インシデントを受け、BCPやインフラの管理体制について振り返った記事です。 / HCP Terraform自体の設定をTerraformで管理（IaC化）していたことの恩恵について紹介しています。 / Dynamic Provider Credentialsを活用した短命トークンの運用など実践的な知見が共有されています。 [実務示唆: Terraformの実行環境や変数もIaC化し、外部サービス障害時のBCP対策を事前に準備しておきましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 03:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
+      <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
+      <description>[Score: 78] Railwayが無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 / Railway CDN経由で帯域幅やリクエスト数に関係なく無料でWebサイトを公開でき、主要なフレームワークにも対応しています。 / 独自開発のRustとWebAssemblyによるCDNを採用し、DDoS対策やポスト量子暗号対応TLSをデフォルトで提供します。 [実務示唆: 静的サイトのホスティングにRailwayを活用し、将来的にAPIやデータベースへとシームレスに拡張する。] (Source: Publickey)</description>
+      <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
     </item>
     <item>
       <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
@@ -35,11 +42,32 @@
       <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
     </item>
     <item>
-      <title>Angular Signal Forms でフォーム送信をシンプルに実装</title>
-      <link>https://zenn.dev/kohets/articles/cf3a0b66670055</link>
-      <guid isPermaLink="false">https://zenn.dev/kohets/articles/cf3a0b66670055</guid>
-      <description>[Score: 75] Angular v22で安定版となったSignal Formsを用いたフォーム送信処理の実装方法を解説する記事。 / 従来のReactive Formsと比べ、submit()関数やFormRootを活用して送信処理をシンプルに書けることを示している。 / ログインフォームの具体例を通じて、段階的な書き換え手順を紹介している。 [実務示唆: Angularで新しいSignal Formsを導入し、フォーム送信まわりのボイラープレートコードを削減する。] (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 22:00:05 +0000</pubDate>
+      <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
+      <link>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] ヘッドレスCMS「microCMS」と公式MCPサーバーを連携し、障害対応手順書を自動起票する仕組みを紹介しています。 / インフラエンジニアがサーバーレスでAPIエンドポイントを手軽に構築できる点を評価しています。 / Claude Codeから直接コンテンツを入稿することで、ドキュメント作成の自動化パイプラインを実現しています。 [実務示唆: microCMSの公式MCPを活用し、Claude Codeから直接ドキュメントを入稿するパイプラインを構築してみよう。] (Source: Qiita)</description>
+      <pubDate>Wed, 16 Dec 2026 22:07:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rex というターミナルが最高だった</title>
+      <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
+      <guid isPermaLink="false">https://tellme.tokyo/post/2026/12/16/rex/</guid>
+      <description>[Score: 74] Ghosttyのコア技術を活用したネイティブターミナルアプリ「Rex」への移行レポートです。 / サーバー・クライアント分離構造により、アプリを終了してもシェルが保持されるtmuxライクな機能を備えています。 / 専用のCLIやClaude Code向けのスキルも同梱されており、エージェントとの連携が強化されています。 [実務示唆: サーバー・クライアント分離型のターミナルアプリRexを導入し、AIコーディングエージェントとの連携効率を高めよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 12:44:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
+      <link>https://zenn.dev/mattn/articles/64c542ce84e5db</link>
+      <guid isPermaLink="false">https://zenn.dev/mattn/articles/64c542ce84e5db</guid>
+      <description>[Score: 72] Fly.ioの無料プランとSQLiteを利用してNostrリレーを24時間365日運用する方法を解説しています。 / C++製の軽量なリレー実装であるcagliostrとLitestreamを組み合わせてサイドカー構成でデータを同期しています。 / 無料枠の制限やクレジットカード登録の必要性、実際の構築手順が示されています。 [実務示唆: Fly.ioの無料プランを活用して軽量なNostrリレーを構築・運用してみましょう。] [GitHub: mattn/cagliostr] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 05:46:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで</title>
+      <link>https://zenn.dev/layerx/articles/be5fd4f2b8914d</link>
+      <guid isPermaLink="false">https://zenn.dev/layerx/articles/be5fd4f2b8914d</guid>
+      <description>[Score: 72] DatadogのAIエージェント「Bits AI」を活用したアラート初動調査の運用改善について解説しています。 / 調査結果の引き継ぎや費用対効果を高めるため、アプリケーションの計装を見直す工夫を行っています。 / エラー調査の自動化とネクストアクションの明確化により、SREの負担軽減を実現しています。 [実務示唆: Bits AIを活用したアラート調査をスムーズに引き継ぐため、必要なトレース情報が残るようアプリの計装を見直そう。] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 02:48:59 +0000</pubDate>
     </item>
     <item>
       <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
@@ -56,39 +84,11 @@
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>Macが熱い原因を調べていたらOSSのバグにたどり着いた話</title>
-      <link>https://tech.speee.jp/entry/mac-heat-lima-bug</link>
-      <guid isPermaLink="false">https://tech.speee.jp/entry/mac-heat-lima-bug</guid>
-      <description>[Score: 70] 開発中のMacが頻繁に発熱する原因を調査したところ、Limaのバグに到達した。 / Rancher Desktopの仮想マシンがファイルを更新し続け、セキュリティアプリ等を刺激していた。 / 問題の調査からOSSのIssue報告、修正PRの動作確認に至るプロセスを解説している。 [実務示唆: 開発環境の異常なCPU高負荷は、ファイル共有やVM関連のOSSの不具合が原因の可能性があるため詳細を確認しよう。] [GitHub: lima-vm/lima] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 02:37:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xorg-Server 26.1.0リリース</title>
-      <link>https://lists.x.org/archives/xorg-announce/2026-December/003775.html</link>
-      <guid isPermaLink="false">https://lists.x.org/archives/xorg-announce/2026-December/003775.html</guid>
-      <description>[Score: 68] X.Orgは5年ぶりとなるメジャーバージョンアップとして「Xorg-Server 26.1.0」をリリースした。 / Xwayland以外の残りのサーバー（Xorg、Xephyr、Xnest、Xvfb、Xwin、Xquartz）が含まれている。 / ビルド時にはlibpciaccess 0.19以降の使用が推奨されており、長年のバグ修正や改善が統合されている。 [実務示唆: Linuxや関連環境でX11を利用しているシステムでは、最新の26.1.0へのアップデートと依存関係を確認する。] (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 19:55:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>WordPress 7.0 AI クライアント：設定ガイド 2026</title>
-      <link>https://dev.to/shiv_parmar/wordpress-70-ai-client-setup-guide-2026-shiv-parmar-24co</link>
-      <guid isPermaLink="false">https://dev.to/shiv_parmar/wordpress-70-ai-client-setup-guide-2026-shiv-parmar-24co</guid>
-      <description>[Score: 68] WordPress 7.0 で導入された AI クライアントは、サイトと ChatGPT などの AI アシスタントを安全に接続する仕組みです。 / 設定は Settings → AI から行い、認証トークンと権限スコープを指定します。 / 導入手順は約 15 分で完了し、サーバーが準備されていればすぐに利用可能です。 [実務示唆: WordPress 7.0 以降のサイトでは、AI クライアントを設定して権限スコープを細かく管理することで、外部 AI との安全な連携を実現できる。] (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 05:37:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Discord bot permissions: the number in the invite link, explained</title>
-      <link>https://dev.to/mamalubitlal/discord-bot-permissions-the-number-in-the-invite-link-explained-4774</link>
-      <guid isPermaLink="false">https://dev.to/mamalubitlal/discord-bot-permissions-the-number-in-the-invite-link-explained-4774</guid>
-      <description>[Score: 60] Discordボットの招待リンクに含まれる数値はすべての権限のビットフラグを合計したものである。 / 各権限には特定のビット位置が割り当てられており、必要な権限の値を足すことで招待用の数値を構築できる。 / 適切な権限を付与しないと403 Forbiddenエラーが発生するため、正確な計算が必要となる。 [実務示唆: Discordボットを導入する際は、招待リンクの権限数値を手動で計算・検証することで意図しない権限付与を防げます。] (Source: Dev.to)</description>
-      <pubDate>Wed, 16 Dec 2026 21:52:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>GBase 8aにおけるプライマリ・レプリカ間の不整合からの自動回復テスト</title>
-      <link>https://dev.to/michaelfv/testing-automatic-recovery-from-primary-replica-inconsistency-in-gbase-8a-2f5o</link>
-      <guid isPermaLink="false">https://dev.to/michaelfv/testing-automatic-recovery-from-primary-replica-inconsistency-in-gbase-8a-2f5o</guid>
-      <description>[Score: 60] 分散データベースGBase 8aのプライマリ・レプリカ間で発生する不整合の原因と対策を解説している。 / パラメータの不一致やハードウェア・仮想環境の問題などによってデータ乖離が生じる場合がある。 / 不整合を自動検出・修復するためのパラメータ設定とテスト結果について記録している。 [実務示唆: データベースのレプリカ間不整合を防ぐため、ノード間のパラメータを常に一致させ、自動修復パラメータを適切に活用しよう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 05:39:00 +0000</pubDate>
+      <title>Google検索、30件以降の閲覧にログインを強制</title>
+      <link>https://www.seroundtable.com/google-search-login-30-results-42783.html</link>
+      <guid isPermaLink="false">https://www.seroundtable.com/google-search-login-30-results-42783.html</guid>
+      <description>[Score: 65] Google検索が3ページ目を超える結果を表示する際にGoogleアカウントへのログインを求めるようになりました。 / この変更により、4ページ目以降のクエリを追跡していたSEOツール等に影響が出ています。 / ログアウト状態でのスクレイピングや検索深度の取得手法の見直しが推奨されています。 [実務示唆: 検索結果の深部データを収集しているSEOシステムやツールの仕様と取得頻度を見直す。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 00:17:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
