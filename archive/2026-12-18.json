@@ -1,18 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T06:45:21.354542+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-18T14:45:22.262218+09:00",
+  "total_count": 62,
+  "success_count": 62,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
+    {
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "source": "Zenn",
+      "published": "2026-12-17T22:02:40+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。\n外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。\nこのアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。",
+      "actionable_takeaway": "機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。",
+      "tags": [
+        "セキュリティ",
+        "アーキテクチャ",
+        "プライバシー"
+      ],
+      "category": "セキュリティ",
+      "score": 95,
+      "score_reason": "機密情報の保持リスクを低減するアーキテクチャの提案として非常に実用的で有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T06:45:21.354542+09:00",
+      "first_seen": "2026-12-18T06:45:21.354542+09:00",
+      "is_hot": true,
+      "hatena_count": 54
+    },
     {
       "title": "RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "source": "Hacker News",
       "published": "2026-12-17T20:44:55+00:00",
-      "hn_score": 81,
-      "hn_comments": 14,
+      "hn_score": 322,
+      "hn_comments": 97,
       "body_fetched": true,
       "source_basis": "body",
       "summary": "NVDのデータベースにRedHatのKeycloakに関する脆弱性の詳細ページが掲載されました。\n深刻度を示すCVSSスコアは9.6と非常に高い数値が付けられています。\n現在、この脆弱性を突いた攻撃が積極的に行われている状態です。",
@@ -36,8 +60,8 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "Hacker News",
       "published": "2026-12-17T18:33:57+00:00",
-      "hn_score": 576,
-      "hn_comments": 186,
+      "hn_score": 1156,
+      "hn_comments": 314,
       "body_fetched": true,
       "reading_min": 9,
       "source_basis": "body",
@@ -55,7 +79,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "Claude Conjectures",
@@ -81,7 +105,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 3
     },
     {
       "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
@@ -105,7 +129,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 98,
+      "hatena_count": 101,
       "is_prev_seen": true
     },
     {
@@ -157,7 +181,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 99
+      "hatena_count": 159
     },
     {
       "title": "20日間のTLSの罠：Windowsは2027年2月23日にECDSA P-256ルート証明書を失効へ（ChromeやEdgeより先行）",
@@ -182,6 +206,84 @@
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+      "source": "Zenn",
+      "published": "2026-12-18T01:55:42+00:00",
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "総パラメータ数226Bの日本語に強いMoEモデル「Noetra-226B」の開発について報告しています。\n思考過程を含むデータセットを用いたSFTと完全非同期の強化学習による事後学習の取り組みを解説しています。\nSpeculative Decodingを活用して生成のスループットを最大2.15倍に向上させた実績を紹介しています。",
+      "actionable_takeaway": "大規模MoEモデルの事後学習やSpeculative Decodingによる推論高速化の手法を設計の参考にする。",
+      "tags": [
+        "LLM",
+        "MoE",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "大規模言語モデルの事後学習や高速化に関する実践的な知見が詳細にまとまっており、AIエンジニアにとって有用なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 4,
+      "topic_size": 2
+    },
+    {
+      "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
+      "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
+      "source": "Zenn",
+      "published": "2026-12-18T01:54:32+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "総パラメータ数110BのDenseモデル「Noetra-110B」の事前学習について報告しています。\nGemma 3をベースにフルスクラッチで学習し、最大256kトークンの長いコンテキストに対応させています。\n学習の安定性やKV cache削減のためにSliding Window Attentionなどのアーキテクチャを採用しています。",
+      "actionable_takeaway": "長文コンテキスト対応や安定した大規模事前学習を行う際のアーキテクチャ選定の知見として活用する。",
+      "tags": [
+        "LLM",
+        "事前学習",
+        "Gemma"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "大規模モデルの事前学習におけるアーキテクチャ選定や長文コンテキスト対応の実践的アプローチが解説されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 1,
+      "topic_group": 4,
+      "topic_size": 2
+    },
+    {
+      "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録",
+      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T08:19:20+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "デジタル庁が政府情報システム開発向けの指針「AI駆動開発実践ガイドブック」を公表しました。\nセキュリティや人間中心の原則を掲げ、テスト結果の改変禁止や停止ルールなどを定めています。\n後半ではClaude Codeなどの具体的な権限設定例やサンドボックス活用の方法が紹介されています。",
+      "actionable_takeaway": "AIコーディングエージェント導入時はサンドボックスと明確なテスト品質ゲートを義務付ける。",
+      "tags": [
+        "生成AI",
+        "開発手法",
+        "セキュリティ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 82,
+      "score_reason": "政府機関によるAI駆動開発のガイドラインであり、業界全体の実務に大きな影響を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 332,
+      "topic_group": 2,
+      "topic_size": 2
     },
     {
       "title": "確信した。「日本人はAIに対する考え方を間違えている」",
@@ -213,8 +315,8 @@
       "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News",
       "published": "2026-12-17T15:01:06+00:00",
-      "hn_score": 710,
-      "hn_comments": 394,
+      "hn_score": 878,
+      "hn_comments": 508,
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -257,7 +359,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 11,
+      "hatena_count": 21,
       "topic_group": 1,
       "topic_size": 2
     },
@@ -282,7 +384,9 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 202
+      "hatena_count": 408,
+      "topic_group": 2,
+      "topic_size": 2
     },
     {
       "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
@@ -306,7 +410,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 20
     },
     {
       "title": "今すぐLeanを使ってください",
@@ -355,7 +459,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 12,
+      "hatena_count": 13,
       "is_prev_seen": true,
       "topic_group": 1,
       "topic_size": 2
@@ -385,30 +489,6 @@
       "is_hot": false,
       "hatena_count": 0,
       "is_prev_seen": true
-    },
-    {
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "source": "Zenn",
-      "published": "2026-12-17T12:46:58+00:00",
-      "body_fetched": true,
-      "reading_min": 3,
-      "source_basis": "body",
-      "summary": "個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。\n外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。\nこのアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。",
-      "actionable_takeaway": "機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。",
-      "tags": [
-        "セキュリティ",
-        "アーキテクチャ",
-        "プライバシー"
-      ],
-      "category": "セキュリティ",
-      "score": 75,
-      "score_reason": "機密情報の保持リスクを低減するアーキテクチャの提案として非常に実用的で有益なため。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-18T06:45:21.354542+09:00",
-      "first_seen": "2026-12-18T06:45:21.354542+09:00",
-      "is_hot": false,
-      "hatena_count": 0
     },
     {
       "title": "microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた",
@@ -456,7 +536,82 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 74
+      "hatena_count": 123
+    },
+    {
+      "title": "Gmailのサードパーティアカウント向け「別名送信」機能は継続",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "published": "2026-12-17T06:42:36+00:00",
+      "hn_score": 175,
+      "hn_comments": 87,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "GoogleはGmailのセキュリティと利便性向上のため、古い同期機能の提供を終了します。\n2027年1月にGmailifyとPOPによるWeb版のサードパーティメール取り込みが終了します。\n一方で、別のメールアドレスから送信する「別名送信」機能は引き続き利用可能です。",
+      "actionable_takeaway": "2027年1月のGmailifyおよびPOP機能終了に向け、メールクライアントの設定や連携方法の見直しを行う。",
+      "tags": [
+        "Gmail",
+        "Google",
+        "メール"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "多くのユーザーや開発者に影響を与えるGoogleのサービス仕様変更に関する重要なアナウンスであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 10
+    },
+    {
+      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "source": "Zenn",
+      "published": "2026-12-17T16:26:54+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "Cloudflare Workers向けのOIDC Bindings機能が新たに発表されました。\n外部サービス用の長期APIキーを環境変数で持つリスクを排除し、プラットフォーム側でトークン交換や署名を行います。\nfederated_credentialsやoidc_tokensを活用して安全な連携を実現できます。",
+      "actionable_takeaway": "長期APIキーの代わりにOIDC Bindingsを利用してセキュアな外部API呼び出しを構成する。",
+      "tags": [
+        "Cloudflare",
+        "OIDC",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "セキュアなクラウド連携を実現するCloudflareの新機能について実用的な解説を行っているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T16:29:41+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "Cloudflareが提供する公式MCPサーバーをClaudeに接続する方法と活用例を紹介しています。\nCode Modeによって多数のAPIを効率的に扱い、セキュリティイベントの集計や分析を省力化できます。\nダッシュボードを行き来する手間を減らし、一度の質問で調査を完結させることが可能です。",
+      "actionable_takeaway": "Cloudflare公式MCPサーバーをClaude Desktopに導入し、Code Modeを活用してセキュリティ調査を効率化する。",
+      "github_repo": "cloudflare/mcp",
+      "tags": [
+        "Cloudflare",
+        "Claude",
+        "MCP"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "AIを活用したインフラ管理とセキュリティ調査の効率化手法を具体的に解説している実用的な記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 84
     },
     {
       "title": "Rex というターミナルが最高だった",
@@ -480,7 +635,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 96
+      "hatena_count": 190
     },
     {
       "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
@@ -533,6 +688,30 @@
       "hatena_count": 0
     },
     {
+      "title": "アウトバウンドAI音声エージェントワークフローの構築：同意・DNC・CRM連携（2026）",
+      "url": "https://dev.to/gokul_krishna_5cb68b2138c/building-an-outbound-ai-voice-agent-workflow-consent-dnc-and-crm-logging-2026-52dd",
+      "source": "Dev.to",
+      "published": "2026-12-18T05:35:51+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "アウトバウンドAI音声エージェントのパイプラインにおいて、コンプライアンス遵守を後付けではなくハードゲートとして組み込む設計を解説しています。\n通話を発信する前に、同意の記録確認、DNC（配信停止）リストのチェック、タイムゾーンの確認を確実に行う仕組みを提案しています。\nJustCallのAI SDRなどのツールを例に、CRMへの正確な結果書き込みを含めた一連のワークフローの重要性を説明しています。",
+      "actionable_takeaway": "AI音声発信のパイプラインに事前チェック関数を組み込み、通話前の同意確認やDNCリスト照合を確実に実行する。",
+      "tags": [
+        "AI",
+        "VoiceAgent",
+        "Workflow"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AI音声エージェント導入時の法規制やコンプライアンス要件を考慮した設計パターンを示しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
       "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
       "source": "Publickey",
@@ -554,7 +733,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 15,
+      "hatena_count": 16,
       "is_prev_seen": true
     },
     {
@@ -632,15 +811,39 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 5
+      "hatena_count": 66
+    },
+    {
+      "title": "調達AIエージェントが間違った理由で正しい答えを出した件",
+      "url": "https://dev.to/muzi_builds/my-procurement-agent-got-the-answer-right-for-the-wrong-reason-4l76",
+      "source": "Dev.to",
+      "published": "2026-12-18T05:36:26+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Sentry Agent Tracing Challengeへの応募作品として、調達トリアージエージェント「BidCheck」の開発事例を紹介しています。\n小さなQwen2.5モデルとllama.cppをCPU上で動かし、文法制約を用いてツールの出力を制限しています。\nSentryのPython SDKを利用してエージェントの実行ステップをトレースし、誤動作の原因を検証しています。",
+      "actionable_takeaway": "Sentry Python SDKを活用してAIエージェントの実行ステップやトランザクションをトレースし、動作検証を行う。",
+      "tags": [
+        "AI",
+        "Python",
+        "Sentry"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "LLMエージェントの挙動を監視・トレースする実践的なアプローチとオブザーバビリティの重要性を示しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "カナダの法執行アクセス法案C-22の可決は世代的な間違い",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "source": "Hacker News",
       "published": "2026-12-17T14:24:52+00:00",
-      "hn_score": 1072,
-      "hn_comments": 289,
+      "hn_score": 1395,
+      "hn_comments": 389,
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -681,6 +884,129 @@
       "analysis_status": "ok",
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "数学の未解決問題トラッカー",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "source": "Hacker News",
+      "published": "2026-12-18T00:33:39+00:00",
+      "hn_score": 108,
+      "hn_comments": 85,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "数学における最も研究されている未解決問題のリストと解決状況を追跡するトラッカーです。\n zbMATHデータベースの論文数に基づき問題をランク付けし、解決されたものは日付を記録しています。\n AIモデルを活用して名前のない問題の論文を判定するなどの工夫が取り入れられています。",
+      "actionable_takeaway": "AIを活用した数学の未解決問題の進捗追跡手法や動向を把握する際に参考にする。",
+      "tags": [
+        "数学",
+        "AI",
+        "研究"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "数学の未解決問題とAIの関わりを追う興味深いトラッカーであるが、直接的なソフトウェア開発のノウハウではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Snowflake: Inverse Function を使ってみる",
+      "url": "https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a",
+      "source": "Zenn",
+      "published": "2026-12-18T00:13:19+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "Snowflakeで逆関数を指定できる「Inverse Function」機能が公開されました。\nALTER FUNCTION文を用いて関数と逆関数の関係をメタデータとして定義できます。\nこれにより条件式が自動的に書き換えられ、プルーニング効率の向上などが期待できます。",
+      "actionable_takeaway": "対となるIMMUTABLEなSQL UDFに逆関数メタデータを設定し、クエリの最適化効果を確認する。",
+      "tags": [
+        "Snowflake",
+        "SQL",
+        "データベース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "Snowflakeの新しい最適化機能に関する有益な技術解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ",
+      "url": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T09:14:28+00:00",
+      "body_fetched": true,
+      "reading_min": 21,
+      "source_basis": "body",
+      "summary": "中古市場で安価に入手できるChromebookを自作OSのテスト環境として活用する方法を紹介しています。\nChromebookは一般的なx86やarm64のプロセッサを搭載したラップトップであると解説しています。\nMrChromebox氏のスクリプト等を利用してUEFIファームウェアに書き換えることで自作OSを動作させられます。",
+      "actionable_takeaway": "中古の安価なChromebookをファームウェア書換により自作OSのテストマシンとして再利用する。",
+      "tags": [
+        "OS自作",
+        "Chromebook",
+        "ハードウェア"
+      ],
+      "category": "プログラミング言語",
+      "score": 68,
+      "score_reason": "安価なハードウェアを活用したユニークかつ実践的な自作OSのテスト環境構築ノウハウであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 128
+    },
+    {
+      "title": "ログインページのUX：ユーザーの離脱を防ぐ細かなポイント",
+      "url": "https://dev.to/og_gravix/login-page-ux-small-details-that-stop-users-giving-up-32h1",
+      "source": "Dev.to",
+      "published": "2026-12-18T05:37:08+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "ログインページにおける小さなユーザビリティの改善が、ユーザーの離脱を防ぐためにいかに重要かを解説しています。\n曖昧なエラーメッセージを避け、入力欄の近くに具体的でアクセシブルなエラーを表示することを推奨しています。\nパスワードの表示切り替えトグルや、パスワードマネージャーを阻害しないペースト許可の重要性を述べています。",
+      "actionable_takeaway": "ログイン画面では適切なautocomplete属性を設定し、パスワードのペースト許可やわかりやすいエラー表示を実装する。",
+      "tags": [
+        "UX",
+        "Authentication",
+        "Web"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "認証画面のUX向上に関する実践的なベストプラクティスがわかりやすくまとめられているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "published": "2026-12-17T23:34:10+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "GitHub Copilot Dayで寄せられた質問をもとに、Copilot Fusionのモデル選択メカニズムが解説された。\nタスクの要件に応じて最適なモデルを動的にルーティングし、可用性やコストを考慮して処理を行う。\nVS CodeやJetBrainsなどの各種IDEやCLI、モバイル環境から利用可能となっている。",
+      "actionable_takeaway": "GitHub Copilot Fusionを活用する際は、モデル選択やコスト管理の仕組みを把握し開発ワークフローに組み込むとよい。",
+      "github_repo": "ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "tags": [
+        "GitHub Copilot",
+        "AI",
+        "開発ツール"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "GitHub Copilotの新しいモデル選択機能に関する公式の解説であり、多くのエンジニアにとって有益な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -732,6 +1058,54 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "RustはRustで書かれている",
+      "url": "https://zenn.dev/tika/articles/d53f169a679b7d",
+      "source": "Zenn",
+      "published": "2026-12-17T22:00:13+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Rustのコードが実行ファイルに至るまでのコンパイル工程や安全性の仕組みを解説しています。\n字句解析やMIR最適化、LLVM IR、機械語生成に至るプロセスを段階的に追っています。\nメモリオーダリングやコンパイラの挙動を通じてRustの設計思想を深く理解できます。",
+      "actionable_takeaway": "RustのコンパイルプロセスとMIR最適化の仕組みを学び、安全なコード設計に応用する。",
+      "tags": [
+        "Rust",
+        "コンパイラ",
+        "メモリ管理"
+      ],
+      "category": "プログラミング言語",
+      "score": 65,
+      "score_reason": "Rustの安全性を支えるコンパイル内部の仕組みについて分かりやすく解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "WooCommerceにおける購入特典の無料ギフト実装：追加、ゼロ円設定、自動回収",
+      "url": "https://dev.to/gtbogoengine/free-gift-with-purchase-in-woocommerce-add-it-price-it-at-zero-take-it-back-19fp",
+      "source": "Dev.to",
+      "published": "2026-12-18T05:37:01+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "WooCommerceストアにおいて「一定金額以上購入で無料ギフト」というプロモーション機能を実装する方法を解説しています。\nギフト商品をカートに自動追加し、価格をゼロ円に保ちつつ、条件を下回った場合に自動で回収する仕組みを構築します。\n古典的なカートとCartブロックの両方に対応し、無限ループや在庫の誤配布を防ぐための具体的なPHPコードを提供しています。",
+      "actionable_takeaway": "WooCommerceのフックを利用して、購入金額の条件に応じた無料ギフトの自動追加・削除処理を安全に実装する。",
+      "tags": [
+        "WooCommerce",
+        "PHP",
+        "WordPress"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 65,
+      "score_reason": "ECサイト特有の複雑な要件に対する具体的なPHP実装コードが提供されており、開発者の参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
       "hatena_count": 0
     },
     {
@@ -779,7 +1153,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 2,
+      "hatena_count": 3,
       "is_prev_seen": true
     },
     {
@@ -830,7 +1204,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
@@ -877,6 +1251,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ブラウザ上でナイトコア音源を作成する方法（アップロード・デスクトップアプリ不要）",
+      "url": "https://dev.to/eddyaipt/how-to-make-nightcore-in-your-browser-no-uploads-no-desktop-app-25jl",
+      "source": "Dev.to",
+      "published": "2026-12-18T05:37:10+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "ナイトコア音源の作成をデスクトップアプリや音声エディタを使わず、ブラウザのタブ内だけで完結させる方法について解説しています。\nテンポを変更してもピッチが変わらないタイムストレッチ技術を活用しています。\nクライアント側で動作する無料のツール「Nightcore Maker」の構築背景やこだわりが語られています。",
+      "actionable_takeaway": "Webブラウザ上で動作するクライアントサイドの音声処理ツールを活用して、手軽にナイトコア音源を作成する。",
+      "tags": [
+        "JavaScript",
+        "Audio",
+        "Web"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 60,
+      "score_reason": "ブラウザでの音声処理という面白い試みだが、ツール自体の実務的な汎用性はやや限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -928,7 +1326,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 15
+      "hatena_count": 97
     },
     {
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -977,6 +1375,56 @@
       "is_hot": false,
       "hatena_count": 0,
       "is_prev_seen": true
+    },
+    {
+      "title": "あなたの街のHacker Newsコミュニティ",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "published": "2026-12-18T04:55:30+00:00",
+      "hn_score": 30,
+      "hn_comments": 11,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Hacker Newsの都市別コミュニティを紹介するWebサイトです。\nマップ上のアイコンをクリックして各都市のハッカーを確認できます。\n現実世界でミートアップを開催した際はTwitterで共有可能です。",
+      "actionable_takeaway": "地元のテックコミュニティとリアルで交流したい場合に活用できる。",
+      "tags": [
+        "Hacker News",
+        "コミュニティ",
+        "イベント"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "コミュニティ紹介の小規模なサービスであり、技術的な新規性や実務への直接的影響が限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T23:15:11+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "JC・JK流行語大賞2026のモノ部門に2016年発売の「iPhone 7」がランクインしました。\n近年のスマートフォンにある自動ソフトウェア補正がないため、粗くやわらかい写りが「エモい」と評価されています。\n旅行などで写真撮影用の2台目デバイスとして中古品を活用するスタイルが広がっています。",
+      "actionable_takeaway": "最新の自動画質補正があえて敬遠されるトレンドを理解し、Z世代のハードウェア利用動向を把握する。",
+      "tags": [
+        "iPhone",
+        "カメラ",
+        "トレンド"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 55,
+      "score_reason": "ガジェットのトレンドに関する興味深い現象を取り上げているが、技術的実務への影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 96
     },
     {
       "title": "誰もあなたと言葉の練習をしてくれない会話",
@@ -1048,8 +1496,33 @@
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 2,
+      "topic_group": 3,
       "topic_size": 2
+    },
+    {
+      "title": "インターネットの友達",
+      "url": "https://xkcd.com/3338/",
+      "source": "Hacker News",
+      "published": "2026-12-16T18:53:47+00:00",
+      "hn_score": 2352,
+      "hn_comments": 466,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Webコミック「xkcd」の作品ページに関する情報です。\n毎週月・水・金曜日に更新されるWebコミックのアーカイブやリンクが含まれています。\n作品のライセンスや閲覧環境に関するジョーク交じりの注記が記載されています。",
+      "tags": [
+        "xkcd",
+        "Webコミック",
+        "ジョーク"
+      ],
+      "category": "その他",
+      "score": 45,
+      "score_reason": "技術的な情報や実務に役立つ内容を含まないWebコミックのページであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-18T14:45:22.262218+09:00",
+      "first_seen": "2026-12-18T14:45:22.262218+09:00",
+      "is_hot": false,
+      "hatena_count": 31
     },
     {
       "title": "伸縮性エレクトロニクスの逆構造設計に向けたエンドツーエンドのエージェント型AI「AIDE」",
@@ -1073,25 +1546,25 @@
       "first_seen": "2026-12-17T14:45:28.219795+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 2,
+      "topic_group": 3,
       "topic_size": 2,
       "is_prev_seen": true
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-18T06:45:21.354542+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-18T14:45:22.262218+09:00",
     "summary_lines": [
-      "RedHatのKeycloakにおいて深刻な脆弱性が積極的悪用段階にあり、迅速なセキュリティパッチの適用とインフラ点検が急務となっています。",
-      "Mistralの新型モデル発表やAnthropicの新たな取り組みなど、AIおよびLLM領域の進化とローカル環境での活用手法が引き続き注目を集めています。",
-      "WindowsのTLS証明書失効スケジュールやHCP Terraformのインシデントを受け、インフラ運用の安全性見直しが進められています。"
+      "RedHatのKeycloakにおいて深刻度9.6の脆弱性が積極的な悪用を受けており、迅速な対応が求められています。",
+      "デジタル庁がAI駆動開発実践ガイドブックを公開し、開発手法やセキュリティの具体的な権限設定を示しています。",
+      "WindowsのECDSA P-256ルート証明書失効に向けたTLS証明書の罠など、インフラ面への注意も高まっています。"
     ],
     "focus_tags": [
       "セキュリティ",
-      "AI",
+      "Keycloak",
+      "生成AI",
       "LLM",
-      "インフラ",
-      "脆弱性"
+      "TLS"
     ]
   }
 }

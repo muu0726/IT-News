@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:46:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
+    <item>
+      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
+      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
+      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
+      <description>[Score: 95] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 22:02:40 +0000</pubDate>
+    </item>
     <item>
       <title>RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中</title>
       <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
@@ -54,6 +61,27 @@
       <guid isPermaLink="false">https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</guid>
       <description>[Score: 82] Windowsは2027年2月23日に特定のECDSA P-256ルート証明書の信頼を削除します。 / ブラウザ側よりも20日早く変更が適用されるため、ネイティブアプリ等でTLS検証エラーが発生するリスクがあります。 / 証明書の葉だけでなく、チェーン全体の発行者を監査して事前に確認する必要があります。 [実務示唆: Windows環境や.NETサービスを持つシステムでは、2027年2月の変更に向けてTLS証明書チェーン全体を監査してください。] (Source: Dev.to)</description>
       <pubDate>Thu, 17 Dec 2026 21:36:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化</title>
+      <link>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</link>
+      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</guid>
+      <description>[Score: 82] 総パラメータ数226Bの日本語に強いMoEモデル「Noetra-226B」の開発について報告しています。 / 思考過程を含むデータセットを用いたSFTと完全非同期の強化学習による事後学習の取り組みを解説しています。 / Speculative Decodingを活用して生成のスループットを最大2.15倍に向上させた実績を紹介しています。 [実務示唆: 大規模MoEモデルの事後学習やSpeculative Decodingによる推論高速化の手法を設計の参考にする。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 01:55:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
+      <link>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</link>
+      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/8636c4606ff271</guid>
+      <description>[Score: 82] 総パラメータ数110BのDenseモデル「Noetra-110B」の事前学習について報告しています。 / Gemma 3をベースにフルスクラッチで学習し、最大256kトークンの長いコンテキストに対応させています。 / 学習の安定性やKV cache削減のためにSliding Window Attentionなどのアーキテクチャを採用しています。 [実務示唆: 長文コンテキスト対応や安定した大規模事前学習を行う際のアーキテクチャ選定の知見として活用する。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 01:54:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録</title>
+      <link>https://www.techno-edge.net/article/2026/12/17/6049.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/17/6049.html</guid>
+      <description>[Score: 82] デジタル庁が政府情報システム開発向けの指針「AI駆動開発実践ガイドブック」を公表しました。 / セキュリティや人間中心の原則を掲げ、テスト結果の改変禁止や停止ルールなどを定めています。 / 後半ではClaude Codeなどの具体的な権限設定例やサンドボックス活用の方法が紹介されています。 [実務示唆: AIコーディングエージェント導入時はサンドボックスと明確なテスト品質ゲートを義務付ける。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 08:19:20 +0000</pubDate>
     </item>
     <item>
       <title>確信した。「日本人はAIに対する考え方を間違えている」</title>
@@ -112,39 +140,11 @@
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
-      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
-      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
-      <description>[Score: 75] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 12:46:58 +0000</pubDate>
-    </item>
-    <item>
       <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
       <link>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 75] ヘッドレスCMS「microCMS」と公式MCPサーバーを連携し、障害対応手順書を自動起票する仕組みを紹介しています。 / インフラエンジニアがサーバーレスでAPIエンドポイントを手軽に構築できる点を評価しています。 / Claude Codeから直接コンテンツを入稿することで、ドキュメント作成の自動化パイプラインを実現しています。 [実務示唆: microCMSの公式MCPを活用し、Claude Codeから直接ドキュメントを入稿するパイプラインを構築してみよう。] (Source: Qiita)</description>
       <pubDate>Wed, 16 Dec 2026 22:07:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rethinking Claude Code best practices</title>
-      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
-      <guid isPermaLink="false">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
-      <description>[Score: 75] Claude Codeのベストプラクティスがプロンプトの工夫からセットアップの構築へとシフトしていることを解説しています。 / モデルの性能向上に伴い、長時間のセッションを安全かつ効率的に実行するための環境設定が重要になっています。 / セッションに貼り付けて活用できる設定用プロンプトの例なども紹介されています。 [実務示唆: 長時間のAIコーディングセッションを安全に運用するために、プロンプト中心から環境セットアップ中心へ移行する。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 01:34:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rex というターミナルが最高だった</title>
-      <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
-      <guid isPermaLink="false">https://tellme.tokyo/post/2026/12/16/rex/</guid>
-      <description>[Score: 74] Ghosttyのコア技術を活用したネイティブターミナルアプリ「Rex」への移行レポートです。 / サーバー・クライアント分離構造により、アプリを終了してもシェルが保持されるtmuxライクな機能を備えています。 / 専用のCLIやClaude Code向けのスキルも同梱されており、エージェントとの連携が強化されています。 [実務示唆: サーバー・クライアント分離型のターミナルアプリRexを導入し、AIコーディングエージェントとの連携効率を高めよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 12:44:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
-      <link>https://zenn.dev/mattn/articles/64c542ce84e5db</link>
-      <guid isPermaLink="false">https://zenn.dev/mattn/articles/64c542ce84e5db</guid>
-      <description>[Score: 72] Fly.ioの無料プランとSQLiteを利用してNostrリレーを24時間365日運用する方法を解説しています。 / C++製の軽量なリレー実装であるcagliostrとLitestreamを組み合わせてサイドカー構成でデータを同期しています。 / 無料枠の制限やクレジットカード登録の必要性、実際の構築手順が示されています。 [実務示唆: Fly.ioの無料プランを活用して軽量なNostrリレーを構築・運用してみましょう。] [GitHub: mattn/cagliostr] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 05:46:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

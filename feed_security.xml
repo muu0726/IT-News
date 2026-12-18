@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:46:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
+    <item>
+      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
+      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
+      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
+      <description>[Score: 95] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 22:02:40 +0000</pubDate>
+    </item>
     <item>
       <title>RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中</title>
       <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
@@ -28,11 +35,18 @@
       <pubDate>Thu, 17 Dec 2026 21:36:30 +0000</pubDate>
     </item>
     <item>
-      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
-      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
-      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
-      <description>[Score: 75] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 12:46:58 +0000</pubDate>
+      <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
+      <link>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</link>
+      <guid isPermaLink="false">https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</guid>
+      <description>[Score: 75] Cloudflare Workers向けのOIDC Bindings機能が新たに発表されました。 / 外部サービス用の長期APIキーを環境変数で持つリスクを排除し、プラットフォーム側でトークン交換や署名を行います。 / federated_credentialsやoidc_tokensを活用して安全な連携を実現できます。 [実務示唆: 長期APIキーの代わりにOIDC Bindingsを利用してセキュアな外部API呼び出しを構成する。] (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 16:26:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+      <link>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</link>
+      <guid isPermaLink="false">https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</guid>
+      <description>[Score: 75] Cloudflareが提供する公式MCPサーバーをClaudeに接続する方法と活用例を紹介しています。 / Code Modeによって多数のAPIを効率的に扱い、セキュリティイベントの集計や分析を省力化できます。 / ダッシュボードを行き来する手間を減らし、一度の質問で調査を完結させることが可能です。 [実務示唆: Cloudflare公式MCPサーバーをClaude Desktopに導入し、Code Modeを活用してセキュリティ調査を効率化する。] [GitHub: cloudflare/mcp] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 16:29:41 +0000</pubDate>
     </item>
     <item>
       <title>カナダの法執行アクセス法案C-22の可決は世代的な間違い</title>

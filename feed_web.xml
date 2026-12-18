@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:46:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
@@ -49,6 +49,13 @@
       <pubDate>Wed, 16 Dec 2026 22:07:30 +0000</pubDate>
     </item>
     <item>
+      <title>Gmailのサードパーティアカウント向け「別名送信」機能は継続</title>
+      <link>https://support.google.com/mail/answer/17101213?hl=en</link>
+      <guid isPermaLink="false">https://support.google.com/mail/answer/17101213?hl=en</guid>
+      <description>[Score: 75] GoogleはGmailのセキュリティと利便性向上のため、古い同期機能の提供を終了します。 / 2027年1月にGmailifyとPOPによるWeb版のサードパーティメール取り込みが終了します。 / 一方で、別のメールアドレスから送信する「別名送信」機能は引き続き利用可能です。 [実務示唆: 2027年1月のGmailifyおよびPOP機能終了に向け、メールクライアントの設定や連携方法の見直しを行う。] (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 06:42:36 +0000</pubDate>
+    </item>
+    <item>
       <title>Rex というターミナルが最高だった</title>
       <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
       <guid isPermaLink="false">https://tellme.tokyo/post/2026/12/16/rex/</guid>
@@ -82,6 +89,20 @@
       <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
       <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Snowflake: Inverse Function を使ってみる</title>
+      <link>https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a</link>
+      <guid isPermaLink="false">https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a</guid>
+      <description>[Score: 68] Snowflakeで逆関数を指定できる「Inverse Function」機能が公開されました。 / ALTER FUNCTION文を用いて関数と逆関数の関係をメタデータとして定義できます。 / これにより条件式が自動的に書き換えられ、プルーニング効率の向上などが期待できます。 [実務示唆: 対となるIMMUTABLEなSQL UDFに逆関数メタデータを設定し、クエリの最適化効果を確認する。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 00:13:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>ログインページのUX：ユーザーの離脱を防ぐ細かなポイント</title>
+      <link>https://dev.to/og_gravix/login-page-ux-small-details-that-stop-users-giving-up-32h1</link>
+      <guid isPermaLink="false">https://dev.to/og_gravix/login-page-ux-small-details-that-stop-users-giving-up-32h1</guid>
+      <description>[Score: 68] ログインページにおける小さなユーザビリティの改善が、ユーザーの離脱を防ぐためにいかに重要かを解説しています。 / 曖昧なエラーメッセージを避け、入力欄の近くに具体的でアクセシブルなエラーを表示することを推奨しています。 / パスワードの表示切り替えトグルや、パスワードマネージャーを阻害しないペースト許可の重要性を述べています。 [実務示唆: ログイン画面では適切なautocomplete属性を設定し、パスワードのペースト許可やわかりやすいエラー表示を実装する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 05:37:08 +0000</pubDate>
     </item>
     <item>
       <title>Google検索、30件以降の閲覧にログインを強制</title>

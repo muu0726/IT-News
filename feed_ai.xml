@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:46:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
     <item>
       <title>Mistral 5 NanoおよびFlash</title>
       <link>https://mistral.ai/news/mistral-5/</link>
@@ -26,6 +26,20 @@
       <guid isPermaLink="false">https://qiita.com/aktsmm/items/3e3ae684c67fb701a778</guid>
       <description>[Score: 82] 2026年12月時点におけるローカルLLMを取り巻く最新動向を体系的に整理した技術記事です。 / 最新の推論ランタイムやアーキテクチャの潮流、オープンモデルのAPI採算比較などを解説しています。 / 筆者の自宅検証サーバーでの実測値や実務上の防御策、注目論文ガイドもあわせて紹介されています。 [実務示唆: 最新のローカルLLM環境やハードウェア選定のトレンドを把握し、実務への導入検討に役立てる。] [GitHub: aktsmm/ai-trend-radar] (Source: はてなブックマーク)</description>
       <pubDate>Thu, 17 Dec 2026 06:36:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化</title>
+      <link>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</link>
+      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</guid>
+      <description>[Score: 82] 総パラメータ数226Bの日本語に強いMoEモデル「Noetra-226B」の開発について報告しています。 / 思考過程を含むデータセットを用いたSFTと完全非同期の強化学習による事後学習の取り組みを解説しています。 / Speculative Decodingを活用して生成のスループットを最大2.15倍に向上させた実績を紹介しています。 [実務示唆: 大規模MoEモデルの事後学習やSpeculative Decodingによる推論高速化の手法を設計の参考にする。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 01:55:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
+      <link>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</link>
+      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/8636c4606ff271</guid>
+      <description>[Score: 82] 総パラメータ数110BのDenseモデル「Noetra-110B」の事前学習について報告しています。 / Gemma 3をベースにフルスクラッチで学習し、最大256kトークンの長いコンテキストに対応させています。 / 学習の安定性やKV cache削減のためにSliding Window Attentionなどのアーキテクチャを採用しています。 [実務示唆: 長文コンテキスト対応や安定した大規模事前学習を行う際のアーキテクチャ選定の知見として活用する。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 01:54:32 +0000</pubDate>
     </item>
     <item>
       <title>AI駆動開発実践ガイドブック</title>
@@ -49,11 +63,25 @@
       <pubDate>Thu, 17 Dec 2026 01:34:42 +0000</pubDate>
     </item>
     <item>
+      <title>アウトバウンドAI音声エージェントワークフローの構築：同意・DNC・CRM連携（2026）</title>
+      <link>https://dev.to/gokul_krishna_5cb68b2138c/building-an-outbound-ai-voice-agent-workflow-consent-dnc-and-crm-logging-2026-52dd</link>
+      <guid isPermaLink="false">https://dev.to/gokul_krishna_5cb68b2138c/building-an-outbound-ai-voice-agent-workflow-consent-dnc-and-crm-logging-2026-52dd</guid>
+      <description>[Score: 72] アウトバウンドAI音声エージェントのパイプラインにおいて、コンプライアンス遵守を後付けではなくハードゲートとして組み込む設計を解説しています。 / 通話を発信する前に、同意の記録確認、DNC（配信停止）リストのチェック、タイムゾーンの確認を確実に行う仕組みを提案しています。 / JustCallのAI SDRなどのツールを例に、CRMへの正確な結果書き込みを含めた一連のワークフローの重要性を説明しています。 [実務示唆: AI音声発信のパイプラインに事前チェック関数を組み込み、通話前の同意確認やDNCリスト照合を確実に実行する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 05:35:51 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
       <description>[Score: 70] GitHub Copilotのエヴァル（evals）機能を使用して、繰り返し行うタスクを処理するスキルの品質を検証・改善する方法を解説しています。 / 期待される結果を定義し、エヴァルを実行して修正点を見つけ、異なるモデル間でのパフォーマンスを比較する手順をステップバイステップで学べます。 / チャットや「GitHub Copilot Evals Canvas」を利用して、エヴァルの作成から結果の確認までを効率的に行うことができます。 [実務示唆: GitHub Copilot Evalsを活用して日常的なタスク自動化スキルの精度を検証・改善してみましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>調達AIエージェントが間違った理由で正しい答えを出した件</title>
+      <link>https://dev.to/muzi_builds/my-procurement-agent-got-the-answer-right-for-the-wrong-reason-4l76</link>
+      <guid isPermaLink="false">https://dev.to/muzi_builds/my-procurement-agent-got-the-answer-right-for-the-wrong-reason-4l76</guid>
+      <description>[Score: 70] Sentry Agent Tracing Challengeへの応募作品として、調達トリアージエージェント「BidCheck」の開発事例を紹介しています。 / 小さなQwen2.5モデルとllama.cppをCPU上で動かし、文法制約を用いてツールの出力を制限しています。 / SentryのPython SDKを利用してエージェントの実行ステップをトレースし、誤動作の原因を検証しています。 [実務示唆: Sentry Python SDKを活用してAIエージェントの実行ステップやトランザクションをトレースし、動作検証を行う。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 05:36:26 +0000</pubDate>
     </item>
     <item>
       <title>Evaluating AI Tools by Bottleneck Instead of Feature Lists</title>
@@ -63,32 +91,25 @@
       <pubDate>Thu, 17 Dec 2026 21:37:48 +0000</pubDate>
     </item>
     <item>
+      <title>数学の未解決問題トラッカー</title>
+      <link>https://defensesindepth.bio/mathocalypse-tracker/</link>
+      <guid isPermaLink="false">https://defensesindepth.bio/mathocalypse-tracker/</guid>
+      <description>[Score: 68] 数学における最も研究されている未解決問題のリストと解決状況を追跡するトラッカーです。 /  zbMATHデータベースの論文数に基づき問題をランク付けし、解決されたものは日付を記録しています。 /  AIモデルを活用して名前のない問題の論文を判定するなどの工夫が取り入れられています。 [実務示唆: AIを活用した数学の未解決問題の進捗追跡手法や動向を把握する際に参考にする。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 00:33:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ</title>
+      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
+      <description>[Score: 68] GitHub Copilot Dayで寄せられた質問をもとに、Copilot Fusionのモデル選択メカニズムが解説された。 / タスクの要件に応じて最適なモデルを動的にルーティングし、可用性やコストを考慮して処理を行う。 / VS CodeやJetBrainsなどの各種IDEやCLI、モバイル環境から利用可能となっている。 [実務示唆: GitHub Copilot Fusionを活用する際は、モデル選択やコスト管理の仕組みを把握し開発ワークフローに組み込むとよい。] [GitHub: ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day] (Source: GitHub Blog)</description>
+      <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
+    </item>
+    <item>
       <title>エプスタイン文書の細断解除</title>
       <link>https://thijs.net/posts/epstein-files-unshredded</link>
       <guid isPermaLink="false">https://thijs.net/posts/epstein-files-unshredded</guid>
       <description>[Score: 60] FBIが押収したジェフリー・エプスタインの島にあった細断書類の復元作業について解説しています。 / 従来のMatchmakerプログラムに加え、LLMを活用して数千に及ぶ細断片の表裏を関連付けました。 / AIエージェントの分業によってFBIの復元データと照合しながら高精度な文書の再構築を行っています。 [実務示唆: 複雑なデータ復元やパターン照合のタスクにおいてLLMエージェントの分散処理を活用する。] (Source: Hacker News)</description>
       <pubDate>Thu, 17 Dec 2026 04:44:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</title>
-      <link>https://arxiv.org/abs/2612.25152</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25152</guid>
-      <description>[Score: 55] RSIGraphは、スケーラブルなグラフ推論のための再帰的自己改善プランナーを提案する研究です。 / 論文は、グラフベースのタスクでの計画生成と自己改善の手法を示しています。 / 詳細はarXivで公開されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Calibrating Agentic LLMs for Clinical Prediction</title>
-      <link>https://arxiv.org/abs/2612.25160</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25160</guid>
-      <description>[Score: 55] 本研究は、臨床予測におけるエージェント型LLMの校正手法を検討しています。 / 臨床データを用いた実験結果と、校正手法の有効性を報告しています。 / 論文はarXivで公開されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>機械学習論文再現のための自己改善型ルーブリック生成エージェント</title>
-      <link>https://arxiv.org/abs/2612.25198</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25198</guid>
-      <description>[Score: 45] arXivLabsのフレームワークやコミュニティの価値観について言及されています。 / オープンさ、コミュニティ、卓越性、ユーザーデータのプライバシーを重視したパートナーシップが紹介されています。 / arXivのコミュニティに価値を加える新しい機能の開発プロジェクトについて触れられています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
