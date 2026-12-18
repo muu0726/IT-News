@@ -5,34 +5,34 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:48:12 +0000</lastBuildDate>
     <item>
-      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
-      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
-      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
-      <description>[Score: 95] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 22:02:40 +0000</pubDate>
+      <title>Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
+      <description>[Score: 100] Google DeepMindが高速で効率的な新AIモデル「Gemini Helium」を発表した。 / 複雑なコーディングや複数ステップのワークフローを低レイテンシかつ低コストで処理できる。 / Gemini API、Google AI Studio、Geminiアプリ、Google検索で本日から利用可能となっている。 [実務示唆: 高負荷なワークフローや並列サブエージェント処理でコストとレイテンシの削減を検討する際にHeliumの導入を試す。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
     </item>
     <item>
-      <title>RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中</title>
-      <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-127227</guid>
-      <description>[Score: 92] NVDのデータベースにRedHatのKeycloakに関する脆弱性の詳細ページが掲載されました。 / 深刻度を示すCVSSスコアは9.6と非常に高い数値が付けられています。 / 現在、この脆弱性を突いた攻撃が積極的に行われている状態です。 [実務示唆: Keycloakを使用している環境では速やかに脆弱性情報を確認しパッチ適用や対策を行うこと。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 20:44:55 +0000</pubDate>
+      <title>フルデュプレックスビデオ対応のGPT-Live-1.2を発表</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2/</guid>
+      <description>[Score: 88] 音声と視覚を同時に認識・発話できる新しい音声モデル「GPT-Live-1.2」が発表された。 / ライブビデオに対応しており、組み立て作業のステップ別ガイダンスや旅行中の看板翻訳などに活用できる。 / Plus、Pro、Businessなどのユーザー向けにデフォルトの音声モデルとして提供が開始された。 [実務示唆: マルチモーダルAIのリアルタイム音声・ビデオ対話機能をモバイルアプリなどのUX向上に応用する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 16:04:39 +0000</pubDate>
     </item>
     <item>
-      <title>Mistral 5 NanoおよびFlash</title>
-      <link>https://mistral.ai/news/mistral-5/</link>
-      <guid isPermaLink="false">https://mistral.ai/news/mistral-5/</guid>
-      <description>[Score: 85] Mistral AIがNVIDIAとの共同開発による新モデル「Mistral 5 Nano」と「Flash」を発表しました。 / Nanoは1ホッパーGPUで実行可能な超効率モデルで、サイバー防衛や脆弱性パッチテストに優れています。 / オープンウェイトライセンスのプレビュー版として提供が開始されています。 [実務示唆: オープンウェイトの高効率AIモデルMistral 5 Nanoを導入してエッジや単一GPUでの活用を検討する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
+      <title>Redis、GitHub侵害を確認：乗っ取られたアカウントが署名鍵に影響</title>
+      <link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link>
+      <guid isPermaLink="false">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
+      <description>[Score: 85] Redisは、漏洩したAPIキーではなく盗まれたGitHubクレデンシャルにより攻撃者がCIパイプラインにアクセスしたと確認。 / 2名のエンジニアのアカウントが悪用され、APTリポジトリの署名鍵が保管されていたビルド環境が侵害された。 / Redisは影響を受けた公開リポジトリのGitHub Actionsを無効化し、署名鍵をAWS KMSで再生成した。 [実務示唆: CI/CD環境における権限管理や署名鍵の保管方法を見直し、ハードコードや漏洩リスク対策を強化する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 20:56:56 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Conjectures</title>
-      <link>https://www.anthropic.com/conjectures</link>
-      <guid isPermaLink="false">https://www.anthropic.com/conjectures</guid>
-      <description>[Score: 85] Anthropic社はClaudeを活用して公開された科学データから生物学の候補発見を生成しました。 / 生成された何万もの候補から数百度の予測をオープンカタログとして公開しています。 / さらに、科学者の研究を支援するために最大1億ドルの助成金プログラムを開始しました。 [実務示唆: Anthropicが公開したClaude Conjecturesのカタログや助成金プログラムを活用して科学的発見の研究を進めましょう。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate>
+      <title>1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を</title>
+      <link>https://ascii.jp/elem/000/004/462/4462158/</link>
+      <guid isPermaLink="false">https://ascii.jp/elem/000/004/462/4462158/</guid>
+      <description>[Score: 85] 1Passwordのブラウザー拡張機能の自動入力機能において情報漏えいの恐れがあることが判明した。 / 最新版へのアップデート後も、初期設定ではメールアドレスなどが漏えいするリスクが残る。 / 対策として、拡張機能を更新し、自動入力の設定からメールアドレス等の表示をオフにする必要がある。 [実務示唆: 1Passwordのブラウザー拡張機能を最新版にアップデートし、設定から「自動入力の候補にメールアドレスとユーザー名を表示する」をオフにする。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 07:42:34 +0000</pubDate>
     </item>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
@@ -49,69 +49,6 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>これ1本で追いつく ローカルLLM入門＆現在地（2026冬） - 基礎用語からStrata・グラボ高騰・自宅実測まで</title>
-      <link>https://qiita.com/aktsmm/items/3e3ae684c67fb701a778</link>
-      <guid isPermaLink="false">https://qiita.com/aktsmm/items/3e3ae684c67fb701a778</guid>
-      <description>[Score: 82] 2026年12月時点におけるローカルLLMを取り巻く最新動向を体系的に整理した技術記事です。 / 最新の推論ランタイムやアーキテクチャの潮流、オープンモデルのAPI採算比較などを解説しています。 / 筆者の自宅検証サーバーでの実測値や実務上の防御策、注目論文ガイドもあわせて紹介されています。 [実務示唆: 最新のローカルLLM環境やハードウェア選定のトレンドを把握し、実務への導入検討に役立てる。] [GitHub: aktsmm/ai-trend-radar] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 06:36:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>20日間のTLSの罠：Windowsは2027年2月23日にECDSA P-256ルート証明書を失効へ（ChromeやEdgeより先行）</title>
-      <link>https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</link>
-      <guid isPermaLink="false">https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</guid>
-      <description>[Score: 82] Windowsは2027年2月23日に特定のECDSA P-256ルート証明書の信頼を削除します。 / ブラウザ側よりも20日早く変更が適用されるため、ネイティブアプリ等でTLS検証エラーが発生するリスクがあります。 / 証明書の葉だけでなく、チェーン全体の発行者を監査して事前に確認する必要があります。 [実務示唆: Windows環境や.NETサービスを持つシステムでは、2027年2月の変更に向けてTLS証明書チェーン全体を監査してください。] (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 21:36:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化</title>
-      <link>https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</link>
-      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/090c0938ed32b7</guid>
-      <description>[Score: 82] 総パラメータ数226Bの日本語に強いMoEモデル「Noetra-226B」の開発について報告しています。 / 思考過程を含むデータセットを用いたSFTと完全非同期の強化学習による事後学習の取り組みを解説しています。 / Speculative Decodingを活用して生成のスループットを最大2.15倍に向上させた実績を紹介しています。 [実務示唆: 大規模MoEモデルの事後学習やSpeculative Decodingによる推論高速化の手法を設計の参考にする。] (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 01:55:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応</title>
-      <link>https://zenn.dev/noetra_techblog/articles/8636c4606ff271</link>
-      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/8636c4606ff271</guid>
-      <description>[Score: 82] 総パラメータ数110BのDenseモデル「Noetra-110B」の事前学習について報告しています。 / Gemma 3をベースにフルスクラッチで学習し、最大256kトークンの長いコンテキストに対応させています。 / 学習の安定性やKV cache削減のためにSliding Window Attentionなどのアーキテクチャを採用しています。 [実務示唆: 長文コンテキスト対応や安定した大規模事前学習を行う際のアーキテクチャ選定の知見として活用する。] (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 01:54:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録</title>
-      <link>https://www.techno-edge.net/article/2026/12/17/6049.html</link>
-      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/17/6049.html</guid>
-      <description>[Score: 82] デジタル庁が政府情報システム開発向けの指針「AI駆動開発実践ガイドブック」を公表しました。 / セキュリティや人間中心の原則を掲げ、テスト結果の改変禁止や停止ルールなどを定めています。 / 後半ではClaude Codeなどの具体的な権限設定例やサンドボックス活用の方法が紹介されています。 [実務示唆: AIコーディングエージェント導入時はサンドボックスと明確なテスト品質ゲートを義務付ける。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 08:19:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>確信した。「日本人はAIに対する考え方を間違えている」</title>
-      <link>https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 78] 日本の労働生産性の低さと生産する付加価値額に関する独自の考察を展開している。 / 労働投入量に対して高品質なものが安く売られており、付加価値が正しく評価されていないと指摘する。 / AIをシステム開発に導入する際の効果の捉え方について、単なる工期短縮ではなく付加価値側に目を向けるべきと述べている。 [実務示唆: AI導入の効果を単なる工数削減だけでなく、生み出す付加価値の向上にどう結びつけるか再考してみましょう。] (Source: Qiita)</description>
-      <pubDate>Mon, 14 Dec 2026 22:10:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Electronに別れを告げる：Rune上でのネイティブデスクトップとウェブ</title>
-      <link>https://opencode.ai/changelog/v2.6.0</link>
-      <guid isPermaLink="false">https://opencode.ai/changelog/v2.6.0</guid>
-      <description>[Score: 78] OpenCode DesktopがElectronを廃止し、Rust on Runeへ移行したことを発表しました。 / 最大100倍高速化され、CPU・GPUの消費量やインストーラーのサイズが大幅に削減されています。 / さらに、ゼロビルドのプレーンJavaScriptプラグインや自動コンパクション機能なども追加されています。 [実務示唆: デスクトップアプリのパフォーマンス改善としてRustやネイティブ技術への移行を検討する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
-      <link>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</link>
-      <guid isPermaLink="false">https://zenn.dev/aishift/articles/4cca1dab7c3ee6</guid>
-      <description>[Score: 78] HCP Terraformのサービス停止インシデントを受け、BCPやインフラの管理体制について振り返った記事です。 / HCP Terraform自体の設定をTerraformで管理（IaC化）していたことの恩恵について紹介しています。 / Dynamic Provider Credentialsを活用した短命トークンの運用など実践的な知見が共有されています。 [実務示唆: Terraformの実行環境や変数もIaC化し、外部サービス障害時のBCP対策を事前に準備しておきましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 03:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI駆動開発実践ガイドブック</title>
-      <link>https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf</link>
-      <guid isPermaLink="false">https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf</guid>
-      <description>[Score: 78] デジタル庁が公開した政府情報システム開発におけるAI活用指針のガイドブックです。 / AI駆動開発（AI-driven development）の考え方やルールについて体系的にまとめられています。 / 初版として2026年12月17日に公開された内容を収載しています。 [実務示唆: デジタル庁のガイドブックを参照し、政府情報システムにおけるAI活用のアプローチやルールを確認しよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 06:08:15 +0000</pubDate>
-    </item>
-    <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
       <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
@@ -119,11 +56,11 @@
       <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
     </item>
     <item>
-      <title>今すぐLeanを使ってください</title>
-      <link>https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] 定理証明支援系言語Leanを数式が読めない人でも製品開発の形式検証に活用できると主張している。 / 仕様の誤りを防ぐためにLLMと組み合わせて仕様の定義と検証を行うアプローチを示している。 / 可逆圧縮の定義の例を用いて、不適切な仕様定義がどのように証明されてしまうかを解説している。 [実務示唆: 形式検証やLeanを数学の専門知識がなくても設計段階の手戻り防止に活用することを検討する。] (Source: Qiita)</description>
-      <pubDate>Wed, 16 Dec 2026 04:21:51 +0000</pubDate>
+      <title>PostgreSQLの行ロックデッドロック回避: 非同期Pythonにおける決定的ロック順序と指数バックオフ</title>
+      <link>https://dev.to/toai/avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-5ggg</link>
+      <guid isPermaLink="false">https://dev.to/toai/avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-5ggg</guid>
+      <description>[Score: 78] 高並行WebアプリケーションにおけるPostgreSQLの行ロックデッドロック問題について解説しています。 / Psycopg 3とPythonを用いた非同期処理環境での実験的検証結果をまとめています。 / 決定的ロック順序の適用と、DeadlockDetected発生時の指数バックオフ・ジッターリトライ機構の設計を提示しています。 [実務示唆: 非同期PythonとPostgreSQLを組み合わせる際は、ペイロードのソートによる決定的ロック順序とリトライ機構を実装する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 21:38:01 +0000</pubDate>
     </item>
     <item>
       <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
@@ -140,11 +77,74 @@
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
-      <link>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] ヘッドレスCMS「microCMS」と公式MCPサーバーを連携し、障害対応手順書を自動起票する仕組みを紹介しています。 / インフラエンジニアがサーバーレスでAPIエンドポイントを手軽に構築できる点を評価しています。 / Claude Codeから直接コンテンツを入稿することで、ドキュメント作成の自動化パイプラインを実現しています。 [実務示唆: microCMSの公式MCPを活用し、Claude Codeから直接ドキュメントを入稿するパイプラインを構築してみよう。] (Source: Qiita)</description>
-      <pubDate>Wed, 16 Dec 2026 22:07:30 +0000</pubDate>
+      <title>CockroachDBの新バージョンがソース非公開へ移行</title>
+      <link>https://www.cockroachlabs.com/blog/source-code-protection/</link>
+      <guid isPermaLink="false">https://www.cockroachlabs.com/blog/source-code-protection/</guid>
+      <description>[Score: 75] Cockroach Labsは、将来のCockroachDBのソースコードを非公開にすることを発表した。 / これまでビジネスソースライセンスなどで「ソース公開」を維持してきたが、AIによるコード解析技術の急速な進化が背景にある。 / 公開されたコードから脆弱性や実装詳細が容易に特定されるリスクが高まったことが理由。 [実務示唆: 商用データベースのライセンス変更やオープンソース戦略の動向を自社の採用技術選定に考慮する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 20:50:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>イギリス税務当局がハッキングを受け、データが盗まれた850万人へ未だに通知せず</title>
+      <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
+      <guid isPermaLink="false">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</guid>
+      <description>[Score: 75] 英税務当局（HMRC）が保有するサーバーの脆弱性を放置していた結果、ハッカーに悪用された。 / 名前や住所などの個人情報が盗まれたが、対象となった850万人には現在も通知されていない。 / データ保護監督機関から厳重な叱責を受けたが、当局は指摘を全面的に受け入れている。 [実務示唆: 既知の脆弱性（CVE-2017-10271など）の放置リスクを再認識し、迅速なパッチ適用と資産管理を徹底する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 18:20:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年のローカルLLMまとめ</title>
+      <link>https://nowokay.hatenablog.com/entry/2026/12/18/030822</link>
+      <guid isPermaLink="false">https://nowokay.hatenablog.com/entry/2026/12/18/030822</guid>
+      <description>[Score: 75] 生成AI Advent Calendar 2026の7日目の記事として、2026年のローカルLLMの動向を振り返っている。 / エージェント利用の進展や、投機的デコード、n-gramエンベディング、ループTransformerなどの技術が普及した。 / ハードウェア価格の高止まり傾向がある一方で、実行環境の最適化が進んでいる。 [実務示唆: ローカルLLMの実行環境最適化や推論時スケーリング技術のトレンドを把握し、検証環境の構築に活かす。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 19:44:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>cgroupはスコープであり、主体ではない: アラームがプロセス名を指して隣接プロセスを計測する場合</title>
+      <link>https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff</link>
+      <guid isPermaLink="false">https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff</guid>
+      <description>[Score: 75] 親のログインスコープを継承したサーバープロセスが、自身のメモリではなくスコープ全体のピーク値を計測してしまう現象について解説している。 / cgroupはプロセスグループのスコープを示すため、個別のプロセスを正確に監視するには不十分な場合がある。 / 解決策として、/proc/&lt;pid&gt;/statusからVmHWMを併せて取得するアプローチが提案されている。 [実務示唆: コンテナやcgroupでメモリ監視を行う際は、スコープ全体の数値と個別プロセスのVmHWMを区別して監視設計を行う。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 21:42:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
+      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
+      <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
+      <link>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</link>
+      <guid isPermaLink="false">https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</guid>
+      <description>[Score: 72] Claude CodeのProjects機能を活用し、ローカルからクラウド環境へと開発作業を移行した体験談。 / プロジェクト単位で指示やメモリ、ファイル、リポジトリをまとめ、複数のクラウドセッションを並列実行できる。 / ローカル環境特有の制約や作業中の物理的制約から解放されたメリットが語られている。 [実務示唆: チームプラン等でClaude Code Projectsを活用し、並列タスクの管理や環境分離をクラウド化する。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 08:03:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code: Anthropicがプロンプトルールの削除を推奨、その理由と移行先とは</title>
+      <link>https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i</link>
+      <guid isPermaLink="false">https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i</guid>
+      <description>[Score: 72] Anthropicは古いモデル向けのプロンプトルールが新しいモデルの動作を阻害すると指摘しています。 / 不要なルールはトークンを消費し、作業を遅らせるだけで精度は向上しないと主張しています。 / 一方で、大規模なコードベースでは単なる自由度だけではコードの品質維持が難しいという課題も残ります。 [実務示唆: 大規模なコードベースでAIを使用する際は、単純なプロンプトの削減だけでなくコード品質を維持するガードレールを検討する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 21:40:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
+      <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
+      <description>[Score: 70] RISC-Vの命令セットアーキテクチャがISO/IEC 26791シリーズとして正式に国際標準化された。 / この承認により、政府調達や長寿命システムでの採用が促進される。 / RISC-Vはオープンで無料、電力効率の高いプロセッサ設計が可能である。 [実務示唆: RISC-Vを採用する企業は、ISO標準化によりベンダーロックインリスクが低減され、政府調達や長寿命システムへの導入が容易になる。] (Source: Publickey)</description>
+      <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
+      <description>[Score: 70] GitHub Copilotのエヴァル（evals）機能を使用して、繰り返し行うタスクを処理するスキルの品質を検証・改善する方法を解説しています。 / 期待される結果を定義し、エヴァルを実行して修正点を見つけ、異なるモデル間でのパフォーマンスを比較する手順をステップバイステップで学べます。 / チャットや「GitHub Copilot Evals Canvas」を利用して、エヴァルの作成から結果の確認までを効率的に行うことができます。 [実務示唆: GitHub Copilot Evalsを活用して日常的なタスク自動化スキルの精度を検証・改善してみましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
+      <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: RTX 3090 1基でMistral 5 Nano (95B)を107.9 tok/sで実行するchonk.cpp</title>
+      <link>https://github.com/V3sr/chonk.cpp</link>
+      <guid isPermaLink="false">https://github.com/V3sr/chonk.cpp</guid>
+      <description>[Score: 70] 24GBのRTX 3090でMistral 5 Nano (95B)モデルを秒間107.9トークンで実行するパッチ版llama.cppの成果。 / ネイティブのMXFP4エキスパートをシステムRAMに保持し、VRAM使用量を抑えつつ高速な推論を実現。 / パッチを適用したバイナリと特定の量子化モデルウェイトを用意してローカルサーバーとして起動可能。 [実務示唆: 大規模なLLMをコンシューマー向けGPU環境で効率的に実行するための実装手法や量子化の構成を参考にできる。] [GitHub: V3sr/chonk.cpp] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,27 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:48:12 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</guid>
       <description>[Score: 82] GitHubはプルリクエストに画像や図、グラフなどを添付できる「Pull request artifacts」をパブリックプレビュー公開しました。 / これにより、UIの変更前後の比較やパフォーマンス分析、アーキテクチャ図などをコミットに紐付けて提示できます。 / AIエージェントの普及によるコード量増大を背景に、レビューの効率化や情報の長期保存に役立つと期待されています。 [実務示唆: プルリクエスト作成時はArtifactsを活用してUI変更やパフォーマンスデータを視覚的に共有し、レビューを効率化しよう。] (Source: Publickey)</description>
       <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Electronに別れを告げる：Rune上でのネイティブデスクトップとウェブ</title>
-      <link>https://opencode.ai/changelog/v2.6.0</link>
-      <guid isPermaLink="false">https://opencode.ai/changelog/v2.6.0</guid>
-      <description>[Score: 78] OpenCode DesktopがElectronを廃止し、Rust on Runeへ移行したことを発表しました。 / 最大100倍高速化され、CPU・GPUの消費量やインストーラーのサイズが大幅に削減されています。 / さらに、ゼロビルドのプレーンJavaScriptプラグインや自動コンパクション機能なども追加されています。 [実務示唆: デスクトップアプリのパフォーマンス改善としてRustやネイティブ技術への移行を検討する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと</title>
-      <link>https://zenn.dev/aishift/articles/4cca1dab7c3ee6</link>
-      <guid isPermaLink="false">https://zenn.dev/aishift/articles/4cca1dab7c3ee6</guid>
-      <description>[Score: 78] HCP Terraformのサービス停止インシデントを受け、BCPやインフラの管理体制について振り返った記事です。 / HCP Terraform自体の設定をTerraformで管理（IaC化）していたことの恩恵について紹介しています。 / Dynamic Provider Credentialsを活用した短命トークンの運用など実践的な知見が共有されています。 [実務示唆: Terraformの実行環境や変数もIaC化し、外部サービス障害時のBCP対策を事前に準備しておきましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 03:00:09 +0000</pubDate>
     </item>
     <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
@@ -35,6 +21,13 @@
       <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
     </item>
     <item>
+      <title>PostgreSQLの行ロックデッドロック回避: 非同期Pythonにおける決定的ロック順序と指数バックオフ</title>
+      <link>https://dev.to/toai/avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-5ggg</link>
+      <guid isPermaLink="false">https://dev.to/toai/avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-5ggg</guid>
+      <description>[Score: 78] 高並行WebアプリケーションにおけるPostgreSQLの行ロックデッドロック問題について解説しています。 / Psycopg 3とPythonを用いた非同期処理環境での実験的検証結果をまとめています。 / 決定的ロック順序の適用と、DeadlockDetected発生時の指数バックオフ・ジッターリトライ機構の設計を提示しています。 [実務示唆: 非同期PythonとPostgreSQLを組み合わせる際は、ペイロードのソートによる決定的ロック順序とリトライ機構を実装する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 21:38:01 +0000</pubDate>
+    </item>
+    <item>
       <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
       <link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
@@ -42,39 +35,11 @@
       <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
     </item>
     <item>
-      <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
-      <link>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] ヘッドレスCMS「microCMS」と公式MCPサーバーを連携し、障害対応手順書を自動起票する仕組みを紹介しています。 / インフラエンジニアがサーバーレスでAPIエンドポイントを手軽に構築できる点を評価しています。 / Claude Codeから直接コンテンツを入稿することで、ドキュメント作成の自動化パイプラインを実現しています。 [実務示唆: microCMSの公式MCPを活用し、Claude Codeから直接ドキュメントを入稿するパイプラインを構築してみよう。] (Source: Qiita)</description>
-      <pubDate>Wed, 16 Dec 2026 22:07:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gmailのサードパーティアカウント向け「別名送信」機能は継続</title>
-      <link>https://support.google.com/mail/answer/17101213?hl=en</link>
-      <guid isPermaLink="false">https://support.google.com/mail/answer/17101213?hl=en</guid>
-      <description>[Score: 75] GoogleはGmailのセキュリティと利便性向上のため、古い同期機能の提供を終了します。 / 2027年1月にGmailifyとPOPによるWeb版のサードパーティメール取り込みが終了します。 / 一方で、別のメールアドレスから送信する「別名送信」機能は引き続き利用可能です。 [実務示唆: 2027年1月のGmailifyおよびPOP機能終了に向け、メールクライアントの設定や連携方法の見直しを行う。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 06:42:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rex というターミナルが最高だった</title>
-      <link>https://tellme.tokyo/post/2026/12/16/rex/</link>
-      <guid isPermaLink="false">https://tellme.tokyo/post/2026/12/16/rex/</guid>
-      <description>[Score: 74] Ghosttyのコア技術を活用したネイティブターミナルアプリ「Rex」への移行レポートです。 / サーバー・クライアント分離構造により、アプリを終了してもシェルが保持されるtmuxライクな機能を備えています。 / 専用のCLIやClaude Code向けのスキルも同梱されており、エージェントとの連携が強化されています。 [実務示唆: サーバー・クライアント分離型のターミナルアプリRexを導入し、AIコーディングエージェントとの連携効率を高めよう。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 12:44:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
-      <link>https://zenn.dev/mattn/articles/64c542ce84e5db</link>
-      <guid isPermaLink="false">https://zenn.dev/mattn/articles/64c542ce84e5db</guid>
-      <description>[Score: 72] Fly.ioの無料プランとSQLiteを利用してNostrリレーを24時間365日運用する方法を解説しています。 / C++製の軽量なリレー実装であるcagliostrとLitestreamを組み合わせてサイドカー構成でデータを同期しています。 / 無料枠の制限やクレジットカード登録の必要性、実際の構築手順が示されています。 [実務示唆: Fly.ioの無料プランを活用して軽量なNostrリレーを構築・運用してみましょう。] [GitHub: mattn/cagliostr] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 05:46:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで</title>
-      <link>https://zenn.dev/layerx/articles/be5fd4f2b8914d</link>
-      <guid isPermaLink="false">https://zenn.dev/layerx/articles/be5fd4f2b8914d</guid>
-      <description>[Score: 72] DatadogのAIエージェント「Bits AI」を活用したアラート初動調査の運用改善について解説しています。 / 調査結果の引き継ぎや費用対効果を高めるため、アプリケーションの計装を見直す工夫を行っています。 / エラー調査の自動化とネクストアクションの明確化により、SREの負担軽減を実現しています。 [実務示唆: Bits AIを活用したアラート調査をスムーズに引き継ぐため、必要なトレース情報が残るようアプリの計装を見直そう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 02:48:59 +0000</pubDate>
+      <title>cgroupはスコープであり、主体ではない: アラームがプロセス名を指して隣接プロセスを計測する場合</title>
+      <link>https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff</link>
+      <guid isPermaLink="false">https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff</guid>
+      <description>[Score: 75] 親のログインスコープを継承したサーバープロセスが、自身のメモリではなくスコープ全体のピーク値を計測してしまう現象について解説している。 / cgroupはプロセスグループのスコープを示すため、個別のプロセスを正確に監視するには不十分な場合がある。 / 解決策として、/proc/&lt;pid&gt;/statusからVmHWMを併せて取得するアプローチが提案されている。 [実務示唆: コンテナやcgroupでメモリ監視を行う際は、スコープ全体の数値と個別プロセスのVmHWMを区別して監視設計を行う。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 21:42:04 +0000</pubDate>
     </item>
     <item>
       <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
@@ -84,32 +49,39 @@
       <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub可用性レポート：2026年11月</title>
-      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
-      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <description>[Score: 70] 2026年11月、GitHubサービス全体のパフォーマンス低下を引き起こす5件のインシデントが発生した。 / Azureインフラへの移行が進み、12月には主要なMySQLプライマリデータベースの大部分がAzure Central USへ移行された。 / トラフィックの増加に対応するため、該当地域のKubernetesクラスターの拡張やロードバランサー容量の増強が行われている。 /  [実務示唆: 大規模インフラのクラウド移行においては、新規インフラに伴う制限の特定と段階的な負荷検証が不可欠である。] [GitHub: news-insights/company-news] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
+      <title>ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順</title>
+      <link>https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] ExastroとAIアシスタントを使い、Playbookの変数をパラメータシートへ自動登録する手順を解説。 / AIが変数の型を判定し、代入値自動登録設定を作成してドライランで検証できる。 / 実際にパッケージインストールの設定値を例に、AIと共に設定値管理から実行までを実演。 [実務示唆: Ansible運用時は変数管理をパラメータシートに分離し、AIアシスタントで型判定と設定を自動化すると、設定ミスの早期検出と運用効率が向上する。] (Source: Qiita)</description>
+      <pubDate>Thu, 17 Dec 2026 09:44:44 +0000</pubDate>
     </item>
     <item>
-      <title>Snowflake: Inverse Function を使ってみる</title>
-      <link>https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a</link>
-      <guid isPermaLink="false">https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a</guid>
-      <description>[Score: 68] Snowflakeで逆関数を指定できる「Inverse Function」機能が公開されました。 / ALTER FUNCTION文を用いて関数と逆関数の関係をメタデータとして定義できます。 / これにより条件式が自動的に書き換えられ、プルーニング効率の向上などが期待できます。 [実務示唆: 対となるIMMUTABLEなSQL UDFに逆関数メタデータを設定し、クエリの最適化効果を確認する。] (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 00:13:19 +0000</pubDate>
+      <title>Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ</title>
+      <link>https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] Copilot in the cloud で自分の skills・custom agents が同期されない問題が解消された。 / dotfiles リポジトリのルートに .copilot ディレクトリを置き、Sync customizations to cloud sessions を有効化すると、クラウドセッションに個人設定が届く。 / GitHub Enterprise Cloud ではポリシーが有効である必要がある点に注意。 [実務示唆: Copilot in the cloud で自分の skills・custom agents を利用するには、.copilot ディレクトリを dotfiles に配置し、Sync customizations to cloud sessions を有効化する。] (Source: Qiita)</description>
+      <pubDate>Fri, 18 Dec 2026 16:47:57 +0000</pubDate>
     </item>
     <item>
-      <title>ログインページのUX：ユーザーの離脱を防ぐ細かなポイント</title>
-      <link>https://dev.to/og_gravix/login-page-ux-small-details-that-stop-users-giving-up-32h1</link>
-      <guid isPermaLink="false">https://dev.to/og_gravix/login-page-ux-small-details-that-stop-users-giving-up-32h1</guid>
-      <description>[Score: 68] ログインページにおける小さなユーザビリティの改善が、ユーザーの離脱を防ぐためにいかに重要かを解説しています。 / 曖昧なエラーメッセージを避け、入力欄の近くに具体的でアクセシブルなエラーを表示することを推奨しています。 / パスワードの表示切り替えトグルや、パスワードマネージャーを阻害しないペースト許可の重要性を述べています。 [実務示唆: ログイン画面では適切なautocomplete属性を設定し、パスワードのペースト許可やわかりやすいエラー表示を実装する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 18 Dec 2026 05:37:08 +0000</pubDate>
+      <title>ECS Fargate の踏み台に移行した話</title>
+      <link>https://zenn.dev/levtech/articles/99358abbdbb87f</link>
+      <guid isPermaLink="false">https://zenn.dev/levtech/articles/99358abbdbb87f</guid>
+      <description>[Score: 68] AL2サポート終了を機に、EC2ベースの踏み台をFargateコンテナへ移行した。 / SSH鍵・22番ポートを使わず、AWS CLIとSSMプラグインで接続を統一した。 / Ansible実行環境も踏み台から切り離し、責務を分離した。 [実務示唆: 踏み台をFargate化し、SSH鍵をSSMに統一することで運用負荷とセキュリティを向上させる。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 03:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>Google検索、30件以降の閲覧にログインを強制</title>
-      <link>https://www.seroundtable.com/google-search-login-30-results-42783.html</link>
-      <guid isPermaLink="false">https://www.seroundtable.com/google-search-login-30-results-42783.html</guid>
-      <description>[Score: 65] Google検索が3ページ目を超える結果を表示する際にGoogleアカウントへのログインを求めるようになりました。 / この変更により、4ページ目以降のクエリを追跡していたSEOツール等に影響が出ています。 / ログアウト状態でのスクレイピングや検索深度の取得手法の見直しが推奨されています。 [実務示唆: 検索結果の深部データを収集しているSEOシステムやツールの仕様と取得頻度を見直す。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 00:17:40 +0000</pubDate>
+      <title>プレーンSQLでライブのイーサリアムをクエリ: 1回のHTTP GETで、x402を使い1セント未満で支払い</title>
+      <link>https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i</link>
+      <guid isPermaLink="false">https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i</guid>
+      <description>[Score: 65] ブロックチェーンエクスプローラーの限界を補うため、HTTP GETとSQLで直近のブロックを問い合わせる手法が紹介されている。 / サーバーはHTTP 402でインボイスを返し、x402クライアントで支払うことでインメモリSQLiteからデータを取得できる。 / わずかなコストで直近のチェーンアクティビティを迅速に集計可能である。 [実務示唆: x402決済プロトコルを利用したマイクロペイメントによるブロックチェーンデータ取得手法を検証する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anna's ArchiveのTorrentスウォームトリアージツール</title>
+      <link>https://project-elyx.github.io/ATor/</link>
+      <guid isPermaLink="false">https://project-elyx.github.io/ATor/</guid>
+      <description>[Score: 60] Anna's Archiveのtorrentスウォームの状態をリアルタイムで監視するダッシュボード。 / 枯渇している、または危機的なtorrentを特定し、マグネットリンクをコピーして手動でシードに協力できる。 / スクリプトを実行してデータを更新し、プルリクエストを送ることでプロジェクトを支援可能。 [実務示唆: ディスク空き容量に余裕がある場合は、危殆化したtorrentを追加してシードに協力しよう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
     </item>
   </channel>
 </rss>

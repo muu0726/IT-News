@@ -5,20 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:45:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:48:12 +0000</lastBuildDate>
     <item>
-      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
-      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
-      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
-      <description>[Score: 95] 個人情報を保持するリスクを避けるため、クレジットカードの決済トークンと同様に住所を直接持たない設計について解説しています。 / 外部の住所プロバイダに住所を預け、ECサイト側では住所トークンのみを保持・利用する仕組みを提案しています。 / このアプローチにより、ECサイトのDBが漏洩しても住所情報が含まれないセキュアな配送処理が可能になります。 [実務示唆: 機密情報を直接保存せず、トークンや外部プロバイダを介して処理する設計を取り入れることで情報漏洩リスクを軽減しましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 22:02:40 +0000</pubDate>
+      <title>Redis、GitHub侵害を確認：乗っ取られたアカウントが署名鍵に影響</title>
+      <link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link>
+      <guid isPermaLink="false">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
+      <description>[Score: 85] Redisは、漏洩したAPIキーではなく盗まれたGitHubクレデンシャルにより攻撃者がCIパイプラインにアクセスしたと確認。 / 2名のエンジニアのアカウントが悪用され、APTリポジトリの署名鍵が保管されていたビルド環境が侵害された。 / Redisは影響を受けた公開リポジトリのGitHub Actionsを無効化し、署名鍵をAWS KMSで再生成した。 [実務示唆: CI/CD環境における権限管理や署名鍵の保管方法を見直し、ハードコードや漏洩リスク対策を強化する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 20:56:56 +0000</pubDate>
     </item>
     <item>
-      <title>RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中</title>
-      <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-127227</guid>
-      <description>[Score: 92] NVDのデータベースにRedHatのKeycloakに関する脆弱性の詳細ページが掲載されました。 / 深刻度を示すCVSSスコアは9.6と非常に高い数値が付けられています。 / 現在、この脆弱性を突いた攻撃が積極的に行われている状態です。 [実務示唆: Keycloakを使用している環境では速やかに脆弱性情報を確認しパッチ適用や対策を行うこと。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 20:44:55 +0000</pubDate>
+      <title>1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を</title>
+      <link>https://ascii.jp/elem/000/004/462/4462158/</link>
+      <guid isPermaLink="false">https://ascii.jp/elem/000/004/462/4462158/</guid>
+      <description>[Score: 85] 1Passwordのブラウザー拡張機能の自動入力機能において情報漏えいの恐れがあることが判明した。 / 最新版へのアップデート後も、初期設定ではメールアドレスなどが漏えいするリスクが残る。 / 対策として、拡張機能を更新し、自動入力の設定からメールアドレス等の表示をオフにする必要がある。 [実務示唆: 1Passwordのブラウザー拡張機能を最新版にアップデートし、設定から「自動入力の候補にメールアドレスとユーザー名を表示する」をオフにする。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 07:42:34 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -28,39 +28,25 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>20日間のTLSの罠：Windowsは2027年2月23日にECDSA P-256ルート証明書を失効へ（ChromeやEdgeより先行）</title>
-      <link>https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</link>
-      <guid isPermaLink="false">https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844</guid>
-      <description>[Score: 82] Windowsは2027年2月23日に特定のECDSA P-256ルート証明書の信頼を削除します。 / ブラウザ側よりも20日早く変更が適用されるため、ネイティブアプリ等でTLS検証エラーが発生するリスクがあります。 / 証明書の葉だけでなく、チェーン全体の発行者を監査して事前に確認する必要があります。 [実務示唆: Windows環境や.NETサービスを持つシステムでは、2027年2月の変更に向けてTLS証明書チェーン全体を監査してください。] (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 21:36:30 +0000</pubDate>
+      <title>イギリス税務当局がハッキングを受け、データが盗まれた850万人へ未だに通知せず</title>
+      <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
+      <guid isPermaLink="false">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</guid>
+      <description>[Score: 75] 英税務当局（HMRC）が保有するサーバーの脆弱性を放置していた結果、ハッカーに悪用された。 / 名前や住所などの個人情報が盗まれたが、対象となった850万人には現在も通知されていない。 / データ保護監督機関から厳重な叱責を受けたが、当局は指摘を全面的に受け入れている。 [実務示唆: 既知の脆弱性（CVE-2017-10271など）の放置リスクを再認識し、迅速なパッチ適用と資産管理を徹底する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 18:20:59 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
-      <link>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</link>
-      <guid isPermaLink="false">https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</guid>
-      <description>[Score: 75] Cloudflare Workers向けのOIDC Bindings機能が新たに発表されました。 / 外部サービス用の長期APIキーを環境変数で持つリスクを排除し、プラットフォーム側でトークン交換や署名を行います。 / federated_credentialsやoidc_tokensを活用して安全な連携を実現できます。 [実務示唆: 長期APIキーの代わりにOIDC Bindingsを利用してセキュアな外部API呼び出しを構成する。] (Source: Zenn)</description>
-      <pubDate>Thu, 17 Dec 2026 16:26:54 +0000</pubDate>
+      <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
+      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
+      <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
-      <link>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</link>
-      <guid isPermaLink="false">https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</guid>
-      <description>[Score: 75] Cloudflareが提供する公式MCPサーバーをClaudeに接続する方法と活用例を紹介しています。 / Code Modeによって多数のAPIを効率的に扱い、セキュリティイベントの集計や分析を省力化できます。 / ダッシュボードを行き来する手間を減らし、一度の質問で調査を完結させることが可能です。 [実務示唆: Cloudflare公式MCPサーバーをClaude Desktopに導入し、Code Modeを活用してセキュリティ調査を効率化する。] [GitHub: cloudflare/mcp] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 16:29:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>カナダの法執行アクセス法案C-22の可決は世代的な間違い</title>
-      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
-      <guid isPermaLink="false">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</guid>
-      <description>[Score: 68] カナダ下院がプライバシー保護の修正案を却下し、法執行アクセス法案（Bill C-22）を可決しました。 / 電子サービスプロバイダーにユーザーの動向記録を義務付け、永久に秘密の命令を発行する権限を政府に与えます。 / セキュリティ専門家やテクノロジー企業からの強い警告にもかかわらず通過しました。 [実務示唆: カナダ向けサービスを提供する場合は新法によるユーザーのプライバシー要件への影響を確認する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Member First, Grant Second: A Screen-Order Triage for AI Models</title>
-      <link>https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8</link>
-      <guid isPermaLink="false">https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8</guid>
-      <description>[Score: 62] MonkeyAIにおけるメンバー作成とチームモデル付与の管理画面での手順について解説しています。 / メンバーのレコードが事前に存在し、適切な権限付与パスが届いているかを確認する手順を説明しています。 / モデルエディターの認可設定フィールドがどのように動作するかを観察するためのトリアージ手法をまとめています。 [実務示唆: 管理画面でのアクセス権限トラブル時は、メンバー作成とモデル付与の順序と前提条件を順に確認する。] (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 21:36:59 +0000</pubDate>
+      <title>ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261218de93978</link>
+      <guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93978</guid>
+      <description>[Score: 70] ファミリーマートの店舗コピー機を利用したスマートフォンアプリからの印刷サービスが不正アクセスを受けた。 / 36万件あまりの印刷データが漏えいしたおそれがあると発表されている。 / 詳細な調査や今後の対応について注意が呼びかけられている。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 11:33:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
