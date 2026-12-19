@@ -5,21 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:46:05 +0000</lastBuildDate>
-    <item>
-      <title>Redis、GitHub侵害を確認：乗っ取られたアカウントが署名鍵に影響</title>
-      <link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link>
-      <guid isPermaLink="false">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
-      <description>[Score: 85] Redisは、漏洩したAPIキーではなく盗まれたGitHubクレデンシャルにより攻撃者がCIパイプラインにアクセスしたと確認。 / 2名のエンジニアのアカウントが悪用され、APTリポジトリの署名鍵が保管されていたビルド環境が侵害された。 / Redisは影響を受けた公開リポジトリのGitHub Actionsを無効化し、署名鍵をAWS KMSで再生成した。 [実務示唆: CI/CD環境における権限管理や署名鍵の保管方法を見直し、ハードコードや漏洩リスク対策を強化する。] (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 20:56:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を</title>
-      <link>https://ascii.jp/elem/000/004/462/4462158/</link>
-      <guid isPermaLink="false">https://ascii.jp/elem/000/004/462/4462158/</guid>
-      <description>[Score: 85] 1Passwordのブラウザー拡張機能の自動入力機能において情報漏えいの恐れがあることが判明した。 / 最新版へのアップデート後も、初期設定ではメールアドレスなどが漏えいするリスクが残る。 / 対策として、拡張機能を更新し、自動入力の設定からメールアドレス等の表示をオフにする必要がある。 [実務示唆: 1Passwordのブラウザー拡張機能を最新版にアップデートし、設定から「自動入力の候補にメールアドレスとユーザー名を表示する」をオフにする。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 18 Dec 2026 07:42:34 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 21:46:11 +0000</lastBuildDate>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
       <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
@@ -28,32 +14,11 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>イギリス税務当局がハッキングを受け、データが盗まれた850万人へ未だに通知せず</title>
-      <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
-      <guid isPermaLink="false">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</guid>
-      <description>[Score: 75] 英税務当局（HMRC）が保有するサーバーの脆弱性を放置していた結果、ハッカーに悪用された。 / 名前や住所などの個人情報が盗まれたが、対象となった850万人には現在も通知されていない。 / データ保護監督機関から厳重な叱責を受けたが、当局は指摘を全面的に受け入れている。 [実務示唆: 既知の脆弱性（CVE-2017-10271など）の放置リスクを再認識し、迅速なパッチ適用と資産管理を徹底する。] (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 18:20:59 +0000</pubDate>
-    </item>
-    <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
       <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
       <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
       <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261218de93978</link>
-      <guid isPermaLink="false">https://news.web.nhk/newsweb/na/nd-20261218de93978</guid>
-      <description>[Score: 70] ファミリーマートの店舗コピー機を利用したスマートフォンアプリからの印刷サービスが不正アクセスを受けた。 / 36万件あまりの印刷データが漏えいしたおそれがあると発表されている。 / 詳細な調査や今後の対応について注意が呼びかけられている。 (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 18 Dec 2026 11:33:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年度 年末年始におけるセキュリティ対策について</title>
-      <link>https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html</link>
-      <guid isPermaLink="false">https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html</guid>
-      <description>[Score: 68] IPAと内閣官房は、年末年始の長期休暇に向けたセキュリティ対策の注意喚起を公開した。 / AIを用いた不正アクセスや脆弱性情報の増加を踏まえ、迅速な対応体制の整備や連絡体制の確認を求めている。 / 休暇中のインシデントに備え、リスクマネジメントの観点から適切なデータ管理や一時的なシステム停止も選択肢とする。 [実務示唆: 年末年始の長期休暇前に外部公開システムの脆弱性対応状況や緊急連絡体制を再確認する。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 17 Dec 2026 14:01:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

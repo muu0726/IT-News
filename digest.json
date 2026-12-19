@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-13T14:21:57.381721+09:00",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
-  "article_count": 314,
-  "overview": "今週は、AIの自律化やSDLC再構築といった次世代の開発トレンドに関する発表が相次ぎました。同時に、主要なインフラやオープンソースツール、Linuxカーネルにおける深刻な脆弱性の報告が相次ぎ、セキュリティへの警戒感が高まっています。サプライチェーン攻撃やクラウド環境のバックドアなど、高度化するセキュリティ脅威への対応が急務となっています。",
+  "generated_at": "2026-12-20T06:45:23.165328+09:00",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "article_count": 317,
+  "overview": "今週は、Googleの「Gemini Helium」やOpenAIの「GPT-Live-1.2」など、高速・高効率な新AIモデルの発表が相次ぎました。一方で、RedHatのKeycloakやPHP、Linuxカーネルなど重要インフラにおける深刻な脆弱性や、ヨドバシカメラ等の大規模な情報漏えい事案が多数発覚し、セキュリティ対策の徹底が強く求められる週となりました。また、AIを活用したソフトウェア開発の自動化やガバナンス構築に関する議論も引き続き活発に行われています。",
   "trends": [
-    "AIエージェントの自律化とSDLCの再構築",
-    "Linuxカーネルおよび主要ツールの深刻な脆弱性",
-    "ソフトウェアサプライチェーン攻撃への警戒",
-    "耐量子暗号への移行の前倒し"
+    "次世代AIモデルの高効率化とマルチモーダル化",
+    "主要OSSおよびWebフレームワークにおける深刻な脆弱性の多発",
+    "企業における大規模な情報漏えいとセキュリティ管理の課題",
+    "AIを活用したソフトウェア開発ライフサイクル（SDLC）の再構築"
   ],
   "highlights": [
     {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "comment": "Google DeepMindが発表した低レイテンシかつ低コストで動作する新AIモデルであり、今後の開発効率化に大きく寄与するため。"
+    },
+    {
       "title": "米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想、AIによるSDLCの再構築を指摘",
       "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
-      "comment": "AIの急速な進展によるSDLCの再構築と、新しい開発運用モデルへの移行が示唆されており業界への影響が大きいため。"
+      "comment": "AIネイティブ開発基盤の普及によるソフトウェア開発プロセスの根本的な変化を示唆しており、業界全体の動向を占う上で重要だから。"
     },
     {
-      "title": "Cisco Secure Email Gateway: 認証不要のルートRCE脆弱性が積極的悪用中",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "comment": "認証不要でroot権限が奪われる重大な脆弱性が実際に悪用されており、早急な対策が必要とされるため。"
+      "title": "RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "comment": "認証基盤として広く利用されるKeycloakに極めて深刻な脆弱性が確認され、すでに悪用が始まっているため迅速な警戒が必要だから。"
     },
     {
-      "title": "21年前から存在したLinuxカーネルの欠陥により細工されたIPv6パケットでファイアウォールバイパスが可能に",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "comment": "長期間見過ごされてきた歴史的なカーネルの欠陥であり、インフラのセキュリティに深刻な影響を与えるため。"
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個人情報保護委員会の指導で判明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "comment": "脆弱性診断の結果やコストを理由に修正を後回しにしたことが原因で発生したインシデントであり、組織の脆弱性管理体制に大きな教訓を残すから。"
     },
     {
-      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシングなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
-      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
-      "comment": "大規模実運用に裏付けられた高性能なDBプロキシが無償で公開され、インフラ設計の選択肢を広げるため。"
-    },
-    {
-      "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針",
-      "url": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
-      "comment": "自動化botの乗っ取りを発端とするサプライチェーン攻撃の手法と、開発現場における実践的な対応指針が学べるため。"
+      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "comment": "外部サービス連携システムを突いた不正アクセスにより1,000万件を超える大規模なメールアドレス流出が発生し、サプライチェーン全体のセキュリティ意識向上を促すから。"
     }
   ]
 }

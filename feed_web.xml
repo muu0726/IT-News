@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:46:11 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
@@ -14,11 +14,11 @@
       <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Apps now trust Actions workflows as credentials</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
-      <guid isPermaLink="false">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
-      <description>[Score: 80] GitHub ActionsのワークフローがGitHub Appsの認証情報としてワークロードフェデレーションをサポートした。 / OpenID Connect（OIDC）トークンを用いてアプリとして認証を行い、静的な秘密情報の管理とローテーションの負担を軽減する。 / 現在は公開プレビューとして提供されており、同一組織内のプライベートGitHub Apps等で利用可能である。 [実務示唆: GitHub ActionsでのGitHub Apps認証にOIDCトークンを活用して静的シークレットの管理を廃止する。] [GitHub: changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 18 Dec 2026 19:31:57 +0000</pubDate>
+      <title>Webアプリにすぐ組み込める小さな音声合成モデルを作りました！</title>
+      <link>https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</link>
+      <guid isPermaLink="false">https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</guid>
+      <description>[Score: 82] Webアプリに簡単に組み込める軽量な日本語音声合成モデル「chibi-tts」と、アクセント等を決める「chibi-yomi」を開発した。 / 10MB程度のモデルサイズで、WebAssemblyを用いてブラウザ内のみで高速に動作しサーバーにテキストを送らない仕様となっている。 / npmパッケージの「chibi-runtime」をインストールすることで、Hugging Faceからモデルをキャッシュして利用できる。 [実務示唆: chibi-runtimeを使用することで、サーバー負荷やAPI費用をかけずにブラウザ上だけで高速な音声合成を実装できる。] [GitHub: simulacra-inc/chibi-yomi] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 19 Dec 2026 10:41:33 +0000</pubDate>
     </item>
     <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
@@ -28,13 +28,6 @@
       <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
     </item>
     <item>
-      <title>PostgreSQLの行ロックデッドロック回避: 非同期Pythonにおける決定的ロック順序と指数バックオフ</title>
-      <link>https://dev.to/toai/avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-5ggg</link>
-      <guid isPermaLink="false">https://dev.to/toai/avoiding-postgresql-row-lock-deadlocks-deterministic-lock-ordering-and-exponential-backoff-in-5ggg</guid>
-      <description>[Score: 78] 高並行WebアプリケーションにおけるPostgreSQLの行ロックデッドロック問題について解説しています。 / Psycopg 3とPythonを用いた非同期処理環境での実験的検証結果をまとめています。 / 決定的ロック順序の適用と、DeadlockDetected発生時の指数バックオフ・ジッターリトライ機構の設計を提示しています。 [実務示唆: 非同期PythonとPostgreSQLを組み合わせる際は、ペイロードのソートによる決定的ロック順序とリトライ機構を実装する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 18 Dec 2026 21:38:01 +0000</pubDate>
-    </item>
-    <item>
       <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
       <link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
@@ -42,11 +35,11 @@
       <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
     </item>
     <item>
-      <title>cgroupはスコープであり、主体ではない: アラームがプロセス名を指して隣接プロセスを計測する場合</title>
-      <link>https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff</link>
-      <guid isPermaLink="false">https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff</guid>
-      <description>[Score: 75] 親のログインスコープを継承したサーバープロセスが、自身のメモリではなくスコープ全体のピーク値を計測してしまう現象について解説している。 / cgroupはプロセスグループのスコープを示すため、個別のプロセスを正確に監視するには不十分な場合がある。 / 解決策として、/proc/&lt;pid&gt;/statusからVmHWMを併せて取得するアプローチが提案されている。 [実務示唆: コンテナやcgroupでメモリ監視を行う際は、スコープ全体の数値と個別プロセスのVmHWMを区別して監視設計を行う。] (Source: Dev.to)</description>
-      <pubDate>Fri, 18 Dec 2026 21:42:04 +0000</pubDate>
+      <title>その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」</title>
+      <link>https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] 個人の意識に頼った報連相やルール徹底は形骸化しやすいため、作業フローに組み込む仕組み化の必要性を説いている。 / Claude CodeのHooks機能を活用し、調査や作業の開始時・完了時に社内基準に沿った確認を自動化する手法を提案している。 / エスカレーションの必要性を判定させ、報告の漏れや不要な場合の理由記録を強制させることが可能となる。 [実務示唆: Claude CodeのHooksを活用して作業開始・完了時にチェックを挟むことで、属人化リスクや報連相漏れを防げる。] (Source: Qiita)</description>
+      <pubDate>Sat, 19 Dec 2026 10:45:15 +0000</pubDate>
     </item>
     <item>
       <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
@@ -56,53 +49,53 @@
       <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
     </item>
     <item>
-      <title>ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順</title>
-      <link>https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] ExastroとAIアシスタントを使い、Playbookの変数をパラメータシートへ自動登録する手順を解説。 / AIが変数の型を判定し、代入値自動登録設定を作成してドライランで検証できる。 / 実際にパッケージインストールの設定値を例に、AIと共に設定値管理から実行までを実演。 [実務示唆: Ansible運用時は変数管理をパラメータシートに分離し、AIアシスタントで型判定と設定を自動化すると、設定ミスの早期検出と運用効率が向上する。] (Source: Qiita)</description>
-      <pubDate>Thu, 17 Dec 2026 09:44:44 +0000</pubDate>
+      <title>個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
+      <link>https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] 個人のサブスクリプションで契約しているClaudeの使い切れないトークンを有効活用する仕組みの構築について述べている。 / PCを常時起動させ、Remote ControlやDiscord、タイマーを組み合わせて自動でClaude Codeを動かす環境を作っている。 / 生活や学びを支えるリポジトリの管理やブラウザ拡張機能の開発などをAIに自律的に進めさせている。 [実務示唆: 自宅サーバーと自動化ツールを組み合わせることで、使われないAIのトークンを自動で消費させ開発に役立てることができる。] (Source: Qiita)</description>
+      <pubDate>Fri, 18 Dec 2026 08:14:46 +0000</pubDate>
     </item>
     <item>
-      <title>Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ</title>
-      <link>https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] Copilot in the cloud で自分の skills・custom agents が同期されない問題が解消された。 / dotfiles リポジトリのルートに .copilot ディレクトリを置き、Sync customizations to cloud sessions を有効化すると、クラウドセッションに個人設定が届く。 / GitHub Enterprise Cloud ではポリシーが有効である必要がある点に注意。 [実務示唆: Copilot in the cloud で自分の skills・custom agents を利用するには、.copilot ディレクトリを dotfiles に配置し、Sync customizations to cloud sessions を有効化する。] (Source: Qiita)</description>
-      <pubDate>Fri, 18 Dec 2026 16:47:57 +0000</pubDate>
+      <title>PostgreSQLでデータレイク！？2026年現在の状況を確認する</title>
+      <link>https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</link>
+      <guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</guid>
+      <description>[Score: 70] 大規模データや多様なデータ型に対応してきたPostgreSQLを活用し、HTAPシステムを構築する連載記事の導入。 / クラウドのオブジェクトストレージを利用することで、PostgreSQLが無限のキャパシティを獲得できる現状を解説している。 / ComputeとStorageの分離や、データの鮮度に応じたディスクの使い分けなどクラウドデータベースのアーキテクチャに触れている。 [実務示唆: クラウドのオブジェクトストレージを活用したPostgreSQLによるHTAP構築手法を確認する。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 19 Dec 2026 01:02:07 +0000</pubDate>
     </item>
     <item>
-      <title>ECS Fargate の踏み台に移行した話</title>
-      <link>https://zenn.dev/levtech/articles/99358abbdbb87f</link>
-      <guid isPermaLink="false">https://zenn.dev/levtech/articles/99358abbdbb87f</guid>
-      <description>[Score: 68] AL2サポート終了を機に、EC2ベースの踏み台をFargateコンテナへ移行した。 / SSH鍵・22番ポートを使わず、AWS CLIとSSMプラグインで接続を統一した。 / Ansible実行環境も踏み台から切り離し、責務を分離した。 [実務示唆: 踏み台をFargate化し、SSH鍵をSSMに統一することで運用負荷とセキュリティを向上させる。] (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 03:00:06 +0000</pubDate>
+      <title>FLAME: LAME MP3エンコーダーの改良版</title>
+      <link>https://github.com/marcoarment/flame</link>
+      <guid isPermaLink="false">https://github.com/marcoarment/flame</guid>
+      <description>[Score: 68] FLAMEはポッドキャスト向けに最適化されたLAME MP3エンコーダーのカスタム版です。 / 64～128 kbit/sの低ビットレート帯において優れた音質と効率を実現します。 / 既存のCBR MP3出力を維持し、特別なフラグなしで標準ライブラリとして利用可能です。 [実務示唆: 低ビットレートで高品質な音声配信を行いたい場合、FLAMEエンコーダーの導入を検討してください。] [GitHub: marcoarment/flame] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 01:47:45 +0000</pubDate>
     </item>
     <item>
-      <title>初心者のためのMicrosoft Foundry：コードを書く前の全体像マップ</title>
-      <link>https://dev.to/sodhuumendsanaaoss/microsoft-foundry-for-beginners-the-map-before-the-code-2fok</link>
-      <guid isPermaLink="false">https://dev.to/sodhuumendsanaaoss/microsoft-foundry-for-beginners-the-map-before-the-code-2fok</guid>
-      <description>[Score: 67] MicrosoftのAI関連チュートリアルで頻出する「Foundryプロジェクト」の概念と全体像を解説しています。 / AIエージェント、モデル、ツールを統合管理するプラットフォームの仕組みやリソース構造を整理しています。 / 旧ポータルと新ポータルの違いや、プロンプトエージェントの作成方法について公式情報をもとに紹介しています。 [実務示唆: Microsoft FoundryでAIアプリ開発を始める前に、クラシックと新ポータルの違いやリソース構造を把握する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 19 Dec 2026 05:44:52 +0000</pubDate>
+      <title>画面上に数百万のオブジェクトを表示するUnityゲームの計画方法</title>
+      <link>https://dev.to/ifustudios/how-to-plan-a-unity-game-with-millions-of-objects-on-screen-585k</link>
+      <guid isPermaLink="false">https://dev.to/ifustudios/how-to-plan-a-unity-game-with-millions-of-objects-on-screen-585k</guid>
+      <description>[Score: 68] Unityで数百万ものオブジェクトを低価格なスマートフォン等で効率的に描画するための設計手法が解説されている。 / 開発初期に最大オブジェクト数や動的オブジェクトの割合、カメラ距離、対象デバイスなどの4つの数値を設定することが重要となる。 / 平均フレームレートだけでなく、1%の低フレームレートや発熱時の性能、ピークメモリ使用量を追跡すべきである。 [実務示唆: Unityで大規模なオブジェクトを描画する際は、開発初期にターゲットデバイスと4つの主要数値を明確に合意すること。] (Source: Dev.to)</description>
+      <pubDate>Sat, 19 Dec 2026 21:43:54 +0000</pubDate>
     </item>
     <item>
-      <title>プレーンSQLでライブのイーサリアムをクエリ: 1回のHTTP GETで、x402を使い1セント未満で支払い</title>
-      <link>https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i</link>
-      <guid isPermaLink="false">https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i</guid>
-      <description>[Score: 65] ブロックチェーンエクスプローラーの限界を補うため、HTTP GETとSQLで直近のブロックを問い合わせる手法が紹介されている。 / サーバーはHTTP 402でインボイスを返し、x402クライアントで支払うことでインメモリSQLiteからデータを取得できる。 / わずかなコストで直近のチェーンアクティビティを迅速に集計可能である。 [実務示唆: x402決済プロトコルを利用したマイクロペイメントによるブロックチェーンデータ取得手法を検証する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 18 Dec 2026 21:43:11 +0000</pubDate>
+      <title>Ceph から学ぶストレージ入門</title>
+      <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
+      <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
+      <description>[Score: 67] クラウドの裏側で行われているデータ複製や復旧の仕組みを分散ストレージCephを通じて解説しています。 / ブロック、ファイル、オブジェクトの3種類のストレージの基礎知識を整理しています。 / 2026年10月にリリースされたUmbrella（21.2）を前提にRADOSの構造を学べます。 [実務示唆: クラウドが隠蔽しているストレージの内部挙動を学ぶためにCephのアーキテクチャを確認してみましょう。] (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 12:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>Anna's ArchiveのTorrentスウォームトリアージツール</title>
-      <link>https://project-elyx.github.io/ATor/</link>
-      <guid isPermaLink="false">https://project-elyx.github.io/ATor/</guid>
-      <description>[Score: 60] Anna's Archiveのtorrentスウォームの状態をリアルタイムで監視するダッシュボード。 / 枯渇している、または危機的なtorrentを特定し、マグネットリンクをコピーして手動でシードに協力できる。 / スクリプトを実行してデータを更新し、プルリクエストを送ることでプロジェクトを支援可能。 [実務示唆: ディスク空き容量に余裕がある場合は、危殆化したtorrentを追加してシードに協力しよう。] (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
+      <title>人に見せるREADMEをもっとリッチにしよう</title>
+      <link>https://zenn.dev/9me/articles/a56f10b524878f</link>
+      <guid isPermaLink="false">https://zenn.dev/9me/articles/a56f10b524878f</guid>
+      <description>[Score: 65] ハッカソンや個人開発のプロダクト向けに、見栄えの良いリッチなREADMEを作るノウハウを紹介しています。 / MarkdownにSVG画像を組み込むことで、アニメーションや洗練されたレイアウトを実現しています。 / HTMLのpicture要素を活用してレスポンシブ対応やライト・ダークモード切り替えを行う方法を解説しています。 [実務示唆: GitHubのREADMEにSVGやpictureタグを活用してレスポンシブかつ動的な表現を取り入れてみましょう。] [GitHub: jphacks/kz_2613] (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 03:59:45 +0000</pubDate>
     </item>
     <item>
-      <title>Pine Scriptのエラー報告を効果的に準備する方法</title>
-      <link>https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3</link>
-      <guid isPermaLink="false">https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3</guid>
-      <description>[Score: 58] 有用なバグ報告を行うためには、意図した動作とエディタが識別したエラーを明確に分ける必要がある。 / コンパイルエラーや実行時エラーなど、問題の種類に応じた適切なメッセージや設定を記録することが重要である。 / コードを少しずつ削って最小限の再現例を作成し、関数の引数や値の動的性質を確認する。 [実務示唆: Pine Scriptの不具合報告やAIへの質問時には、コードを最小限に削った再現例と正確なエラーメッセージを提示する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 19 Dec 2026 05:45:13 +0000</pubDate>
+      <title>2つの異なるタイプの宇宙船</title>
+      <link>https://dev.to/sister_mariamonahan_65f5/2-different-types-of-spaceships-5chp</link>
+      <guid isPermaLink="false">https://dev.to/sister_mariamonahan_65f5/2-different-types-of-spaceships-5chp</guid>
+      <description>[Score: 30] CodePen上で作成された2種類の宇宙船に関する作品紹介ページ。 / コーダーが互いに知識を共有し、キャリアを成長させるためのコミュニティプラットフォーム上に投稿されている。 / 具体的な技術解説やコードの詳細な内容は本文に含まれていない。 (Source: Dev.to)</description>
+      <pubDate>Sat, 19 Dec 2026 21:44:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
