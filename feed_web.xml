@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:46:05 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</guid>
       <description>[Score: 82] GitHubはプルリクエストに画像や図、グラフなどを添付できる「Pull request artifacts」をパブリックプレビュー公開しました。 / これにより、UIの変更前後の比較やパフォーマンス分析、アーキテクチャ図などをコミットに紐付けて提示できます。 / AIエージェントの普及によるコード量増大を背景に、レビューの効率化や情報の長期保存に役立つと期待されています。 [実務示唆: プルリクエスト作成時はArtifactsを活用してUI変更やパフォーマンスデータを視覚的に共有し、レビューを効率化しよう。] (Source: Publickey)</description>
       <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub Apps now trust Actions workflows as credentials</title>
+      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
+      <guid isPermaLink="false">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
+      <description>[Score: 80] GitHub ActionsのワークフローがGitHub Appsの認証情報としてワークロードフェデレーションをサポートした。 / OpenID Connect（OIDC）トークンを用いてアプリとして認証を行い、静的な秘密情報の管理とローテーションの負担を軽減する。 / 現在は公開プレビューとして提供されており、同一組織内のプライベートGitHub Apps等で利用可能である。 [実務示唆: GitHub ActionsでのGitHub Apps認証にOIDCトークンを活用して静的シークレットの管理を廃止する。] [GitHub: changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 19:31:57 +0000</pubDate>
     </item>
     <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
@@ -70,6 +77,13 @@
       <pubDate>Fri, 18 Dec 2026 03:00:06 +0000</pubDate>
     </item>
     <item>
+      <title>初心者のためのMicrosoft Foundry：コードを書く前の全体像マップ</title>
+      <link>https://dev.to/sodhuumendsanaaoss/microsoft-foundry-for-beginners-the-map-before-the-code-2fok</link>
+      <guid isPermaLink="false">https://dev.to/sodhuumendsanaaoss/microsoft-foundry-for-beginners-the-map-before-the-code-2fok</guid>
+      <description>[Score: 67] MicrosoftのAI関連チュートリアルで頻出する「Foundryプロジェクト」の概念と全体像を解説しています。 / AIエージェント、モデル、ツールを統合管理するプラットフォームの仕組みやリソース構造を整理しています。 / 旧ポータルと新ポータルの違いや、プロンプトエージェントの作成方法について公式情報をもとに紹介しています。 [実務示唆: Microsoft FoundryでAIアプリ開発を始める前に、クラシックと新ポータルの違いやリソース構造を把握する。] (Source: Dev.to)</description>
+      <pubDate>Sat, 19 Dec 2026 05:44:52 +0000</pubDate>
+    </item>
+    <item>
       <title>プレーンSQLでライブのイーサリアムをクエリ: 1回のHTTP GETで、x402を使い1セント未満で支払い</title>
       <link>https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i</link>
       <guid isPermaLink="false">https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i</guid>
@@ -82,6 +96,13 @@
       <guid isPermaLink="false">https://project-elyx.github.io/ATor/</guid>
       <description>[Score: 60] Anna's Archiveのtorrentスウォームの状態をリアルタイムで監視するダッシュボード。 / 枯渇している、または危機的なtorrentを特定し、マグネットリンクをコピーして手動でシードに協力できる。 / スクリプトを実行してデータを更新し、プルリクエストを送ることでプロジェクトを支援可能。 [実務示唆: ディスク空き容量に余裕がある場合は、危殆化したtorrentを追加してシードに協力しよう。] (Source: Hacker News)</description>
       <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pine Scriptのエラー報告を効果的に準備する方法</title>
+      <link>https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3</link>
+      <guid isPermaLink="false">https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3</guid>
+      <description>[Score: 58] 有用なバグ報告を行うためには、意図した動作とエディタが識別したエラーを明確に分ける必要がある。 / コンパイルエラーや実行時エラーなど、問題の種類に応じた適切なメッセージや設定を記録することが重要である。 / コードを少しずつ削って最小限の再現例を作成し、関数の引数や値の動的性質を確認する。 [実務示唆: Pine Scriptの不具合報告やAIへの質問時には、コードを最小限に削った再現例と正確なエラーメッセージを提示する。] (Source: Dev.to)</description>
+      <pubDate>Sat, 19 Dec 2026 05:45:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

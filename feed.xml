@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:46:05 +0000</lastBuildDate>
     <item>
       <title>Gemini Helium</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
@@ -47,6 +47,27 @@
       <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
       <description>[Score: 82] GitHubは、2026年5月に発生したデータ流出インシデントに関する調査を完了し、その根本原因と影響、対策を発表した。 / 人気のVS Code拡張機能「Nx Console」の悪意あるバージョン（v18.95.0）がサプライチェーン攻撃によって公開されたことが発端となった。 / 従業員の環境にインストールされていた同拡張機能が自動更新され、環境変数やクレデンシャルが不正に取得された。 [実務示唆: 開発環境で使用するIDE拡張機能の自動更新リスクを認識し、信頼できるソースからの導入やサプライチェーン全体のセキュリティ対策を強化する。] [GitHub: nrwl/nx] (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5</title>
+      <link>https://dev.meta.ai/models/muse-glimmer</link>
+      <guid isPermaLink="false">https://dev.meta.ai/models/muse-glimmer</guid>
+      <description>[Score: 82] Metaは、ローカルで実行可能な30Bのマルチモーダル大規模言語モデル「Muse Glimmer 1.5」を公開した。 / 優れたエージェント機能やコーディング性能を持ち、画面認識やツール呼び出しをローカル環境で安定して実行できる。 / Apache 2.0ライセンスのもとで重みが公開されており、vLLMやllama.cppなどのエンジンを介して展開可能である。 [実務示唆: ローカル環境でエージェントやコーディング支援を行う際は、Muse Glimmer 1.5の導入を検討する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google、後継モデル「Gemini Helium」を発表、Hydrogenからわずか5週間で投入</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166278.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2166278.html</guid>
+      <description>[Score: 82] Googleは、推論能力を維持しつつ処理速度とコスト効率を改善した「Gemini Helium」を発表した。 / 前継モデル「Hydrogen」の最上位と同等の知能をより少ない出力トークンで達成し、コーディングの振る舞いも改善された。 / 「Gemini エージェント」の既定モデルとなり、API料金はHydrogenと同等でグローバルに展開されている。 [実務示唆: 新しいGemini Heliumモデルをエージェントのサブタスクや低遅延用途に導入してコスト効率を改善しよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 23:15:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub Apps now trust Actions workflows as credentials</title>
+      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
+      <guid isPermaLink="false">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
+      <description>[Score: 80] GitHub ActionsのワークフローがGitHub Appsの認証情報としてワークロードフェデレーションをサポートした。 / OpenID Connect（OIDC）トークンを用いてアプリとして認証を行い、静的な秘密情報の管理とローテーションの負担を軽減する。 / 現在は公開プレビューとして提供されており、同一組織内のプライベートGitHub Apps等で利用可能である。 [実務示唆: GitHub ActionsでのGitHub Apps認証にOIDCトークンを活用して静的シークレットの管理を廃止する。] [GitHub: changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 19:31:57 +0000</pubDate>
     </item>
     <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
@@ -112,39 +133,18 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
-      <link>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</link>
-      <guid isPermaLink="false">https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</guid>
-      <description>[Score: 72] Claude CodeのProjects機能を活用し、ローカルからクラウド環境へと開発作業を移行した体験談。 / プロジェクト単位で指示やメモリ、ファイル、リポジトリをまとめ、複数のクラウドセッションを並列実行できる。 / ローカル環境特有の制約や作業中の物理的制約から解放されたメリットが語られている。 [実務示唆: チームプラン等でClaude Code Projectsを活用し、並列タスクの管理や環境分離をクラウド化する。] (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 08:03:09 +0000</pubDate>
+      <title>AnthropicがAI研究に関するセーフガードを拡大</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <description>[Score: 75] Anthropicは次期Opusモデル以降、大規模言語モデル（LLM）の事前学習に関する研究をブロックすると発表した。 / 新モデルのLLM研究・開発能力の急激な向上を抑え、制御不能な知性の爆発や権威主義国家による悪用を防ぐ狙いがある。 / ただし金融モデルやレコメンデーションシステムなど、LLM以外の機械学習・コーディング作業は対象外としている。 [実務示唆: Anthropicの今後のモデルを利用する際は、LLMの事前学習に関する研究タスクがブロックされる点に注意する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 19 Dec 2026 01:45:19 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code: Anthropicがプロンプトルールの削除を推奨、その理由と移行先とは</title>
-      <link>https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i</link>
-      <guid isPermaLink="false">https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i</guid>
-      <description>[Score: 72] Anthropicは古いモデル向けのプロンプトルールが新しいモデルの動作を阻害すると指摘しています。 / 不要なルールはトークンを消費し、作業を遅らせるだけで精度は向上しないと主張しています。 / 一方で、大規模なコードベースでは単なる自由度だけではコードの品質維持が難しいという課題も残ります。 [実務示唆: 大規模なコードベースでAIを使用する際は、単純なプロンプトの削減だけでなくコード品質を維持するガードレールを検討する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 18 Dec 2026 21:40:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-      <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
-      <description>[Score: 70] RISC-Vの命令セットアーキテクチャがISO/IEC 26791シリーズとして正式に国際標準化された。 / この承認により、政府調達や長寿命システムでの採用が促進される。 / RISC-Vはオープンで無料、電力効率の高いプロセッサ設計が可能である。 [実務示唆: RISC-Vを採用する企業は、ISO標準化によりベンダーロックインリスクが低減され、政府調達や長寿命システムへの導入が容易になる。] (Source: Publickey)</description>
-      <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
-      <description>[Score: 70] GitHub Copilotのエヴァル（evals）機能を使用して、繰り返し行うタスクを処理するスキルの品質を検証・改善する方法を解説しています。 / 期待される結果を定義し、エヴァルを実行して修正点を見つけ、異なるモデル間でのパフォーマンスを比較する手順をステップバイステップで学べます。 / チャットや「GitHub Copilot Evals Canvas」を利用して、エヴァルの作成から結果の確認までを効率的に行うことができます。 [実務示唆: GitHub Copilot Evalsを活用して日常的なタスク自動化スキルの精度を検証・改善してみましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: RTX 3090 1基でMistral 5 Nano (95B)を107.9 tok/sで実行するchonk.cpp</title>
-      <link>https://github.com/V3sr/chonk.cpp</link>
-      <guid isPermaLink="false">https://github.com/V3sr/chonk.cpp</guid>
-      <description>[Score: 70] 24GBのRTX 3090でMistral 5 Nano (95B)モデルを秒間107.9トークンで実行するパッチ版llama.cppの成果。 / ネイティブのMXFP4エキスパートをシステムRAMに保持し、VRAM使用量を抑えつつ高速な推論を実現。 / パッチを適用したバイナリと特定の量子化モデルウェイトを用意してローカルサーバーとして起動可能。 [実務示唆: 大規模なLLMをコンシューマー向けGPU環境で効率的に実行するための実装手法や量子化の構成を参考にできる。] [GitHub: V3sr/chonk.cpp] (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
+      <title>GitHub - anthropics/rattle</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="false">https://github.com/anthropics/rattle</guid>
+      <description>[Score: 75] Anthropicが公開した「Rattle」は、強力な正確性保証を持つRust風の依存型言語である。 / LLMがコードを大量に書く時代を見据え、形式検証を通じて安全で高品質なプログラム開発を可能にすることを目指している。 / MIR上で完全な形式的意味論を持ち、x86 Linux実行ファイルへコンパイルされる（リサーチプレビュー）。 [実務示唆: LLM時代におけるコードの形式検証と正確性保証の動向としてRattleの設計思想に注目する。] [GitHub: anthropics/rattle] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 16:42:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

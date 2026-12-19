@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:46:05 +0000</lastBuildDate>
     <item>
       <title>Gemini Helium</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
@@ -19,6 +19,20 @@
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2/</guid>
       <description>[Score: 88] 音声と視覚を同時に認識・発話できる新しい音声モデル「GPT-Live-1.2」が発表された。 / ライブビデオに対応しており、組み立て作業のステップ別ガイダンスや旅行中の看板翻訳などに活用できる。 / Plus、Pro、Businessなどのユーザー向けにデフォルトの音声モデルとして提供が開始された。 [実務示唆: マルチモーダルAIのリアルタイム音声・ビデオ対話機能をモバイルアプリなどのUX向上に応用する。] (Source: Hacker News)</description>
       <pubDate>Fri, 18 Dec 2026 16:04:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5</title>
+      <link>https://dev.meta.ai/models/muse-glimmer</link>
+      <guid isPermaLink="false">https://dev.meta.ai/models/muse-glimmer</guid>
+      <description>[Score: 82] Metaは、ローカルで実行可能な30Bのマルチモーダル大規模言語モデル「Muse Glimmer 1.5」を公開した。 / 優れたエージェント機能やコーディング性能を持ち、画面認識やツール呼び出しをローカル環境で安定して実行できる。 / Apache 2.0ライセンスのもとで重みが公開されており、vLLMやllama.cppなどのエンジンを介して展開可能である。 [実務示唆: ローカル環境でエージェントやコーディング支援を行う際は、Muse Glimmer 1.5の導入を検討する。] (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google、後継モデル「Gemini Helium」を発表、Hydrogenからわずか5週間で投入</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166278.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2166278.html</guid>
+      <description>[Score: 82] Googleは、推論能力を維持しつつ処理速度とコスト効率を改善した「Gemini Helium」を発表した。 / 前継モデル「Hydrogen」の最上位と同等の知能をより少ない出力トークンで達成し、コーディングの振る舞いも改善された。 / 「Gemini エージェント」の既定モデルとなり、API料金はHydrogenと同等でグローバルに展開されている。 [実務示唆: 新しいGemini Heliumモデルをエージェントのサブタスクや低遅延用途に導入してコスト効率を改善しよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 23:15:29 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法</title>
@@ -35,6 +49,13 @@
       <pubDate>Thu, 17 Dec 2026 19:44:12 +0000</pubDate>
     </item>
     <item>
+      <title>AnthropicがAI研究に関するセーフガードを拡大</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <description>[Score: 75] Anthropicは次期Opusモデル以降、大規模言語モデル（LLM）の事前学習に関する研究をブロックすると発表した。 / 新モデルのLLM研究・開発能力の急激な向上を抑え、制御不能な知性の爆発や権威主義国家による悪用を防ぐ狙いがある。 / ただし金融モデルやレコメンデーションシステムなど、LLM以外の機械学習・コーディング作業は対象外としている。 [実務示唆: Anthropicの今後のモデルを利用する際は、LLMの事前学習に関する研究タスクがブロックされる点に注意する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 19 Dec 2026 01:45:19 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
       <link>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</link>
       <guid isPermaLink="false">https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</guid>
@@ -47,6 +68,13 @@
       <guid isPermaLink="false">https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i</guid>
       <description>[Score: 72] Anthropicは古いモデル向けのプロンプトルールが新しいモデルの動作を阻害すると指摘しています。 / 不要なルールはトークンを消費し、作業を遅らせるだけで精度は向上しないと主張しています。 / 一方で、大規模なコードベースでは単なる自由度だけではコードの品質維持が難しいという課題も残ります。 [実務示唆: 大規模なコードベースでAIを使用する際は、単純なプロンプトの削減だけでなくコード品質を維持するガードレールを検討する。] (Source: Dev.to)</description>
       <pubDate>Fri, 18 Dec 2026 21:40:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説</title>
+      <link>https://zenn.dev/softbank/articles/8263621ebd895d</link>
+      <guid isPermaLink="false">https://zenn.dev/softbank/articles/8263621ebd895d</guid>
+      <description>[Score: 72] Google Workspace向けの新しい製品として発表された「Gemini Agent」の機能概要と実機検証結果が解説されている。 / 従来のサイドパネル等とは異なり、ユーザーが目的を指定すると複数アプリを跨いで複数工程の作業を自律実行する機能を持つ。 / バックグラウンドで処理が実行されるため、時間のかかるタスクを依頼したあとにPCを閉じても作業を進められる仕組みになっている。 [実務示唆: Google Workspaceでの業務効率化を検討する際は、Gemini Agentの自律実行機能を検証してみる。] (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 07:34:18 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
@@ -77,39 +105,11 @@
       <pubDate>Thu, 17 Dec 2026 22:14:12 +0000</pubDate>
     </item>
     <item>
-      <title>エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？</title>
-      <link>https://zenn.dev/karamage/books/bd6fad78f81c42</link>
-      <guid isPermaLink="false">https://zenn.dev/karamage/books/bd6fad78f81c42</guid>
-      <description>[Score: 65] AIが生成したコードの正しさを検証するための手法として、定理証明支援系Leanを取り上げるガイドブック。 / ブラウザでの実行からテストケース、配列の範囲外アクセスや認可関数の証明まで幅広く解説している。 / AIへの証明の依頼やプロジェクトへの導入方法についても触れられている。 [実務示唆: AI駆動開発におけるコードの厳密な正当性検証の手法としてLeanの導入を検討してみる。] [GitHub: karamage/cc-harness-studio] (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 08:40:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>アシスタントから同僚へ：エンタープライズにおけるAIエージェント</title>
-      <link>https://arxiv.org/abs/2612.27320</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27320</guid>
-      <description>[Score: 65] AIの進化に伴いエンタープライズ領域におけるAIエージェントの役割が変化している。 / 本論文では単なるアシスタントから同僚へと昇華するAIエージェントの動向を論じている。 / ビジネス現場におけるAIの活用方法や今後の展望について考察している。 [実務示唆: エンタープライズ領域におけるAIエージェントの導入計画や活用方針を検討する際の参考にする。] (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>エージェント・アリーナ：AI評価のための大規模ランダム化比較試験</title>
-      <link>https://arxiv.org/abs/2612.27331</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27331</guid>
-      <description>[Score: 65] AIの性能評価を行うための新たな枠組みとして大規模ランダム化比較試験を提案している。 / エージェントの能力を客観的かつ厳密に評価するための実験手法について解説している。 / AIシステムの比較と評価基準の向上に寄与する内容となっている。 [実務示唆: AIエージェントの性能を評価する際にランダム化比較試験の手法を導入し客観性を高める。] (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>経験は証拠にあらず：臨床診断エージェントのための証拠統治型メモリに向けて</title>
-      <link>https://arxiv.org/abs/2612.27408</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27408</guid>
-      <description>[Score: 65] 臨床診断を行うAIエージェントの記憶機構における課題について取り上げている。 / 単なる過去の経験をそのまま証拠とせず、証拠によって統治されるメモリの仕組みを提案している。 / 医療分野における信頼性の高いAIエージェントの設計思想を示している。 [実務示唆: 医療など高い信頼性が求められる領域でAIエージェントを設計する際のメモリ管理手法を学ぶ。] (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>医薬品安全性監視における重複報告の第2段階判定のための確率的アンカー法: アルゴリズムの開発と検証</title>
-      <link>https://arxiv.org/abs/2612.27260</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27260</guid>
-      <description>[Score: 40] arXivLabsの枠組みに関する共通の定型文が表示されています。 / 記事の具体的なアルゴリズムや検証内容についての本文は記載されていません。 / 情報はarXivのプラットフォーム説明に限定されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <title>AIツールパネル・第4回：エディターネイティブの支援機能</title>
+      <link>https://dev.to/techamit95ch/the-ai-tools-panel-4-editor-native-assistance-33p</link>
+      <guid isPermaLink="false">https://dev.to/techamit95ch/the-ai-tools-panel-4-editor-native-assistance-33p</guid>
+      <description>[Score: 68] GitHub Copilotなどのインライン補完は開発を効率化しますが、コードの妥当性を見落とすリスクがあります。 / 非同期処理の誤認など、AIが生成した一見もっともらしいコードによってデバッグに時間がかかるケースを解説しています。 / AIの提案に過度に依存せず、文脈や型定義を慎重に確認する重要性を説いています。 [実務示唆: AIによるインライン補完を採用する際は、非同期処理や型の仕様違いを見落とさないようコードレビューを徹底する。] (Source: Dev.to)</description>
+      <pubDate>Sat, 19 Dec 2026 05:45:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

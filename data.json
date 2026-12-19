@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T06:45:29.620214+09:00",
-  "total_count": 42,
-  "success_count": 42,
+  "generated_at": "2026-12-19T14:45:24.000187+09:00",
+  "total_count": 58,
+  "success_count": 58,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -30,7 +30,9 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": true,
-      "hatena_count": 5
+      "hatena_count": 40,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "フルデュプレックスビデオ対応のGPT-Live-1.2を発表",
@@ -63,8 +65,8 @@
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "source": "Hacker News",
       "published": "2026-12-18T20:56:56+00:00",
-      "hn_score": 43,
-      "hn_comments": 3,
+      "hn_score": 222,
+      "hn_comments": 88,
       "body_fetched": true,
       "reading_min": 4,
       "source_basis": "body",
@@ -82,7 +84,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を",
@@ -106,7 +108,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 138
+      "hatena_count": 195
     },
     {
       "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
@@ -160,6 +162,83 @@
       "is_prev_seen": true
     },
     {
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "Hacker News",
+      "published": "2026-12-18T21:24:54+00:00",
+      "hn_score": 432,
+      "hn_comments": 136,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Metaは、ローカルで実行可能な30Bのマルチモーダル大規模言語モデル「Muse Glimmer 1.5」を公開した。\n優れたエージェント機能やコーディング性能を持ち、画面認識やツール呼び出しをローカル環境で安定して実行できる。\nApache 2.0ライセンスのもとで重みが公開されており、vLLMやllama.cppなどのエンジンを介して展開可能である。",
+      "actionable_takeaway": "ローカル環境でエージェントやコーディング支援を行う際は、Muse Glimmer 1.5の導入を検討する。",
+      "tags": [
+        "AI・機械学習",
+        "LLM",
+        "オープンソース"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "実用的なサイズと性能を持つ新しいオープンソースLLMの公開であり、多くのエンジニアにとって有用なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
+      "title": "Google、後継モデル「Gemini Helium」を発表、Hydrogenからわずか5週間で投入",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-18T23:15:29+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Googleは、推論能力を維持しつつ処理速度とコスト効率を改善した「Gemini Helium」を発表した。\n前継モデル「Hydrogen」の最上位と同等の知能をより少ない出力トークンで達成し、コーディングの振る舞いも改善された。\n「Gemini エージェント」の既定モデルとなり、API料金はHydrogenと同等でグローバルに展開されている。",
+      "actionable_takeaway": "新しいGemini Heliumモデルをエージェントのサブタスクや低遅延用途に導入してコスト効率を改善しよう。",
+      "tags": [
+        "Gemini",
+        "Google",
+        "AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "主要なAIモデルのアップデートであり、実務に直接影響するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 83,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-18T19:31:57+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "GitHub ActionsのワークフローがGitHub Appsの認証情報としてワークロードフェデレーションをサポートした。\nOpenID Connect（OIDC）トークンを用いてアプリとして認証を行い、静的な秘密情報の管理とローテーションの負担を軽減する。\n現在は公開プレビューとして提供されており、同一組織内のプライベートGitHub Apps等で利用可能である。",
+      "actionable_takeaway": "GitHub ActionsでのGitHub Apps認証にOIDCトークンを活用して静的シークレットの管理を廃止する。",
+      "github_repo": "changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "tags": [
+        "GitHub",
+        "CI/CD",
+        "セキュリティ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 80,
+      "score_reason": "CI/CDのセキュリティと認証管理を大きく改善する機能のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 51
+    },
+    {
       "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
       "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
       "source": "Publickey",
@@ -181,7 +260,7 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 26,
+      "hatena_count": 25,
       "is_prev_seen": true
     },
     {
@@ -266,8 +345,8 @@
       "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
       "source": "Hacker News",
       "published": "2026-12-18T20:50:26+00:00",
-      "hn_score": 47,
-      "hn_comments": 37,
+      "hn_score": 287,
+      "hn_comments": 183,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -335,7 +414,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 241
+      "hatena_count": 278
     },
     {
       "title": "cgroupはスコープであり、主体ではない: アラームがプロセス名を指して隣接プロセスを計測する場合",
@@ -386,6 +465,57 @@
       "hatena_count": 0
     },
     {
+      "title": "AnthropicがAI研究に関するセーフガードを拡大",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News",
+      "published": "2026-12-19T01:45:19+00:00",
+      "hn_score": 271,
+      "hn_comments": 232,
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "Anthropicは次期Opusモデル以降、大規模言語モデル（LLM）の事前学習に関する研究をブロックすると発表した。\n新モデルのLLM研究・開発能力の急激な向上を抑え、制御不能な知性の爆発や権威主義国家による悪用を防ぐ狙いがある。\nただし金融モデルやレコメンデーションシステムなど、LLM以外の機械学習・コーディング作業は対象外としている。",
+      "actionable_takeaway": "Anthropicの今後のモデルを利用する際は、LLMの事前学習に関する研究タスクがブロックされる点に注意する。",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "Anthropic"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "主要AI企業による安全対策方針の変更であり、AI研究コミュニティに一定の影響を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "GitHub - anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "はてなブックマーク",
+      "published": "2026-12-18T16:42:56+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Anthropicが公開した「Rattle」は、強力な正確性保証を持つRust風の依存型言語である。\nLLMがコードを大量に書く時代を見据え、形式検証を通じて安全で高品質なプログラム開発を可能にすることを目指している。\nMIR上で完全な形式的意味論を持ち、x86 Linux実行ファイルへコンパイルされる（リサーチプレビュー）。",
+      "actionable_takeaway": "LLM時代におけるコードの形式検証と正確性保証の動向としてRattleの設計思想に注目する。",
+      "github_repo": "anthropics/rattle",
+      "tags": [
+        "Rust",
+        "形式検証",
+        "Anthropic"
+      ],
+      "category": "プログラミング言語",
+      "score": 75,
+      "score_reason": "LLM時代のコードの安全性に関する先進的な実験的言語のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 123
+    },
+    {
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
       "source": "Zenn",
@@ -408,7 +538,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 26
+      "hatena_count": 97
     },
     {
       "title": "Claude Code: Anthropicがプロンプトルールの削除を推奨、その理由と移行先とは",
@@ -431,6 +561,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "source": "Zenn",
+      "published": "2026-12-18T07:34:18+00:00",
+      "body_fetched": true,
+      "reading_min": 28,
+      "source_basis": "body",
+      "summary": "Google Workspace向けの新しい製品として発表された「Gemini Agent」の機能概要と実機検証結果が解説されている。\n従来のサイドパネル等とは異なり、ユーザーが目的を指定すると複数アプリを跨いで複数工程の作業を自律実行する機能を持つ。\nバックグラウンドで処理が実行されるため、時間のかかるタスクを依頼したあとにPCを閉じても作業を進められる仕組みになっている。",
+      "actionable_takeaway": "Google Workspaceでの業務効率化を検討する際は、Gemini Agentの自律実行機能を検証してみる。",
+      "tags": [
+        "AI",
+        "Google Workspace",
+        "業務効率化"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "主要なクラウドサービスの新機能に関する実践的な検証記事であり、業務効率化に関心のあるエンジニアに有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -580,7 +734,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 65
+      "hatena_count": 89
     },
     {
       "title": "GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ",
@@ -654,7 +808,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
@@ -705,6 +859,102 @@
       "hatena_count": 0
     },
     {
+      "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+      "url": "https://anond.hatelabo.jp/20261205023035",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T13:18:03+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "個人開発者が生成AIを活用してわずか4時間でブラウザゲーム『80億分の1』を制作し公開した。\n国連やWHOの統計をもとにランダムな一生を見届ける仕様がSNSで話題となり同時接続12万人に達した。\n韓国から台湾、日本へとSNSやストリーマーの配信を通じて世界的にバズが波及した。",
+      "actionable_takeaway": "個人開発において生成AIを活用した爆速リリースと感情移入できるシンプルさがバズを生むカギとなる。",
+      "tags": [
+        "個人開発",
+        "生成AI",
+        "ブラウザゲーム"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "AIを活用した個人開発の成功事例として示唆に富むため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 252
+    },
+    {
+      "title": "2026年度 年末年始におけるセキュリティ対策について",
+      "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T14:01:23+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "IPAと内閣官房は、年末年始の長期休暇に向けたセキュリティ対策の注意喚起を公開した。\nAIを用いた不正アクセスや脆弱性情報の増加を踏まえ、迅速な対応体制の整備や連絡体制の確認を求めている。\n休暇中のインシデントに備え、リスクマネジメントの観点から適切なデータ管理や一時的なシステム停止も選択肢とする。",
+      "actionable_takeaway": "年末年始の長期休暇前に外部公開システムの脆弱性対応状況や緊急連絡体制を再確認する。",
+      "tags": [
+        "セキュリティ",
+        "IPA",
+        "インシデント"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "組織における一般的な長期休暇前のセキュリティ注意喚起のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 106
+    },
+    {
+      "title": "AIツールパネル・第4回：エディターネイティブの支援機能",
+      "url": "https://dev.to/techamit95ch/the-ai-tools-panel-4-editor-native-assistance-33p",
+      "source": "Dev.to",
+      "published": "2026-12-19T05:45:06+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "GitHub Copilotなどのインライン補完は開発を効率化しますが、コードの妥当性を見落とすリスクがあります。\n非同期処理の誤認など、AIが生成した一見もっともらしいコードによってデバッグに時間がかかるケースを解説しています。\nAIの提案に過度に依存せず、文脈や型定義を慎重に確認する重要性を説いています。",
+      "actionable_takeaway": "AIによるインライン補完を採用する際は、非同期処理や型の仕様違いを見落とさないようコードレビューを徹底する。",
+      "tags": [
+        "AI",
+        "GitHub Copilot",
+        "TypeScript"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AIコーディングツールの利用における実務的な落とし穴を分かりやすく解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "初心者のためのMicrosoft Foundry：コードを書く前の全体像マップ",
+      "url": "https://dev.to/sodhuumendsanaaoss/microsoft-foundry-for-beginners-the-map-before-the-code-2fok",
+      "source": "Dev.to",
+      "published": "2026-12-19T05:44:52+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "MicrosoftのAI関連チュートリアルで頻出する「Foundryプロジェクト」の概念と全体像を解説しています。\nAIエージェント、モデル、ツールを統合管理するプラットフォームの仕組みやリソース構造を整理しています。\n旧ポータルと新ポータルの違いや、プロンプトエージェントの作成方法について公式情報をもとに紹介しています。",
+      "actionable_takeaway": "Microsoft FoundryでAIアプリ開発を始める前に、クラシックと新ポータルの違いやリソース構造を把握する。",
+      "tags": [
+        "Microsoft",
+        "Azure",
+        "AIエージェント"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 67,
+      "score_reason": "Microsoftの新しいAI開発プラットフォームの全体像を初心者向けに整理した有益な解説のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
       "source": "Zenn",
@@ -728,7 +978,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 4
     },
     {
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
@@ -753,7 +1003,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 30
+      "hatena_count": 41
     },
     {
       "title": "プレーンSQLでライブのイーサリアムをクエリ: 1回のHTTP GETで、x402を使い1セント未満で支払い",
@@ -852,6 +1102,30 @@
       "hatena_count": 0
     },
     {
+      "title": "ClaudeおよびOpenAIのスタートアップ支援クレジット：2026年に実際に取得できるのは誰か",
+      "url": "https://dev.to/yangkai/claude-and-openai-startup-credits-who-can-actually-get-them-in-2026-3728",
+      "source": "Dev.to",
+      "published": "2026-12-19T05:44:54+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "Claudeのスタートアップ向けプログラムは現在新規受付を停止しており、OpenAIはパブリックな申請窓口を持っていません。\n両社の支援プログラムの現状を2026年11月時点の公式情報をもとに整理しています。\nパートナーVC経由のルートや、有料プランに付帯するサブスクリプションクレジットなどの代替手段を紹介しています。",
+      "actionable_takeaway": "AIモデルのコスト削減を狙う際は、終了した公式プログラムだけでなく、VC連携やサブスクリプション特典の活用を検討する。",
+      "tags": [
+        "AI",
+        "Claude",
+        "OpenAI"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "主要AIラボのスタートアップ支援プログラムの現実的な取得ルートを正確にまとめているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Swarmholler: Anna's Archiveや書籍カタログをオフラインで検索",
       "url": "https://github.com/emberian/swarmholler",
       "source": "Hacker News",
@@ -875,6 +1149,32 @@
       "analysis_status": "ok",
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Ask HN: オープンソースモデルの改善にどう貢献できるか？",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "published": "2026-12-19T03:07:18+00:00",
+      "hn_score": 116,
+      "hn_comments": 35,
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "Anthropicの事前学習制限の動きを受け、オープンモデルの改善に個人がどう貢献できるかについての議論がHacker Newsで行われている。\n事前学習に必要なリソースがない場合でも、消費者向けGPUを活用した小規模モデルのファインチューニングやポストトレーニングが提案されている。\nオープンなデータセットや手法を公開しているプロジェクトを基に、有用な挙動を追加していくアプローチが挙げられている。",
+      "actionable_takeaway": "オープンモデルに貢献する際は、消費者向けGPUを活用したポストトレーニングやファインチューニングから始める。",
+      "tags": [
+        "AI・機械学習",
+        "オープンソース",
+        "コミュニティ"
+      ],
+      "category": "AI・機械学習",
+      "score": 62,
+      "score_reason": "コミュニティにおけるオープンモデル支援の方法論に関するディスカッションであり、有益な知見が得られるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -907,8 +1207,8 @@
       "url": "https://project-elyx.github.io/ATor/",
       "source": "Hacker News",
       "published": "2026-12-18T18:06:01+00:00",
-      "hn_score": 623,
-      "hn_comments": 202,
+      "hn_score": 992,
+      "hn_comments": 293,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -926,7 +1226,7 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "置き配後の盗難、原則として宅配業者の補償対象外 国交省が指針",
@@ -949,7 +1249,81 @@
       "new_at": "2026-12-19T06:45:29.620214+09:00",
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
-      "hatena_count": 5
+      "hatena_count": 45
+    },
+    {
+      "title": "M5 Max MacBook上のLinuxでサイバーパンク2077が70fpsで動作",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News",
+      "published": "2026-12-19T01:31:44+00:00",
+      "hn_score": 128,
+      "hn_comments": 75,
+      "body_fetched": true,
+      "reading_min": 60,
+      "source_basis": "body",
+      "summary": "M5 Maxを搭載した16インチMacBook Pro上のLinux環境において、サイバーパンク2077が約70fpsで動作することが確認された。\nLinux版とmacOS版のパフォーマンス比較や、FSR 2.1とMetalFXを用いたアップスケールの挙動などが検証されている。\nMesaの改良により、シェーダーのコード削減や効率的なレンダリング処理が実現されている。",
+      "actionable_takeaway": "Appleシリコン上でのLinux実行環境やゲームパフォーマンスの最新動向を把握する。",
+      "tags": [
+        "Linux",
+        "ハードウェア",
+        "ゲーム"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 58,
+      "score_reason": "特定のハードウェアとゲームの組み合わせにおける性能検証であり、実務への直接的影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Pine Scriptのエラー報告を効果的に準備する方法",
+      "url": "https://dev.to/tomjohn7/how-to-prepare-a-useful-pine-script-error-report-4ji3",
+      "source": "Dev.to",
+      "published": "2026-12-19T05:45:13+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "有用なバグ報告を行うためには、意図した動作とエディタが識別したエラーを明確に分ける必要がある。\nコンパイルエラーや実行時エラーなど、問題の種類に応じた適切なメッセージや設定を記録することが重要である。\nコードを少しずつ削って最小限の再現例を作成し、関数の引数や値の動的性質を確認する。",
+      "actionable_takeaway": "Pine Scriptの不具合報告やAIへの質問時には、コードを最小限に削った再現例と正確なエラーメッセージを提示する。",
+      "tags": [
+        "TradingView",
+        "PineScript",
+        "デバッグ"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 58,
+      "score_reason": "特定のプラットフォームにおける限定的なデバッグ手法の解説のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "シグナル確認時にチャートのタイムゾーンが重要な理由",
+      "url": "https://dev.to/tomjohn6/why-chart-time-zones-matter-when-reviewing-signals-1124",
+      "source": "Dev.to",
+      "published": "2026-12-19T05:44:54+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "TradingViewなどのチャートでは、表示用のタイムゾーンと取引所のタイムゾーンが異なる場合があります。\nタイムゾーンの違いを考慮しないと、スクリプトの計算やシグナルの発生時刻に誤解が生じます。\n正確な検証を行うためには、チャートと取引所の両方のタイムゾーンおよびセッション定義を確認する必要があります。",
+      "actionable_takeaway": "チャート分析や売買シグナルの検証を行う際は、表示タイムゾーンと取引所タイムゾーンの差異を必ず記録する。",
+      "tags": [
+        "TradingView",
+        "チャート",
+        "タイムゾーン"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "特定のプラットフォームにおける実務的な注意点に絞られたニッチな内容のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話",
@@ -1043,22 +1417,47 @@
       "first_seen": "2026-12-19T06:45:29.620214+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "1970年代の観葉植物",
+      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+      "source": "Hacker News",
+      "published": "2026-12-16T02:56:19+00:00",
+      "hn_score": 41,
+      "hn_comments": 12,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "1970年代の室内装飾において、観葉植物が非常に多く見られた文化的背景やトレンドについて振り返る記事。\n当時の環境問題への意識の高まりやヒッピー文化の残響が、室内に大量の植物を置くスタイルに影響を与えた可能性があるとしている。\n現代のインテリアと比較して、当時の一部の家庭で見られた過剰なまでの植物の配置や管理の苦労について言及している。",
+      "tags": [
+        "ライフスタイル",
+        "インテリア",
+        "歴史"
+      ],
+      "category": "その他",
+      "score": 40,
+      "score_reason": "ITや技術に関する内容ではなく、インテリアの歴史に関する読み物であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-19T14:45:24.000187+09:00",
+      "first_seen": "2026-12-19T14:45:24.000187+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-19T06:45:29.620214+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-19T14:45:24.000187+09:00",
     "summary_lines": [
-      "GoogleのGemini HeliumやOpenAIのGPT-Live-1.2発表など、生成AIのマルチモーダル化と新モデルの展開が加速しています。",
-      "Redisや1Passwordなど主要な開発ツールやパスワード管理サービスにおけるセキュリティ侵害と脆弱性の報告が相次いでいます。",
-      "PostgreSQLのデッドロック回避手法やCockroachDBのライセンス移行など、データベース分野で重要な動きが見られます。"
+      "GoogleがHydrogenからわずか5週間で後継モデルとなるGemini Heliumを発表しAI分野の開発競争が加速しています。",
+      "Redisや1Passwordなどの主要サービスにおいてセキュリティインシデントや脆弱性への注意喚起が相次いでいます。",
+      "PostgreSQLのデッドロック回避手法やGitHub Appsの仕様変更などインフラ・バックエンド領域の実務的な知見が共有されています。"
     ],
     "focus_tags": [
       "AI",
+      "Google",
       "セキュリティ",
-      "データベース",
-      "OpenAI",
-      "インフラ"
+      "GitHub",
+      "データベース"
     ]
   }
 }
