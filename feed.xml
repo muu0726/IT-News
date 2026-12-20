@@ -5,7 +5,21 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:46:32 +0000</lastBuildDate>
+    <item>
+      <title>有理数上の楕円曲線におけるバーチ・スウィンナートン＝ダイヤー予想のランク予想</title>
+      <link>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</link>
+      <guid isPermaLink="false">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</guid>
+      <description>[Score: 85] 全ての有理数上の楕円曲線において、Mordell-Weil群のランクがL関数の1における消失位数と一致することを証明。 / これにより、ミレニアム懸賞問題の一つであるバーチ・スウィンナートン＝ダイヤー予想のランク等式が確立された。 / OpenAIがこの論文の改訂版をメインリポジトリにマージし、896ページに拡張された。 [実務示唆: 数学の歴史的難問であるBSD予想の進展に関する学術的成果として動向を把握する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 00:59:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明</title>
+      <link>https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3</link>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3</guid>
+      <description>[Score: 85] SBIネオバンキングシステムは、提供するバンキングアプリへの不正アクセスの原因がVolt MXの脆弱性だったと発表した。 / これを受けて提供先13行すべてのアプリが停止され、複数の地銀で個人情報の漏えい可能性が公表されている。 / 開発管理システムへの不正アクセスが検知され、複数のサーバー環境で被害や影響範囲の調査が進められている。 [実務示唆: 共通のアプリ基盤やプラットフォームにおける脆弱性はサプライチェーン全体に波及するため、迅速な影響確認と対策が必要である。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 19 Dec 2026 15:23:00 +0000</pubDate>
+    </item>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
@@ -35,11 +49,25 @@
       <pubDate>Sat, 19 Dec 2026 08:10:44 +0000</pubDate>
     </item>
     <item>
+      <title>ChatGPTにおけるインテリジェントUIの構築方法</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui/</link>
+      <guid isPermaLink="false">https://openai.com/index/how-we-built-intelligent-ui/</guid>
+      <description>[Score: 82] ChatGPTがテキストを超えて動的なUIやダイアグラムを描画できるIntelligent UIを開発しました。 / サーバー側のコンパイラ、クライアントのランタイム、プラットフォーム固有のレンダラーを組み込んでいます。 / これはチャットのスピードやネイティブな操作感を維持しつつ表現力を大幅に高める更新です。 [実務示唆: AI対話インターフェースに動的なUIを組み込む際のアーキテクチャ設計上の参考にできる。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 19 Dec 2026 03:25:14 +0000</pubDate>
+    </item>
+    <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
       <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
       <description>[Score: 78] Railwayが無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 / Railway CDN経由で帯域幅やリクエスト数に関係なく無料でWebサイトを公開でき、主要なフレームワークにも対応しています。 / 独自開発のRustとWebAssemblyによるCDNを採用し、DDoS対策やポスト量子暗号対応TLSをデフォルトで提供します。 [実務示唆: 静的サイトのホスティングにRailwayを活用し、将来的にAPIやデータベースへとシームレスに拡張する。] (Source: Publickey)</description>
       <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: ESP-DECT、5ドルのESP32-S3を使ったDECT基地局（DECTチップ不要）</title>
+      <link>https://github.com/gianklug/esp-dect</link>
+      <guid isPermaLink="false">https://github.com/gianklug/esp-dect</guid>
+      <description>[Score: 78] 専用のDECTチップや無線を使わず、ESP32-S3のWi-Fi無線をソフトウェア無線として動かしてDECT帯域にチューニングする実験的プロジェクト。 / 一般的なコードレス電話（GAPハンドセット）を登録して実際の通話が可能で、PC上のブリッジでSIP等にルーティングできる。 / コードの大部分はLLMコーディングエージェントによって作成されており、ライセンスや規制上の注意点が存在する。 [実務示唆: ESP32-S3のソフトウェア無線機能を活用した実験的ハードウェアハックの構成を確認する。] [GitHub: gianklug/esp-dect] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 02:43:03 +0000</pubDate>
     </item>
     <item>
       <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
@@ -84,6 +112,27 @@
       <pubDate>Sat, 19 Dec 2026 21:44:03 +0000</pubDate>
     </item>
     <item>
+      <title>AMDのVenice SoC：データ運河の航海</title>
+      <link>https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</link>
+      <guid isPermaLink="false">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</guid>
+      <description>[Score: 75] AMDのZen 6およびZen 6cコアを用いたVenice SoCの内部構造とメモリ帯域幅についての解説。 / 16チャンネルのMRDIMM-12800を搭載し、ソケットあたり約1,638 GB/sの理論帯域幅を実現している。 / 従来の単一IOダイから2つのIOダイ構成へ変更され、CCDとIOダイ間のリンク数や帯域が強化されている。 [実務示唆: 次世代サーバー向けプロセッサのアーキテクチャ設計やメモリ帯域の進化をハードウェア選定の参考にする。] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 03:36:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIで作ったアプリを本番環境へ移行する：デプロイ当日チェックリスト</title>
+      <link>https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n</link>
+      <guid isPermaLink="false">https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n</guid>
+      <description>[Score: 75]  LovableやCursorなどのAIツールで作成したアプリを本番環境へデプロイする際のチェックリストを解説しています。 / ローカルで動作するコードを本番の安全な状態にするために、環境変数や機密情報の露出を防ぐ重要性を述べています。 / 不十分なヘルスチェックやマイグレーションの管理ミスなど、AI生成アプリ特有の罠への対策を含んでいます。 [実務示唆: AI生成コードを本番公開する前に、シークレット管理やヘルスチェックのエンドポイントを入念に検証すること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 20 Dec 2026 05:41:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>パート13：コンテンツエンリッチャー：検索か、それともツール呼び出しか？</title>
+      <link>https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3</link>
+      <guid isPermaLink="false">https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3</guid>
+      <description>[Score: 74] メッセージに不足しているデータを補う「コンテンツエンリッチャー」のパターンについて解説しています。 / エージェントが外部からデータを取得する方法として、ドキュメントの検索とシステムへのツール呼び出しの2つを比較しています。 / ポリシーやマニュアルなどのドキュメント知識は検索で、リアルタイムのステータスなどはツール呼び出しで対応します。 [実務示唆: AIエージェント開発において、ドキュメント検索とツール呼び出しを要件に応じて適切に使い分けること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 20 Dec 2026 05:41:14 +0000</pubDate>
+    </item>
+    <item>
       <title>MIT + NO CLAUDE ライセンス (MITNC-1.0)</title>
       <link>https://github.com/the-shop/mitnc</link>
       <guid isPermaLink="false">https://github.com/the-shop/mitnc</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="false">https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 72] AIの活用により個人の作業効率が大幅に向上した一方で、チーム全体の生産性への影響について考察している。 / AIで生成された長大な文章や情報を整理する負担を受信者側に押し付けていないかという問題提起を行っている。 / Producer-Consumerモデルに例え、情報の生成量が処理能力を上回るとチーム全体に負荷がかかると指摘する。 [実務示唆: AIによる効率化で作成した情報は、受け手が迷わないよう事前に適切に取捨選択して共有するべきである。] (Source: Qiita)</description>
       <pubDate>Fri, 18 Dec 2026 22:06:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-      <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
-      <description>[Score: 70] RISC-Vの命令セットアーキテクチャがISO/IEC 26791シリーズとして正式に国際標準化された。 / この承認により、政府調達や長寿命システムでの採用が促進される。 / RISC-Vはオープンで無料、電力効率の高いプロセッサ設計が可能である。 [実務示唆: RISC-Vを採用する企業は、ISO標準化によりベンダーロックインリスクが低減され、政府調達や長寿命システムへの導入が容易になる。] (Source: Publickey)</description>
-      <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
-      <description>[Score: 70] GitHub Copilotのエヴァル（evals）機能を使用して、繰り返し行うタスクを処理するスキルの品質を検証・改善する方法を解説しています。 / 期待される結果を定義し、エヴァルを実行して修正点を見つけ、異なるモデル間でのパフォーマンスを比較する手順をステップバイステップで学べます。 / チャットや「GitHub Copilot Evals Canvas」を利用して、エヴァルの作成から結果の確認までを効率的に行うことができます。 [実務示唆: GitHub Copilot Evalsを活用して日常的なタスク自動化スキルの精度を検証・改善してみましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unityでニューラルシェーディングを実装してみた</title>
-      <link>https://zenn.dev/romgameclient/articles/f5058db7c280d6</link>
-      <guid isPermaLink="false">https://zenn.dev/romgameclient/articles/f5058db7c280d6</guid>
-      <description>[Score: 70] Unity 6.7の実験的機能であるNeural Texture Compressionに着想を得た実装記事です。 / Pythonで画像をニューラルネットワークに学習させてJSONに保存し、Unityのシェーダーで復元しています。 / 公式パッケージを使わず通常のHLSLを用いてニューラルシェーディングの仕組みを検証しています。 [実務示唆: UnityのHLSLとPythonを組み合わせてニューラルシェーディングの基本動作を自作して検証してみましょう。] (Source: Zenn)</description>
-      <pubDate>Sat, 19 Dec 2026 02:27:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
-      <link>https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] 個人のサブスクリプションで契約しているClaudeの使い切れないトークンを有効活用する仕組みの構築について述べている。 / PCを常時起動させ、Remote ControlやDiscord、タイマーを組み合わせて自動でClaude Codeを動かす環境を作っている。 / 生活や学びを支えるリポジトリの管理やブラウザ拡張機能の開発などをAIに自律的に進めさせている。 [実務示唆: 自宅サーバーと自動化ツールを組み合わせることで、使われないAIのトークンを自動で消費させ開発に役立てることができる。] (Source: Qiita)</description>
-      <pubDate>Fri, 18 Dec 2026 08:14:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>PostgreSQLでデータレイク！？2026年現在の状況を確認する</title>
-      <link>https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</link>
-      <guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</guid>
-      <description>[Score: 70] 大規模データや多様なデータ型に対応してきたPostgreSQLを活用し、HTAPシステムを構築する連載記事の導入。 / クラウドのオブジェクトストレージを利用することで、PostgreSQLが無限のキャパシティを獲得できる現状を解説している。 / ComputeとStorageの分離や、データの鮮度に応じたディスクの使い分けなどクラウドデータベースのアーキテクチャに触れている。 [実務示唆: クラウドのオブジェクトストレージを活用したPostgreSQLによるHTAP構築手法を確認する。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 19 Dec 2026 01:02:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>シマウマってバーコードリーダーで読み取れるのでは...?</title>
-      <link>https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] シマウマの画像を使ってバーコードリーダーを試したが、全て失敗した。 / COCOデータセットから4,639頭のシマウマを切り抜き、zxing-cppで回転させて読み取った。 / 結果はヒット0件で、バーコードの仕様と縞模様の違いが原因と推測された。 [実務示唆: 画像認識やバーコード検出のアルゴリズムは、対象物の構造に依存するため、実際の用途に合わせたデータセットで検証する必要がある。] (Source: Qiita)</description>
-      <pubDate>Thu, 17 Dec 2026 07:26:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ</title>
-      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
-      <description>[Score: 68] GitHub Copilot Dayで寄せられた質問をもとに、Copilot Fusionのモデル選択メカニズムが解説された。 / タスクの要件に応じて最適なモデルを動的にルーティングし、可用性やコストを考慮して処理を行う。 / VS CodeやJetBrainsなどの各種IDEやCLI、モバイル環境から利用可能となっている。 [実務示唆: GitHub Copilot Fusionを活用する際は、モデル選択やコスト管理の仕組みを把握し開発ワークフローに組み込むとよい。] [GitHub: ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

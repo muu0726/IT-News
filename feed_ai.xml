@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:46:32 +0000</lastBuildDate>
     <item>
       <title>「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開</title>
       <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
       <guid isPermaLink="false">https://exawizards.com/column/ai-trend/news-12-19-2026/</guid>
       <description>[Score: 82] 米AI開発大手のAnthropicがAIによるプログラミングを前提とした新言語「Rattle」を公開した。 / 仕様を満たすことを数学的に証明する形式検証の技術を組み合わせ、予備実験では既存ソフトの1.5倍の速度を記録した。 / AIがコードを大量生成する時代において、人間の主な仕事は意図通りに仕様を定義することになると予測されている。 [実務示唆: AIエージェントによるコード生成の効率化を見据え、厳密な仕様定義と形式検証技術の動向に注目する。] (Source: はてなブックマーク)</description>
       <pubDate>Sat, 19 Dec 2026 08:10:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChatGPTにおけるインテリジェントUIの構築方法</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui/</link>
+      <guid isPermaLink="false">https://openai.com/index/how-we-built-intelligent-ui/</guid>
+      <description>[Score: 82] ChatGPTがテキストを超えて動的なUIやダイアグラムを描画できるIntelligent UIを開発しました。 / サーバー側のコンパイラ、クライアントのランタイム、プラットフォーム固有のレンダラーを組み込んでいます。 / これはチャットのスピードやネイティブな操作感を維持しつつ表現力を大幅に高める更新です。 [実務示唆: AI対話インターフェースに動的なUIを組み込む際のアーキテクチャ設計上の参考にできる。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 19 Dec 2026 03:25:14 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法</title>
@@ -33,6 +40,27 @@
       <guid isPermaLink="false">https://dev.to/dm_maslennikov/only-3-of-my-coding-agents-75-standing-rules-tell-them-how-to-work-3oni</guid>
       <description>[Score: 75] マイクロソフトのFreehand論文では、エージェントのハーネス設計において過剰な事前定義を避けることの重要性が指摘されている。 / 主流のハーネスは多くのプロンプトやツールを強制するが、フロンティアモデルにとっては制約や足かせとなる。 / Freehandはシェル、メモリ、メータのみをモデルに提供し、標準的なハーネスに対して優れた結果とコスト効率を示した。 [実務示唆: フロンティアモデルを使用する際は過剰な事前定義を避け、エージェントに自律的な判断の余地を残す設計を検討する。] (Source: Dev.to)</description>
       <pubDate>Sat, 19 Dec 2026 21:44:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>パート13：コンテンツエンリッチャー：検索か、それともツール呼び出しか？</title>
+      <link>https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3</link>
+      <guid isPermaLink="false">https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3</guid>
+      <description>[Score: 74] メッセージに不足しているデータを補う「コンテンツエンリッチャー」のパターンについて解説しています。 / エージェントが外部からデータを取得する方法として、ドキュメントの検索とシステムへのツール呼び出しの2つを比較しています。 / ポリシーやマニュアルなどのドキュメント知識は検索で、リアルタイムのステータスなどはツール呼び出しで対応します。 [実務示唆: AIエージェント開発において、ドキュメント検索とツール呼び出しを要件に応じて適切に使い分けること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 20 Dec 2026 05:41:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>RTX 3060 12GBでSync-Strataを実測：Qwen4が4倍速の約100トークン/秒、125Bも約40</title>
+      <link>https://zenn.dev/bpf/articles/c226ce9dea6851</link>
+      <guid isPermaLink="false">https://zenn.dev/bpf/articles/c226ce9dea6851</guid>
+      <description>[Score: 72] 大規模MoEモデルを家庭用PCで動かすための個人開発アプリ「Sync-Strata」のパフォーマンス実測記事。 / RTX 3060 12GB環境において、量子化とエンジンの最適化によりQwen4モデルが従来の約4倍の速度で動作することを確認している。 / モデルのライセンス条件やKLダイバージェンス、長文コンテキスト処理時の挙動についても検証されている。 [実務示唆: 家庭用GPU環境で大規模MoEモデルを効率的に動かすための独自エンジンと量子化手法のパフォーマンスを把握する。] (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 13:37:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）</title>
+      <link>https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1</link>
+      <guid isPermaLink="false">https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1</guid>
+      <description>[Score: 72] ロボット未経験の機械学習エンジニアがClaude Codeを活用し、協働ロボットUR5eで車載コネクタの嵌合に挑んだ体験記。 / 力覚センサーの値を頼りに、コネクタの探索から完全嵌合までのプロセスを3日間で構築した。 / 実機のロボット制御の知識がない状態からLLMエージェントを相棒にして試行錯誤した過程を描く。 [実務示唆: ロボット制御の専門知識がなくとも、Claude Codeのような高度なLLMエージェントを活用することでハードウェア制御に挑戦できる。] (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 08:19:55 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
@@ -70,18 +98,18 @@
       <pubDate>Fri, 18 Dec 2026 16:02:33 +0000</pubDate>
     </item>
     <item>
-      <title>イスラエルで5,000件以上の判例に基づき小額訴訟AIシステムを構築した話</title>
-      <link>https://dev.to/adi_shetrit/yk-bnyty-mrkt-ai-ltbyvt-qtnvt-byshrl-l-bsys-5000-psqy-dyn-57p0</link>
-      <guid isPermaLink="false">https://dev.to/adi_shetrit/yk-bnyty-mrkt-ai-ltbyvt-qtnvt-byshrl-l-bsys-5000-psqy-dyn-57p0</guid>
-      <description>[Score: 65] 単独開発者としてイスラエルの小額訴訟向けリーガルテックシステム「 לגאליס (tviya.pro) 」を構築した事例。 / 航空券のキャンセルや公共交通機関などのトラブルに対し、AIを活用して法的な不備のない訴状や通知書を作成する。 / 法的文書においてモデルのハルシネーションを防ぐため、複数のレイヤーを組み合わせて精度向上に取り組んでいる。 [実務示唆: 法的な正確性が求められるドメインでLLMを活用する際は、ハルシネーションを防ぐ複数層の検証アーキテクチャを実装する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 19 Dec 2026 21:44:29 +0000</pubDate>
+      <title>最安・最速の検閲解除済み DeepSeek v4.1 1214 Flash – 812トークン/秒</title>
+      <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
+      <guid isPermaLink="false">https://compute.cheap/models/deepseek-v4-1-flash</guid>
+      <description>[Score: 68] DeepSeekベースの検閲解除済みモデル「DeepSeek v4.1 1214 Flash」の価格と性能に関するデータ。 / 95.2%のキャッシュ済み入力を活用することで、実質的なコストが大幅に抑えられる仕組みを解説。 / 100万トークンのコンテキストに対応し、主要プロバイダの料金や構成比率が示されている。 [実務示唆: 高頻度でキャッシュを活用するワークロードにおいて、プロバイダごとの実質コストを比較検討する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropicは科学的自由に対する最大の脅威の一つになりつつある</title>
-      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-      <guid isPermaLink="false">https://twitter.com/mark_k/status/2134189805395120497</guid>
-      <description>[Score: 48] Anthropic社が科学的自由に対して深刻な脅威となっているという懸念を示す意見記事です。 / 具体的な技術的詳細や本文の記載はありません。 / タイトルの示すトピックに関する議論提起となっています。 (Source: Hacker News)</description>
-      <pubDate>Sat, 19 Dec 2026 14:06:24 +0000</pubDate>
+      <title>What Comes After Agentic Coding</title>
+      <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
+      <guid isPermaLink="false">https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</guid>
+      <description>[Score: 68] Agentic Coding（AI駆動開発）の次に見据えるべき開発のあり方について論じたスライド資料。 / 個人で早く進むことと、チームで遠くまで進むことに関するアフリカの諺の引用などを交えて解説している。 / AI駆動開発の試行から実践への移行期におけるチーム開発の課題に焦点を当てている。 [実務示唆: AI駆動開発を個人レベルの効率化からチーム全体での協調開発へとスケールさせる視点を持つことが重要である。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 18 Dec 2026 12:42:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

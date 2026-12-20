@@ -1,11 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T06:45:23.165328+09:00",
-  "total_count": 38,
-  "success_count": 38,
+  "generated_at": "2026-12-20T14:45:38.388778+09:00",
+  "total_count": 56,
+  "success_count": 56,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
+    {
+      "title": "有理数上の楕円曲線におけるバーチ・スウィンナートン＝ダイヤー予想のランク予想",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News",
+      "published": "2026-12-20T00:59:15+00:00",
+      "hn_score": 173,
+      "hn_comments": 140,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "全ての有理数上の楕円曲線において、Mordell-Weil群のランクがL関数の1における消失位数と一致することを証明。\nこれにより、ミレニアム懸賞問題の一つであるバーチ・スウィンナートン＝ダイヤー予想のランク等式が確立された。\nOpenAIがこの論文の改訂版をメインリポジトリにマージし、896ページに拡張された。",
+      "actionable_takeaway": "数学の歴史的難問であるBSD予想の進展に関する学術的成果として動向を把握する。",
+      "tags": [
+        "数学",
+        "楕円曲線",
+        "ミレニアム懸賞問題"
+      ],
+      "category": "その他",
+      "score": 85,
+      "score_reason": "数学界の歴史的難問の解決に関する重大な発表であり、学術および業界全体に大きなインパクトを与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明",
+      "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T15:23:00+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "SBIネオバンキングシステムは、提供するバンキングアプリへの不正アクセスの原因がVolt MXの脆弱性だったと発表した。\nこれを受けて提供先13行すべてのアプリが停止され、複数の地銀で個人情報の漏えい可能性が公表されている。\n開発管理システムへの不正アクセスが検知され、複数のサーバー環境で被害や影響範囲の調査が進められている。",
+      "actionable_takeaway": "共通のアプリ基盤やプラットフォームにおける脆弱性はサプライチェーン全体に波及するため、迅速な影響確認と対策が必要である。",
+      "tags": [
+        "セキュリティ",
+        "脆弱性",
+        "金融"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "金融機関のアプリ全停止や情報漏えいにつながった重大なセキュリティインシデントニュース。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 103
+    },
     {
       "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
       "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
@@ -28,7 +78,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 104,
+      "hatena_count": 107,
       "is_prev_seen": true
     },
     {
@@ -80,7 +130,7 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 110
+      "hatena_count": 218
     },
     {
       "title": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開",
@@ -104,7 +154,31 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 200
+      "hatena_count": 256
+    },
+    {
+      "title": "ChatGPTにおけるインテリジェントUIの構築方法",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T03:25:14+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "ChatGPTがテキストを超えて動的なUIやダイアグラムを描画できるIntelligent UIを開発しました。\nサーバー側のコンパイラ、クライアントのランタイム、プラットフォーム固有のレンダラーを組み込んでいます。\nこれはチャットのスピードやネイティブな操作感を維持しつつ表現力を大幅に高める更新です。",
+      "actionable_takeaway": "AI対話インターフェースに動的なUIを組み込む際のアーキテクチャ設計上の参考にできる。",
+      "tags": [
+        "ChatGPT",
+        "UI",
+        "OpenAI"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "ChatGPTの応答システムにおける大規模なアップデートと仕組みを解説しており、実務や技術トレンドに直接影響するため高得点。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 49
     },
     {
       "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
@@ -128,8 +202,35 @@
       "new_at": "2026-12-18T06:45:21.354542+09:00",
       "first_seen": "2026-12-18T06:45:21.354542+09:00",
       "is_hot": false,
-      "hatena_count": 26,
+      "hatena_count": 27,
       "is_prev_seen": true
+    },
+    {
+      "title": "Show HN: ESP-DECT、5ドルのESP32-S3を使ったDECT基地局（DECTチップ不要）",
+      "url": "https://github.com/gianklug/esp-dect",
+      "source": "Hacker News",
+      "published": "2026-12-20T02:43:03+00:00",
+      "hn_score": 35,
+      "hn_comments": 2,
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "専用のDECTチップや無線を使わず、ESP32-S3のWi-Fi無線をソフトウェア無線として動かしてDECT帯域にチューニングする実験的プロジェクト。\n一般的なコードレス電話（GAPハンドセット）を登録して実際の通話が可能で、PC上のブリッジでSIP等にルーティングできる。\nコードの大部分はLLMコーディングエージェントによって作成されており、ライセンスや規制上の注意点が存在する。",
+      "actionable_takeaway": "ESP32-S3のソフトウェア無線機能を活用した実験的ハードウェアハックの構成を確認する。",
+      "github_repo": "gianklug/esp-dect",
+      "tags": [
+        "ESP32",
+        "SDR",
+        "IoT"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 78,
+      "score_reason": "安価なマイコンを用いたユニークなソフトウェア無線の実践例であり、Maker層やIoTエンジニアにとって非常に興味深い内容のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
@@ -153,7 +254,7 @@
       "new_at": "2026-12-17T06:54:25.496594+09:00",
       "first_seen": "2026-12-17T06:54:25.496594+09:00",
       "is_hot": false,
-      "hatena_count": 14,
+      "hatena_count": 15,
       "is_prev_seen": true,
       "topic_group": 1,
       "topic_size": 2
@@ -255,7 +356,7 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 208
+      "hatena_count": 225
     },
     {
       "title": "AIコーディングエージェントの立ち回りルールに関する分析",
@@ -278,6 +379,80 @@
       "analysis_status": "ok",
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AMDのVenice SoC：データ運河の航海",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "source": "Hacker News",
+      "published": "2026-12-20T03:36:13+00:00",
+      "hn_score": 28,
+      "hn_comments": 0,
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "AMDのZen 6およびZen 6cコアを用いたVenice SoCの内部構造とメモリ帯域幅についての解説。\n16チャンネルのMRDIMM-12800を搭載し、ソケットあたり約1,638 GB/sの理論帯域幅を実現している。\n従来の単一IOダイから2つのIOダイ構成へ変更され、CCDとIOダイ間のリンク数や帯域が強化されている。",
+      "actionable_takeaway": "次世代サーバー向けプロセッサのアーキテクチャ設計やメモリ帯域の進化をハードウェア選定の参考にする。",
+      "tags": [
+        "AMD",
+        "SoC",
+        "ハードウェア"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 75,
+      "score_reason": "次世代サーバープロセッサの詳細なアーキテクチャ分析であり、インフラエンジニアにとって価値が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIで作ったアプリを本番環境へ移行する：デプロイ当日チェックリスト",
+      "url": "https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n",
+      "source": "Dev.to",
+      "published": "2026-12-20T05:41:22+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": " LovableやCursorなどのAIツールで作成したアプリを本番環境へデプロイする際のチェックリストを解説しています。\nローカルで動作するコードを本番の安全な状態にするために、環境変数や機密情報の露出を防ぐ重要性を述べています。\n不十分なヘルスチェックやマイグレーションの管理ミスなど、AI生成アプリ特有の罠への対策を含んでいます。",
+      "actionable_takeaway": "AI生成コードを本番公開する前に、シークレット管理やヘルスチェックのエンドポイントを入念に検証すること。",
+      "tags": [
+        "デプロイ",
+        "セキュリティ",
+        "AI"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "AI開発ツールの普及に伴う実用的なトラブルシューティングとデプロイの注意点をまとめており有益。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "パート13：コンテンツエンリッチャー：検索か、それともツール呼び出しか？",
+      "url": "https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3",
+      "source": "Dev.to",
+      "published": "2026-12-20T05:41:14+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "メッセージに不足しているデータを補う「コンテンツエンリッチャー」のパターンについて解説しています。\nエージェントが外部からデータを取得する方法として、ドキュメントの検索とシステムへのツール呼び出しの2つを比較しています。\nポリシーやマニュアルなどのドキュメント知識は検索で、リアルタイムのステータスなどはツール呼び出しで対応します。",
+      "actionable_takeaway": "AIエージェント開発において、ドキュメント検索とツール呼び出しを要件に応じて適切に使い分けること。",
+      "tags": [
+        "AIエージェント",
+        "Anthropic",
+        "アーキテクチャ"
+      ],
+      "category": "AI・機械学習",
+      "score": 74,
+      "score_reason": "AIエージェントのデータ取得パターンに関する実践的な設計思想を整理した良質な技術解説記事。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -306,7 +481,7 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
@@ -333,6 +508,54 @@
       "hatena_count": 0
     },
     {
+      "title": "RTX 3060 12GBでSync-Strataを実測：Qwen4が4倍速の約100トークン/秒、125Bも約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "source": "Zenn",
+      "published": "2026-12-19T13:37:16+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "大規模MoEモデルを家庭用PCで動かすための個人開発アプリ「Sync-Strata」のパフォーマンス実測記事。\nRTX 3060 12GB環境において、量子化とエンジンの最適化によりQwen4モデルが従来の約4倍の速度で動作することを確認している。\nモデルのライセンス条件やKLダイバージェンス、長文コンテキスト処理時の挙動についても検証されている。",
+      "actionable_takeaway": "家庭用GPU環境で大規模MoEモデルを効率的に動かすための独自エンジンと量子化手法のパフォーマンスを把握する。",
+      "tags": [
+        "LLM",
+        "MoE",
+        "量子化"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "一般家庭のGPU環境でのLLM推速化に関する実践的な検証データであり、実務的な参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
+      "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
+      "source": "Zenn",
+      "published": "2026-12-19T08:19:55+00:00",
+      "body_fetched": true,
+      "reading_min": 15,
+      "source_basis": "body",
+      "summary": "ロボット未経験の機械学習エンジニアがClaude Codeを活用し、協働ロボットUR5eで車載コネクタの嵌合に挑んだ体験記。\n力覚センサーの値を頼りに、コネクタの探索から完全嵌合までのプロセスを3日間で構築した。\n実機のロボット制御の知識がない状態からLLMエージェントを相棒にして試行錯誤した過程を描く。",
+      "actionable_takeaway": "ロボット制御の専門知識がなくとも、Claude Codeのような高度なLLMエージェントを活用することでハードウェア制御に挑戦できる。",
+      "tags": [
+        "AI",
+        "ロボティクス",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "LLMエージェントを活用したロボット制御という興味深い挑戦を描いた技術体験記。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
       "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
       "source": "Publickey",
@@ -354,7 +577,7 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 16,
+      "hatena_count": 18,
       "is_prev_seen": true
     },
     {
@@ -453,7 +676,31 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 7
+      "hatena_count": 64
+    },
+    {
+      "title": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている",
+      "url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T17:57:59+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "情報の非対称性による知識の価値がAIによって均質化され、現場での経験や人間関係の重要性が増していると指摘する。\nその結果、その場に即座に対応する即時性が求められ、夜型生活やリモートワークが不利になりつつあると考察する。\nプログラマの領域でも、既存実装の知識よりも根本的なコンピュータサイエンスやAIとの協調が重視される変化が起きている。",
+      "actionable_takeaway": "AIによる知識の均質化が進む中、現場での即時性や対面でのコミュニケーション、根本的な思考力の価値が高まっている。",
+      "tags": [
+        "AI",
+        "働き方",
+        "キャリア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 70,
+      "score_reason": "AI普及に伴うエンジニアの価値や働き方の変化について鋭い洞察を提供している。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 149
     },
     {
       "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
@@ -511,8 +758,8 @@
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
       "published": "2026-12-19T18:29:30+00:00",
-      "hn_score": 672,
-      "hn_comments": 245,
+      "hn_score": 1287,
+      "hn_comments": 413,
       "body_fetched": true,
       "reading_min": 60,
       "source_basis": "body",
@@ -605,7 +852,7 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 46
+      "hatena_count": 66
     },
     {
       "title": "画面上に数百万のオブジェクトを表示するUnityゲームの計画方法",
@@ -632,6 +879,80 @@
       "hatena_count": 0
     },
     {
+      "title": "最安・最速の検閲解除済み DeepSeek v4.1 1214 Flash – 812トークン/秒",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "Hacker News",
+      "published": "2026-12-20T02:44:21+00:00",
+      "hn_score": 158,
+      "hn_comments": 66,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "DeepSeekベースの検閲解除済みモデル「DeepSeek v4.1 1214 Flash」の価格と性能に関するデータ。\n95.2%のキャッシュ済み入力を活用することで、実質的なコストが大幅に抑えられる仕組みを解説。\n100万トークンのコンテキストに対応し、主要プロバイダの料金や構成比率が示されている。",
+      "actionable_takeaway": "高頻度でキャッシュを活用するワークロードにおいて、プロバイダごとの実質コストを比較検討する。",
+      "tags": [
+        "DeepSeek",
+        "LLM",
+        "AIコスト"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "最新モデルのコスト効率と実測値に関する有用な情報であるが、範囲が特定モデルに限定されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "What Comes After Agentic Coding",
+      "url": "https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono",
+      "source": "はてなブックマーク",
+      "published": "2026-12-18T12:42:27+00:00",
+      "body_fetched": true,
+      "reading_min": 28,
+      "source_basis": "body",
+      "summary": "Agentic Coding（AI駆動開発）の次に見据えるべき開発のあり方について論じたスライド資料。\n個人で早く進むことと、チームで遠くまで進むことに関するアフリカの諺の引用などを交えて解説している。\nAI駆動開発の試行から実践への移行期におけるチーム開発の課題に焦点を当てている。",
+      "actionable_takeaway": "AI駆動開発を個人レベルの効率化からチーム全体での協調開発へとスケールさせる視点を持つことが重要である。",
+      "tags": [
+        "AI駆動開発",
+        "ソフトウェアエンジニアリング",
+        "開発手法"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AI駆動開発の次のステップやチーム開発について考えさせられる技術系プレゼン資料。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 41
+    },
+    {
+      "title": "バックエンド不要のIRSスケジュール1-A税金計算機とNext.js静的エクスポートによるNHTSA VINチェッカーの構築",
+      "url": "https://dev.to/aa_dd_404c31620627b3af89c/building-a-zero-backend-irs-schedule-1-a-tax-calculator-live-nhtsa-vin-assembly-checker-with-49jg",
+      "source": "Dev.to",
+      "published": "2026-12-20T05:42:00+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "2025-2028年の連邦税額控除に対応した税金計算機をバックエンドなしのNext.js静的エクスポートで構築しました。\nCloudflare Pagesでホストし、APIキー不要のNHTSA vPICエンドポイントを利用しています。\n製造プラントの違いによる控除適用の判定など、実際の開発における興味深い詳細が紹介されています。",
+      "actionable_takeaway": "サーバーレスやAPIキー不要の構成でパブリックAPIを活用する静的Webアプリの設計に応用できる。",
+      "tags": [
+        "Next.js",
+        "Cloudflare Pages",
+        "React"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "実用的な静的Webアプリの構築事例と具体的なAPI利用ノウハウがまとまった標準的な良記事。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Ceph から学ぶストレージ入門",
       "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
       "source": "Zenn",
@@ -653,15 +974,15 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 3
     },
     {
       "title": "全盲のエンジニアにとってコードがどのように「見える」のか",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "source": "Hacker News",
       "published": "2026-12-19T14:10:05+00:00",
-      "hn_score": 48,
-      "hn_comments": 7,
+      "hn_score": 288,
+      "hn_comments": 38,
       "body_fetched": true,
       "reading_min": 7,
       "source_basis": "body",
@@ -756,6 +1077,30 @@
       "hatena_count": 0
     },
     {
+      "title": "「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド",
+      "url": "https://note.com/fresh_kiwi2408/n/nb4332c4e27f4",
+      "source": "はてなブックマーク",
+      "published": "2026-12-19T18:32:53+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "絵を描かせる前の段取りや仕組みを工夫し、AI特有の見た目を脱却して本格的な漫画を制作する手法を紹介する。\nWindows版Codexと会話するだけで、初心者でも長編の読み切りやSNS向け漫画を生成できる。\n4つの絵柄テンプレートを用意し、ページ数や構成に合わせた柔軟な漫画制作が可能となっている。",
+      "actionable_takeaway": "事前の段取りやプロンプト設計を工夫することで、生成AI特有の作風を脱却したクオリティの高い漫画制作が可能になる。",
+      "tags": [
+        "ChatGPT",
+        "生成AI",
+        "コンテンツ制作"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "生成AIを活用した創作活動の具体的なアプローチを示す有益な記事。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 261
+    },
+    {
       "title": "AI時代の開発に「自分」はいるのか",
       "url": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -780,6 +1125,54 @@
       "hatena_count": 0
     },
     {
+      "title": "複数プロジェクトを並行で回すときに意識していたこと",
+      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+      "source": "Zenn",
+      "published": "2026-12-19T11:41:33+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "約1年間携わったESG関連プロダクトの終盤で、複数プロジェクトを並行開発した経験を振り返る。\nClaudeなどのAIエージェントの並列活用と、自分の脳の空き容量に応じたタスク調整の重要性を説く。\nSprint開始前に仕様を固めて合意する運用を取り入れ、実装に集中できる環境を作った。",
+      "actionable_takeaway": "AIへの並列指示と自分の思考負荷のバランスを取り、次スプリントの仕様を事前に固めておくことで並行開発を効率化する。",
+      "tags": [
+        "生産性",
+        "スクラム",
+        "生成AI"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 62,
+      "score_reason": "個人の開発体験やプロジェクトマネジメントの工夫に関する実践的な良記事。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "GeminiとBFBTcode MCPを用いた、14の検証済みクリック可能しおり付きの4つの承認PDFの結合",
+      "url": "https://dev.to/dongfutong/merging-4-acceptance-pdfs-with-14-verified-clickable-bookmarks-in-216s-via-gemini-and-bfbtcode-mcp-3p85",
+      "source": "Dev.to",
+      "published": "2026-12-20T05:41:49+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "プロジェクトのサインオフ前に複数のPDF文書を1つのハンドオーバーアーカイブに統合する検証事例です。\nGeminiなどのLLMとローカルデスクトップワークフローを接続し、しおりや見出し付きのPDFを高速に生成します。\n大規模な検証スイートを通じて効率的なドキュメント統合処理を実現しています。",
+      "actionable_takeaway": "LLMとMCPを組み合わせたローカル文書処理の自動化ワークフローのベンチマークとして活用できる。",
+      "tags": [
+        "Gemini",
+        "MCP",
+        "PDF"
+      ],
+      "category": "AI・機械学習",
+      "score": 62,
+      "score_reason": "特定のツールチェーンを活用した限定的なベンチマーク報告であり、一般のエンジニアへの汎用性はやや限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
       "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
       "source": "Publickey",
@@ -800,8 +1193,32 @@
       "new_at": "2026-12-16T00:40:03.092915+09:00",
       "first_seen": "2026-12-16T00:40:03.092915+09:00",
       "is_hot": false,
-      "hatena_count": 3,
+      "hatena_count": 4,
       "is_prev_seen": true
+    },
+    {
+      "title": "ビジネスソフトウェアが負債になる前に問うべき質問",
+      "url": "https://dev.to/foundry5/questions-to-ask-before-your-business-software-becomes-a-liability-50ea",
+      "source": "Dev.to",
+      "published": "2026-12-20T05:41:34+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "ビジネスシステムは突然の失敗ではなく、ワークアラウンドの積み重ねによって静かに劣化していきます。\n成長や顧客増加に伴い、所有権の曖昧さやシステムの硬直化がチーム全体の足かせになります。\n健全な置き換えや移行、統合管理、適切なドキュメント化によってこの負債を防ぐ方法を解説しています。",
+      "actionable_takeaway": "成長企業のソフトウェアシステムにおける技術的負債や運用上のリスクを定期的に見直す基準にできる。",
+      "tags": [
+        "ビジネス",
+        "アーキテクチャ",
+        "ソフトウェア開発"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 60,
+      "score_reason": "組織やシステム運用の一般的な課題を扱った啓発的な記事であり、技術的新規性は低い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "コンピュータチップを織り上げる素晴らしいナバホ族の織物",
@@ -829,12 +1246,38 @@
       "hatena_count": 0
     },
     {
+      "title": "ClaudeのAPI料金を支払ってはいけない",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "published": "2026-12-19T22:47:07+00:00",
+      "hn_score": 619,
+      "hn_comments": 284,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "AnthropicのClaude APIの料金が極めて高く、価格対性能比で競争力がないと批判する意見記事。\nベンチマークの信頼性の限界や、モデル選択がマーケティングではなく市場の実態に基づくべきだと論じている。\n執筆者は自身のベンチマーク分析からClaudeを外し、コストと知能のフロンティアを重視している。",
+      "actionable_takeaway": "AIモデルを選定する際は公式のベンチマークだけでなく、実際のコスト対効果を自ら検証して判断する。",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "API"
+      ],
+      "category": "AI・機械学習",
+      "score": 58,
+      "score_reason": "個人的な意見やブログ記事の域を出ず、客観的な技術データよりも執筆者の主観的なコスト批判が中心であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-20T14:45:38.388778+09:00",
+      "first_seen": "2026-12-20T14:45:38.388778+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
       "title": "シティ・ウィキはインターネットを再び楽しくするかもしれない",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "source": "Hacker News",
       "published": "2026-12-18T18:47:10+00:00",
-      "hn_score": 31,
-      "hn_comments": 6,
+      "hn_score": 230,
+      "hn_comments": 67,
       "body_fetched": true,
       "reading_min": 8,
       "source_basis": "body",
@@ -851,7 +1294,7 @@
       "new_at": "2026-12-20T06:45:23.165328+09:00",
       "first_seen": "2026-12-20T06:45:23.165328+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "Anthropicは科学的自由に対する最大の脅威の一つになりつつある",
@@ -949,19 +1392,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-20T06:45:23.165328+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-20T14:45:38.388778+09:00",
     "summary_lines": [
-      "WebAssemblyを活用した軽量な音声合成モデルの登場など、フロントエンド領域へのAI・機械学習技術の組み込みが加速しています。",
-      "Anthropicによる新言語公開やAIコーディングエージェントの活用法など、開発プロセスと生産性に関する議論が活発化しています。",
-      "個人契約のClaudeの自動化やPostgreSQLのデータレイク利用など、既存ツールの高度な応用に関心が集まっています。"
+      "SBI系銀行アプリ13行が停止し原因がVolt MXの脆弱性と判明するなどセキュリティ面で大きな影響が出ています。",
+      "Anthropic社による新言語公開など史上最大のコンピューター基盤刷新が進みAI分野の動向が活発化しています。",
+      "有理数上の楕円曲線におけるバーチ・スウィンナートン＝ダイヤー予想のランク予想など数学の難問にも進展が見られます。"
     ],
     "focus_tags": [
-      "音声合成",
-      "WebAssembly",
+      "セキュリティ",
+      "脆弱性",
+      "AI",
       "Anthropic",
-      "AIエージェント",
-      "Claude Code"
+      "数学"
     ]
   }
 }
