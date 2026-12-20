@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:46:21 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
@@ -14,11 +14,11 @@
       <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
     </item>
     <item>
-      <title>Webアプリにすぐ組み込める小さな音声合成モデルを作りました！</title>
-      <link>https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</link>
-      <guid isPermaLink="false">https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</guid>
-      <description>[Score: 82] Webアプリに簡単に組み込める軽量な日本語音声合成モデル「chibi-tts」と、アクセント等を決める「chibi-yomi」を開発した。 / 10MB程度のモデルサイズで、WebAssemblyを用いてブラウザ内のみで高速に動作しサーバーにテキストを送らない仕様となっている。 / npmパッケージの「chibi-runtime」をインストールすることで、Hugging Faceからモデルをキャッシュして利用できる。 [実務示唆: chibi-runtimeを使用することで、サーバー負荷やAPI費用をかけずにブラウザ上だけで高速な音声合成を実装できる。] [GitHub: simulacra-inc/chibi-yomi] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 19 Dec 2026 10:41:33 +0000</pubDate>
+      <title>3FS: 高性能分散ファイルシステム</title>
+      <link>https://github.com/deepseek-ai/3fs</link>
+      <guid isPermaLink="false">https://github.com/deepseek-ai/3fs</guid>
+      <description>[Score: 82] 3FSは、現代のSSDとRDMAネットワークを活用し、AIのトレーニングや推論ワークロードに対応する分散ファイルシステムです。 / vnextブランチでは、イレージャコーディング（EC）のサポートと専用のKVCacheクライアントが追加されています。 / 本番クラスターの運用において、集約読み取りおよび書き込み帯域幅で高いパフォーマンスを発揮しています。 [実務示唆: 大規模なAI学習や推論基盤における分散ストレージ選定やアーキテクチャ設計の参考にする。] [GitHub: deepseek-ai/3fs] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 +0000</pubDate>
     </item>
     <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
@@ -35,25 +35,18 @@
       <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
     </item>
     <item>
-      <title>その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」</title>
-      <link>https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] 個人の意識に頼った報連相やルール徹底は形骸化しやすいため、作業フローに組み込む仕組み化の必要性を説いている。 / Claude CodeのHooks機能を活用し、調査や作業の開始時・完了時に社内基準に沿った確認を自動化する手法を提案している。 / エスカレーションの必要性を判定させ、報告の漏れや不要な場合の理由記録を強制させることが可能となる。 [実務示唆: Claude CodeのHooksを活用して作業開始・完了時にチェックを挟むことで、属人化リスクや報連相漏れを防げる。] (Source: Qiita)</description>
-      <pubDate>Sat, 19 Dec 2026 10:45:15 +0000</pubDate>
+      <title>Luxir：アナリティクス機能を備えたオープンソースの全文・ベクトル・ファセット検索エンジン</title>
+      <link>https://luxir.org/</link>
+      <guid isPermaLink="false">https://luxir.org/</guid>
+      <description>[Score: 75] Luxirは、Apache Solrの原作者であるYonik Seeley氏によって開発されたオープンソースの検索エンジンです。 / ガベージコレクタなしのネイティブコードで動作し、SIMD命令の活用や非同期ネットワークIOにより効率的な処理を実現します。 / curlとプレーンなJSONを使用して、全文検索、ベクトル検索、ファセット検索、アナリティクスを統合的に利用可能です。 [実務示唆: 高いパフォーマンスを持つオープンソースの検索エンジンを導入検討する際、公式ドキュメントやアーキテクチャを確認してみましょう。] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 17:54:24 +0000</pubDate>
     </item>
     <item>
-      <title>AIで作ったアプリを本番環境へ移行する：デプロイ当日チェックリスト</title>
-      <link>https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n</link>
-      <guid isPermaLink="false">https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n</guid>
-      <description>[Score: 75]  LovableやCursorなどのAIツールで作成したアプリを本番環境へデプロイする際のチェックリストを解説しています。 / ローカルで動作するコードを本番の安全な状態にするために、環境変数や機密情報の露出を防ぐ重要性を述べています。 / 不十分なヘルスチェックやマイグレーションの管理ミスなど、AI生成アプリ特有の罠への対策を含んでいます。 [実務示唆: AI生成コードを本番公開する前に、シークレット管理やヘルスチェックのエンドポイントを入念に検証すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 20 Dec 2026 05:41:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-      <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
-      <description>[Score: 70] RISC-Vの命令セットアーキテクチャがISO/IEC 26791シリーズとして正式に国際標準化された。 / この承認により、政府調達や長寿命システムでの採用が促進される。 / RISC-Vはオープンで無料、電力効率の高いプロセッサ設計が可能である。 [実務示唆: RISC-Vを採用する企業は、ISO標準化によりベンダーロックインリスクが低減され、政府調達や長寿命システムへの導入が容易になる。] (Source: Publickey)</description>
-      <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
+      <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
+      <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
+      <description>[Score: 72] JavaScript関連の大規模アンケート調査「State of JavaScript 2026」の結果が公開された。 / AIがコーディングを担う時代の変化を反映してか、昨年に比べて回答者数が大幅に減少している。 / React、Next.js、Vitest、Viteなどの主要フレームワークやツールの利用率ランキングが紹介されている。 [実務示唆: State of JavaScriptの最新トレンドを参考にしつつ、AI時代の開発ツールの選択やエコシステムの動向を把握しましょう。] (Source: Publickey)</description>
+      <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
     </item>
     <item>
       <title>個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
@@ -63,34 +56,6 @@
       <pubDate>Fri, 18 Dec 2026 08:14:46 +0000</pubDate>
     </item>
     <item>
-      <title>PostgreSQLでデータレイク！？2026年現在の状況を確認する</title>
-      <link>https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</link>
-      <guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap</guid>
-      <description>[Score: 70] 大規模データや多様なデータ型に対応してきたPostgreSQLを活用し、HTAPシステムを構築する連載記事の導入。 / クラウドのオブジェクトストレージを利用することで、PostgreSQLが無限のキャパシティを獲得できる現状を解説している。 / ComputeとStorageの分離や、データの鮮度に応じたディスクの使い分けなどクラウドデータベースのアーキテクチャに触れている。 [実務示唆: クラウドのオブジェクトストレージを活用したPostgreSQLによるHTAP構築手法を確認する。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 19 Dec 2026 01:02:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>FLAME: LAME MP3エンコーダーの改良版</title>
-      <link>https://github.com/marcoarment/flame</link>
-      <guid isPermaLink="false">https://github.com/marcoarment/flame</guid>
-      <description>[Score: 68] FLAMEはポッドキャスト向けに最適化されたLAME MP3エンコーダーのカスタム版です。 / 64～128 kbit/sの低ビットレート帯において優れた音質と効率を実現します。 / 既存のCBR MP3出力を維持し、特別なフラグなしで標準ライブラリとして利用可能です。 [実務示唆: 低ビットレートで高品質な音声配信を行いたい場合、FLAMEエンコーダーの導入を検討してください。] [GitHub: marcoarment/flame] (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 01:47:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>画面上に数百万のオブジェクトを表示するUnityゲームの計画方法</title>
-      <link>https://dev.to/ifustudios/how-to-plan-a-unity-game-with-millions-of-objects-on-screen-585k</link>
-      <guid isPermaLink="false">https://dev.to/ifustudios/how-to-plan-a-unity-game-with-millions-of-objects-on-screen-585k</guid>
-      <description>[Score: 68] Unityで数百万ものオブジェクトを低価格なスマートフォン等で効率的に描画するための設計手法が解説されている。 / 開発初期に最大オブジェクト数や動的オブジェクトの割合、カメラ距離、対象デバイスなどの4つの数値を設定することが重要となる。 / 平均フレームレートだけでなく、1%の低フレームレートや発熱時の性能、ピークメモリ使用量を追跡すべきである。 [実務示唆: Unityで大規模なオブジェクトを描画する際は、開発初期にターゲットデバイスと4つの主要数値を明確に合意すること。] (Source: Dev.to)</description>
-      <pubDate>Sat, 19 Dec 2026 21:43:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>バックエンド不要のIRSスケジュール1-A税金計算機とNext.js静的エクスポートによるNHTSA VINチェッカーの構築</title>
-      <link>https://dev.to/aa_dd_404c31620627b3af89c/building-a-zero-backend-irs-schedule-1-a-tax-calculator-live-nhtsa-vin-assembly-checker-with-49jg</link>
-      <guid isPermaLink="false">https://dev.to/aa_dd_404c31620627b3af89c/building-a-zero-backend-irs-schedule-1-a-tax-calculator-live-nhtsa-vin-assembly-checker-with-49jg</guid>
-      <description>[Score: 68] 2025-2028年の連邦税額控除に対応した税金計算機をバックエンドなしのNext.js静的エクスポートで構築しました。 / Cloudflare Pagesでホストし、APIキー不要のNHTSA vPICエンドポイントを利用しています。 / 製造プラントの違いによる控除適用の判定など、実際の開発における興味深い詳細が紹介されています。 [実務示唆: サーバーレスやAPIキー不要の構成でパブリックAPIを活用する静的Webアプリの設計に応用できる。] (Source: Dev.to)</description>
-      <pubDate>Sun, 20 Dec 2026 05:42:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Ceph から学ぶストレージ入門</title>
       <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
       <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
@@ -98,18 +63,18 @@
       <pubDate>Sat, 19 Dec 2026 12:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>人に見せるREADMEをもっとリッチにしよう</title>
-      <link>https://zenn.dev/9me/articles/a56f10b524878f</link>
-      <guid isPermaLink="false">https://zenn.dev/9me/articles/a56f10b524878f</guid>
-      <description>[Score: 65] ハッカソンや個人開発のプロダクト向けに、見栄えの良いリッチなREADMEを作るノウハウを紹介しています。 / MarkdownにSVG画像を組み込むことで、アニメーションや洗練されたレイアウトを実現しています。 / HTMLのpicture要素を活用してレスポンシブ対応やライト・ダークモード切り替えを行う方法を解説しています。 [実務示唆: GitHubのREADMEにSVGやpictureタグを活用してレスポンシブかつ動的な表現を取り入れてみましょう。] [GitHub: jphacks/kz_2613] (Source: Zenn)</description>
-      <pubDate>Sat, 19 Dec 2026 03:59:45 +0000</pubDate>
+      <title>GitHub Projectsの「Sync with issue status」の使い分けとRepository boards運用</title>
+      <link>https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 62] GitHubのIssue statusとProjectのStatusフィールドを同期するかどうかを選択できるようになりました。 / 同期の設定はデフォルトでオフになっており、次回のステータス変更やアイテム移動から同期が開始されます。 / クローズ系ステータスの区分が整理され、DoneやNot planned、Duplicateなどが分かりやすくまとめられています。 [実務示唆: GitHub Projectsでカンバンボードを運用しているチームは、プロジェクト設定のIssueステータス同期機能を必要に応じて適切に切り替えましょう。] (Source: Qiita)</description>
+      <pubDate>Sat, 19 Dec 2026 18:28:53 +0000</pubDate>
     </item>
     <item>
-      <title>2つの異なるタイプの宇宙船</title>
-      <link>https://dev.to/sister_mariamonahan_65f5/2-different-types-of-spaceships-5chp</link>
-      <guid isPermaLink="false">https://dev.to/sister_mariamonahan_65f5/2-different-types-of-spaceships-5chp</guid>
-      <description>[Score: 30] CodePen上で作成された2種類の宇宙船に関する作品紹介ページ。 / コーダーが互いに知識を共有し、キャリアを成長させるためのコミュニティプラットフォーム上に投稿されている。 / 具体的な技術解説やコードの詳細な内容は本文に含まれていない。 (Source: Dev.to)</description>
-      <pubDate>Sat, 19 Dec 2026 21:44:39 +0000</pubDate>
+      <title>Building a Real-Time Cross-Venue Crypto Perp Funding Arbitrage Matrix in Vanilla JS (Hyperliquid, Bybit, Lighter, dYdX v4)</title>
+      <link>https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</link>
+      <guid isPermaLink="false">https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</guid>
+      <description>[Score: 60] フレームワークやバックエンドを使用せず、バニラJSで複数取引所の暗号資産無期限先物ファンディングレートを監視するマトリックスを構築する方法。 / 各取引所の異なるAPI仕様や更新間隔、手数料の違いを考慮して、デルタニュートラルなアービトラージ機会を算出しています。 / ブラウザ上でスプレッドをリアルタイムに計算しランク付けする仕組みについて解説されています。 [実務示唆: 複数取引所のファンディングレートを比較する際は、金利だけでなく各取引所の異なる適用間隔をメタデータから取得して正規化すること。] (Source: Dev.to)</description>
+      <pubDate>Sun, 20 Dec 2026 21:39:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

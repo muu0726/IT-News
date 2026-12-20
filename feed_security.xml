@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:46:21 +0000</lastBuildDate>
     <item>
-      <title>SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明</title>
-      <link>https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3</link>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3</guid>
-      <description>[Score: 85] SBIネオバンキングシステムは、提供するバンキングアプリへの不正アクセスの原因がVolt MXの脆弱性だったと発表した。 / これを受けて提供先13行すべてのアプリが停止され、複数の地銀で個人情報の漏えい可能性が公表されている。 / 開発管理システムへの不正アクセスが検知され、複数のサーバー環境で被害や影響範囲の調査が進められている。 [実務示唆: 共通のアプリ基盤やプラットフォームにおける脆弱性はサプライチェーン全体に波及するため、迅速な影響確認と対策が必要である。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 19 Dec 2026 15:23:00 +0000</pubDate>
+      <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
+      <link>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</link>
+      <guid isPermaLink="false">https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</guid>
+      <description>[Score: 100] 従来のBearerトークンはトークンの所有のみで認証するため、漏洩時に不正利用されるリスクがあります。 / RFC 9449で標準化されたDPoPを用いることで、アクセストークンをクライアントの秘密鍵に紐づけて安全性を高められます。 / OktaやAuth0、KeycloakなどのIdPやライブラリで対応が進んでおり、OAuth 2.0の拡張として導入が可能です。 [実務示唆: パブリッククライアント向けのAPI認証において、BearerトークンからDPoPへの移行を検討してみましょう。] (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 22:00:07 +0000</pubDate>
     </item>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
@@ -21,11 +21,25 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
+      <title>Geminiの全チャットタイトルがライブフィードで取得できた脆弱性</title>
+      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
+      <description>[Score: 78] GoogleのAIチャットアプリGeminiのIDORチェックにおいて、チャットIDの指定なしでデータが取得できる問題が確認されました。 / Punctualと呼ばれるストリーミングサービスを介して、ブラウザが要求したオブジェクトパスにユーザーIDが含まれていました。 / アカウントの認証情報を外した状態でも、同様のフィードから他者のチャット更新を受信できる状態でした。 [実務示唆: WebアプリケーションのIDORやリアルタイムストリーミング実装時のアクセス制御を厳重に監査する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
+    </item>
+    <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
       <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
       <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
       <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘</title>
+      <link>https://www.publickey1.jp/blog/26/ipa_2.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/ipa_2.html</guid>
+      <description>[Score: 68] IPAは年末年始の長期休暇に向け、企業経営者らにセキュリティ対策の万全な準備を呼びかけました。 / GMOインターネットなどの重大なサイバー攻撃・情報漏洩が相次ぐ中、経営課題としての対策点検が求められています。 / 特に重要なシステムでは、休暇中のインシデントや脆弱性公表に備え、連絡体制や対応手順の整備が必要です。 [実務示唆: 長期休暇に備え、システムのセキュリティ状況の確認や関係者・ベンダーとの連絡体制・対応手順をあらかじめ整備すること。] (Source: Publickey)</description>
+      <pubDate>Sun, 20 Dec 2026 15:29:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
