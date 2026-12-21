@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:46:23 +0000</lastBuildDate>
     <item>
       <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
       <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
@@ -63,11 +63,32 @@
       <pubDate>Sat, 19 Dec 2026 12:00:05 +0000</pubDate>
     </item>
     <item>
+      <title>Snowflake App Runtime デプロイの選択肢 — チーム開発・Git 連携・Snowflake 完結の観点から</title>
+      <link>https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption</link>
+      <guid isPermaLink="false">https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption</guid>
+      <description>[Score: 65] Snowflake上のWebアプリ実行環境である「Snowflake App Runtime」のデプロイ方法を解説している。 / Snowsight上での完結と外部CI/CD連携の選択肢を、チーム開発や運用の観点から比較・整理している。 / App Runtimeは2026年9月にGAとなった機能であり、実運用に向けたデプロイ手法の検討に役立つ。 [実務示唆: Snowflake App Runtimeの導入時はチームの規模や開発プロセスに応じて適切なCI/CD手法を選択する。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 00:38:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>ECサイトのコストを実際に変動させる要素（決済ゲートウェイの落とし穴付き）</title>
+      <link>https://dev.to/softverses/what-actually-changes-the-cost-of-an-ecommerce-website-with-payment-gateway-pitfalls-86d</link>
+      <guid isPermaLink="false">https://dev.to/softverses/what-actually-changes-the-cost-of-an-ecommerce-website-with-payment-gateway-pitfalls-86d</guid>
+      <description>[Score: 65] ECサイトの見積もり金額が大きく異なるのは、前提条件に違いがあるためである。 / ページ数だけでなく、決済に関するWebhookの実装や失敗・返金への対応がコストや工数を左右する。 / コスト削減のために機能を削る場合でも、決済確認、アクセス制御、バックアップ、テストは削らないよう注意が必要。 [実務示唆: ECサイト開発の見積もりや実装では、決済のWebhookや失敗時の例外処理を初期段階から設計に組み込むこと。] (Source: Dev.to)</description>
+      <pubDate>Mon, 21 Dec 2026 05:44:46 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHub Projectsの「Sync with issue status」の使い分けとRepository boards運用</title>
       <link>https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 62] GitHubのIssue statusとProjectのStatusフィールドを同期するかどうかを選択できるようになりました。 / 同期の設定はデフォルトでオフになっており、次回のステータス変更やアイテム移動から同期が開始されます。 / クローズ系ステータスの区分が整理され、DoneやNot planned、Duplicateなどが分かりやすくまとめられています。 [実務示唆: GitHub Projectsでカンバンボードを運用しているチームは、プロジェクト設定のIssueステータス同期機能を必要に応じて適切に切り替えましょう。] (Source: Qiita)</description>
       <pubDate>Sat, 19 Dec 2026 18:28:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>節約時間を視覚化する機能セクション：ReactとMotionを使った見出し内のスイッチと縮小する週</title>
+      <link>https://dev.to/deliverui/a-feature-section-that-shows-the-hours-you-save-a-switch-in-the-headline-and-a-week-that-shrinks-39p8</link>
+      <guid isPermaLink="false">https://dev.to/deliverui/a-feature-section-that-shows-the-hours-you-save-a-switch-in-the-headline-and-a-week-that-shrinks-39p8</guid>
+      <description>[Score: 62] 機能紹介セクションにおいて、数字の主張だけでなく視覚的な変化を見せるUIの実装方法を解説しています。 / React、Tailwind、Motionを使用し、見出し内のスイッチ切り替えによってカレンダーのタスクブロックが縮小・消失する仕組みを作ります。 / 自動化によって時間短縮される様子を直感的にユーザーに伝えることができます。 [実務示唆: ReactとMotionを使用してプロダクトによる作業削減効果を視覚的に伝えるアニメーションを実装しましょう。] (Source: Dev.to)</description>
+      <pubDate>Mon, 21 Dec 2026 05:43:52 +0000</pubDate>
     </item>
     <item>
       <title>Building a Real-Time Cross-Venue Crypto Perp Funding Arbitrage Matrix in Vanilla JS (Hyperliquid, Bybit, Lighter, dYdX v4)</title>
