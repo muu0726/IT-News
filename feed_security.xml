@@ -5,27 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:46:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:53:33 +0000</lastBuildDate>
     <item>
-      <title>Authorization: Bearer を書くのをやめて、DPoPを使おう</title>
-      <link>https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</link>
-      <guid isPermaLink="false">https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer</guid>
-      <description>[Score: 100] 従来のBearerトークンはトークンの所有のみで認証するため、漏洩時に不正利用されるリスクがあります。 / RFC 9449で標準化されたDPoPを用いることで、アクセストークンをクライアントの秘密鍵に紐づけて安全性を高められます。 / OktaやAuth0、KeycloakなどのIdPやライブラリで対応が進んでおり、OAuth 2.0の拡張として導入が可能です。 [実務示唆: パブリッククライアント向けのAPI認証において、BearerトークンからDPoPへの移行を検討してみましょう。] (Source: Zenn)</description>
-      <pubDate>Sat, 19 Dec 2026 22:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年5月のGitHubセキュリティインシデントに関する続報</title>
-      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-      <description>[Score: 82] GitHubは、2026年5月に発生したデータ流出インシデントに関する調査を完了し、その根本原因と影響、対策を発表した。 / 人気のVS Code拡張機能「Nx Console」の悪意あるバージョン（v18.95.0）がサプライチェーン攻撃によって公開されたことが発端となった。 / 従業員の環境にインストールされていた同拡張機能が自動更新され、環境変数やクレデンシャルが不正に取得された。 [実務示唆: 開発環境で使用するIDE拡張機能の自動更新リスクを認識し、信頼できるソースからの導入やサプライチェーン全体のセキュリティ対策を強化する。] [GitHub: nrwl/nx] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Geminiの全チャットタイトルがライブフィードで取得できた脆弱性</title>
-      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
-      <description>[Score: 78] GoogleのAIチャットアプリGeminiのIDORチェックにおいて、チャットIDの指定なしでデータが取得できる問題が確認されました。 / Punctualと呼ばれるストリーミングサービスを介して、ブラウザが要求したオブジェクトパスにユーザーIDが含まれていました。 / アカウントの認証情報を外した状態でも、同様のフィードから他者のチャット更新を受信できる状態でした。 [実務示唆: WebアプリケーションのIDORやリアルタイムストリーミング実装時のアクセス制御を厳重に監査する。] (Source: Hacker News)</description>
-      <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
+      <title>ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話</title>
+      <link>https://note.com/howdy39/n/n03edc0e3f608</link>
+      <guid isPermaLink="false">https://note.com/howdy39/n/n03edc0e3f608</guid>
+      <description>[Score: 82] IDとパスワードにはMFAが普及する一方、SaaSなどのAPIキーは1本だけで世界中から叩ける状態のまま運用されているケースが多い。 / RailwayやZeabur等のインシデントや1Passwordの事例に見る通り、端末やインフラ経由でキーが抜かれるリスクが高まっている。 / APIキーも単体で使わせず送信元の制限などと組み合わせ、最終的には静的な鍵を持たないOIDCへの移行が求められる。 [実務示唆: APIキーを環境変数に直置きする運用を改め、IP制限や送信元検証、OIDCフェデレーションの導入を検討する。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 20 Dec 2026 15:28:56 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -35,18 +21,18 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropicの終着点：法律で強制され暗号技術で検証されるAIガードレール</title>
-      <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
-      <guid isPermaLink="false">https://danclark.org/blog/anthropic-verified-ai-guardrails</guid>
-      <description>[Score: 75] Anthropic社の過去半年の発表を振り返ると、法律や監査人、暗号技術を用いた高度なAI開発の統制システムが浮かび上がります。 / 同社のFlashProveなどのリリースやポリシーは、外部からAIの安全性をチェックする仕組みの構築を目指していると分析されています。 / 企業が独自に安全性を証明するのではなく、検証可能な仕組みづくりへの移行が進んでいるという指摘です。 [実務示唆: 将来的なAI規制や暗号技術を活用した安全性検証の動向に注目し、コンプライアンス要件への備えを行う。] (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
+      <title>CVE-2026-150543の露出コンテキスト: ZoomEyeのフィンガープリントと確認されたプラグインの設定ミス</title>
+      <link>https://dev.to/jeffreyciend/cve-2026-150543-exposure-context-zoomeye-fingerprints-and-confirmed-plugin-misconfiguration-3a38</link>
+      <guid isPermaLink="false">https://dev.to/jeffreyciend/cve-2026-150543-exposure-context-zoomeye-fingerprints-and-confirmed-plugin-misconfiguration-3a38</guid>
+      <description>[Score: 75] 外部からのアセット発見は資産確認の第一歩であり、特定のバージョンや設定の脆弱性を直接示すものではない。 / Apache Traffic Server 10.2.0から10.2.1におけるCVE-2026-150543では、プラグイン設定によりIPベースのACLルールがスキップされる問題がある。 / 公式ドキュメントやZoomEyeの結果を活用し、実際の脆弱なインベントリを正確に特定する必要がある。 [実務示唆: Apache Traffic Server 10.2.0〜10.2.1を利用している場合は速やかに10.2.2以降へアップデートする。] (Source: Dev.to)</description>
+      <pubDate>Mon, 21 Dec 2026 21:46:00 +0000</pubDate>
     </item>
     <item>
-      <title>バングラデシュの複数の銀行がサイバー攻撃リスクへの対応としてデジタルサービスを一時停止</title>
-      <link>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</link>
-      <guid isPermaLink="false">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</guid>
-      <description>[Score: 70] バングラデシュの複数の銀行が、サイバー攻撃のリスクに対する予防措置として、デジタルバンキングサービスを一時停止または制限しました。 / オンライン決済や関連する送金システムが対象となり、セキュリティの警戒態勢が強化されています。 / 一部の銀行では不正出金の報告もあり、インフラ保護のための緊急対応が取られています。 [実務示唆: 金融インフラにおけるサイバー攻撃リスクへの警戒を高め、インシデント発生時のサービス停止手順を確認しておく。] (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 03:14:44 +0000</pubDate>
+      <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+      <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
+      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</guid>
+      <description>[Score: 68] Ubieが開発した脆弱性対応を自律的に行うシステム「Security Factory」の仕組みと運用方法を紹介している。 / Grok Botをコーディネーター役のSlack botとし、調査や修正を専門のbotに分担させて自動化している。 / 対応の進捗や履歴はすべてGitHubのissueに記録され、人のレビュー負担を軽減する構成となっている。 [実務示唆: 定型的な脆弱性対応フローを複数のボットに分業させて自動化することで、対応の抜け漏れを防ぎレビューに集中できる。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
     </item>
     <item>
       <title>IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘</title>
@@ -56,11 +42,46 @@
       <pubDate>Sun, 20 Dec 2026 15:29:42 +0000</pubDate>
     </item>
     <item>
-      <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-      <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
-      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</guid>
-      <description>[Score: 68] Ubieが開発した脆弱性対応を自律的に行うシステム「Security Factory」の仕組みと運用方法を紹介している。 / Grok Botをコーディネーター役のSlack botとし、調査や修正を専門のbotに分担させて自動化している。 / 対応の進捗や履歴はすべてGitHubのissueに記録され、人のレビュー負担を軽減する構成となっている。 [実務示唆: 定型的な脆弱性対応フローを複数のボットに分業させて自動化することで、対応の抜け漏れを防ぎレビューに集中できる。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
+      <title>NVIDIAとSpaceXSIがFrontier Model Forumに参加</title>
+      <link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link>
+      <guid isPermaLink="false">https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</guid>
+      <description>[Score: 68] Frontier Model Forum（FMF）がNVIDIAとSpaceXSIを新メンバーとして迎え入れた。 / AIシステムの安全性を業界全体で統一的に推進することが重要とされ、既存メンバーに加わることでリスク評価とベストプラクティスの策定が強化される。 / NVIDIAはモデルとソフトウェアスタックの安全性向上に貢献し、SpaceXSIは高度なモデル開発経験を提供する予定だ。 [実務示唆: 大規模AI開発企業が安全性ガイドラインを共有することで、組織間でのベストプラクティス採用が促進される。] (Source: Hacker News)</description>
+      <pubDate>Mon, 21 Dec 2026 19:10:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Codeの「スキル」でテストケース作成を自動化したら、1機能あたり2人日ほど工数削減できた話</title>
+      <link>https://qiita.com/over_/items/6bd29478efe91356ec42?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/over_/items/6bd29478efe91356ec42?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 68] AIを使ってテストケースを自動生成し、1機能あたり約2人日を削減できた事例を紹介しています。 / Claude Codeの「スキル」を活用し、既存資料を入力するだけでテストケースが作成されます。 / 実際に試した機能では、従来の2〜3人日を半日〜1日で完了でき、レビュー負担も軽減されました。 [実務示唆: QAチームはClaude Codeの「スキル」を導入し、テストケース作成の工数を削減できる可能性があります。] (Source: Qiita)</description>
+      <pubDate>Sun, 20 Dec 2026 22:07:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>個人的なTelegramおよびWhatsAppでAIアシスタント向けのPIIマスキング、応答ペース調整、セッション分離を行う方法</title>
+      <link>https://dev.to/qonser/how-we-mask-pii-pace-replies-and-isolate-sessions-for-an-ai-assistant-in-personal-telegram-and-1jp1</link>
+      <guid isPermaLink="false">https://dev.to/qonser/how-we-mask-pii-pace-replies-and-isolate-sessions-for-an-ai-assistant-in-personal-telegram-and-1jp1</guid>
+      <description>[Score: 68] 個人向けメッセンジャーに直接接続するAIアシスタント開発でのエンジニアリング課題について解説しています。 / LLMへ送信する前に個人情報（PII）を一時的なプレースホルダーに置換し、安全性を確保する仕組みを紹介しています。 / プレースホルダーの復元に失敗した場合は送信を自動的にブロックし、手動確認へルーティングするルールを設けています。 [実務示唆: LLM連携前にPIIを一時プレースホルダーに置換することで、外部プロバイダーへのデータ露出を防止できます。] (Source: Dev.to)</description>
+      <pubDate>Mon, 21 Dec 2026 21:45:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>ポルトガル最大の銀行、サイバー攻撃を受けてウェブサイトとアプリを閉鎖</title>
+      <link>https://www.cgd.pt/</link>
+      <guid isPermaLink="false">https://www.cgd.pt/</guid>
+      <description>[Score: 65] ポルトガル最大の銀行であるCGDが、サイバー攻撃を受けてウェブサイトおよびモバイルアプリを閉鎖しました。 / 記事タイトルのみの情報であり、攻撃の詳細や復旧時期に関する本文は存在しません。 / 金融機関を狙ったサイバー攻撃事例の一つとなります。 (Source: Hacker News)</description>
+      <pubDate>Mon, 21 Dec 2026 20:57:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>スマートフォンの不正プログラムへの感染にご注意ください | 三菱ＵＦＪ銀行</title>
+      <link>https://www.bk.mufg.jp/emeg/20_1873.html</link>
+      <guid isPermaLink="false">https://www.bk.mufg.jp/emeg/20_1873.html</guid>
+      <description>[Score: 65] スマートフォンが不正プログラムに感染し、遠隔操作されて口座から不正送金される被害が確認されている。 / iPhoneではSNS等の広告からの感染、Androidでは偽アプリのインストール誘導による手口が報告されている。 / 公式アプリストアの利用や不審なリンクを開かないこと、OSを最新に保つことが強く推奨されている。 [実務示唆: 不審なメールやSMSのリンクからアプリをインストールせず、OSを常に最新バージョンにアップデートする。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 21 Dec 2026 12:56:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>量子スケーリングのスイートスポット — もし量子コンピュートが十分にスケーールしなかったら？</title>
+      <link>https://dev.to/atec-systems/quantum-scaling-sweet-spot-was-wenn-quantencomputer-nicht-ausreichend-skalieren-2lb3</link>
+      <guid isPermaLink="false">https://dev.to/atec-systems/quantum-scaling-sweet-spot-was-wenn-quantencomputer-nicht-ausreichend-skalieren-2lb3</guid>
+      <description>[Score: 62] 金融市場では量子コンピュータが将来暗号を破るという懸念から、ビットコイン価格などに影響を与える動きが見られる。 / Shorの算法などにより特定の条件下での脅威は数学的に論じられているが、それが技術的・物理的に必然であるとは限らない。 / リソース見積もりや量子スケーリングの現実的な限界と可能性について考察している。 [実務示唆: ポスト量子暗号への移行を進める一方で、量子コンピューターの現実的なスケーリング限界についても冷静に評価する。] (Source: Dev.to)</description>
+      <pubDate>Mon, 21 Dec 2026 21:46:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

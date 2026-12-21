@@ -5,20 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:46:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:53:33 +0000</lastBuildDate>
     <item>
-      <title>GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
-      <link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</guid>
-      <description>[Score: 82] GitHubはプルリクエストに画像や図、グラフなどを添付できる「Pull request artifacts」をパブリックプレビュー公開しました。 / これにより、UIの変更前後の比較やパフォーマンス分析、アーキテクチャ図などをコミットに紐付けて提示できます。 / AIエージェントの普及によるコード量増大を背景に、レビューの効率化や情報の長期保存に役立つと期待されています。 [実務示唆: プルリクエスト作成時はArtifactsを活用してUI変更やパフォーマンスデータを視覚的に共有し、レビューを効率化しよう。] (Source: Publickey)</description>
-      <pubDate>Wed, 16 Dec 2026 15:28:18 +0000</pubDate>
+      <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
+      <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</guid>
+      <description>[Score: 85] JetBrainsは既存の言語別IDEの後継となる「JetBrains Focus」を発表した。 / 基本無料で全言語に対応し、ClaudeやJetBrains AIなどのAIエージェントを標準搭載する構成となっている。 / 2027年初頭からアーリーアクセスを開始し、コード解析結果をAIに提供するIDE CLIの開発も進められている。 [実務示唆: 2027年初頭に予定されているアーリーアクセスに向けて、JetBrainsの新しい開発ワークフローへの移行計画を把握しておく。] (Source: Publickey)</description>
+      <pubDate>Mon, 21 Dec 2026 15:05:17 +0000</pubDate>
     </item>
     <item>
-      <title>3FS: 高性能分散ファイルシステム</title>
-      <link>https://github.com/deepseek-ai/3fs</link>
-      <guid isPermaLink="false">https://github.com/deepseek-ai/3fs</guid>
-      <description>[Score: 82] 3FSは、現代のSSDとRDMAネットワークを活用し、AIのトレーニングや推論ワークロードに対応する分散ファイルシステムです。 / vnextブランチでは、イレージャコーディング（EC）のサポートと専用のKVCacheクライアントが追加されています。 / 本番クラスターの運用において、集約読み取りおよび書き込み帯域幅で高いパフォーマンスを発揮しています。 [実務示唆: 大規模なAI学習や推論基盤における分散ストレージ選定やアーキテクチャ設計の参考にする。] [GitHub: deepseek-ai/3fs] (Source: Hacker News)</description>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 +0000</pubDate>
+      <title>Git 2.98のハイライト</title>
+      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+      <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
+      <description>[Score: 82] 大規模リポジトリへのプッシュの高速化や、オブジェクトを共有するリポジトリのパフォーマンス改善が行われたGit 2.98がリリースされました。 / 今回のバージョン番号の大きな跳躍は、Git 3.0が近づいていることを示すシグナルとなっています。 / Git 3.0ではSHA-256のデフォルト化やreftableの採用、ソースからのビルドへのRust必須化などの破壊的変更が予定されています。 [実務示唆: 将来のGit 3.0での破壊的変更やSHA-256への移行に備え、事前に関連ツールの互換性テストを実施しましょう。] [GitHub: git/git] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
@@ -28,20 +28,6 @@
       <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
     </item>
     <item>
-      <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
-      <link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
-      <description>[Score: 75] HashiCorpは12月8日以降発生していた不正アクセスの調査を完了しHCP Terraformのサービスを復旧させた。 / ソフトウェアの署名鍵やリポジトリの整合性に問題はなく不正なリリースも確認されなかったと報告している。 / 同社は今回のインシデントを受けてHCP Terraformのセキュリティ強化策を実施したことを説明した。 [実務示唆: HashiCorp製品を利用している組織は、今回のインシデントに関する公式のアナウンスやセキュリティ設定の再確認を行うべきです。] (Source: Publickey)</description>
-      <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luxir：アナリティクス機能を備えたオープンソースの全文・ベクトル・ファセット検索エンジン</title>
-      <link>https://luxir.org/</link>
-      <guid isPermaLink="false">https://luxir.org/</guid>
-      <description>[Score: 75] Luxirは、Apache Solrの原作者であるYonik Seeley氏によって開発されたオープンソースの検索エンジンです。 / ガベージコレクタなしのネイティブコードで動作し、SIMD命令の活用や非同期ネットワークIOにより効率的な処理を実現します。 / curlとプレーンなJSONを使用して、全文検索、ベクトル検索、ファセット検索、アナリティクスを統合的に利用可能です。 [実務示唆: 高いパフォーマンスを持つオープンソースの検索エンジンを導入検討する際、公式ドキュメントやアーキテクチャを確認してみましょう。] (Source: Hacker News)</description>
-      <pubDate>Sun, 20 Dec 2026 17:54:24 +0000</pubDate>
-    </item>
-    <item>
       <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
       <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
@@ -49,53 +35,32 @@
       <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
     </item>
     <item>
-      <title>個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
-      <link>https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] 個人のサブスクリプションで契約しているClaudeの使い切れないトークンを有効活用する仕組みの構築について述べている。 / PCを常時起動させ、Remote ControlやDiscord、タイマーを組み合わせて自動でClaude Codeを動かす環境を作っている。 / 生活や学びを支えるリポジトリの管理やブラウザ拡張機能の開発などをAIに自律的に進めさせている。 [実務示唆: 自宅サーバーと自動化ツールを組み合わせることで、使われないAIのトークンを自動で消費させ開発に役立てることができる。] (Source: Qiita)</description>
-      <pubDate>Fri, 18 Dec 2026 08:14:46 +0000</pubDate>
+      <title>Pi Roam</title>
+      <link>https://pi.dev/roam</link>
+      <guid isPermaLink="false">https://pi.dev/roam</guid>
+      <description>[Score: 70] 「Pi Roam」は、ワークフローや生活に合わせてソフトウェアを構築・共有できるプラットフォームです。 / 端末間で状態を同期し、ターミナルを超えたデスクトップやブラウザでマルチプレイヤーのAIエージェントアプリを作成できます。 / 堅牢なプリミティブを提供し、セキュリティを保ちながらチームや家族と共同でエージェントを利用可能です。 [実務示唆: Pi Roamを使用して、チームや家族向けのマルチプレイヤーなエージェントアプリや共有ワークスペースを構築する。] (Source: Hacker News)</description>
+      <pubDate>Mon, 21 Dec 2026 17:05:56 +0000</pubDate>
     </item>
     <item>
-      <title>Ceph から学ぶストレージ入門</title>
-      <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
-      <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
-      <description>[Score: 67] クラウドの裏側で行われているデータ複製や復旧の仕組みを分散ストレージCephを通じて解説しています。 / ブロック、ファイル、オブジェクトの3種類のストレージの基礎知識を整理しています。 / 2026年10月にリリースされたUmbrella（21.2）を前提にRADOSの構造を学べます。 [実務示唆: クラウドが隠蔽しているストレージの内部挙動を学ぶためにCephのアーキテクチャを確認してみましょう。] (Source: Zenn)</description>
-      <pubDate>Sat, 19 Dec 2026 12:00:05 +0000</pubDate>
+      <title>止まらないプログレスバーの作り方</title>
+      <link>https://zenn.dev/litalico/articles/57dffb4d44dd40</link>
+      <guid isPermaLink="false">https://zenn.dev/litalico/articles/57dffb4d44dd40</guid>
+      <description>[Score: 68] 長い処理中にプログレスバーが止まるとユーザーが不安になる。 / Nielsen Norman Groupの研究では、バーが止まらずに動き続けることで安心感が得られると示されている。 / この記事では、段階間でも少しずつ進む7つの手法を紹介し、UX向上の実践例を示している。 [実務示唆: 段階間でも少しずつ進むプログレスバーを実装することで、ユーザーの不安を軽減しUXを向上させる。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 15:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>Snowflake App Runtime デプロイの選択肢 — チーム開発・Git 連携・Snowflake 完結の観点から</title>
-      <link>https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption</link>
-      <guid isPermaLink="false">https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption</guid>
-      <description>[Score: 65] Snowflake上のWebアプリ実行環境である「Snowflake App Runtime」のデプロイ方法を解説している。 / Snowsight上での完結と外部CI/CD連携の選択肢を、チーム開発や運用の観点から比較・整理している。 / App Runtimeは2026年9月にGAとなった機能であり、実運用に向けたデプロイ手法の検討に役立つ。 [実務示唆: Snowflake App Runtimeの導入時はチームの規模や開発プロセスに応じて適切なCI/CD手法を選択する。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 00:38:41 +0000</pubDate>
+      <title>プロダクトエンジニアは、どこまで仕様を決めていいのか</title>
+      <link>https://zenn.dev/moshjp/articles/588e00d307a531</link>
+      <guid isPermaLink="false">https://zenn.dev/moshjp/articles/588e00d307a531</guid>
+      <description>[Score: 68] 実装時に仕様が未定の状態に直面すると、エンジニアは自分で決めるべきか相談すべきか迷う。Liaoは「仕組み」と「約束」を分けて判断する方法を提案し、実務での意思決定をスムーズにした。 /  / 「戻せるか」「誰が結果を引き受けるか」「新しい決まりを増やしていないか」の3点を順に検討することで、適切な判断ができると述べている。 /  / この考え方は、仕様決定の境界を明確にし、開発プロセスの効率化に寄与する。 [実務示唆: 仕様決定時は「仕組み」と「約束」を分け、戻せるか・結果を誰が引き受けるか・新規決定の有無をチェックして判断する。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 02:32:27 +0000</pubDate>
     </item>
     <item>
-      <title>ECサイトのコストを実際に変動させる要素（決済ゲートウェイの落とし穴付き）</title>
-      <link>https://dev.to/softverses/what-actually-changes-the-cost-of-an-ecommerce-website-with-payment-gateway-pitfalls-86d</link>
-      <guid isPermaLink="false">https://dev.to/softverses/what-actually-changes-the-cost-of-an-ecommerce-website-with-payment-gateway-pitfalls-86d</guid>
-      <description>[Score: 65] ECサイトの見積もり金額が大きく異なるのは、前提条件に違いがあるためである。 / ページ数だけでなく、決済に関するWebhookの実装や失敗・返金への対応がコストや工数を左右する。 / コスト削減のために機能を削る場合でも、決済確認、アクセス制御、バックアップ、テストは削らないよう注意が必要。 [実務示唆: ECサイト開発の見積もりや実装では、決済のWebhookや失敗時の例外処理を初期段階から設計に組み込むこと。] (Source: Dev.to)</description>
-      <pubDate>Mon, 21 Dec 2026 05:44:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Projectsの「Sync with issue status」の使い分けとRepository boards運用</title>
-      <link>https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 62] GitHubのIssue statusとProjectのStatusフィールドを同期するかどうかを選択できるようになりました。 / 同期の設定はデフォルトでオフになっており、次回のステータス変更やアイテム移動から同期が開始されます。 / クローズ系ステータスの区分が整理され、DoneやNot planned、Duplicateなどが分かりやすくまとめられています。 [実務示唆: GitHub Projectsでカンバンボードを運用しているチームは、プロジェクト設定のIssueステータス同期機能を必要に応じて適切に切り替えましょう。] (Source: Qiita)</description>
-      <pubDate>Sat, 19 Dec 2026 18:28:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>節約時間を視覚化する機能セクション：ReactとMotionを使った見出し内のスイッチと縮小する週</title>
-      <link>https://dev.to/deliverui/a-feature-section-that-shows-the-hours-you-save-a-switch-in-the-headline-and-a-week-that-shrinks-39p8</link>
-      <guid isPermaLink="false">https://dev.to/deliverui/a-feature-section-that-shows-the-hours-you-save-a-switch-in-the-headline-and-a-week-that-shrinks-39p8</guid>
-      <description>[Score: 62] 機能紹介セクションにおいて、数字の主張だけでなく視覚的な変化を見せるUIの実装方法を解説しています。 / React、Tailwind、Motionを使用し、見出し内のスイッチ切り替えによってカレンダーのタスクブロックが縮小・消失する仕組みを作ります。 / 自動化によって時間短縮される様子を直感的にユーザーに伝えることができます。 [実務示唆: ReactとMotionを使用してプロダクトによる作業削減効果を視覚的に伝えるアニメーションを実装しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 21 Dec 2026 05:43:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building a Real-Time Cross-Venue Crypto Perp Funding Arbitrage Matrix in Vanilla JS (Hyperliquid, Bybit, Lighter, dYdX v4)</title>
-      <link>https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</link>
-      <guid isPermaLink="false">https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</guid>
-      <description>[Score: 60] フレームワークやバックエンドを使用せず、バニラJSで複数取引所の暗号資産無期限先物ファンディングレートを監視するマトリックスを構築する方法。 / 各取引所の異なるAPI仕様や更新間隔、手数料の違いを考慮して、デルタニュートラルなアービトラージ機会を算出しています。 / ブラウザ上でスプレッドをリアルタイムに計算しランク付けする仕組みについて解説されています。 [実務示唆: 複数取引所のファンディングレートを比較する際は、金利だけでなく各取引所の異なる適用間隔をメタデータから取得して正規化すること。] (Source: Dev.to)</description>
-      <pubDate>Sun, 20 Dec 2026 21:39:57 +0000</pubDate>
+      <title>10年以上続くSNSサービスをAIで再構築した事例</title>
+      <link>https://developers.cyberagent.co.jp/blog/archives/68521/</link>
+      <guid isPermaLink="false">https://developers.cyberagent.co.jp/blog/archives/68521/</guid>
+      <description>[Score: 68] 10年以上運用されていたSNSアプリを、AIを活用して1年でサーバー・アプリ・インフラを全面的に刷新した。 / JavaからGo、ネイティブアプリからFlutterへ移行し、AWSへインフラを移行した。 / 仕様を知る人がほぼいない状態で、AIによるスペック生成のハルシネーションやレビュー負荷に直面した。 [実務示唆: AIによる仕様生成はハルシネーションに注意し、レビュー体制を整えることが重要。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 21 Dec 2026 12:08:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
