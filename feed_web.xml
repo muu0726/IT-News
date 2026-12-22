@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:46:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:47:09 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</guid>
       <description>[Score: 85] JetBrainsは既存の言語別IDEの後継となる「JetBrains Focus」を発表した。 / 基本無料で全言語に対応し、ClaudeやJetBrains AIなどのAIエージェントを標準搭載する構成となっている。 / 2027年初頭からアーリーアクセスを開始し、コード解析結果をAIに提供するIDE CLIの開発も進められている。 [実務示唆: 2027年初頭に予定されているアーリーアクセスに向けて、JetBrainsの新しい開発ワークフローへの移行計画を把握しておく。] (Source: Publickey)</description>
       <pubDate>Mon, 21 Dec 2026 15:05:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chatworkのタイムラインを全面刷新 - 6.5万行をノールックマージするための仕組み</title>
+      <link>https://zenn.dev/kubell/articles/af4c83ade8dc0a</link>
+      <guid isPermaLink="false">https://zenn.dev/kubell/articles/af4c83ade8dc0a</guid>
+      <description>[Score: 85] Chatworkの長年複雑化していたタイムラインコンポーネントを、AI（Claude Code）を用いてゼロから全面刷新した。 / 複数世代のコードが混在する負債を解消するため、AIによる大規模な実装と徹底したテストコードの活用でリスクヘッジを行った。 / コードを人間が事前に読まないノールックマージという手法により、ビジネス要求に応じた迅速なリプレイスを実現した。 [実務示唆: AIによるコード生成と十分なテストコードを活用することで、大規模なレガシーコードのリプレイスを効率的に進めることができる。] (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
       <title>Git 2.98のハイライト</title>
@@ -21,13 +28,6 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
-      <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
-      <description>[Score: 78] Railwayが無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 / Railway CDN経由で帯域幅やリクエスト数に関係なく無料でWebサイトを公開でき、主要なフレームワークにも対応しています。 / 独自開発のRustとWebAssemblyによるCDNを採用し、DDoS対策やポスト量子暗号対応TLSをデフォルトで提供します。 [実務示唆: 静的サイトのホスティングにRailwayを活用し、将来的にAPIやデータベースへとシームレスに拡張する。] (Source: Publickey)</description>
-      <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
-    </item>
-    <item>
       <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
       <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
@@ -35,39 +35,11 @@
       <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
     </item>
     <item>
-      <title>Pi Roam</title>
-      <link>https://pi.dev/roam</link>
-      <guid isPermaLink="false">https://pi.dev/roam</guid>
-      <description>[Score: 70] 「Pi Roam」は、ワークフローや生活に合わせてソフトウェアを構築・共有できるプラットフォームです。 / 端末間で状態を同期し、ターミナルを超えたデスクトップやブラウザでマルチプレイヤーのAIエージェントアプリを作成できます。 / 堅牢なプリミティブを提供し、セキュリティを保ちながらチームや家族と共同でエージェントを利用可能です。 [実務示唆: Pi Roamを使用して、チームや家族向けのマルチプレイヤーなエージェントアプリや共有ワークスペースを構築する。] (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 17:05:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>止まらないプログレスバーの作り方</title>
-      <link>https://zenn.dev/litalico/articles/57dffb4d44dd40</link>
-      <guid isPermaLink="false">https://zenn.dev/litalico/articles/57dffb4d44dd40</guid>
-      <description>[Score: 68] 長い処理中にプログレスバーが止まるとユーザーが不安になる。 / Nielsen Norman Groupの研究では、バーが止まらずに動き続けることで安心感が得られると示されている。 / この記事では、段階間でも少しずつ進む7つの手法を紹介し、UX向上の実践例を示している。 [実務示唆: 段階間でも少しずつ進むプログレスバーを実装することで、ユーザーの不安を軽減しUXを向上させる。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 15:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>プロダクトエンジニアは、どこまで仕様を決めていいのか</title>
-      <link>https://zenn.dev/moshjp/articles/588e00d307a531</link>
-      <guid isPermaLink="false">https://zenn.dev/moshjp/articles/588e00d307a531</guid>
-      <description>[Score: 68] 実装時に仕様が未定の状態に直面すると、エンジニアは自分で決めるべきか相談すべきか迷う。Liaoは「仕組み」と「約束」を分けて判断する方法を提案し、実務での意思決定をスムーズにした。 /  / 「戻せるか」「誰が結果を引き受けるか」「新しい決まりを増やしていないか」の3点を順に検討することで、適切な判断ができると述べている。 /  / この考え方は、仕様決定の境界を明確にし、開発プロセスの効率化に寄与する。 [実務示唆: 仕様決定時は「仕組み」と「約束」を分け、戻せるか・結果を誰が引き受けるか・新規決定の有無をチェックして判断する。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 02:32:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>10年以上続くSNSサービスをAIで再構築した事例</title>
-      <link>https://developers.cyberagent.co.jp/blog/archives/68521/</link>
-      <guid isPermaLink="false">https://developers.cyberagent.co.jp/blog/archives/68521/</guid>
-      <description>[Score: 68] 10年以上運用されていたSNSアプリを、AIを活用して1年でサーバー・アプリ・インフラを全面的に刷新した。 / JavaからGo、ネイティブアプリからFlutterへ移行し、AWSへインフラを移行した。 / 仕様を知る人がほぼいない状態で、AIによるスペック生成のハルシネーションやレビュー負荷に直面した。 [実務示唆: AIによる仕様生成はハルシネーションに注意し、レビュー体制を整えることが重要。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 21 Dec 2026 12:08:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>バックグラウンド作業キューから期限切れレコードを安全に削除し効果を維持する方法</title>
-      <link>https://dev.to/ulricdonovan1564/how-to-purge-expired-records-from-a-background-work-queue-safely-and-preserve-effects-24kj</link>
-      <guid isPermaLink="false">https://dev.to/ulricdonovan1564/how-to-purge-expired-records-from-a-background-work-queue-safely-and-preserve-effects-24kj</guid>
-      <description>[Score: 68] レートリミット発生時の期限切れキューレコードの扱いは単なる削除ではなくスケジューリング判断として扱う必要がある。 / アプリケーション側の副作用がすでに発生したかを永続的に記録し、リーシュやべき等キーを用いて安全性を確保する。 / 一括削除を避け、バッチ処理で古いアイテムの年齢を計測しながら慎重にドレインを行う運用が求められる。 [実務示唆: キューの削除前にアプリケーション側の副作用が確実に記録されているかを検証し、一括DELETEを避ける。] (Source: Dev.to)</description>
-      <pubDate>Tue, 22 Dec 2026 05:37:33 +0000</pubDate>
+      <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
+      <description>[Score: 72] AWSは、PostgreSQL互換の分散データベース「Amazon Aurora DSQL」の新機能を発表しました。 / ナノ秒単位で細かく時刻を指定して過去の状態を復元できる「ポイントインタイムリカバリ」が利用可能になります。 / 既存クラスタを変更せず、新規クラスタとして最大35日前まで復元することが可能です。 [実務示唆: Amazon Aurora DSQL利用時は、ナノ秒単位のPITRを活用して誤操作やバグ発生時のデータ復旧精度を高めること。] (Source: Publickey)</description>
+      <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
