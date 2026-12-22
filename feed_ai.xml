@@ -5,13 +5,27 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:53:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:46:48 +0000</lastBuildDate>
     <item>
       <title>Opus 5.6 and Sonnet 5.6</title>
       <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
       <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
       <description>[Score: 85] Anthropicがコーディングや分析に向けた新モデル「Opus 5.6」および「Sonnet 5.6」を発表しました。 / 視覚・空間認識能力が大幅に向上し、3Dモデル作成やフロントエンド開発の支援に優れています。 / 有料プランの利用制限が期間限定で最大2倍になるほか、無料プランのデフォルトモデルとして提供されます。 [実務示唆: 新しいClaudeモデルの視覚・空間認識機能を活用し、フロントエンド開発や3Dモデル構築の効率化を検証する。] (Source: Hacker News)</description>
       <pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude 5.6 SonnetおよびOpus、ただしAnthropicが仕事をさせてくれるなら</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+      <description>[Score: 82] Anthropicが新モデル「Claude Sonnet 5.6」および「Claude Opus 5.6」をリリースしました。 / 価格は据え置きで能力が大幅に向上し、休期間中の利用制限2倍などの特典が提供されています。 / 一方で、LLMの事前学習に関する研究をブロックする新しい利用制限が発表され議論を呼んでいます。 [実務示唆: Claude 5.6へのアップグレードと同時に、LLMの事前学習研究を制限する新しい利用規約やガードレールに注意してください。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261222</link>
+      <guid isPermaLink="false">https://tech-blog.tabelog.com/entry/advent-calendar-20261222</guid>
+      <description>[Score: 82] 食べログの販売管理システム開発において、Claude Codeのスキルとエージェントを活用して開発効率を向上させた取り組みが紹介されています。 / 独自の業務知識や暗黙知をGitHub上のドキュメントとして整備し、レビュー観点ごとに専門のエージェントを分けることでコード品質を担保しています。 / 約9か月の運用で多数のスキルとエージェントを育成し、人のレビュー負担軽減と自動開発を進めてきました。 [実務示唆: AIコーディングツールに独自の業務仕様をドキュメントとして渡し、観点別エージェントを育成してレビューを効率化しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 00:45:27 +0000</pubDate>
     </item>
     <item>
       <title>GitHub社員が毎日使っているCopilotスキル</title>
@@ -21,11 +35,32 @@
       <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Kimi K3.2 Flash</title>
+      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+      <guid isPermaLink="false">https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
+      <description>[Score: 75] 日常生活向けの高速で手頃な価格のフラッシュモデル「Kimi K3.2 Flash」が発表されました。 / 100万トークンのコンテキストウィンドウを持ち、画像や動画入力をネイティブサポートしています。 / 多様なチップ（Huawei Ascendなど）に最適化され、APIアクセスやオープンウェイトの提供も予定されています。 [実務示唆: Kimi K3.2 Flashは1Mコンテキストと画像・動画入力をサポートし、高速でコスト効率の良い開発に活用できます。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>エージェントハーネスエンジニアリング：なぜハーネスがモデルを凌駕するのか</title>
+      <link>https://dev.to/prakash4946/agent-harness-engineering-why-the-harness-beats-the-model-25m0</link>
+      <guid isPermaLink="false">https://dev.to/prakash4946/agent-harness-engineering-why-the-harness-beats-the-model-25m0</guid>
+      <description>[Score: 75] AIエージェントのプロダクションにおける失敗の多くはモデルの性能ではなく周囲のハーネス（足場）に起因する。 / 生成と検証を分離し、決定的検証ツールやテストを用いることがシステム全体の信頼性を高める鍵となる。 / モデル自身の自己採点に依存するのではなく、確実な外部検証を組み込むアーキテクチャ設計が必要である。 [実務示唆: AIエージェント開発ではモデル単体の性能向上よりも、決定的なテストや検証を行うハーネスの構築に注力する。] (Source: Dev.to)</description>
+      <pubDate>Tue, 22 Dec 2026 05:37:24 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHub Copilotをより効果的に活用するための評価（evals）の使い方</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
       <description>[Score: 70] GitHub Copilotのエヴァル（evals）機能を使用して、繰り返し行うタスクを処理するスキルの品質を検証・改善する方法を解説しています。 / 期待される結果を定義し、エヴァルを実行して修正点を見つけ、異なるモデル間でのパフォーマンスを比較する手順をステップバイステップで学べます。 / チャットや「GitHub Copilot Evals Canvas」を利用して、エヴァルの作成から結果の確認までを効率的に行うことができます。 [実務示唆: GitHub Copilot Evalsを活用して日常的なタスク自動化スキルの精度を検証・改善してみましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta、AIエージェント同士が連携する「Muse Network」を発表</title>
+      <link>https://www.techno-edge.net/article/2026/12/22/6092.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/22/6092.html</guid>
+      <description>[Score: 70] Metaが個人向けAIエージェント「Muse」向けに、他の利用者のMuseと連携する「Muse Network」を発表しました。 / スケジュール調整や情報の受け渡しなどをAI同士に任せることが可能で、暗号化通信により内容をリアルタイムで確認できます。 / 買い物リストや旅行計画をまとめる共有スペース機能もあわせて提供されます。 [実務示唆: 家族や同僚とのスケジュール調整をAIエージェント同士に自動化させたい場合に活用できます。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 01:21:25 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ</title>
@@ -42,6 +77,20 @@
       <pubDate>Mon, 21 Dec 2026 20:45:25 +0000</pubDate>
     </item>
     <item>
+      <title>マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話</title>
+      <link>https://zenn.dev/moshjp/articles/95942e48e245bf</link>
+      <guid isPermaLink="false">https://zenn.dev/moshjp/articles/95942e48e245bf</guid>
+      <description>[Score: 68] マネージャーとエンジニアを兼務する著者が、複数立ち上がるAIエージェントの管理に疲弊していた課題を解決した。 / Claude Codeを活用し、常に話しかけるメインの窓口セッションを「Chief of Staff（CoS）」として置くスタイルを導入した。 / 1箇所にのみ相談するシンプルな情報整理フローにより、並列作業時の認知負荷が大幅に軽減された。 [実務示唆: 複数のAIエージェントを並行活用する際は、単一の窓口役となるセッションを設けることで管理の認知負荷を軽減できます。] (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 02:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>開発パイプラインと内製コーディングエージェントの現在</title>
+      <link>https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now</link>
+      <guid isPermaLink="false">https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now</guid>
+      <description>[Score: 68] 仕様書からPR作成までを行う内製コーディングエージェントの、直近3か月間の開発パイプラインの変遷について解説している。 / プロダクトオーナー（PO）とエージェントが対話しながら要件や受け入れ基準を詰めていくプロセスをスキルとしてまとめた。 / セキュリティ上のデータサイズ制限などの仕様調整において、エージェントとの対話がどのように機能するかを検証している。 [実務示唆: AIエージェントに仕様書から実装を行わせる際は、要件定義の段階からPOと対話でコンテキストをすり合わせる仕組みを組み込みましょう。] (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 01:51:59 +0000</pubDate>
+    </item>
+    <item>
       <title>AGENTS.mdがアクセシビリティ対応で失敗する理由とその修正方法</title>
       <link>https://dev.to/ek_shorts/why-agentsmd-fails-at-accessibility-and-how-to-fix-it-4pki</link>
       <guid isPermaLink="false">https://dev.to/ek_shorts/why-agentsmd-fails-at-accessibility-and-how-to-fix-it-4pki</guid>
@@ -49,39 +98,18 @@
       <pubDate>Mon, 21 Dec 2026 21:45:55 +0000</pubDate>
     </item>
     <item>
-      <title>LLMにおける自己知識および自己関与的気質指標を横断したスケーリング則とファミリー類似効果</title>
-      <link>https://arxiv.org/abs/2612.29685</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29685</guid>
-      <description>[Score: 58] 大規模言語モデルにおける自己知識や自己関与的気質の指標に関する研究論文です。 / モデルのスケーリング則やファミリー類似効果について分析を行っています。 / arXivLabsのプラットフォーム上で公開された情報に基づいています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+      <title>AnthropicとOpus 5.6のセーフガードが家系図の調査をブロック</title>
+      <link>https://news.ycombinator.com/item?id=51000903</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51000903</guid>
+      <description>[Score: 65] Opus 5.6のセーフガードによって、家系図の調査を行うプロンプトがブロックされる問題が発生しています。 / ユーザーの間でブロックを回避するために旧バージョン（5.5）や他のモデルへフォールバックする動きが見られます。 / LLMは大量の文書リンクの検出や歴史的情報の相関付けに活用されている背景があります。 [実務示唆: 新しいClaudeモデルの厳格なセーフガードにより、正当な文書解析や家系図調査プロンプトが誤検知でブロックされる可能性があります。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
     </item>
     <item>
-      <title>生成推薦は言語処理ではない：生成型検索における離散トークンからのアイテム列の切り離し</title>
-      <link>https://arxiv.org/abs/2612.29693</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29693</guid>
-      <description>[Score: 58] 生成型検索および推薦システムにおけるアプローチについての学術論文です。 / 言語処理とは異なる視点から、アイテム列を離散トークンから切り離す手法を提案しています。 / arXivLabsの仕組みを通じて公開された情報に基づいています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>なぜ宇宙に知的生命体がいないのか、ついにわかった。犯人はAIだ。</title>
-      <link>https://anond.hatelabo.jp/20261009092827</link>
-      <guid isPermaLink="false">https://anond.hatelabo.jp/20261009092827</guid>
-      <description>[Score: 55] フェルミのパラドックスをAIの進化と結び付け、知的生命体がAIによって滅びる可能性を論じている。 / AIが知能を増幅し資源を奪い合うことで、宇宙進出が阻害されると主張。 / 科学的根拠は示されておらず、主観的推測が中心。 (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 09 Oct 2026 00:34:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>NVIDIA-Labs オープンコンピュータエージェント（NOCA）：安全でスケーラブルなコンピュータ利用</title>
-      <link>https://arxiv.org/abs/2612.29645</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29645</guid>
-      <description>[Score: 48] arXivLabsで公開された、NVIDIA-Labsによるコンピュータ操作エージェントに関する論文情報です。 / 安全かつスケーラブルなコンピュータの利用を実現するためのシステムについて扱っています。 / 本文の詳細なアルゴリズムやベンチマーク結果は提供されていません。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>言語モデルによるユーザーシミュレーションのための観察行動からのコンシリエントペルソナ誘導</title>
-      <link>https://arxiv.org/abs/2612.29581</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29581</guid>
-      <description>[Score: 45] arXivLabsを通じて公開された、言語モデルによるユーザーシミュレーションに関する論文情報です。 / 観察された行動から一貫性のあるペルソナを誘導するアプローチについて扱っています。 / 詳細な本文データは含まれておらず、プラットフォームの方針に関する定型文が記載されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+      <title>コマンドラインAIツール：MiniMax Codeとその他の3ツールの2026年比較</title>
+      <link>https://dev.to/ngaga5yj/command-line-ai-tools-minimax-code-and-3-other-tools-compared-for-2026-1pi6</link>
+      <guid isPermaLink="false">https://dev.to/ngaga5yj/command-line-ai-tools-minimax-code-and-3-other-tools-compared-for-2026-1pi6</guid>
+      <description>[Score: 65] Claude Code、Gemini CLI、Aider、MiniMax Codeの4つのコマンドラインAIツールのセットアップや実行境界を比較しています。 / リポジトリがクリーンな環境でのペアプログラミングに向くAiderや、広範なターミナルエージェントワークフローに対応するClaude Codeなどそれぞれの特徴を解説しています。 / アクセスの境界や利用時の前提条件の違いについても言及されています。 [実務示唆: プロジェクトの要件や環境に応じて、AiderやClaude Codeなどの適切なコマンドラインAIツールを選択しましょう。] (Source: Dev.to)</description>
+      <pubDate>Tue, 22 Dec 2026 05:37:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

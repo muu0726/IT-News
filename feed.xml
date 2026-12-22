@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:53:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:46:48 +0000</lastBuildDate>
     <item>
       <title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
       <link>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</link>
@@ -42,11 +42,32 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
+      <title>Claude 5.6 SonnetおよびOpus、ただしAnthropicが仕事をさせてくれるなら</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+      <description>[Score: 82] Anthropicが新モデル「Claude Sonnet 5.6」および「Claude Opus 5.6」をリリースしました。 / 価格は据え置きで能力が大幅に向上し、休期間中の利用制限2倍などの特典が提供されています。 / 一方で、LLMの事前学習に関する研究をブロックする新しい利用制限が発表され議論を呼んでいます。 [実務示唆: Claude 5.6へのアップグレードと同時に、LLMの事前学習研究を制限する新しい利用規約やガードレールに注意してください。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261222</link>
+      <guid isPermaLink="false">https://tech-blog.tabelog.com/entry/advent-calendar-20261222</guid>
+      <description>[Score: 82] 食べログの販売管理システム開発において、Claude Codeのスキルとエージェントを活用して開発効率を向上させた取り組みが紹介されています。 / 独自の業務知識や暗黙知をGitHub上のドキュメントとして整備し、レビュー観点ごとに専門のエージェントを分けることでコード品質を担保しています。 / 約9か月の運用で多数のスキルとエージェントを育成し、人のレビュー負担軽減と自動開発を進めてきました。 [実務示唆: AIコーディングツールに独自の業務仕様をドキュメントとして渡し、観点別エージェントを育成してレビューを効率化しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 00:45:27 +0000</pubDate>
+    </item>
+    <item>
       <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
       <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
       <description>[Score: 78] Railwayが無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 / Railway CDN経由で帯域幅やリクエスト数に関係なく無料でWebサイトを公開でき、主要なフレームワークにも対応しています。 / 独自開発のRustとWebAssemblyによるCDNを採用し、DDoS対策やポスト量子暗号対応TLSをデフォルトで提供します。 [実務示唆: 静的サイトのホスティングにRailwayを活用し、将来的にAPIやデータベースへとシームレスに拡張する。] (Source: Publickey)</description>
       <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用</title>
+      <link>https://blog.asial.co.jp/7249/</link>
+      <guid isPermaLink="false">https://blog.asial.co.jp/7249/</guid>
+      <description>[Score: 78] AI企業による暗号の弱点発見や政府・ブラウザベンダの動きを受け、企業における耐量子暗号（PQC）への移行の必要性が高まっています。 / 対応の大部分は従来のセキュリティ対策と同様に暗号利用箇所の洗い出しと古い機器・ソフトの更新ですが、公開Webサイト等では2027年3月15日という期限があります。 / 将来の解読リスクに備え、今から計画的な移行を進めることが求められます。 [実務示唆: システムで使われている暗号の箇所を洗い出し、古い機器やソフトウェアの更新計画を早期に策定しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 00:41:41 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -77,6 +98,34 @@
       <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Kimi K3.2 Flash</title>
+      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+      <guid isPermaLink="false">https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
+      <description>[Score: 75] 日常生活向けの高速で手頃な価格のフラッシュモデル「Kimi K3.2 Flash」が発表されました。 / 100万トークンのコンテキストウィンドウを持ち、画像や動画入力をネイティブサポートしています。 / 多様なチップ（Huawei Ascendなど）に最適化され、APIアクセスやオープンウェイトの提供も予定されています。 [実務示唆: Kimi K3.2 Flashは1Mコンテキストと画像・動画入力をサポートし、高速でコスト効率の良い開発に活用できます。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>SPA のリフレッシュトークンを HttpOnly Cookie に置く構成の作り方と DBSC</title>
+      <link>https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie</link>
+      <guid isPermaLink="false">https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie</guid>
+      <description>[Score: 75] SPAとAPIの認証構成において、リフレッシュトークンをHttpOnly Cookieに保持する仕組みの設計手法について解説している。 / リフレッシュトークンをJavaScriptから隠すことで、XSSによるトークン窃取リスクを防ぐアプローチを説明している。 / 同一サイト制約やリフレッシュトークンローテーションの注意点、DBSCとの組み合わせについて考察している。 [実務示唆: SPAの認証設計ではリフレッシュトークンをHttpOnly Cookieに配置し、JavaScriptからアクセスさせない構成を検討しましょう。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 22:56:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>エージェントハーネスエンジニアリング：なぜハーネスがモデルを凌駕するのか</title>
+      <link>https://dev.to/prakash4946/agent-harness-engineering-why-the-harness-beats-the-model-25m0</link>
+      <guid isPermaLink="false">https://dev.to/prakash4946/agent-harness-engineering-why-the-harness-beats-the-model-25m0</guid>
+      <description>[Score: 75] AIエージェントのプロダクションにおける失敗の多くはモデルの性能ではなく周囲のハーネス（足場）に起因する。 / 生成と検証を分離し、決定的検証ツールやテストを用いることがシステム全体の信頼性を高める鍵となる。 / モデル自身の自己採点に依存するのではなく、確実な外部検証を組み込むアーキテクチャ設計が必要である。 [実務示唆: AIエージェント開発ではモデル単体の性能向上よりも、決定的なテストや検証を行うハーネスの構築に注力する。] (Source: Dev.to)</description>
+      <pubDate>Tue, 22 Dec 2026 05:37:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？</title>
+      <link>https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</link>
+      <guid isPermaLink="false">https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</guid>
+      <description>[Score: 73] OAuth 2.0の拡張仕様であるDPoP（RFC 9449）の仕組みと、SPAへの導入メリット・コストについて検討している。 / DPoPではクライアントが秘密鍵で署名したJWTをリクエストごとに付与することで、トークン漏洩時の不正利用を防ぐ。 / BFF構成や既存のトークン管理手法と比較し、自社アプリに本当にDPoPが必要かを見極めるための判断基準を提示している。 [実務示唆: DPoPの導入にはクライアント・API双方の実装コストが伴うため、脅威モデルやBFF構成の有無を踏まえて採用を判断しましょう。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 22:56:18 +0000</pubDate>
+    </item>
+    <item>
       <title>AIで自分の仕事は速くなった。でもチームの仕事は？</title>
       <link>https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
       <description>[Score: 70] GitHub Copilotのエヴァル（evals）機能を使用して、繰り返し行うタスクを処理するスキルの品質を検証・改善する方法を解説しています。 / 期待される結果を定義し、エヴァルを実行して修正点を見つけ、異なるモデル間でのパフォーマンスを比較する手順をステップバイステップで学べます。 / チャットや「GitHub Copilot Evals Canvas」を利用して、エヴァルの作成から結果の確認までを効率的に行うことができます。 [実務示唆: GitHub Copilot Evalsを活用して日常的なタスク自動化スキルの精度を検証・改善してみましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pi Roam</title>
-      <link>https://pi.dev/roam</link>
-      <guid isPermaLink="false">https://pi.dev/roam</guid>
-      <description>[Score: 70] 「Pi Roam」は、ワークフローや生活に合わせてソフトウェアを構築・共有できるプラットフォームです。 / 端末間で状態を同期し、ターミナルを超えたデスクトップやブラウザでマルチプレイヤーのAIエージェントアプリを作成できます。 / 堅牢なプリミティブを提供し、セキュリティを保ちながらチームや家族と共同でエージェントを利用可能です。 [実務示唆: Pi Roamを使用して、チームや家族向けのマルチプレイヤーなエージェントアプリや共有ワークスペースを構築する。] (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 17:05:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ</title>
-      <link>https://zenn.dev/tanukiring/articles/80e320929ca19a</link>
-      <guid isPermaLink="false">https://zenn.dev/tanukiring/articles/80e320929ca19a</guid>
-      <description>[Score: 70] ゲーム業界の採用は厳しく、ポートフォリオの見せ方が差を生む。 / トップページで専門性を明確に示し、動画や具体的な貢献を記載することで印象が大きく変わる。 / チーム制作でも自分の役割を明示し、課題解決のプロセスを示すと評価が上がる。 [実務示唆: ポートフォリオは1つの強みを明確に示し、具体的な貢献と課題解決のプロセスを記載することで採用担当者の印象を向上させる。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 09:18:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた</title>
-      <link>https://zenn.dev/dalab/articles/bbe19ede6ee404</link>
-      <guid isPermaLink="false">https://zenn.dev/dalab/articles/bbe19ede6ee404</guid>
-      <description>[Score: 70] データアナリティクスラボが、パレート最適化を用いて理想の居住駅を探索した。通勤のしやすさ、家賃の安さ、周辺環境の3指標を相対評価し、拡張チェビシェフ法で候補を絞り込む。 /  / 手法は重み付きチェビシェフ法を採用し、同水準の候補を総合的に優れた駅に選択できるようにした。 /  / 結果として、最適な1駅ではなく有力な候補群を抽出し、汎用性の高い手法として紹介している。 [実務示唆: 複数指標を同時に最適化したい場合は、拡張チェビシェフ法を使い、重み付きスコアで候補を絞り込むとバランスの取れた選択ができる。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 01:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>猫に加速度センサーを乗せたら、毎秒27回震えていた</title>
-      <link>https://qiita.com/LJsteve/items/c79003a1bccdeeadca43?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/LJsteve/items/c79003a1bccdeeadca43?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] 猫のゴロゴロ音をiPhoneで録音し、PythonでFFT解析を試みた。 / 低周波30HzはiPhoneマイクで拾えず、代わりに高周波のリズムを数える手法を検討。 / 音声データをバンドパスフィルタで処理し、リズム検出を行うコード例を紹介。 [実務示唆: PythonとFFTを使えば、猫のゴロゴロ音のリズムを周波数帯域で解析できる。] (Source: Qiita)</description>
-      <pubDate>Fri, 18 Dec 2026 22:07:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
-      <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
-      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</guid>
-      <description>[Score: 68] Ubieが開発した脆弱性対応を自律的に行うシステム「Security Factory」の仕組みと運用方法を紹介している。 / Grok Botをコーディネーター役のSlack botとし、調査や修正を専門のbotに分担させて自動化している。 / 対応の進捗や履歴はすべてGitHubのissueに記録され、人のレビュー負担を軽減する構成となっている。 [実務示唆: 定型的な脆弱性対応フローを複数のボットに分業させて自動化することで、対応の抜け漏れを防ぎレビューに集中できる。] (Source: Zenn)</description>
-      <pubDate>Mon, 21 Dec 2026 02:19:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘</title>
-      <link>https://www.publickey1.jp/blog/26/ipa_2.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/ipa_2.html</guid>
-      <description>[Score: 68] IPAは年末年始の長期休暇に向け、企業経営者らにセキュリティ対策の万全な準備を呼びかけました。 / GMOインターネットなどの重大なサイバー攻撃・情報漏洩が相次ぐ中、経営課題としての対策点検が求められています。 / 特に重要なシステムでは、休暇中のインシデントや脆弱性公表に備え、連絡体制や対応手順の整備が必要です。 [実務示唆: 長期休暇に備え、システムのセキュリティ状況の確認や関係者・ベンダーとの連絡体制・対応手順をあらかじめ整備すること。] (Source: Publickey)</description>
-      <pubDate>Sun, 20 Dec 2026 15:29:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ</title>
-      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
-      <description>[Score: 68] GitHub Copilot Dayで寄せられた質問をもとに、Copilot Fusionのモデル選択メカニズムが解説された。 / タスクの要件に応じて最適なモデルを動的にルーティングし、可用性やコストを考慮して処理を行う。 / VS CodeやJetBrainsなどの各種IDEやCLI、モバイル環境から利用可能となっている。 [実務示唆: GitHub Copilot Fusionを活用する際は、モデル選択やコスト管理の仕組みを把握し開発ワークフローに組み込むとよい。] [GitHub: ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day] (Source: GitHub Blog)</description>
-      <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

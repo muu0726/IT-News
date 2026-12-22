@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:53:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:46:48 +0000</lastBuildDate>
     <item>
       <title>ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話</title>
       <link>https://note.com/howdy39/n/n03edc0e3f608</link>
       <guid isPermaLink="false">https://note.com/howdy39/n/n03edc0e3f608</guid>
       <description>[Score: 82] IDとパスワードにはMFAが普及する一方、SaaSなどのAPIキーは1本だけで世界中から叩ける状態のまま運用されているケースが多い。 / RailwayやZeabur等のインシデントや1Passwordの事例に見る通り、端末やインフラ経由でキーが抜かれるリスクが高まっている。 / APIキーも単体で使わせず送信元の制限などと組み合わせ、最終的には静的な鍵を持たないOIDCへの移行が求められる。 [実務示唆: APIキーを環境変数に直置きする運用を改め、IP制限や送信元検証、OIDCフェデレーションの導入を検討する。] (Source: はてなブックマーク)</description>
       <pubDate>Sun, 20 Dec 2026 15:28:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用</title>
+      <link>https://blog.asial.co.jp/7249/</link>
+      <guid isPermaLink="false">https://blog.asial.co.jp/7249/</guid>
+      <description>[Score: 78] AI企業による暗号の弱点発見や政府・ブラウザベンダの動きを受け、企業における耐量子暗号（PQC）への移行の必要性が高まっています。 / 対応の大部分は従来のセキュリティ対策と同様に暗号利用箇所の洗い出しと古い機器・ソフトの更新ですが、公開Webサイト等では2027年3月15日という期限があります。 / 将来の解読リスクに備え、今から計画的な移行を進めることが求められます。 [実務示唆: システムで使われている暗号の箇所を洗い出し、古い機器やソフトウェアの更新計画を早期に策定しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 00:41:41 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -26,6 +33,20 @@
       <guid isPermaLink="false">https://dev.to/jeffreyciend/cve-2026-150543-exposure-context-zoomeye-fingerprints-and-confirmed-plugin-misconfiguration-3a38</guid>
       <description>[Score: 75] 外部からのアセット発見は資産確認の第一歩であり、特定のバージョンや設定の脆弱性を直接示すものではない。 / Apache Traffic Server 10.2.0から10.2.1におけるCVE-2026-150543では、プラグイン設定によりIPベースのACLルールがスキップされる問題がある。 / 公式ドキュメントやZoomEyeの結果を活用し、実際の脆弱なインベントリを正確に特定する必要がある。 [実務示唆: Apache Traffic Server 10.2.0〜10.2.1を利用している場合は速やかに10.2.2以降へアップデートする。] (Source: Dev.to)</description>
       <pubDate>Mon, 21 Dec 2026 21:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SPA のリフレッシュトークンを HttpOnly Cookie に置く構成の作り方と DBSC</title>
+      <link>https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie</link>
+      <guid isPermaLink="false">https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie</guid>
+      <description>[Score: 75] SPAとAPIの認証構成において、リフレッシュトークンをHttpOnly Cookieに保持する仕組みの設計手法について解説している。 / リフレッシュトークンをJavaScriptから隠すことで、XSSによるトークン窃取リスクを防ぐアプローチを説明している。 / 同一サイト制約やリフレッシュトークンローテーションの注意点、DBSCとの組み合わせについて考察している。 [実務示唆: SPAの認証設計ではリフレッシュトークンをHttpOnly Cookieに配置し、JavaScriptからアクセスさせない構成を検討しましょう。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 22:56:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？</title>
+      <link>https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</link>
+      <guid isPermaLink="false">https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop</guid>
+      <description>[Score: 73] OAuth 2.0の拡張仕様であるDPoP（RFC 9449）の仕組みと、SPAへの導入メリット・コストについて検討している。 / DPoPではクライアントが秘密鍵で署名したJWTをリクエストごとに付与することで、トークン漏洩時の不正利用を防ぐ。 / BFF構成や既存のトークン管理手法と比較し、自社アプリに本当にDPoPが必要かを見極めるための判断基準を提示している。 [実務示唆: DPoPの導入にはクライアント・API双方の実装コストが伴うため、脅威モデルやBFF構成の有無を踏まえて採用を判断しましょう。] (Source: Zenn)</description>
+      <pubDate>Mon, 21 Dec 2026 22:56:18 +0000</pubDate>
     </item>
     <item>
       <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>

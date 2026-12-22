@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T06:49:16.399352+09:00",
-  "total_count": 43,
-  "success_count": 43,
-  "error_count": 0,
+  "generated_at": "2026-12-22T14:45:44.148571+09:00",
+  "total_count": 64,
+  "success_count": 63,
+  "error_count": 1,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
     {
@@ -29,7 +29,7 @@
       "new_at": "2026-12-21T14:45:27.022235+09:00",
       "first_seen": "2026-12-21T14:45:27.022235+09:00",
       "is_hot": false,
-      "hatena_count": 19,
+      "hatena_count": 21,
       "is_prev_seen": true
     },
     {
@@ -37,8 +37,8 @@
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
       "published": "2026-12-21T19:36:02+00:00",
-      "hn_score": 651,
-      "hn_comments": 586,
+      "hn_score": 1092,
+      "hn_comments": 1236,
       "body_fetched": true,
       "reading_min": 25,
       "source_basis": "body",
@@ -56,7 +56,9 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 7
+      "hatena_count": 49,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載",
@@ -80,7 +82,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 3
+      "hatena_count": 87
     },
     {
       "title": "ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話",
@@ -104,7 +106,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 50
+      "hatena_count": 104
     },
     {
       "title": "Git 2.98のハイライト",
@@ -129,7 +131,61 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
+    },
+    {
+      "title": "Claude 5.6 SonnetおよびOpus、ただしAnthropicが仕事をさせてくれるなら",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Hacker News",
+      "published": "2026-12-22T00:09:39+00:00",
+      "hn_score": 258,
+      "hn_comments": 47,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Anthropicが新モデル「Claude Sonnet 5.6」および「Claude Opus 5.6」をリリースしました。\n価格は据え置きで能力が大幅に向上し、休期間中の利用制限2倍などの特典が提供されています。\n一方で、LLMの事前学習に関する研究をブロックする新しい利用制限が発表され議論を呼んでいます。",
+      "actionable_takeaway": "Claude 5.6へのアップグレードと同時に、LLMの事前学習研究を制限する新しい利用規約やガードレールに注意してください。",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "主要なAIモデルのアップデートと重要な利用規約の変更を扱っており、多くのエンジニアに影響するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 1,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261222",
+      "source": "はてなブックマーク",
+      "published": "2026-12-22T00:45:27+00:00",
+      "body_fetched": true,
+      "reading_min": 18,
+      "source_basis": "body",
+      "summary": "食べログの販売管理システム開発において、Claude Codeのスキルとエージェントを活用して開発効率を向上させた取り組みが紹介されています。\n独自の業務知識や暗黙知をGitHub上のドキュメントとして整備し、レビュー観点ごとに専門のエージェントを分けることでコード品質を担保しています。\n約9か月の運用で多数のスキルとエージェントを育成し、人のレビュー負担軽減と自動開発を進めてきました。",
+      "actionable_takeaway": "AIコーディングツールに独自の業務仕様をドキュメントとして渡し、観点別エージェントを育成してレビューを効率化しましょう。",
+      "tags": [
+        "Claude Code",
+        "AIコーディング",
+        "開発効率化"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "AIコーディング支援ツールの実践的な導入事例とノウハウが具体的にまとめられており、実務への応用価値が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 65,
+      "topic_group": 5,
+      "topic_size": 2
     },
     {
       "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
@@ -155,6 +211,30 @@
       "is_hot": false,
       "hatena_count": 27,
       "is_prev_seen": true
+    },
+    {
+      "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
+      "url": "https://blog.asial.co.jp/7249/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-22T00:41:41+00:00",
+      "body_fetched": true,
+      "reading_min": 24,
+      "source_basis": "body",
+      "summary": "AI企業による暗号の弱点発見や政府・ブラウザベンダの動きを受け、企業における耐量子暗号（PQC）への移行の必要性が高まっています。\n対応の大部分は従来のセキュリティ対策と同様に暗号利用箇所の洗い出しと古い機器・ソフトの更新ですが、公開Webサイト等では2027年3月15日という期限があります。\n将来の解読リスクに備え、今から計画的な移行を進めることが求められます。",
+      "actionable_takeaway": "システムで使われている暗号の箇所を洗い出し、古い機器やソフトウェアの更新計画を早期に策定しましょう。",
+      "tags": [
+        "セキュリティ",
+        "耐量子暗号",
+        "PQC"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "実務に直結する耐量子暗号移行の期限や手順を解説しており、組織のセキュリティ担当者にとって重要度が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 63
     },
     {
       "title": "コードスキャンへのカスタムCodeQLクエリの追加方法",
@@ -205,7 +285,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "CVE-2026-150543の露出コンテキスト: ZoomEyeのフィンガープリントと確認されたプラグインの設定ミス",
@@ -255,6 +335,106 @@
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "published": "2026-12-22T02:10:43+00:00",
+      "hn_score": 357,
+      "hn_comments": 83,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "日常生活向けの高速で手頃な価格のフラッシュモデル「Kimi K3.2 Flash」が発表されました。\n100万トークンのコンテキストウィンドウを持ち、画像や動画入力をネイティブサポートしています。\n多様なチップ（Huawei Ascendなど）に最適化され、APIアクセスやオープンウェイトの提供も予定されています。",
+      "actionable_takeaway": "Kimi K3.2 Flashは1Mコンテキストと画像・動画入力をサポートし、高速でコスト効率の良い開発に活用できます。",
+      "tags": [
+        "LLM",
+        "AI",
+        "モデル発表"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "新モデルのスペックや最適化に関する具体的な情報が含まれており、AIエンジニアにとって有用なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "SPA のリフレッシュトークンを HttpOnly Cookie に置く構成の作り方と DBSC",
+      "url": "https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie",
+      "source": "Zenn",
+      "published": "2026-12-21T22:56:20+00:00",
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "SPAとAPIの認証構成において、リフレッシュトークンをHttpOnly Cookieに保持する仕組みの設計手法について解説している。\nリフレッシュトークンをJavaScriptから隠すことで、XSSによるトークン窃取リスクを防ぐアプローチを説明している。\n同一サイト制約やリフレッシュトークンローテーションの注意点、DBSCとの組み合わせについて考察している。",
+      "actionable_takeaway": "SPAの認証設計ではリフレッシュトークンをHttpOnly Cookieに配置し、JavaScriptからアクセスさせない構成を検討しましょう。",
+      "tags": [
+        "認証",
+        "SPA",
+        "セキュリティ",
+        "Cookie"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "SPAの認証セキュリティにおける現実的なトークン管理パターンを深く解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "エージェントハーネスエンジニアリング：なぜハーネスがモデルを凌駕するのか",
+      "url": "https://dev.to/prakash4946/agent-harness-engineering-why-the-harness-beats-the-model-25m0",
+      "source": "Dev.to",
+      "published": "2026-12-22T05:37:24+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "AIエージェントのプロダクションにおける失敗の多くはモデルの性能ではなく周囲のハーネス（足場）に起因する。\n生成と検証を分離し、決定的検証ツールやテストを用いることがシステム全体の信頼性を高める鍵となる。\nモデル自身の自己採点に依存するのではなく、確実な外部検証を組み込むアーキテクチャ設計が必要である。",
+      "actionable_takeaway": "AIエージェント開発ではモデル単体の性能向上よりも、決定的なテストや検証を行うハーネスの構築に注力する。",
+      "tags": [
+        "AI・機械学習",
+        "アーキテクチャ",
+        "エージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIエージェント開発における重要な設計思想について実践的な示唆を与えているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "source": "Zenn",
+      "published": "2026-12-21T22:56:18+00:00",
+      "body_fetched": true,
+      "reading_min": 18,
+      "source_basis": "body",
+      "summary": "OAuth 2.0の拡張仕様であるDPoP（RFC 9449）の仕組みと、SPAへの導入メリット・コストについて検討している。\nDPoPではクライアントが秘密鍵で署名したJWTをリクエストごとに付与することで、トークン漏洩時の不正利用を防ぐ。\nBFF構成や既存のトークン管理手法と比較し、自社アプリに本当にDPoPが必要かを見極めるための判断基準を提示している。",
+      "actionable_takeaway": "DPoPの導入にはクライアント・API双方の実装コストが伴うため、脅威モデルやBFF構成の有無を踏まえて採用を判断しましょう。",
+      "tags": [
+        "OAuth2.0",
+        "認証",
+        "セキュリティ",
+        "DPoP"
+      ],
+      "category": "セキュリティ",
+      "score": 73,
+      "score_reason": "最新の認証拡張仕様であるDPoPの実用性や導入判断基準を整理して解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 40
     },
     {
       "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
@@ -357,7 +537,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 29
     },
     {
       "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
@@ -432,6 +612,30 @@
       "hatena_count": 0
     },
     {
+      "title": "Meta、AIエージェント同士が連携する「Muse Network」を発表",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-22T01:21:25+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Metaが個人向けAIエージェント「Muse」向けに、他の利用者のMuseと連携する「Muse Network」を発表しました。\nスケジュール調整や情報の受け渡しなどをAI同士に任せることが可能で、暗号化通信により内容をリアルタイムで確認できます。\n買い物リストや旅行計画をまとめる共有スペース機能もあわせて提供されます。",
+      "actionable_takeaway": "家族や同僚とのスケジュール調整をAIエージェント同士に自動化させたい場合に活用できます。",
+      "tags": [
+        "AIエージェント",
+        "Meta",
+        "コミュニケーション"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "主要企業による新しいAIエージェント間の連携機能の発表であり、今後の利用動向に影響を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 139
+    },
+    {
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
       "source": "Zenn",
@@ -453,7 +657,7 @@
       "new_at": "2026-12-21T14:45:27.022235+09:00",
       "first_seen": "2026-12-21T14:45:27.022235+09:00",
       "is_hot": false,
-      "hatena_count": 65,
+      "hatena_count": 68,
       "is_prev_seen": true
     },
     {
@@ -478,7 +682,7 @@
       "new_at": "2026-12-21T06:45:26.636527+09:00",
       "first_seen": "2026-12-21T06:45:26.636527+09:00",
       "is_hot": false,
-      "hatena_count": 2,
+      "hatena_count": 3,
       "is_prev_seen": true
     },
     {
@@ -532,7 +736,7 @@
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 2
     },
     {
@@ -566,8 +770,8 @@
       "url": "https://commontraces.org/",
       "source": "Hacker News",
       "published": "2026-12-21T19:52:37+00:00",
-      "hn_score": 54,
-      "hn_comments": 5,
+      "hn_score": 600,
+      "hn_comments": 231,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -586,7 +790,7 @@
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 2
     },
     {
@@ -707,7 +911,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 43
+      "hatena_count": 231
     },
     {
       "title": "個人的なTelegramおよびWhatsAppでAIアシスタント向けのPIIマスキング、応答ペース調整、セッション分離を行う方法",
@@ -734,6 +938,106 @@
       "hatena_count": 0
     },
     {
+      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+      "source": "Zenn",
+      "published": "2026-12-22T02:00:05+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "マネージャーとエンジニアを兼務する著者が、複数立ち上がるAIエージェントの管理に疲弊していた課題を解決した。\nClaude Codeを活用し、常に話しかけるメインの窓口セッションを「Chief of Staff（CoS）」として置くスタイルを導入した。\n1箇所にのみ相談するシンプルな情報整理フローにより、並列作業時の認知負荷が大幅に軽減された。",
+      "actionable_takeaway": "複数のAIエージェントを並行活用する際は、単一の窓口役となるセッションを設けることで管理の認知負荷を軽減できます。",
+      "tags": [
+        "AIエージェント",
+        "マネジメント",
+        "Claude Code"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AIエージェントを活用した開発・マネジメントの現実的なノウハウが分かりやすくまとめられているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
+      "title": "開発パイプラインと内製コーディングエージェントの現在",
+      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
+      "source": "Zenn",
+      "published": "2026-12-22T01:51:59+00:00",
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "仕様書からPR作成までを行う内製コーディングエージェントの、直近3か月間の開発パイプラインの変遷について解説している。\nプロダクトオーナー（PO）とエージェントが対話しながら要件や受け入れ基準を詰めていくプロセスをスキルとしてまとめた。\nセキュリティ上のデータサイズ制限などの仕様調整において、エージェントとの対話がどのように機能するかを検証している。",
+      "actionable_takeaway": "AIエージェントに仕様書から実装を行わせる際は、要件定義の段階からPOと対話でコンテキストをすり合わせる仕組みを組み込みましょう。",
+      "tags": [
+        "AI",
+        "開発パイプライン",
+        "コーディングエージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "内製AIエージェントを用いた開発プロセスの実例と改善アプローチが具体的に記述されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 3,
+      "topic_group": 5,
+      "topic_size": 2
+    },
+    {
+      "title": "2年後自分の仕事はもうないかもしれない",
+      "url": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
+      "source": "はてなブックマーク",
+      "published": "2026-12-22T01:20:11+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "AIエージェントの急激な進化により、OSのパフォーマンス改善に携わるシニアエンジニアが自身の仕事の未来について危機感を表明しています。\nコード生成や定型的な実装作業がAIに代替される中、人間には平均的な答えを出力するAIにはできない独自の判断や哲学が求められると論じています。\nエンジニアとしての生存戦略として、自分にしかできない価値を生み出すことの重要性を説いています。",
+      "actionable_takeaway": "AIによる自動化が進む中で生き残るため、自分独自の経験や哲学に基づいた判断力を磨く必要があります。",
+      "tags": [
+        "AI",
+        "キャリア",
+        "ソフトウェアエンジニア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "AI時代のソフトウェアエンジニアのキャリアと生存戦略に関する深い考察が含まれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 90,
+      "topic_group": 3,
+      "topic_size": 2
+    },
+    {
+      "title": "バックグラウンド作業キューから期限切れレコードを安全に削除し効果を維持する方法",
+      "url": "https://dev.to/ulricdonovan1564/how-to-purge-expired-records-from-a-background-work-queue-safely-and-preserve-effects-24kj",
+      "source": "Dev.to",
+      "published": "2026-12-22T05:37:33+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "レートリミット発生時の期限切れキューレコードの扱いは単なる削除ではなくスケジューリング判断として扱う必要がある。\nアプリケーション側の副作用がすでに発生したかを永続的に記録し、リーシュやべき等キーを用いて安全性を確保する。\n一括削除を避け、バッチ処理で古いアイテムの年齢を計測しながら慎重にドレインを行う運用が求められる。",
+      "actionable_takeaway": "キューの削除前にアプリケーション側の副作用が確実に記録されているかを検証し、一括DELETEを避ける。",
+      "tags": [
+        "バックエンド",
+        "非同期処理",
+        "アーキテクチャ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "実務で役立つ堅牢なバックエンド設計のノウハウを解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
       "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -756,7 +1060,9 @@
       "first_seen": "2026-12-21T06:45:26.636527+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "is_prev_seen": true
+      "is_prev_seen": true,
+      "topic_group": 3,
+      "topic_size": 2
     },
     {
       "title": "ポルトガル最大の銀行、サイバー攻撃を受けてウェブサイトとアプリを閉鎖",
@@ -804,7 +1110,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 29
+      "hatena_count": 67
     },
     {
       "title": "AGENTS.mdがアクセシビリティ対応で失敗する理由とその修正方法",
@@ -831,6 +1137,81 @@
       "hatena_count": 0
     },
     {
+      "title": "DeepSeekの価格設定がAnthropicに政府規制への働きかけを強めさせている可能性",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "published": "2026-12-22T02:18:16+00:00",
+      "hn_score": 316,
+      "hn_comments": 132,
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "DeepSeekの低価格なオープンモデルがAnthropicの競争力を脅かしているという指摘がなされています。\nAnthropicがフロンティアAI市場全体をコントロールするためにロビー活動を行っている懸念が示されています。\nAPI料金やサブスクリプションのコスト比較を通じて、推論コストの重要性が論じられています。",
+      "tags": [
+        "DeepSeek",
+        "Anthropic",
+        "AI価格競争"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AI業界の価格競争と規制を巡る動向を伝えているが、分析や意見の域を出ないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "AnthropicとOpus 5.6のセーフガードが家系図の調査をブロック",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News",
+      "published": "2026-12-22T02:25:42+00:00",
+      "hn_score": 159,
+      "hn_comments": 22,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Opus 5.6のセーフガードによって、家系図の調査を行うプロンプトがブロックされる問題が発生しています。\nユーザーの間でブロックを回避するために旧バージョン（5.5）や他のモデルへフォールバックする動きが見られます。\nLLMは大量の文書リンクの検出や歴史的情報の相関付けに活用されている背景があります。",
+      "actionable_takeaway": "新しいClaudeモデルの厳格なセーフガードにより、正当な文書解析や家系図調査プロンプトが誤検知でブロックされる可能性があります。",
+      "tags": [
+        "Claude",
+        "セーフガード",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "新モデルのガードレールの過剰反応に関する実例とコミュニティの反応を伝えているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "コマンドラインAIツール：MiniMax Codeとその他の3ツールの2026年比較",
+      "url": "https://dev.to/ngaga5yj/command-line-ai-tools-minimax-code-and-3-other-tools-compared-for-2026-1pi6",
+      "source": "Dev.to",
+      "published": "2026-12-22T05:37:39+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "Claude Code、Gemini CLI、Aider、MiniMax Codeの4つのコマンドラインAIツールのセットアップや実行境界を比較しています。\nリポジトリがクリーンな環境でのペアプログラミングに向くAiderや、広範なターミナルエージェントワークフローに対応するClaude Codeなどそれぞれの特徴を解説しています。\nアクセスの境界や利用時の前提条件の違いについても言及されています。",
+      "actionable_takeaway": "プロジェクトの要件や環境に応じて、AiderやClaude Codeなどの適切なコマンドラインAIツールを選択しましょう。",
+      "tags": [
+        "AI",
+        "CLI",
+        "開発ツール"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "主要なコマンドラインAIツールの特徴を比較整理しており、ツール選定の参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "量子スケーリングのスイートスポット — もし量子コンピュートが十分にスケーールしなかったら？",
       "url": "https://dev.to/atec-systems/quantum-scaling-sweet-spot-was-wenn-quantencomputer-nicht-ausreichend-skalieren-2lb3",
       "source": "Dev.to",
@@ -851,6 +1232,54 @@
       "analysis_status": "ok",
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "3Dプリンタで、来年は現実にデプロイしよう",
+      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
+      "source": "Zenn",
+      "published": "2026-12-22T00:00:09+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "ソフトウェアエンジニアが3Dプリンタを始めて半年間で得た、現実世界のものづくりにおける知見を紹介している。\nデータ通りにいかない現実の物理特性に対し、一部だけを試作して検証する手法はソフトウェア開発の考え方と共通している。\n水回りなどの苦手分野は既製品のパーツを組み合わせるなど、ライブラリの活用に似たアプローチで効率よく製作している。",
+      "actionable_takeaway": "3Dプリンタでの製作では、部分的な試作検証や既製品のパーツ活用など、ソフトウェア開発の手法を応用して効率を高められます。",
+      "tags": [
+        "3Dプリンタ",
+        "ものづくり",
+        "ソフトウェアエンジニア"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 62,
+      "score_reason": "ソフトウェア開発の手法を3Dプリンタによるフィジカルなモノづくりに応用する視点がユニークであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Django REST Frameworkを使用したHorilla CRMにおけるREST APIの完全ガイド",
+      "url": "https://dev.to/horilla_support_8e7ce9908/a-complete-guide-to-rest-apis-in-horilla-crm-using-django-rest-framework-547l",
+      "source": "Dev.to",
+      "published": "2026-12-22T05:37:43+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Horilla CRMの各モジュールがDjango REST Frameworkを用いてAPIを公開する方法についての技術解説です。\nAppLauncher.get_api_paths()を利用してルートURLを直接編集することなく、各アプリのAPIパスを登録する仕組みを説明しています。\nDRFのDefaultRouterやシリアライザを活用した効率的なAPI構築手法が示されています。",
+      "actionable_takeaway": "Djangoアプリの開発では、AppLauncher等の仕組みを活用してルートURLを汚さずにモジュールごとにAPIルートを登録しましょう。",
+      "tags": [
+        "Django",
+        "Python",
+        "REST API"
+      ],
+      "category": "プログラミング言語",
+      "score": 62,
+      "score_reason": "特定のフレームワークにおける具体的なAPI設計パターンを解説した有益な技術記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -927,6 +1356,80 @@
       "is_prev_seen": true
     },
     {
+      "title": "現職議員とAnthropicの繋がり",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "published": "2026-12-21T23:34:20+00:00",
+      "hn_score": 1444,
+      "hn_comments": 450,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Anthropicのネットワーク、スタッフ、PAC、ディレクター、資金提供者、ロビイストなどの関係性が議論されています。\n連邦・州の委員会に対する政治献金や、ギフト、ロビー活動に関する記録が存在します。\n投票への影響はオープンであり、議員による批判なども記録の対象に含まれています。",
+      "tags": [
+        "Anthropic",
+        "政治",
+        "規制"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "AI企業と政治・ロビー活動の関係を扱っているが、実務上の直接的な影響は限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 2,
+      "topic_group": 4,
+      "topic_size": 2
+    },
+    {
+      "title": "「IQが30違うと会話が成り立たない」は本当か",
+      "url": "https://blog.tinect.jp/?p=91686",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T23:34:54+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "「IQが20や30違うと会話が成立しない」という俗説に対する見解と、認知機能検査の下位項目のばらつきの重要性を論じている。\nFSIQ（全体的なIQ）の数値だけでなく、言語理解やワーキングメモリなどの下位項目のプロファイルが社会適応に大きく影響する。\n専門職による支援の現場では、個別の認知特性を踏まえたコミュニケーションの工夫が日常的に行われていると指摘している。",
+      "tags": [
+        "認知科学",
+        "心理学",
+        "コミュニケーション"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "認知機能やコミュニケーションに関する一般的な考察記事であり、エンジニアの実務への直接的影響は薄いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 302
+    },
+    {
+      "title": "1セッションで最初のHorilla CRMモジュールを構築する：完全なキャップストーンチュートリアル",
+      "url": "https://dev.to/horilla_support_8e7ce9908/build-your-first-horilla-crm-module-in-one-session-a-complete-capstone-tutorial-2ac3",
+      "source": "Dev.to",
+      "published": "2026-12-22T05:37:32+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Pythonの管理コマンドを使用してHorilla CRMのカスタムパートナーモジュールを構築する手順を解説している。\nモデル、ビュー、登録、メニュー、権限設定などを含むモジュール構成の作成方法が示されている。\nAppLauncherの設定やURLのマウントを通じた拡張方法について具体的なコード例を提供している。",
+      "actionable_takeaway": "Horilla CRMでカスタムモジュールを作成する際はAppLauncherを活用して設定やAPIパスを定義する。",
+      "tags": [
+        "Python",
+        "Django",
+        "CRM"
+      ],
+      "category": "プログラミング言語",
+      "score": 58,
+      "score_reason": "特定のフレームワークに特化したチュートリアル記事であり、対象が限定されるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-22T14:45:44.148571+09:00",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Snipping Toolに文字入れ機能が追加、共有もより手軽に",
       "url": "https://forest.watch.impress.co.jp/docs/news/2166361.html",
       "source": "はてなブックマーク",
@@ -948,7 +1451,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 19
+      "hatena_count": 84
     },
     {
       "title": "なぜ宇宙に知的生命体がいないのか、ついにわかった。犯人はAIだ。",
@@ -971,7 +1474,29 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 161
+      "hatena_count": 179
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "source": "Hacker News",
+      "published": "2026-12-22T03:33:41+00:00",
+      "hn_score": 198,
+      "hn_comments": 47,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: バッチ応答に含まれず",
+      "analysis_status": "error",
+      "first_seen": "2026-12-22T14:45:44.148571+09:00",
+      "is_hot": false,
+      "hatena_count": 1,
+      "topic_group": 4,
+      "topic_size": 2
     },
     {
       "title": "NVIDIA-Labs オープンコンピュータエージェント（NOCA）：安全でスケーラブルなコンピュータ利用",
@@ -1072,19 +1597,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-22T06:49:16.399352+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-22T14:45:44.148571+09:00",
     "summary_lines": [
-      "次世代AIモデルやJetBrains Focusなど、開発効率を劇的に向上させる新ツールや統合環境の発表が相次いでいます。",
-      "SaaSのAPIキー管理や最新の脆弱性情報など、クラウド環境におけるセキュリティ対策の重要性が再認識されています。",
-      "Gitの新バージョンハイライトやGitHub Copilotの実践的な活用術など、日々のコーディングを支える実用的な話題が注目を集めました。"
+      "AnthropicからClaudeの新型モデルや開発支援ツールに関する発表が相次ぎAIエージェント活用の幅が広がっています。",
+      "JetBrainsが全プログラミング言語対応でAIを標準搭載した新しい統合開発環境Focusを発表し注目を集めています。",
+      "SaaSのAPIキー管理や耐量子暗号への移行など、企業のセキュリティ対策に関する実務的な議論が活発化しています。"
     ],
     "focus_tags": [
       "AI",
+      "Claude",
       "JetBrains",
       "セキュリティ",
-      "Git",
-      "GitHub Copilot"
+      "API"
     ]
   }
 }

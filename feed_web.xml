@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:53:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:46:48 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -61,6 +61,13 @@
       <guid isPermaLink="false">https://developers.cyberagent.co.jp/blog/archives/68521/</guid>
       <description>[Score: 68] 10年以上運用されていたSNSアプリを、AIを活用して1年でサーバー・アプリ・インフラを全面的に刷新した。 / JavaからGo、ネイティブアプリからFlutterへ移行し、AWSへインフラを移行した。 / 仕様を知る人がほぼいない状態で、AIによるスペック生成のハルシネーションやレビュー負荷に直面した。 [実務示唆: AIによる仕様生成はハルシネーションに注意し、レビュー体制を整えることが重要。] (Source: はてなブックマーク)</description>
       <pubDate>Mon, 21 Dec 2026 12:08:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>バックグラウンド作業キューから期限切れレコードを安全に削除し効果を維持する方法</title>
+      <link>https://dev.to/ulricdonovan1564/how-to-purge-expired-records-from-a-background-work-queue-safely-and-preserve-effects-24kj</link>
+      <guid isPermaLink="false">https://dev.to/ulricdonovan1564/how-to-purge-expired-records-from-a-background-work-queue-safely-and-preserve-effects-24kj</guid>
+      <description>[Score: 68] レートリミット発生時の期限切れキューレコードの扱いは単なる削除ではなくスケジューリング判断として扱う必要がある。 / アプリケーション側の副作用がすでに発生したかを永続的に記録し、リーシュやべき等キーを用いて安全性を確保する。 / 一括削除を避け、バッチ処理で古いアイテムの年齢を計測しながら慎重にドレインを行う運用が求められる。 [実務示唆: キューの削除前にアプリケーション側の副作用が確実に記録されているかを検証し、一括DELETEを避ける。] (Source: Dev.to)</description>
+      <pubDate>Tue, 22 Dec 2026 05:37:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
