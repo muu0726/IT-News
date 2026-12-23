@@ -5,20 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:46:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:46:46 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</guid>
       <description>[Score: 85] JetBrainsは既存の言語別IDEの後継となる「JetBrains Focus」を発表した。 / 基本無料で全言語に対応し、ClaudeやJetBrains AIなどのAIエージェントを標準搭載する構成となっている。 / 2027年初頭からアーリーアクセスを開始し、コード解析結果をAIに提供するIDE CLIの開発も進められている。 [実務示唆: 2027年初頭に予定されているアーリーアクセスに向けて、JetBrainsの新しい開発ワークフローへの移行計画を把握しておく。] (Source: Publickey)</description>
       <pubDate>Mon, 21 Dec 2026 15:05:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chatworkのタイムラインを全面刷新 - 6.5万行をノールックマージするための仕組み</title>
-      <link>https://zenn.dev/kubell/articles/af4c83ade8dc0a</link>
-      <guid isPermaLink="false">https://zenn.dev/kubell/articles/af4c83ade8dc0a</guid>
-      <description>[Score: 85] Chatworkの長年複雑化していたタイムラインコンポーネントを、AI（Claude Code）を用いてゼロから全面刷新した。 / 複数世代のコードが混在する負債を解消するため、AIによる大規模な実装と徹底したテストコードの活用でリスクヘッジを行った。 / コードを人間が事前に読まないノールックマージという手法により、ビジネス要求に応じた迅速なリプレイスを実現した。 [実務示唆: AIによるコード生成と十分なテストコードを活用することで、大規模なレガシーコードのリプレイスを効率的に進めることができる。] (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
       <title>Git 2.98のハイライト</title>
@@ -28,11 +21,11 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
-      <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
-      <description>[Score: 72] JavaScript関連の大規模アンケート調査「State of JavaScript 2026」の結果が公開された。 / AIがコーディングを担う時代の変化を反映してか、昨年に比べて回答者数が大幅に減少している。 / React、Next.js、Vitest、Viteなどの主要フレームワークやツールの利用率ランキングが紹介されている。 [実務示唆: State of JavaScriptの最新トレンドを参考にしつつ、AI時代の開発ツールの選択やエコシステムの動向を把握しましょう。] (Source: Publickey)</description>
-      <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
+      <title>FirecrackerとgVisor：AIエージェントサンドボックスの比較</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="false">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+      <description>[Score: 75] AIエージェントのサンドボックス環境においてFirecrackerとgVisorの特性を比較した記事です。 / Firecrackerはハードウェア仮想化による独自のLinuxカーネルを提供し、自由なパッケージ導入やDocker操作を可能にします。 / gVisorはホストカーネルに代わるGo製のユーザー空間カーネルを提供し、固定されたツールチェーンに適しています。 [実務示唆: AIエージェントの要件に合わせて、ハードウェア仮想化のFirecrackerかユーザー空間カーネルのgVisorを選択する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -42,18 +35,60 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>さようならRails</title>
-      <link>https://zenn.dev/iototaku/articles/deb065a8ddb58a</link>
-      <guid isPermaLink="false">https://zenn.dev/iototaku/articles/deb065a8ddb58a</guid>
-      <description>[Score: 72] 13年間運用してきた「落し物ドットコム」をRuby on RailsからGoへ全面的に移行した。 / AWS Fargateの一番小さい構成で動かすため、標準ライブラリを活用しつつDBのテーブルをキューとして利用する設計を採用した。 / プロセスごとにタスクを分割せず、goroutineを活用して処理を効率化している。 [実務示唆: レガシーなRailsアプリケーションをGoに移行することで、インフラコストの大幅な削減が可能になる。] (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 09:10:40 +0000</pubDate>
+      <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
+      <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
+      <description>[Score: 72] JavaScript関連の大規模アンケート調査「State of JavaScript 2026」の結果が公開された。 / AIがコーディングを担う時代の変化を反映してか、昨年に比べて回答者数が大幅に減少している。 / React、Next.js、Vitest、Viteなどの主要フレームワークやツールの利用率ランキングが紹介されている。 [実務示唆: State of JavaScriptの最新トレンドを参考にしつつ、AI時代の開発ツールの選択やエコシステムの動向を把握しましょう。] (Source: Publickey)</description>
+      <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
     </item>
     <item>
-      <title>セメント価格の変動を乗り越える料金表モデル</title>
-      <link>https://dev.to/atelibuild/rate-cards-that-survive-a-cement-price-change-39n8</link>
-      <guid isPermaLink="false">https://dev.to/atelibuild/rate-cards-that-survive-a-cement-price-change-39n8</guid>
-      <description>[Score: 70] 建設資材の価格変動に対応するため、製品マスタに価格を直接上書き保存するのではなく、有効期間を持つ料金テーブルを分離する設計手法が紹介されている。 / 各料金レコードには有効開始日と終了日を設定し、過去の価格履歴を保持することで取引時のトラブルを防ぐことができる。 / 見積もり作成時にはその時点の料金IDや数値を固定して記録し、後の価格改定の影響を受けないようにすることが重要である。 [実務示唆: 価格やレートの変更に強いデータモデルを構築するため、単一のレコード更新ではなく有効期間を持つ履歴テーブルを採用しましょう。] (Source: Dev.to)</description>
-      <pubDate>Wed, 23 Dec 2026 05:42:03 +0000</pubDate>
+      <title>メタフレームワークとHono</title>
+      <link>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</link>
+      <guid isPermaLink="false">https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</guid>
+      <description>[Score: 72] ウェブアプリケーションフレームワークとして知られるHonoが、メタフレームワークの構成要素として注目されている潮流について解説しています。 / AstroなどのメタフレームワークにおけるHonoの役割や、リクエスト処理のプリミティブとしての活用を紹介しています。 / AI時代におけるHonoの設計思想や今後の展望について考察しています。 [実務示唆: メタフレームワークの内部構造やルーティングのプリミティブとしてHonoの採用を検討する。] (Source: Zenn)</description>
+      <pubDate>Wed, 23 Dec 2026 08:54:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>名前によるフィルタリング：fのレイヤー7の現在地</title>
+      <link>https://dev.to/kruskowski/filtering-by-name-where-fs-layer-7-stands-492c</link>
+      <guid isPermaLink="false">https://dev.to/kruskowski/filtering-by-name-where-fs-layer-7-stands-492c</guid>
+      <description>[Score: 72] パケットの宛先やポートだけでなく、TLSのSNIやHTTPホスト名に基づくフィルタリング機能が紹介されています。 / プロキシを使用せずにゲートウェイやKubernetesクラスターで動作する仕組みが解説されています。 / バージョン0.18.0での具体的な設定例や変更点が含まれています。 [実務示唆: レイヤー7でのドメイン名フィルタリングを活用してネットワーク制御を効率化してください。] (Source: Dev.to)</description>
+      <pubDate>Wed, 23 Dec 2026 21:41:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>RustでCUDAを上回るパフォーマンスを実現</title>
+      <link>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid isPermaLink="false">https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <description>[Score: 70] VectorWareはGPUネイティブソフトウェア開発を進め、RustでGPUプログラミングの性能を向上させた。 / Rustの並列処理ライブラリ（Rayon、Crossbeam）とSIMDクレート（wide、pulp）を活用し、CPUとGPUの両方で高速化を図った。 / 従来のCUDAやTritonと比べ、Rustの安全性と最適化機能で同等以上の性能を達成したと報告している。 [実務示唆: Rustの並列・SIMD機能を活用すれば、GPU向けに専用言語を学ぶことなく高性能コードを実装できる。] (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 16:29:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>その処理wasmで書く？JSで書く？</title>
+      <link>https://zenn.dev/progate/articles/when-to-use-wasm</link>
+      <guid isPermaLink="false">https://zenn.dev/progate/articles/when-to-use-wasm</guid>
+      <description>[Score: 70] ブラウザ環境で処理を実装する際にWebAssemblyとJavaScriptのどちらを選択すべきかの判断基準について述べています。 / 実際のブラウザ内OS開発などの経験から、単純にWasmにするだけでは高速化しないケースがあることを指摘しています。 / 過去の著名な事例の検証結果も踏まえ、アルゴリズムやデータの扱い方の最適化の重要性を説いています。 [実務示唆: パフォーマンス改善のために無条件にWasmを導入するのではなく、事前の計測と適切なアルゴリズム選定を行う。] (Source: Zenn)</description>
+      <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>インフラエンジニアのためのCloudflare入門</title>
+      <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
+      <guid isPermaLink="false">https://blogs.networld.co.jp/entry/2026/12/22/162514</guid>
+      <description>[Score: 70] インフラエンジニアの視点でCloudflareの構成や製品群を整理している。 / 通信経路のどこに介在するかで製品を4系統に分類して解説している。 / 接続先のデータセンターやリバースプロキシの仕組みについて説明している。 [実務示唆: Cloudflareの製品群を通信経路の介在位置で分類して全体像を把握する。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 23 Dec 2026 00:37:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <guid isPermaLink="false">https://eieio.games/shellvetica/</guid>
+      <description>[Score: 68] ShellveticaはTrueTypeフォント内で動作するUnixライクなOSです。 / 標準的なUnixツール（cut, grep, edなど）をサポートし、ファイル権限も尊重します。 / フォントファイルのみで配布され、JavaScriptは不要です。 [実務示唆: フォントベースのOSを利用することで、ブラウザやテキストエディタ上で軽量なUnix環境を構築できる。] (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>t.meがタイムアウトし、api.telegram.orgが応答する場合の対処法</title>
+      <link>https://dev.to/mamalubitlal/when-tme-times-out-but-apitelegramorg-answers-3m2n</link>
+      <guid isPermaLink="false">https://dev.to/mamalubitlal/when-tme-times-out-but-apitelegramorg-answers-3m2n</guid>
+      <description>[Score: 62] Telegramのプレビュー取得ボットでt.meへのアクセスが失敗する事例が発生した。 / api.telegram.orgとt.meは異なるホストであり、片方だけがブロックされることがある。 / パーサーを修正する前に環境変数でプロキシ設定を確認することが推奨されている。 [実務示唆: APIエンドポイントとプレビュー用ホストが別であることを念頭に置き、プロキシ設定を確認する。] (Source: Dev.to)</description>
+      <pubDate>Wed, 23 Dec 2026 21:42:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
