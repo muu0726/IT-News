@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:46:24 +0000</lastBuildDate>
     <item>
       <title>AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される</title>
       <link>https://forest.watch.impress.co.jp/docs/news/2167074.html</link>
@@ -42,6 +42,27 @@
       <pubDate>Sun, 20 Dec 2026 22:12:04 +0000</pubDate>
     </item>
     <item>
+      <title>Claude Opus 5.6 と Sonnet 5.6 は前のモデルから何が変わった？</title>
+      <link>https://zenn.dev/takuh/articles/afb2b6e845fd7f</link>
+      <guid isPermaLink="false">https://zenn.dev/takuh/articles/afb2b6e845fd7f</guid>
+      <description>[Score: 75] AnthropicがClaude Opus 5.6とSonnet 5.6を同時に公開し、前モデルから約3か月での更新となった。 / ベンチマークでの性能向上が見られる一方で一部の項目では横ばいや他社モデルを下回る結果もある。 / API利用時は旧モデル用のプログラムでエラーが発生する可能性があるため注意が必要である。 [実務示唆: Claude 5.6シリーズへの移行時は、APIの挙動変更や互換性の検証を事前に行うこと。] (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 15:21:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIエージェントは魔法ではない：私がより速く開発するためにAIを実際に使っている方法</title>
+      <link>https://dev.to/its2pawan/ai-agents-are-not-magic-how-i-actually-use-ai-to-build-faster-20pi</link>
+      <guid isPermaLink="false">https://dev.to/its2pawan/ai-agents-are-not-magic-how-i-actually-use-ai-to-build-faster-20pi</guid>
+      <description>[Score: 75] AIエージェントは指示やコンテキスト、検証が適切でなければ機能せず、曖昧な指示では一般的な成果物しか得られない。 / 巨大なタスクをそのまま渡すと失敗しやすいため、コード確認やUI構築、テスト作成など小さな独立したタスクに分割することが重要である。 / エージェントが完了と伝えてもそれを鵜呑みにせず、実際のテスト実行やブラウザでの動作確認を通じて自ら検証する必要がある。 [実務示唆: AIエージェントを活用する際はタスクを細かく分割し、出力結果を必ず自分で実行して検証するワークフローを確立しましょう。] (Source: Dev.to)</description>
+      <pubDate>Wed, 23 Dec 2026 05:42:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Embeddingの日次安定化でRerankingの性能を改善する</title>
+      <link>https://zenn.dev/dmmdata/articles/embedding-daily-stabilization</link>
+      <guid isPermaLink="false">https://zenn.dev/dmmdata/articles/embedding-daily-stabilization</guid>
+      <description>[Score: 72] DMM.comのレコメンドシステムにおいて、日次で再学習されるEmbeddingの座標系のずれがRerankingモデルに与える影響を検証しました。 / Netflixが提案したOLRES（Orthogonal Low Rank Embedding Stabilization）を用いて軸を揃える手法を採用しています。 / オフライン評価では、収益を加味したランキング指標であるrevenueDCG@10が8.38%改善しました。 [実務示唆: レコメンドシステムの実装時は、Embeddingの日次再学習に伴う座標系のズレをOLRES等で補正し精度を維持する。] (Source: Zenn)</description>
+      <pubDate>Wed, 23 Dec 2026 00:21:34 +0000</pubDate>
+    </item>
+    <item>
       <title>Mistral Discovery：科学者の手に渡るフロンティアAI</title>
       <link>https://mistral.ai/news/mistral-discovery/</link>
       <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery/</guid>
@@ -54,6 +75,13 @@
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた</title>
+      <link>https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/</link>
+      <guid isPermaLink="false">https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/</guid>
+      <description>[Score: 70] Claudeに新しく追加された3Dモデル設計機能「3D Builds」を活用してMacBookの縦置きスタンドを作成した。 / プロンプトで指示するだけでClaudeが寸法を調べ、3Dモデルの設計からファイル書き出しまでを自動で行った。 / 作成したデータをスライサーで処理し、CADを一切使わずに実物の3Dプリントを完了させることができた。 [実務示唆: Claudeの3D Builds機能を使うことで、CADの知識がなくても自然言語から3Dモデルを設計できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 12:06:15 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ</title>
@@ -70,46 +98,18 @@
       <pubDate>Tue, 22 Dec 2026 21:34:29 +0000</pubDate>
     </item>
     <item>
-      <title>AIには失礼に頼むと良い説を今のClaudeで確かめてみた</title>
-      <link>https://zenn.dev/sdb_blog/articles/ai-politeness-persona</link>
-      <guid isPermaLink="false">https://zenn.dev/sdb_blog/articles/ai-politeness-persona</guid>
-      <description>[Score: 65] AIへの頼み方のトーンやペルソナ指定が正答率や思考トークン数に与える影響をClaudeで検証した。 / 失礼な口調で頼んでも正答率の有意な向上は見られなかったが、AIの考える量（思考トークン数）が1.3〜1.4倍に増加した。 / 上位モデルでは正答率の差が出にくい一方で、プロンプトのトーンがAIの内部処理に影響を与えることが示された。 [実務示唆: AIへのプロンプトで口調を変えても正答率は変わらない場合があるが、思考量が増加する特性を理解して利用する。] (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:06 +0000</pubDate>
+      <title>Mistralが新Max-Tierを発表：Vibe利用に月額1,800ドル相当のプラン</title>
+      <link>https://mistral.ai/pricing/</link>
+      <guid isPermaLink="false">https://mistral.ai/pricing/</guid>
+      <description>[Score: 68] Mistralの料金プランにおいて、AIエージェント「Vibe」のヘビーユーザー向けにPro MaxおよびMax Teamなどの新プランが追加されました。 / Pro Maxでは通常の5倍の利用枠やピーク時の優先アクセスが提供されます。 / 開発向けのCLIやIDE、Webなど全日を通じたコーディング作業を対象としています。 [実務示唆: 開発ワークフローにAIエージェントを組み込む際は、用途に応じたMistralの料金プランを検討する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
     </item>
     <item>
-      <title>材料科学のAI抵抗力：AI時代のシャトー・フォール</title>
-      <link>https://arxiv.org/abs/2612.31364</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31364</guid>
-      <description>[Score: 50] AI時代における材料科学分野のAI耐性に関する論文です。 / arXivのプラットフォームとarXivLabsの取り組みについて言及されています。 / オープン性とプライバシーを重視した開発フレームワークが紹介されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>より良い査読、多忙なエリアチェア：AI支援査読において少しの人間的判断が重要な理由</title>
-      <link>https://arxiv.org/abs/2612.31382</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31382</guid>
-      <description>[Score: 50] AIを活用した論文査読プロセスにおける人間的判断の重要性を論じた論文です。 / arXivLabsのパートナーシップとコミュニティへの価値提供について説明されています。 / オープン性とプライバシーに配慮した機能開発の枠組みが示されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DeskEval-Slides：AIプレゼンテーション生成のための本番指向で粒度の細かいベンチマーク</title>
-      <link>https://arxiv.org/abs/2612.31455</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31455</guid>
-      <description>[Score: 50] AIによるプレゼンテーション資料生成を評価するための新しいベンチマークを提案する論文です。 / arXivLabsのフレームワークを通じて公開されている機能や仕組みに関連しています。 / オープンソースの価値観やデータプライバシーを守るパートナーシップについて触れられています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIの害：分類体系、データセット、現実世界のマップ</title>
-      <link>https://arxiv.org/abs/2612.31466</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31466</guid>
-      <description>[Score: 50] AI技術がもたらす害についての分類体系やデータセット、実世界のマッピングを扱った論文です。 / arXivLabsのコラボレーション機能やサイト上の新機能開発について述べられています。 / ユーザーデータのプライバシーやコミュニティのオープン性を重視する方針が記載されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>方向性を持ったオープンエンド性：居住可能なストーリーのためのフレームワーク</title>
-      <link>https://arxiv.org/abs/2612.31511</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31511</guid>
-      <description>[Score: 50] 居住可能なストーリー作成のためのオープンエンドなアプローチとフレームワークを提案する論文です。 / arXivLabsの枠組みを利用した新機能の共有について説明されています。 / オープン性やコミュニティの価値観を共有するパートナーとの取り組みが紹介されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
+      <title>データアナリストがAIを使って分析している所感（2026年12月バージョン）</title>
+      <link>https://zenn.dev/dmmdata/articles/6d5f2751d78780</link>
+      <guid isPermaLink="false">https://zenn.dev/dmmdata/articles/6d5f2751d78780</guid>
+      <description>[Score: 68] データアナリストとして5年の経験を持つ筆者が、生成AIを活用した現在の分析業務のスタイルについて解説している。 / 従来はJupyter Notebook中心だった作業が、VS CodeとAIエージェントを組み合わせたローカル環境へと変化した。 / SQLやPythonコードの作成をAIに任せることで、分析やレポート作成の進め方が大きく効率化されている。 [実務示唆: 分析業務ではローカル環境にVS CodeとAIエージェントを導入し、定型作業を効率化しよう。] (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 10:02:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

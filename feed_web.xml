@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:46:24 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -40,6 +40,20 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
       <description>[Score: 72] AWSは、PostgreSQL互換の分散データベース「Amazon Aurora DSQL」の新機能を発表しました。 / ナノ秒単位で細かく時刻を指定して過去の状態を復元できる「ポイントインタイムリカバリ」が利用可能になります。 / 既存クラスタを変更せず、新規クラスタとして最大35日前まで復元することが可能です。 [実務示唆: Amazon Aurora DSQL利用時は、ナノ秒単位のPITRを活用して誤操作やバグ発生時のデータ復旧精度を高めること。] (Source: Publickey)</description>
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>さようならRails</title>
+      <link>https://zenn.dev/iototaku/articles/deb065a8ddb58a</link>
+      <guid isPermaLink="false">https://zenn.dev/iototaku/articles/deb065a8ddb58a</guid>
+      <description>[Score: 72] 13年間運用してきた「落し物ドットコム」をRuby on RailsからGoへ全面的に移行した。 / AWS Fargateの一番小さい構成で動かすため、標準ライブラリを活用しつつDBのテーブルをキューとして利用する設計を採用した。 / プロセスごとにタスクを分割せず、goroutineを活用して処理を効率化している。 [実務示唆: レガシーなRailsアプリケーションをGoに移行することで、インフラコストの大幅な削減が可能になる。] (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 09:10:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>セメント価格の変動を乗り越える料金表モデル</title>
+      <link>https://dev.to/atelibuild/rate-cards-that-survive-a-cement-price-change-39n8</link>
+      <guid isPermaLink="false">https://dev.to/atelibuild/rate-cards-that-survive-a-cement-price-change-39n8</guid>
+      <description>[Score: 70] 建設資材の価格変動に対応するため、製品マスタに価格を直接上書き保存するのではなく、有効期間を持つ料金テーブルを分離する設計手法が紹介されている。 / 各料金レコードには有効開始日と終了日を設定し、過去の価格履歴を保持することで取引時のトラブルを防ぐことができる。 / 見積もり作成時にはその時点の料金IDや数値を固定して記録し、後の価格改定の影響を受けないようにすることが重要である。 [実務示唆: 価格やレートの変更に強いデータモデルを構築するため、単一のレコード更新ではなく有効期間を持つ履歴テーブルを採用しましょう。] (Source: Dev.to)</description>
+      <pubDate>Wed, 23 Dec 2026 05:42:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
