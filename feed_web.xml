@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:46:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:46:57 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -21,18 +21,18 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>FirecrackerとgVisor：AIエージェントサンドボックスの比較</title>
-      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-      <guid isPermaLink="false">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-      <description>[Score: 75] AIエージェントのサンドボックス環境においてFirecrackerとgVisorの特性を比較した記事です。 / Firecrackerはハードウェア仮想化による独自のLinuxカーネルを提供し、自由なパッケージ導入やDocker操作を可能にします。 / gVisorはホストカーネルに代わるGo製のユーザー空間カーネルを提供し、固定されたツールチェーンに適しています。 [実務示唆: AIエージェントの要件に合わせて、ハードウェア仮想化のFirecrackerかユーザー空間カーネルのgVisorを選択する。] (Source: Hacker News)</description>
-      <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+      <title>【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた</title>
+      <link>https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] CloudWatch Logsのアカウント単位の保持期間ポリシーとTerraformを併用した際の挙動を検証した記事。 / apply後も設定値とAPIの返す値の不一致により、次のplanで差分が出続ける現象が確認された。 / 差分を無視する設定やポリシーと同値にする設定など、具体的な対処方法がコード例とともに紹介されている。 [実務示唆: CloudWatch Logsの保持期間ポリシーとTerraformを併用する際は、lifecycleのignore_changes等を活用して差分対策を行うこと。] (Source: Qiita)</description>
+      <pubDate>Tue, 22 Dec 2026 15:55:51 +0000</pubDate>
     </item>
     <item>
-      <title>Stripeの署名検証は問題ないが、生ボディに注意が必要</title>
-      <link>https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn</link>
-      <guid isPermaLink="false">https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn</guid>
-      <description>[Score: 75] StripeのWebhook連携において、JSONを先にパースして再シリアライズするとバイト列が変わり署名検証に失敗する。 / この問題を防ぐためには、Webhookルート専用の生ボディパーサーを使い、生データのバイト列を保持する必要がある。 / 本番環境のインシデントペイロードを安全にテスト環境へ移行するためのツールも公開されている。 [実務示唆: StripeのWebhook検証ではJSONの事前パースを避け、ミドルウェア等で生のリクエストボディを正確に保持して検証に利用しましょう。] [GitHub: HugoLo1992/hookfixture] (Source: Dev.to)</description>
-      <pubDate>Thu, 24 Dec 2026 05:35:18 +0000</pubDate>
+      <title>お名前.com デスクトップクラウド サービス終了のお知らせ</title>
+      <link>https://www.onamae.com/news/article/11744/</link>
+      <guid isPermaLink="false">https://www.onamae.com/news/article/11744/</guid>
+      <description>[Score: 75] お名前.com デスクトップクラウドは不正アクセスの発覚を受け安全性を最優先しサービス終了を決定した。 / 終了日は2026年12月24日でありサーバー内のデータは原則として返却や移設ができない。 / 代替サービスとしてConoHa byGMOのWindows Server RDSが案内されている。 [実務示唆: 移行を検討しつつ、サーバー内のデータは事前に自身の環境へ退避させておく必要があります。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 24 Dec 2026 10:53:59 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -42,62 +42,6 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
-      <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
-      <description>[Score: 72] JavaScript関連の大規模アンケート調査「State of JavaScript 2026」の結果が公開された。 / AIがコーディングを担う時代の変化を反映してか、昨年に比べて回答者数が大幅に減少している。 / React、Next.js、Vitest、Viteなどの主要フレームワークやツールの利用率ランキングが紹介されている。 [実務示唆: State of JavaScriptの最新トレンドを参考にしつつ、AI時代の開発ツールの選択やエコシステムの動向を把握しましょう。] (Source: Publickey)</description>
-      <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>メタフレームワークとHono</title>
-      <link>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</link>
-      <guid isPermaLink="false">https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</guid>
-      <description>[Score: 72] ウェブアプリケーションフレームワークとして知られるHonoが、メタフレームワークの構成要素として注目されている潮流について解説しています。 / AstroなどのメタフレームワークにおけるHonoの役割や、リクエスト処理のプリミティブとしての活用を紹介しています。 / AI時代におけるHonoの設計思想や今後の展望について考察しています。 [実務示唆: メタフレームワークの内部構造やルーティングのプリミティブとしてHonoの採用を検討する。] (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 08:54:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>名前によるフィルタリング：fのレイヤー7の現在地</title>
-      <link>https://dev.to/kruskowski/filtering-by-name-where-fs-layer-7-stands-492c</link>
-      <guid isPermaLink="false">https://dev.to/kruskowski/filtering-by-name-where-fs-layer-7-stands-492c</guid>
-      <description>[Score: 72] パケットの宛先やポートだけでなく、TLSのSNIやHTTPホスト名に基づくフィルタリング機能が紹介されています。 / プロキシを使用せずにゲートウェイやKubernetesクラスターで動作する仕組みが解説されています。 / バージョン0.18.0での具体的な設定例や変更点が含まれています。 [実務示唆: レイヤー7でのドメイン名フィルタリングを活用してネットワーク制御を効率化してください。] (Source: Dev.to)</description>
-      <pubDate>Wed, 23 Dec 2026 21:41:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>RustでCUDAを上回るパフォーマンスを実現</title>
-      <link>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
-      <guid isPermaLink="false">https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
-      <description>[Score: 70] VectorWareはGPUネイティブソフトウェア開発を進め、RustでGPUプログラミングの性能を向上させた。 / Rustの並列処理ライブラリ（Rayon、Crossbeam）とSIMDクレート（wide、pulp）を活用し、CPUとGPUの両方で高速化を図った。 / 従来のCUDAやTritonと比べ、Rustの安全性と最適化機能で同等以上の性能を達成したと報告している。 [実務示唆: Rustの並列・SIMD機能を活用すれば、GPU向けに専用言語を学ぶことなく高性能コードを実装できる。] (Source: Hacker News)</description>
-      <pubDate>Wed, 23 Dec 2026 16:29:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>その処理wasmで書く？JSで書く？</title>
-      <link>https://zenn.dev/progate/articles/when-to-use-wasm</link>
-      <guid isPermaLink="false">https://zenn.dev/progate/articles/when-to-use-wasm</guid>
-      <description>[Score: 70] ブラウザ環境で処理を実装する際にWebAssemblyとJavaScriptのどちらを選択すべきかの判断基準について述べています。 / 実際のブラウザ内OS開発などの経験から、単純にWasmにするだけでは高速化しないケースがあることを指摘しています。 / 過去の著名な事例の検証結果も踏まえ、アルゴリズムやデータの扱い方の最適化の重要性を説いています。 [実務示唆: パフォーマンス改善のために無条件にWasmを導入するのではなく、事前の計測と適切なアルゴリズム選定を行う。] (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>インフラエンジニアのためのCloudflare入門</title>
-      <link>https://blogs.networld.co.jp/entry/2026/12/22/162514</link>
-      <guid isPermaLink="false">https://blogs.networld.co.jp/entry/2026/12/22/162514</guid>
-      <description>[Score: 70] インフラエンジニアの視点でCloudflareの構成や製品群を整理している。 / 通信経路のどこに介在するかで製品を4系統に分類して解説している。 / 接続先のデータセンターやリバースプロキシの仕組みについて説明している。 [実務示唆: Cloudflareの製品群を通信経路の介在位置で分類して全体像を把握する。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 23 Dec 2026 00:37:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shellvetica</title>
-      <link>https://eieio.games/shellvetica/</link>
-      <guid isPermaLink="false">https://eieio.games/shellvetica/</guid>
-      <description>[Score: 68] ShellveticaはTrueTypeフォント内で動作するUnixライクなOSです。 / 標準的なUnixツール（cut, grep, edなど）をサポートし、ファイル権限も尊重します。 / フォントファイルのみで配布され、JavaScriptは不要です。 [実務示唆: フォントベースのOSを利用することで、ブラウザやテキストエディタ上で軽量なUnix環境を構築できる。] (Source: Hacker News)</description>
-      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ</title>
-      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
-      <guid isPermaLink="false">https://tech-blog.optim.co.jp/entry/2026/12/23/100000</guid>
-      <description>[Score: 68] Google MapsのDrawingManager廃止に伴う18画面の作図機能の置き換えにおいて、リグレッション確認のためPlaywrightでE2Eテストを整備した。 / 地図画面のようにDOMが変化しないキャンバス描画のテストでは、何を待つべきかの判定が重要である。 / テストの自動化と確実な振る舞いの担保を通じて、ハーネスエンジニアリングの重要性を見直した。 [実務示唆: DOMの変化を伴わないキャンバス描画のE2Eテストでは、待機条件を明確に定義してテストを安定させることが重要です。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 23 Dec 2026 14:40:29 +0000</pubDate>
-    </item>
-    <item>
       <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
       <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
       <guid isPermaLink="false">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
@@ -105,11 +49,18 @@
       <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
-      <title>t.meがタイムアウトし、api.telegram.orgが応答する場合の対処法</title>
-      <link>https://dev.to/mamalubitlal/when-tme-times-out-but-apitelegramorg-answers-3m2n</link>
-      <guid isPermaLink="false">https://dev.to/mamalubitlal/when-tme-times-out-but-apitelegramorg-answers-3m2n</guid>
-      <description>[Score: 62] Telegramのプレビュー取得ボットでt.meへのアクセスが失敗する事例が発生した。 / api.telegram.orgとt.meは異なるホストであり、片方だけがブロックされることがある。 / パーサーを修正する前に環境変数でプロキシ設定を確認することが推奨されている。 [実務示唆: APIエンドポイントとプレビュー用ホストが別であることを念頭に置き、プロキシ設定を確認する。] (Source: Dev.to)</description>
-      <pubDate>Wed, 23 Dec 2026 21:42:26 +0000</pubDate>
+      <title>識別しやすいVIP階級カラーの選び方：輝度コントラストチェッカー</title>
+      <link>https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</link>
+      <guid isPermaLink="false">https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</guid>
+      <description>[Score: 65] マルチティアプログラムなどで使われるランク分けの色は色相だけでなく輝度が重要となる。 / 暗い場所や視覚特性を持つユーザーが確認するためには明確な輝度差が必要である。 / WCAGの相対輝度やコントラスト比の計算式を用いた判定コードが紹介されている。 [実務示唆: UIデザインで色による階層表現を行う際は、色相だけでなく輝度のコントラスト比を検証しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 24 Dec 2026 21:42:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>バングラデシュのBDIX VPS：なぜローカルルーティングが生スペックよりも重要なのか</title>
+      <link>https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod</link>
+      <guid isPermaLink="false">https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod</guid>
+      <description>[Score: 60] バングラデシュ国内のトラフィックにおいて、BDIXに接続されたVPSは海外経由の通信を回避し、ローカルユーザーのレイテンシを大幅に改善する。 / 国内向けのEC、ニュース、コミュニティサイト、社内ツールなどでは、vCPUやRAMのスペックよりも国内ルーティングの有無が体感速度を左右する。 / グローバル展開するサイトでは国内エクスチェンジよりもターゲット層に近いサーバー配置やCDNの活用が重要となるため、ユーザーの所在地に応じた選定が必要である。 [実務示唆: 主要なアクセス層の所在地を把握し、サーバーのロケーションやルーティング経路を最適化することでレイテンシを改善する。] (Source: Dev.to)</description>
+      <pubDate>Thu, 24 Dec 2026 21:39:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

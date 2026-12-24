@@ -5,20 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:46:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:46:57 +0000</lastBuildDate>
     <item>
-      <title>GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ</title>
-      <link>https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset</link>
-      <guid isPermaLink="false">https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset</guid>
-      <description>[Score: 82] 「お名前.com」の共用サーバーSDプランにおいて、第三者による不正アクセスが確認されサーバーが停止された。 / コントロールパネルやFTPなどのパスワードが流出したおそれがあり、暗号化されていても元のパスワードが特定されるリスクがある。 / GMO側でパスワードが無効化されたため、利用者は手動で再設定を行う必要がある。 [実務示唆: 利用中のレンタルサーバーで不正アクセスやパスワード無効化が発生した場合は、速やかに管理画面からパスワードを再設定しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 23 Dec 2026 06:25:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-158251：権限要件とクラスター全体のルート影響</title>
-      <link>https://dev.to/jeffreyciend/cve-2026-158251-privilege-requirements-and-cluster-wide-root-impact-cbk</link>
-      <guid isPermaLink="false">https://dev.to/jeffreyciend/cve-2026-158251-privilege-requirements-and-cluster-wide-root-impact-cbk</guid>
-      <description>[Score: 82] Proxmox VEの脆弱性CVE-2026-158251について、必要な権限と影響範囲が解説されています。 / SDN管理者権限を持つ認証済み攻撃者による任意コマンド実行のリスクが説明されています。 / CVSSスコアが高く設定されている背景と、実環境での権限確認の重要性が述べられています。 [実務示唆: SDNゾーンやVNet作成におけるカスタムロールの権限を速やかに監査してください。] (Source: Dev.to)</description>
-      <pubDate>Wed, 23 Dec 2026 21:40:23 +0000</pubDate>
+      <title>iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2167704.html</link>
+      <guid isPermaLink="false">https://k-tai.watch.impress.co.jp/docs/news/2167704.html</guid>
+      <description>[Score: 82] 古いiOSを搭載したiPhoneにおいて、リンクのタップなしに広告表示だけで感染する手口が報じられた。 / ハーフクリック攻撃と呼ばれ、ブラウザエンジンの脆弱性や複数の脆弱性が連鎖的に悪用される仕組みとなっている。 / 攻撃者は広告プラットフォームのターゲティング機能を悪用し、効率的に標的を狙う傾向が指摘されている。 [実務示唆: OSやブラウザの脆弱性を突くゼロクリック・ハーフクリック攻撃を防ぐため、デバイスのOSは常に最新版へアップデートすること。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 24 Dec 2026 07:45:23 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -28,20 +21,6 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証</title>
-      <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
-      <guid isPermaLink="false">https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</guid>
-      <description>[Score: 75] AWSのセキュリティグループによるアウトバウンド制限をすり抜ける通信リスクについて検証しています。 / DNS通信やメタデータサービスなど制御対象外となる経路を用いたデータ持ち出しのシナリオを解説しています。 / サプライチェーン攻撃を想定し、残る経路でのリスクと検知・防御設定の重要性を確認しています。 [実務示唆: セキュリティグループのアウトバウンドルールだけでなく、DNS通信などの制御対象外経路にも警戒し監視を実装する。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 23 Dec 2026 14:14:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>ドスパラ、727万人超の個人情報流出か　銀行口座情報も</title>
-      <link>https://japan.cnet.com/article/35256902/</link>
-      <guid isPermaLink="false">https://japan.cnet.com/article/35256902/</guid>
-      <description>[Score: 75] パソコン専門店「ドスパラ」を運営するサードウェーブが不正アクセスを受け、大量の個人情報が流出した可能性があると発表しました。 / 対象期間は約26年半に及び、氏名や住所、銀行口座情報などが含まれる恐れがあります。 / クレジットカード情報やパスワードは含まれないことを確認しており、同社が調査と対応を進めています。 [実務示唆: 大規模な情報流出インシデントに備え、自社のアクセス制御や脆弱性管理体制を定期的に見直す。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 23 Dec 2026 22:45:05 +0000</pubDate>
-    </item>
-    <item>
       <title>技術者倫理のないバイブコーダー増えすぎじゃないですか？？</title>
       <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -49,11 +28,11 @@
       <pubDate>Wed, 23 Dec 2026 02:22:56 +0000</pubDate>
     </item>
     <item>
-      <title>FinMAS：金融マルチエージェントシステムにおける間接プロンプトインジェクションの評価</title>
-      <link>https://arxiv.org/abs/2612.35728</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.35728</guid>
-      <description>[Score: 67] 金融分野のマルチエージェントシステムにおける間接プロンプトインジェクションの脆弱性を評価した論文です。 / AIエージェントが複数連携するシステムにおけるセキュリティリスクの検証を行っています。 / 金融領域へのAI導入時における安全性やセキュリティ評価の重要性を示唆しています。 [実務示唆: 金融分野でマルチエージェントシステムを導入する際は、間接プロンプトインジェクションに対する脆弱性評価を実施する。] (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+      <title>DOCMファイルからメタデータを削除する方法</title>
+      <link>https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-docm-file-4lae</link>
+      <guid isPermaLink="false">https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-docm-file-4lae</guid>
+      <description>[Score: 65] マクロ有効WordドキュメントであるDOCMファイルには作成者や変更履歴などのメタデータが含まれる。 / コアプロパティやアプリプロパティ、vbaProject.bin内の情報も削除対象となる。 / 機密情報漏洩を防ぐためには可視的なプロパティだけでなくマクロや履歴データも個別に綺麗にする必要がある。 [実務示唆: マクロ付きドキュメントを共有する際は、プロパティやVBAプロジェクト内のメタデータまで徹底的に削除しましょう。] (Source: Dev.to)</description>
+      <pubDate>Thu, 24 Dec 2026 21:40:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
