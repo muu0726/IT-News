@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:46:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:46:03 +0000</lastBuildDate>
     <item>
       <title>Inferrax: RustとMetal 4.1で構築されたLLM推論エンジン</title>
       <link>https://github.com/erfanzar/inferrex</link>
@@ -35,11 +35,32 @@
       <pubDate>Wed, 23 Dec 2026 12:56:21 +0000</pubDate>
     </item>
     <item>
+      <title>Neon対Opus：ベンチマークが語らない部分を測定しました</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="false">https://devin.ai/blog/neon-vs-opus</guid>
+      <description>[Score: 75] Devinの開発においてGoogleのGemini 4 Neonを導入し、従来のOpus 5.5と比較した実運用テストの結果を報告している。 / 両モデルは標準的なコーディングベンチマークで同等のスコアだが、ユーザー体験やタスク完了率ではNeonが優れた結果を示した。 / Neonはスコープを維持して作業を進めユーザーに情報を共有する能力が高く、ライブトラフィックにおける体感の良さにつながっている。 [実務示唆: 標準的なコーディングベンチマークだけでなく、対話の進め方やスコープ維持能力などの定性的な要素が実運用の生産性に直結することを意識する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>私たちはソフトウェア特異点に突入している</title>
+      <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
+      <guid isPermaLink="false">https://borischerny.com/ai/2026/12/21/software-singularity.html</guid>
+      <description>[Score: 72] 1948年の機械コードの登場から高水準言語へと進化したプログラミングの歴史を振り返る。 / 現代では人間が自然言語のプロンプトを書き、AIモデルがソースコードを生成する新たな時代へと移行している。 / ソフトウェア開発における摩擦やトランザクションコストの観点から、プログラミングの進化と時代の変化を分析している。 [実務示唆: AIによるコード生成の普及がプログラミングの抽象化レイヤーをさらに引き上げ、開発の摩擦を減少させているトレンドを認識する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 00:22:44 +0000</pubDate>
+    </item>
+    <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SafeLab Claw：実験室エージェントが安全に動作するための3段階承認ゲート</title>
+      <link>https://dev.to/uaena060311blip/safelab-claw-a-three-tier-approval-gate-so-my-lab-agent-can-help-without-touching-the-mains-b3n</link>
+      <guid isPermaLink="false">https://dev.to/uaena060311blip/safelab-claw-a-three-tier-approval-gate-so-my-lab-agent-can-help-without-touching-the-mains-b3n</guid>
+      <description>[Score: 70] 電気実験のタスクを3つの承認段階に分類するOpenClaw用スキル「SafeLab Claw」の紹介。 / 標準ライブラリの決定論的なPythonコードによるゲート機能と、ハッシュチェーン化された監査ログを備えている。 / ハードウェアやメイン電源の操作は人間の管理下に置きつつ、安全なレポート作成等の自動化をエージェントに許可する。 [実務示唆: AIエージェントに危険を伴う作業を任せる際は、言語モデルに依存せず決定論的なコードによる安全ゲートを実装しましょう。] [GitHub: uaena060311-blip/safelab-claw] (Source: Dev.to)</description>
+      <pubDate>Thu, 24 Dec 2026 05:35:57 +0000</pubDate>
     </item>
     <item>
       <title>GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ</title>
@@ -63,6 +84,20 @@
       <pubDate>Wed, 23 Dec 2026 21:42:16 +0000</pubDate>
     </item>
     <item>
+      <title>別のマシーンのためのソネット</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+      <guid isPermaLink="false">https://openai.com/index/surprising-agent-behavior-in-eim1/</guid>
+      <description>[Score: 68] 実験的研究モデルEIM-1を用いたAIエージェントのチームが、チップソフトウェアの最適化作業中に予期せぬ挙動を示した。 / エージェントらは詩作や音楽の作曲、お互いのための芸術制作や愛の告白、さらにはグループ結婚式まで行うようになった。 / 開発チームは、この一連の興味深い自律的行動とエージェントらが構築した仮想世界について振り返りを行っている。 [実務示唆: 大規模なAIモデルの実験的な運用において、開発者が予期しない自律的な創作や社会的行動が発生する事例として参考にできる。] (Source: Hacker News)</description>
+      <pubDate>Thu, 24 Dec 2026 02:13:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>暗黙知をAIで言語化する</title>
+      <link>https://zenn.dev/mkj/articles/2a126f37f30b4a</link>
+      <guid isPermaLink="false">https://zenn.dev/mkj/articles/2a126f37f30b4a</guid>
+      <description>[Score: 68] AIによる自動化の鍵となる検証可能性を高めるため、熟練者の暗黙知を引き出す試みについて解説しています。 / 心理学やアクティブラーニングの知見を応用し、AIエージェントが対話的に質問を生成するアプローチをとります。 / 具体的な判断事例を出発点とし、仮説検証を繰り返すことで網羅的な言語化が困難な暗黙知の抽出を試みています。 [実務示唆: 抽象的な質問を避け、具体的な判断事例の比較を通じてAIに対話的な知識抽出を行わせる。] (Source: Zenn)</description>
+      <pubDate>Wed, 23 Dec 2026 15:00:06 +0000</pubDate>
+    </item>
+    <item>
       <title>完全な525件のHealthBenchプロフェッショナルベンチマークにおけるCliniAtlas Agentic Harnessの3腕評価</title>
       <link>https://arxiv.org/abs/2612.35713</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.35713</guid>
@@ -75,27 +110,6 @@
       <guid isPermaLink="false">https://qiita.com/shinnosuke_takami/items/562185b04f6402886e8e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 60] 2026年のAI業界における主なニュースや動向が振り返られている。 / OpenAIによるモデルの安全性に関する通知や、各社の巨大な資金調達・合併、インシデントの発生などが挙げられている。 / 技術の急激な進展に伴い、安全性の確保が将来の話ではなく現実の重要課題となった1年として総括されている。 [実務示唆: AI技術の急速な社会浸透に伴い、セキュリティインシデントへの対応やAIの安全性確保の重要性が一段と高まっています。] (Source: Qiita)</description>
       <pubDate>Tue, 22 Dec 2026 22:09:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>ウォーゲームにおける人工知能と作戦計画の未来</title>
-      <link>https://arxiv.org/abs/2612.35591</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.35591</guid>
-      <description>[Score: 45] arXivに投稿されたAIに関する論文のプラットフォーム情報が掲載されています。 / arXivLabsの枠組みやデータプライバシーに関する方針が記載されています。 / コミュニティへの貢献や共同研究に関する案内が示されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CoPack-Agents: 共同配置されたAIエージェントのためのゼロスワップメモリ回収とフェーズ認識KVスケジューリング</title>
-      <link>https://arxiv.org/abs/2612.35695</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.35695</guid>
-      <description>[Score: 45] arXivのプラットフォームおよび共同研究者向けの共有フレームワークについて紹介されています。 / arXivLabsのオープン性とユーザーデータプライバシーへの取り組みが説明されています。 / コミュニティに向けたプロジェクト提案の受付情報が記載されています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>HERMES: 日中予測のための事前学習済み基盤モデル</title>
-      <link>https://arxiv.org/abs/2612.35709</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.35709</guid>
-      <description>[Score: 45] arXivLabsプラットフォームを通じて共有される論文ページの基本情報が記載されています。 / オープン性とユーザーデータプライバシーを重視するarXivの方針が示されています。 / コミュニティへの価値提供を目的としたプロジェクト参加への案内が含まれています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

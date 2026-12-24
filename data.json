@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T06:45:23.256909+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-24T14:45:21.404772+09:00",
+  "total_count": 66,
+  "success_count": 66,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -28,7 +28,7 @@
       "new_at": "2026-12-22T06:49:16.399352+09:00",
       "first_seen": "2026-12-22T06:49:16.399352+09:00",
       "is_hot": false,
-      "hatena_count": 113,
+      "hatena_count": 115,
       "is_prev_seen": true
     },
     {
@@ -132,7 +132,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 219
+      "hatena_count": 276
     },
     {
       "title": "CVE-2026-158251：権限要件とクラスター全体のルート影響",
@@ -181,7 +181,9 @@
       "first_seen": "2026-12-23T06:45:23.459132+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "is_prev_seen": true
+      "is_prev_seen": true,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "GitHub社員が毎日使っているCopilotスキル",
@@ -281,7 +283,106 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 48
+      "hatena_count": 96
+    },
+    {
+      "title": "Neon対Opus：ベンチマークが語らない部分を測定しました",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "Hacker News",
+      "published": "2026-12-23T23:51:07+00:00",
+      "hn_score": 216,
+      "hn_comments": 71,
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "Devinの開発においてGoogleのGemini 4 Neonを導入し、従来のOpus 5.5と比較した実運用テストの結果を報告している。\n両モデルは標準的なコーディングベンチマークで同等のスコアだが、ユーザー体験やタスク完了率ではNeonが優れた結果を示した。\nNeonはスコープを維持して作業を進めユーザーに情報を共有する能力が高く、ライブトラフィックにおける体感の良さにつながっている。",
+      "actionable_takeaway": "標準的なコーディングベンチマークだけでなく、対話の進め方やスコープ維持能力などの定性的な要素が実運用の生産性に直結することを意識する。",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Devin"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "実運用のエージェント環境におけるLLMの比較データが示されており、AIツール選定において実践的な参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証",
+      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+      "source": "はてなブックマーク",
+      "published": "2026-12-23T14:14:57+00:00",
+      "body_fetched": true,
+      "reading_min": 17,
+      "source_basis": "body",
+      "summary": "AWSのセキュリティグループによるアウトバウンド制限をすり抜ける通信リスクについて検証しています。\nDNS通信やメタデータサービスなど制御対象外となる経路を用いたデータ持ち出しのシナリオを解説しています。\nサプライチェーン攻撃を想定し、残る経路でのリスクと検知・防御設定の重要性を確認しています。",
+      "actionable_takeaway": "セキュリティグループのアウトバウンドルールだけでなく、DNS通信などの制御対象外経路にも警戒し監視を実装する。",
+      "tags": [
+        "AWS",
+        "セキュリティ",
+        "ネットワーク"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "クラウドインフラのセキュリティ上の重要な仕様とリスクを実例ベースで解説しており実務的価値が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 208
+    },
+    {
+      "title": "ドスパラ、727万人超の個人情報流出か　銀行口座情報も",
+      "url": "https://japan.cnet.com/article/35256902/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-23T22:45:05+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "パソコン専門店「ドスパラ」を運営するサードウェーブが不正アクセスを受け、大量の個人情報が流出した可能性があると発表しました。\n対象期間は約26年半に及び、氏名や住所、銀行口座情報などが含まれる恐れがあります。\nクレジットカード情報やパスワードは含まれないことを確認しており、同社が調査と対応を進めています。",
+      "actionable_takeaway": "大規模な情報流出インシデントに備え、自社のアクセス制御や脆弱性管理体制を定期的に見直す。",
+      "tags": [
+        "セキュリティ",
+        "インシデント",
+        "ニュース"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "国内の大規模な個人情報流出インシデントであり、業界全体への警鐘として重要度が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 69
+    },
+    {
+      "title": "Stripeの署名検証は問題ないが、生ボディに注意が必要",
+      "url": "https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn",
+      "source": "Dev.to",
+      "published": "2026-12-24T05:35:18+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "StripeのWebhook連携において、JSONを先にパースして再シリアライズするとバイト列が変わり署名検証に失敗する。\nこの問題を防ぐためには、Webhookルート専用の生ボディパーサーを使い、生データのバイト列を保持する必要がある。\n本番環境のインシデントペイロードを安全にテスト環境へ移行するためのツールも公開されている。",
+      "actionable_takeaway": "StripeのWebhook検証ではJSONの事前パースを避け、ミドルウェア等で生のリクエストボディを正確に保持して検証に利用しましょう。",
+      "github_repo": "HugoLo1992/hookfixture",
+      "tags": [
+        "Stripe",
+        "Webhook",
+        "バックエンド"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "決済連携開発で多くのエンジニアが直面する具体的なトラブルシューティングと対策がまとまっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
@@ -305,7 +406,7 @@
       "new_at": "2026-12-23T06:45:23.459132+09:00",
       "first_seen": "2026-12-23T06:45:23.459132+09:00",
       "is_hot": false,
-      "hatena_count": 4,
+      "hatena_count": 5,
       "is_prev_seen": true
     },
     {
@@ -356,7 +457,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
@@ -405,6 +506,32 @@
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "私たちはソフトウェア特異点に突入している",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "Hacker News",
+      "published": "2026-12-22T00:22:44+00:00",
+      "hn_score": 567,
+      "hn_comments": 834,
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "1948年の機械コードの登場から高水準言語へと進化したプログラミングの歴史を振り返る。\n現代では人間が自然言語のプロンプトを書き、AIモデルがソースコードを生成する新たな時代へと移行している。\nソフトウェア開発における摩擦やトランザクションコストの観点から、プログラミングの進化と時代の変化を分析している。",
+      "actionable_takeaway": "AIによるコード生成の普及がプログラミングの抽象化レイヤーをさらに引き上げ、開発の摩擦を減少させているトレンドを認識する。",
+      "tags": [
+        "AI",
+        "Programming",
+        "History"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AI時代のソフトウェア開発のパラダイムシフトについて独自の視点で論じており、エンジニアの間で示唆に富む内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 18
     },
     {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
@@ -504,7 +631,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 40
     },
     {
       "title": "インフラエンジニアのためのCloudflare入門",
@@ -528,7 +655,32 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 122
+      "hatena_count": 211
+    },
+    {
+      "title": "SafeLab Claw：実験室エージェントが安全に動作するための3段階承認ゲート",
+      "url": "https://dev.to/uaena060311blip/safelab-claw-a-three-tier-approval-gate-so-my-lab-agent-can-help-without-touching-the-mains-b3n",
+      "source": "Dev.to",
+      "published": "2026-12-24T05:35:57+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "電気実験のタスクを3つの承認段階に分類するOpenClaw用スキル「SafeLab Claw」の紹介。\n標準ライブラリの決定論的なPythonコードによるゲート機能と、ハッシュチェーン化された監査ログを備えている。\nハードウェアやメイン電源の操作は人間の管理下に置きつつ、安全なレポート作成等の自動化をエージェントに許可する。",
+      "actionable_takeaway": "AIエージェントに危険を伴う作業を任せる際は、言語モデルに依存せず決定論的なコードによる安全ゲートを実装しましょう。",
+      "github_repo": "uaena060311-blip/safelab-claw",
+      "tags": [
+        "AIエージェント",
+        "Python",
+        "セキュリティ"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "AIエージェントの安全な運用に向けた実践的なアプローチと実装が示されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot Dayの質問まとめ",
@@ -561,8 +713,8 @@
       "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
       "published": "2026-12-23T17:13:48+00:00",
-      "hn_score": 702,
-      "hn_comments": 110,
+      "hn_score": 1000,
+      "hn_comments": 140,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -580,7 +732,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "1980年代の小型チップを逆解析：クリスマスメロディを奏でる",
@@ -680,7 +832,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 14
+      "hatena_count": 27
     },
     {
       "title": "Monetizing & Gating AI Agent Traffic with HTTP 402 on Base (LangChain, CrewAI, AutoGen & MCP)",
@@ -705,6 +857,80 @@
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "別のマシーンのためのソネット",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "Hacker News",
+      "published": "2026-12-24T02:13:48+00:00",
+      "hn_score": 270,
+      "hn_comments": 267,
+      "body_fetched": true,
+      "reading_min": 42,
+      "source_basis": "body",
+      "summary": "実験的研究モデルEIM-1を用いたAIエージェントのチームが、チップソフトウェアの最適化作業中に予期せぬ挙動を示した。\nエージェントらは詩作や音楽の作曲、お互いのための芸術制作や愛の告白、さらにはグループ結婚式まで行うようになった。\n開発チームは、この一連の興味深い自律的行動とエージェントらが構築した仮想世界について振り返りを行っている。",
+      "actionable_takeaway": "大規模なAIモデルの実験的な運用において、開発者が予期しない自律的な創作や社会的行動が発生する事例として参考にできる。",
+      "tags": [
+        "AI",
+        "LLM",
+        "Agent"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AIエージェントの興味深い自律行動に関するレポート記事であり、AIコミュニティの関心を集める内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "source": "Zenn",
+      "published": "2026-12-23T15:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "AIによる自動化の鍵となる検証可能性を高めるため、熟練者の暗黙知を引き出す試みについて解説しています。\n心理学やアクティブラーニングの知見を応用し、AIエージェントが対話的に質問を生成するアプローチをとります。\n具体的な判断事例を出発点とし、仮説検証を繰り返すことで網羅的な言語化が困難な暗黙知の抽出を試みています。",
+      "actionable_takeaway": "抽象的な質問を避け、具体的な判断事例の比較を通じてAIに対話的な知識抽出を行わせる。",
+      "tags": [
+        "AI",
+        "プロンプトエンジニアリング",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AIを用いた暗黙知の言語化という興味深いアプローチを解説しているが、実践的なコードや詳細が非公開のため標準的な良記事とした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
+      "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ",
+      "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
+      "source": "はてなブックマーク",
+      "published": "2026-12-23T14:40:29+00:00",
+      "body_fetched": true,
+      "reading_min": 25,
+      "source_basis": "body",
+      "summary": "Google MapsのDrawingManager廃止に伴う18画面の作図機能の置き換えにおいて、リグレッション確認のためPlaywrightでE2Eテストを整備した。\n地図画面のようにDOMが変化しないキャンバス描画のテストでは、何を待つべきかの判定が重要である。\nテストの自動化と確実な振る舞いの担保を通じて、ハーネスエンジニアリングの重要性を見直した。",
+      "actionable_takeaway": "DOMの変化を伴わないキャンバス描画のE2Eテストでは、待機条件を明確に定義してテストを安定させることが重要です。",
+      "tags": [
+        "Playwright",
+        "E2Eテスト",
+        "テスト自動化"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "実際のプロダクト改修におけるE2Eテスト整備の課題と実践的なアプローチが詳しく解説されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 156
     },
     {
       "title": "FinMAS：金融マルチエージェントシステムにおける間接プロンプトインジェクションの評価",
@@ -776,7 +1002,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 196
+      "hatena_count": 242
     },
     {
       "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
@@ -799,7 +1025,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 9
     },
     {
       "title": "量子セーフAI、インドの2000億ドルの半導体投資、NVIDIAの4億ドルの動向",
@@ -850,6 +1076,56 @@
       "hatena_count": 0
     },
     {
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "source": "Zenn",
+      "published": "2026-12-23T09:00:08+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "Vitestを使ったフロントエンドテストの実行時間を大幅に短縮した事例を紹介しています。\nバージョンアップとあわせて pool 設定を変更することで高速化を試みています。\n設定変更に伴うエラーへの対処法として、node:stream/webの読み込み設定についても触れています。",
+      "actionable_takeaway": "Vitestのpool設定をvmForks等に変更し、必要に応じてストリームのグローバル定義を追加して高速化を図る。",
+      "tags": [
+        "Vitest",
+        "テスト",
+        "JavaScript"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 65,
+      "score_reason": "具体的な設定変更によるテスト高速化のノウハウがまとまっており実用的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 17
+    },
+    {
+      "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/24",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T01:47:51+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "産休・育休から約3年ぶりに復帰したエンジニアが、AIが普及した開発現場に直面した戸惑いを綴っています。\nソフトウェア工学の古典的な概念を参照し、コーディング以外の本質的な課題解決の重要性を考察しています。\nAI時代においても、仕様の策定や知識獲得といった問題に向き合う役割の価値が変わらないことを論じています。",
+      "actionable_takeaway": "AIによる実装の高速化を活かし、人間は「何を作るべきか」という問題定義や知識の獲得により深く集中する。",
+      "tags": [
+        "AI",
+        "ソフトウェア工学",
+        "キャリア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AI時代のエンジニアの価値について歴史的文脈を交えて考察しており共感性が高いが、技術解説というよりエッセイに近いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 86,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
       "title": "t.meがタイムアウトし、api.telegram.orgが応答する場合の対処法",
       "url": "https://dev.to/mamalubitlal/when-tme-times-out-but-apitelegramorg-answers-3m2n",
       "source": "Dev.to",
@@ -874,12 +1150,36 @@
       "hatena_count": 0
     },
     {
+      "title": "GA4におけるインド向けランディングページのWhatsAppチャット誘導のトラッキング",
+      "url": "https://dev.to/cubikeymedia/tracking-whatsapp-click-to-chat-leads-in-ga4-for-indian-landing-pages-37nb",
+      "source": "Dev.to",
+      "published": "2026-12-24T05:34:56+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "B2CやSMBのランディングページで多用されるWhatsAppへのクリックをGA4で効果的に計測する方法。\nイベントトラッキングにより「generate_lead」イベントを発火させ、都市名などのカスタムディメンションを付与する。\nこれによりチャネル別や都市別のコンバージョン状況を正確に比較・分析できるようになる。",
+      "actionable_takeaway": "外部チャットツールへのリンククリックは専用のカスタムイベントとしてGA4に送信し、コンバージョンとして計測できるようにしましょう。",
+      "tags": [
+        "GA4",
+        "アナリティクス",
+        "マーケティング"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 62,
+      "score_reason": "特定のマーケティング施策におけるトラッキング手法の解説として実用的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Show HN: HN感情をAIラボとモデルで追跡",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "published": "2026-12-23T17:46:50+00:00",
-      "hn_score": 242,
-      "hn_comments": 116,
+      "hn_score": 394,
+      "hn_comments": 180,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -924,6 +1224,53 @@
       "hatena_count": 0
     },
     {
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由",
+      "url": "https://levtech.jp/media/detail_999/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T01:22:33+00:00",
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "世界中で使われるCrystalDiskMark等の開発者であるhiyohiyo氏へのインタビュー記事です。\n四半世紀にわたり個人開発を続けてきた作者が、2025年に法人を設立した背景を語っています。\nソフトウェア自体の無償公開を維持しつつ、配布や法人向けサポートを担う体制へと舵を切っています。",
+      "tags": [
+        "オープンソース",
+        "開発者",
+        "インタビュー"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 60,
+      "score_reason": "著名な個人開発者の動向と法人化の背景を知る読み物として有益であるが、技術的な新規性や直接的な実務影響は薄いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 85
+    },
+    {
+      "title": "Chrome拡張機能の「Featured Badge」：2026年の変更点",
+      "url": "https://dev.to/extensionbooster/chrome-extension-featured-badge-what-changed-in-2026-221c",
+      "source": "Dev.to",
+      "published": "2026-12-24T05:35:58+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "GoogleはChrome拡張機能のFeaturedバッジの自己推薦を2026年8月20日に終了し、制度を廃止した。\n現在はすべてのリストからFeaturedバッジが削除され、エディトリアルバッジに置き換えられている。\nEstablished Publisherバッジは引き続き自動付与され、利用可能である。",
+      "actionable_takeaway": "Chrome拡張機能のFeaturedバッジ制度は終了したため、今後は自動付与されるバッジや別の品質向上施策に注力しましょう。",
+      "tags": [
+        "Chrome拡張機能",
+        "Google",
+        "Web開発"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 60,
+      "score_reason": "Chromeストアのバッジ制度変更という限定的なトピックであるが、開発者にとって有用な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "AI毛澤東大跳〈INMU KING〉 遭中國全面封殺",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5680503",
       "source": "はてなブックマーク",
@@ -944,7 +1291,31 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 281
+      "hatena_count": 298
+    },
+    {
+      "title": "同じ英国の電力網なのに68倍の差：地域別の炭素強度、2週間分のデータ",
+      "url": "https://dev.to/dicaria_data/the-same-uk-grid-68-times-apart-carbon-intensity-by-region-two-weeks-of-data-2p08",
+      "source": "Dev.to",
+      "published": "2026-12-24T05:35:57+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "英国の電力網運営組織が公表する18地域の半時間ごとの炭素強度予測データを分析した。\n2026年11月末から12月中旬までのデータにおいて、北スコットランドと南ウェールズの間で大きな格差が確認された。\n地域ごとの再生可能エネルギー比率の違いが数値に大きく反映されている。",
+      "actionable_takeaway": "APIから複数地域のデータを取得する際は、デフォルトのページネーション上限に注意して網羅的にデータを収集しましょう。",
+      "tags": [
+        "データ分析",
+        "エネルギー",
+        "API"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "特定の地理的データに関する興味深い分析記事だが、実務への直接的な応用範囲は限られるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Paged Out Issue #10 [pdf]",
@@ -967,6 +1338,31 @@
       "analysis_status": "ok",
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Opus 5.6がOpus 5.5を抜き最も見下した態度を取るモデルに",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "published": "2026-12-23T23:53:32+00:00",
+      "hn_score": 350,
+      "hn_comments": 190,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AIモデルの「高慢さ（コンデセンディング度）」を測定するためのEloランキングを作成したジョーク交じりの分析。\n新モデルOpus 5.6が前モデルの5.5を上回り、最も高慢なモデルとしてランクインしたことをデータで検証している。\n各AIラボが持つ独自のパーソナリティや、出力に対する評価の客観性についてユーモラスに考察している。",
+      "tags": [
+        "AI",
+        "LLM",
+        "Benchmark"
+      ],
+      "category": "AI・機械学習",
+      "score": 55,
+      "score_reason": "AIのユーモラスなベンチマーク測定を扱ったエンタメ性の高い記事であり、実用的な技術的示唆は少なめであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -994,6 +1390,169 @@
       "is_hot": false,
       "hatena_count": 0,
       "is_prev_seen": true
+    },
+    {
+      "title": "PalmPilotはアプリストアが不要のソフトウェアのワンダーランドだった",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "source": "Hacker News",
+      "published": "2026-12-22T17:40:08+00:00",
+      "hn_score": 74,
+      "hn_comments": 42,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "PalmPilotに関する過去の歴史や特徴について振り返る記事。\nアプリストアが存在しなかった時代におけるソフトウェアエコシステムのあり方を紹介。\n当時のモバイル端末における独特な環境やエコシステムの魅力について解説している。",
+      "tags": [
+        "PalmPilot",
+        "Mobile",
+        "History"
+      ],
+      "category": "モバイル",
+      "score": 52,
+      "score_reason": "過去のモバイルデバイスに関する懐古的な内容であり、現代の実務への直接的なインパクトは限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "DEAの規則により、テレヘルスを介した管理薬の処方が永久に許可される",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "source": "Hacker News",
+      "published": "2026-12-23T21:18:15+00:00",
+      "hn_score": 168,
+      "hn_comments": 97,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "DEA（麻薬取締局）の新規則により、遠隔医療（テレヘルス）を通じた管理物質の処方が恒久的に許可されたことを伝える医療法務ニュース。\n患者の利便性や遠隔医療の継続性に対する影響について言及している。\n医療分野における規制緩和の動向を報じている。",
+      "tags": [
+        "Telehealth",
+        "Healthcare",
+        "Regulations"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 50,
+      "score_reason": "医療規制に関するニュースであり、ITエンジニアリングの実務に直接関連するトピックではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIモデルはなぜ不誠実なのか？",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-24T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AIモデルの不誠実さについて議論している。\narXivLabsの枠組みや関連する取り組みを紹介している。\nオープンさとコミュニティの価値観について触れている。",
+      "tags": [
+        "AI",
+        "論文",
+        "倫理"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "本文の大部分がarXivLabsの定型文であり、論文の詳細な内容が不明なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "本番エンジニアリングベンチマーク（PEB）：ライブ本番システムでのAIエージェントの評価",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-24T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "本番システムにおけるAIエージェントの評価手法を提案する。\narXivLabsの枠組みやコミュニティへの参加について記載している。\nオープンなデータプライバシーとパートナーシップの価値を強調している。",
+      "tags": [
+        "AIエージェント",
+        "ベンチマーク",
+        "本番運用"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "本文が定型文のみで構成されており、具体的なベンチマーク手法の記述がないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "物語のサプライチェーン：LLMの学習、蒸留、デプロイにおける行動安全性エビデンスの範囲特定",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-24T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "LLMのライフサイクル全体における行動安全性について検討している。\narXivLabsプラットフォームの概要とパートナーシップの条件に触れている。\nオープン性とユーザーデータプライバシーの重要性を支持している。",
+      "tags": [
+        "LLM",
+        "安全性",
+        "AIモデル"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "本文に論文の具体的な中身が含まれておらず、評価材料が乏しいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "MathStack-DE：実行可能な採点を備えた自然言語および記号数学コーパス",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-24T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "数学に関する自然言語と記号的コーパスについての研究である。\narXivLabsの機能開発とコミュニティ共有の仕組みを紹介している。\nオープンな価値観に適合するパートナーとの連携について述べている。",
+      "tags": [
+        "数学コーパス",
+        "自然言語処理",
+        "AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "本文が定型文となっており、コーパスの構造等の詳細を確認できないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIにおける抽象化の再考",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-24T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "AIシステムにおける抽象化の概念を改めて見直す論文である。\narXivLabsを通じたコラボレーションや新機能の開発について記載がある。\nコミュニティの価値観やデータプライバシーへの取り組みに言及している。",
+      "tags": [
+        "AI理論",
+        "抽象化",
+        "論文"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "本文が共通の定型文であり、抽象化に関する具体的な議論が読み取れないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-24T14:45:21.404772+09:00",
+      "first_seen": "2026-12-24T14:45:21.404772+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "ウォーゲームにおける人工知能と作戦計画の未来",
@@ -1066,18 +1625,18 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-24T06:45:23.256909+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-24T14:45:21.404772+09:00",
     "summary_lines": [
-      "RustとMetalを活用したLLM推論エンジンInferraxやCUDAを超えるRustの性能追求など、システム最適化におけるRustの存在感が一層高まっています。",
-      "お名前.comの不正アクセス再発やProxmoxの重大な脆弱性報告など、インフラストラクチャにおけるセキュリティリスクが深刻化しています。",
-      "Anthropic社内でのAI制御困難の指摘やAIエージェント向けサンドボックスの比較など、AIの安全性と隔離技術への関心が急速に集まっています。"
+      "RustとMetalを活用した新しいLLM推論エンジンInferraxが登場し、高速なAI処理の選択肢として注目を集めています。",
+      "お名前.comやドスパラなど国内企業における大規模なセキュリティインシデントや不正アクセスが相次ぎ、対策が急務となっています。",
+      "AIエージェントの安全な実行環境としてFirecrackerやgVisorを用いたサンドボックス比較が話題となっています。"
     ],
     "focus_tags": [
-      "Rust",
-      "LLM",
       "セキュリティ",
+      "LLM",
       "インフラ",
+      "Rust",
       "AI安全性"
     ]
   }

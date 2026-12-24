@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:46:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:46:03 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -26,6 +26,13 @@
       <guid isPermaLink="false">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
       <description>[Score: 75] AIエージェントのサンドボックス環境においてFirecrackerとgVisorの特性を比較した記事です。 / Firecrackerはハードウェア仮想化による独自のLinuxカーネルを提供し、自由なパッケージ導入やDocker操作を可能にします。 / gVisorはホストカーネルに代わるGo製のユーザー空間カーネルを提供し、固定されたツールチェーンに適しています。 [実務示唆: AIエージェントの要件に合わせて、ハードウェア仮想化のFirecrackerかユーザー空間カーネルのgVisorを選択する。] (Source: Hacker News)</description>
       <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stripeの署名検証は問題ないが、生ボディに注意が必要</title>
+      <link>https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn</link>
+      <guid isPermaLink="false">https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn</guid>
+      <description>[Score: 75] StripeのWebhook連携において、JSONを先にパースして再シリアライズするとバイト列が変わり署名検証に失敗する。 / この問題を防ぐためには、Webhookルート専用の生ボディパーサーを使い、生データのバイト列を保持する必要がある。 / 本番環境のインシデントペイロードを安全にテスト環境へ移行するためのツールも公開されている。 [実務示唆: StripeのWebhook検証ではJSONの事前パースを避け、ミドルウェア等で生のリクエストボディを正確に保持して検証に利用しましょう。] [GitHub: HugoLo1992/hookfixture] (Source: Dev.to)</description>
+      <pubDate>Thu, 24 Dec 2026 05:35:18 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -82,6 +89,20 @@
       <guid isPermaLink="false">https://eieio.games/shellvetica/</guid>
       <description>[Score: 68] ShellveticaはTrueTypeフォント内で動作するUnixライクなOSです。 / 標準的なUnixツール（cut, grep, edなど）をサポートし、ファイル権限も尊重します。 / フォントファイルのみで配布され、JavaScriptは不要です。 [実務示唆: フォントベースのOSを利用することで、ブラウザやテキストエディタ上で軽量なUnix環境を構築できる。] (Source: Hacker News)</description>
       <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ</title>
+      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
+      <guid isPermaLink="false">https://tech-blog.optim.co.jp/entry/2026/12/23/100000</guid>
+      <description>[Score: 68] Google MapsのDrawingManager廃止に伴う18画面の作図機能の置き換えにおいて、リグレッション確認のためPlaywrightでE2Eテストを整備した。 / 地図画面のようにDOMが変化しないキャンバス描画のテストでは、何を待つべきかの判定が重要である。 / テストの自動化と確実な振る舞いの担保を通じて、ハーネスエンジニアリングの重要性を見直した。 [実務示唆: DOMの変化を伴わないキャンバス描画のE2Eテストでは、待機条件を明確に定義してテストを安定させることが重要です。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 23 Dec 2026 14:40:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
+      <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
+      <guid isPermaLink="false">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
+      <description>[Score: 65] Vitestを使ったフロントエンドテストの実行時間を大幅に短縮した事例を紹介しています。 / バージョンアップとあわせて pool 設定を変更することで高速化を試みています。 / 設定変更に伴うエラーへの対処法として、node:stream/webの読み込み設定についても触れています。 [実務示唆: Vitestのpool設定をvmForks等に変更し、必要に応じてストリームのグローバル定義を追加して高速化を図る。] (Source: Zenn)</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
       <title>t.meがタイムアウトし、api.telegram.orgが応答する場合の対処法</title>

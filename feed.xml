@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:46:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:46:03 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -84,6 +84,34 @@
       <pubDate>Wed, 23 Dec 2026 12:56:21 +0000</pubDate>
     </item>
     <item>
+      <title>Neon対Opus：ベンチマークが語らない部分を測定しました</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="false">https://devin.ai/blog/neon-vs-opus</guid>
+      <description>[Score: 75] Devinの開発においてGoogleのGemini 4 Neonを導入し、従来のOpus 5.5と比較した実運用テストの結果を報告している。 / 両モデルは標準的なコーディングベンチマークで同等のスコアだが、ユーザー体験やタスク完了率ではNeonが優れた結果を示した。 / Neonはスコープを維持して作業を進めユーザーに情報を共有する能力が高く、ライブトラフィックにおける体感の良さにつながっている。 [実務示唆: 標準的なコーディングベンチマークだけでなく、対話の進め方やスコープ維持能力などの定性的な要素が実運用の生産性に直結することを意識する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証</title>
+      <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
+      <guid isPermaLink="false">https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</guid>
+      <description>[Score: 75] AWSのセキュリティグループによるアウトバウンド制限をすり抜ける通信リスクについて検証しています。 / DNS通信やメタデータサービスなど制御対象外となる経路を用いたデータ持ち出しのシナリオを解説しています。 / サプライチェーン攻撃を想定し、残る経路でのリスクと検知・防御設定の重要性を確認しています。 [実務示唆: セキュリティグループのアウトバウンドルールだけでなく、DNS通信などの制御対象外経路にも警戒し監視を実装する。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 23 Dec 2026 14:14:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>ドスパラ、727万人超の個人情報流出か　銀行口座情報も</title>
+      <link>https://japan.cnet.com/article/35256902/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35256902/</guid>
+      <description>[Score: 75] パソコン専門店「ドスパラ」を運営するサードウェーブが不正アクセスを受け、大量の個人情報が流出した可能性があると発表しました。 / 対象期間は約26年半に及び、氏名や住所、銀行口座情報などが含まれる恐れがあります。 / クレジットカード情報やパスワードは含まれないことを確認しており、同社が調査と対応を進めています。 [実務示唆: 大規模な情報流出インシデントに備え、自社のアクセス制御や脆弱性管理体制を定期的に見直す。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 23 Dec 2026 22:45:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stripeの署名検証は問題ないが、生ボディに注意が必要</title>
+      <link>https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn</link>
+      <guid isPermaLink="false">https://dev.to/hugolo1992/your-stripe-webhook-signature-is-fine-your-raw-body-isnt-32nn</guid>
+      <description>[Score: 75] StripeのWebhook連携において、JSONを先にパースして再シリアライズするとバイト列が変わり署名検証に失敗する。 / この問題を防ぐためには、Webhookルート専用の生ボディパーサーを使い、生データのバイト列を保持する必要がある。 / 本番環境のインシデントペイロードを安全にテスト環境へ移行するためのツールも公開されている。 [実務示唆: StripeのWebhook検証ではJSONの事前パースを避け、ミドルウェア等で生のリクエストボディを正確に保持して検証に利用しましょう。] [GitHub: HugoLo1992/hookfixture] (Source: Dev.to)</description>
+      <pubDate>Thu, 24 Dec 2026 05:35:18 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="false">https://dev.to/kruskowski/filtering-by-name-where-fs-layer-7-stands-492c</guid>
       <description>[Score: 72] パケットの宛先やポートだけでなく、TLSのSNIやHTTPホスト名に基づくフィルタリング機能が紹介されています。 / プロキシを使用せずにゲートウェイやKubernetesクラスターで動作する仕組みが解説されています。 / バージョン0.18.0での具体的な設定例や変更点が含まれています。 [実務示唆: レイヤー7でのドメイン名フィルタリングを活用してネットワーク制御を効率化してください。] (Source: Dev.to)</description>
       <pubDate>Wed, 23 Dec 2026 21:41:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RustでCUDAを上回るパフォーマンスを実現</title>
-      <link>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
-      <guid isPermaLink="false">https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
-      <description>[Score: 70] VectorWareはGPUネイティブソフトウェア開発を進め、RustでGPUプログラミングの性能を向上させた。 / Rustの並列処理ライブラリ（Rayon、Crossbeam）とSIMDクレート（wide、pulp）を活用し、CPUとGPUの両方で高速化を図った。 / 従来のCUDAやTritonと比べ、Rustの安全性と最適化機能で同等以上の性能を達成したと報告している。 [実務示唆: Rustの並列・SIMD機能を活用すれば、GPU向けに専用言語を学ぶことなく高性能コードを実装できる。] (Source: Hacker News)</description>
-      <pubDate>Wed, 23 Dec 2026 16:29:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
-      <link>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</link>
-      <guid isPermaLink="false">https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</guid>
-      <description>[Score: 70] 将棋の対局規則をLean 4で形式化し、論理的な矛盾や勝敗が一意に決まらない局面を検証する試みです。 / 連続王手の千日手などの特殊な反則規定に着目し、ルール上の不備や「双方負け」になり得るケースを考察しています。 / 情報科学におけるゲーム理論の前提と現実の将棋ルールのギャップを形式手法で証明しています。 [実務示唆: 複雑なゲームルールや規約の検証にLean 4などの定理証明支援系を活用する。] (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>その処理wasmで書く？JSで書く？</title>
-      <link>https://zenn.dev/progate/articles/when-to-use-wasm</link>
-      <guid isPermaLink="false">https://zenn.dev/progate/articles/when-to-use-wasm</guid>
-      <description>[Score: 70] ブラウザ環境で処理を実装する際にWebAssemblyとJavaScriptのどちらを選択すべきかの判断基準について述べています。 / 実際のブラウザ内OS開発などの経験から、単純にWasmにするだけでは高速化しないケースがあることを指摘しています。 / 過去の著名な事例の検証結果も踏まえ、アルゴリズムやデータの扱い方の最適化の重要性を説いています。 [実務示唆: パフォーマンス改善のために無条件にWasmを導入するのではなく、事前の計測と適切なアルゴリズム選定を行う。] (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
