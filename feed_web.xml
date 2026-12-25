@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:46:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:46:03 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
       <description>[Score: 82] 大規模リポジトリへのプッシュの高速化や、オブジェクトを共有するリポジトリのパフォーマンス改善が行われたGit 2.98がリリースされました。 / 今回のバージョン番号の大きな跳躍は、Git 3.0が近づいていることを示すシグナルとなっています。 / Git 3.0ではSHA-256のデフォルト化やreftableの採用、ソースからのビルドへのRust必須化などの破壊的変更が予定されています。 [実務示唆: 将来のGit 3.0での破壊的変更やSHA-256への移行に備え、事前に関連ツールの互換性テストを実施しましょう。] [GitHub: git/git] (Source: GitHub Blog)</description>
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>マルチアカウントAWS戦略：なぜ1つのアカウントでは不十分なのか</title>
+      <link>https://dev.to/mdtoufiqurrahman/multi-account-aws-strategy-why-one-account-is-never-enough-1oc6</link>
+      <guid isPermaLink="false">https://dev.to/mdtoufiqurrahman/multi-account-aws-strategy-why-one-account-is-never-enough-1oc6</guid>
+      <description>[Score: 78] 成長するチームにとって単一のAWSアカウント運用は限界があり、複数アカウントによる分離が不可欠となります。 / AWS Organizationsを活用し、管理、セキュリティ、本番、ステージング等の環境を分離するベストプラクティスを紹介しています。 / コスト管理の容易化やAPIスロットリングの分離、 blast-radius の最小化を実現できます。 [実務示唆: AWS Organizationsを活用して管理や本番、ステージング環境ごとにアカウントを分離し、権限とコスト管理を明確化する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 25 Dec 2026 05:43:23 +0000</pubDate>
     </item>
     <item>
       <title>【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた</title>
@@ -42,6 +49,13 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
+      <title>AIで実装が速くなるほど確認が詰まる、AI前提の開発環境にTiDBを選んだ理由</title>
+      <link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link>
+      <guid isPermaLink="false">https://zenn.dev/aircloset/articles/4456f7ea0a979e</guid>
+      <description>[Score: 72] AIの活用により実装スピードが向上する一方で、本番相当の環境での「確認」がボトルネックになる課題が提起されました。 / PRの数だけ検証環境を即座に立ち上げるため、安価で高速なブランチ・スケーラビリティを持つDBが求められました。 / 結果として、MySQL互換でありながら効率的な環境構築が可能なTiDBが選定されました。 [実務示唆: AIによる開発高速化のボトルネックとなる検証環境の乱立と品質担保の課題に対し、スケーラブルなDB選定を検討してください。] (Source: Zenn)</description>
+      <pubDate>Thu, 24 Dec 2026 23:38:58 +0000</pubDate>
+    </item>
+    <item>
       <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
       <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
       <guid isPermaLink="false">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
@@ -54,6 +68,13 @@
       <guid isPermaLink="false">https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</guid>
       <description>[Score: 65] マルチティアプログラムなどで使われるランク分けの色は色相だけでなく輝度が重要となる。 / 暗い場所や視覚特性を持つユーザーが確認するためには明確な輝度差が必要である。 / WCAGの相対輝度やコントラスト比の計算式を用いた判定コードが紹介されている。 [実務示唆: UIデザインで色による階層表現を行う際は、色相だけでなく輝度のコントラスト比を検証しましょう。] (Source: Dev.to)</description>
       <pubDate>Thu, 24 Dec 2026 21:42:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>ヘッド ache なしで学ぶサブネット化：実践的な/24から/30ガイド</title>
+      <link>https://dev.to/kirankumar_a/subnetting-without-the-headache-a-practical-24-to-30-guide-448d</link>
+      <guid isPermaLink="false">https://dev.to/kirankumar_a/subnetting-without-the-headache-a-practical-24-to-30-guide-448d</guid>
+      <description>[Score: 62] IPv4ネットワークにおいて、予約アドレスを除いた実用的なサブネットサイズを直感的に理解するための解説記事です。 / ブランチごとのネットワーク分離やマルチブランチ構成におけるルーティング競合の回避策について説明しています。 / PowerShellを用いた現在のIPアドレスとプレフィックス長の確認方法についても触れられています。 [実務示唆: マルチブランチネットワークではルーティング競合を防ぐため、各サイトに固有のクリーンなサブネットを割り当てる。] (Source: Dev.to)</description>
+      <pubDate>Fri, 25 Dec 2026 05:43:30 +0000</pubDate>
     </item>
     <item>
       <title>バングラデシュのBDIX VPS：なぜローカルルーティングが生スペックよりも重要なのか</title>

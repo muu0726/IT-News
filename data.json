@@ -1,11 +1,37 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T06:45:47.202566+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-25T14:45:21.964889+09:00",
+  "total_count": 65,
+  "success_count": 65,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
+    {
+      "title": "TLSのバグを起点とした完全なゼロクリックAirDrop攻撃チェーン",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "published": "2026-12-24T21:42:31+00:00",
+      "hn_score": 228,
+      "hn_comments": 69,
+      "body_fetched": true,
+      "reading_min": 17,
+      "source_basis": "body",
+      "summary": "Appleが修正したTLS接続のインセセプトを許す脆弱性を悪用し、AirDrop経由の0クリック攻撃チェーンが実証されました。\n「連絡先のみ」に設定されたiPhoneに対し、連絡先キーを持たない端末から不正なPDFを送信する攻撃が可能です。\niOS 27.3環境下において、追加の独自エクスプロイトを組み合わせた5つのリンクからなる攻撃が確認されています。",
+      "actionable_takeaway": "関連する最新のセキュリティアップデートを適用し、端末のパッチ状況を確認してください。",
+      "tags": [
+        "iOS",
+        "セキュリティ",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 88,
+      "score_reason": "モバイルOSにおける高度な0クリック攻撃チェーンの実証と重大な脆弱性に関する情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載",
       "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
@@ -58,6 +84,54 @@
       "is_prev_seen": true
     },
     {
+      "title": "2025年12月以降のアップストリームanacronにおけるバックドア",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Hacker News",
+      "published": "2026-12-24T19:48:05+00:00",
+      "hn_score": 435,
+      "hn_comments": 116,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Debianパッケージの監査中に、anacronのバージョン2.3-46から2.3-53にかけてバックドアが発見されました。\n問題のバックドアは2025年12月以降のアップストリームに含まれていたことが確認されています。\nセキュリティ上の脅威となるため、該当バージョンを使用している場合は速やかな確認と対応が必要です。",
+      "actionable_takeaway": "使用中のanacronのバージョンを確認し、影響を受ける場合は直ちにパッチ適用やアップデートを行ってください。",
+      "tags": [
+        "セキュリティ",
+        "Linux",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "サーバーOSのユーティリティにおける重大なサプライチェーン攻撃・バックドアの発見であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
+      "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+      "source": "はてなブックマーク",
+      "published": "2026-12-25T04:41:36+00:00",
+      "body_fetched": false,
+      "source_basis": "excerpt",
+      "summary": "マイナポータルのシステムに対する不正アクセスが発生し、マイナンバーを含む約30万人分の個人情報が漏えいした可能性があると報じられています。\n古川デジタル大臣によって明らかにされました。\n行政システムのセキュリティインシデントに関する重要なニュースです。",
+      "tags": [
+        "セキュリティ",
+        "マイナンバー",
+        "インシデント"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "社会的な影響が極めて大きく、政府系システムのセキュリティインシデントとして重要度が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 123
+    },
+    {
       "title": "Git 2.98のハイライト",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "source": "GitHub Blog",
@@ -105,7 +179,7 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 7
     },
     {
       "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
@@ -129,7 +203,7 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 273
+      "hatena_count": 342
     },
     {
       "title": "MCPサーバーを使ってClaude CodeやCursorからプロダクト動画やローンチ投稿を作成する",
@@ -153,6 +227,54 @@
       "analysis_status": "ok",
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-25T03:59:08+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "セカンドストリートの公式通販サイトが不正アクセスを受け、クレジットカード情報や個人情報が5万件以上漏えいしました。\n注文時に入力されたカード情報がシステムのログに6カ月間誤って記録されていたことが原因とされています。\n運営会社はクレジットカードの再発行費用負担や見舞金の用意を進めています。",
+      "actionable_takeaway": "アプリケーションのログ出力設定を見直し、機密データやクレジットカード情報が混入しないよう徹底する。",
+      "tags": [
+        "セキュリティ",
+        "クレジットカード",
+        "情報漏えい"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "実際のECサイトにおける重大なセキュリティインシデントであり、ログ管理の教訓として多くのエンジニアに影響するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 57
+    },
+    {
+      "title": "マルチアカウントAWS戦略：なぜ1つのアカウントでは不十分なのか",
+      "url": "https://dev.to/mdtoufiqurrahman/multi-account-aws-strategy-why-one-account-is-never-enough-1oc6",
+      "source": "Dev.to",
+      "published": "2026-12-25T05:43:23+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "成長するチームにとって単一のAWSアカウント運用は限界があり、複数アカウントによる分離が不可欠となります。\nAWS Organizationsを活用し、管理、セキュリティ、本番、ステージング等の環境を分離するベストプラクティスを紹介しています。\nコスト管理の容易化やAPIスロットリングの分離、 blast-radius の最小化を実現できます。",
+      "actionable_takeaway": "AWS Organizationsを活用して管理や本番、ステージング環境ごとにアカウントを分離し、権限とコスト管理を明確化する。",
+      "tags": [
+        "AWS",
+        "クラウド",
+        "セキュリティ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 78,
+      "score_reason": "実務のAWS設計に直結する重要かつ有用なクラウドアーキテクチャの解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -229,7 +351,7 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 5
+      "hatena_count": 17
     },
     {
       "title": "【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた",
@@ -277,7 +399,33 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 64
+      "hatena_count": 75
+    },
+    {
+      "title": "Ruby 4.1の新機能",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "source": "Hacker News",
+      "published": "2026-12-25T02:58:54+00:00",
+      "hn_score": 75,
+      "hn_comments": 11,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Ruby 4.1.0がクリスマスにリリースされ、stdlibのメソッド追加やパフォーマンス改善が行われました。\nZJITが本番環境で利用可能となり、多くのベンチマークでYJITと同等以上の性能を達成しています。\nエラー表示用Gemの遅延読み込み導入により、Apple M1 Pro上での起動時間が大幅に短縮されました。",
+      "actionable_takeaway": "ワークロードに応じてZJITとYJITを切り替え、パフォーマンスへの影響を検証してください。",
+      "tags": [
+        "Ruby",
+        "JIT",
+        "パフォーマンス"
+      ],
+      "category": "プログラミング言語",
+      "score": 75,
+      "score_reason": "メジャーなプログラミング言語の新しいバージョンにおける重要な性能改善と新機能の紹介であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
@@ -334,8 +482,8 @@
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
       "published": "2026-12-24T15:42:51+00:00",
-      "hn_score": 343,
-      "hn_comments": 158,
+      "hn_score": 463,
+      "hn_comments": 214,
       "body_fetched": true,
       "reading_min": 8,
       "source_basis": "body",
@@ -377,7 +525,79 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 29
+      "hatena_count": 371
+    },
+    {
+      "title": "AIで実装が速くなるほど確認が詰まる、AI前提の開発環境にTiDBを選んだ理由",
+      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+      "source": "Zenn",
+      "published": "2026-12-24T23:38:58+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "AIの活用により実装スピードが向上する一方で、本番相当の環境での「確認」がボトルネックになる課題が提起されました。\nPRの数だけ検証環境を即座に立ち上げるため、安価で高速なブランチ・スケーラビリティを持つDBが求められました。\n結果として、MySQL互換でありながら効率的な環境構築が可能なTiDBが選定されました。",
+      "actionable_takeaway": "AIによる開発高速化のボトルネックとなる検証環境の乱立と品質担保の課題に対し、スケーラブルなDB選定を検討してください。",
+      "tags": [
+        "TiDB",
+        "データベース",
+        "AI開発"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "AI時代の開発フローにおけるインフラ・データベース選定の実践的な知見が含まれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 60
+    },
+    {
+      "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話",
+      "url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T16:32:08+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "Claude Codeのオーケストレーション機能を自作していた筆者が、公式機能であるProjectsへ移行した経緯と設計を振り返る記事です。\n複数のセッションを巡回・管理するボトルネックを解決するため、公式の仕組みを取り入れた知見を共有しています。\n自作で得た経験があるからこそ公式機能のメリットがよく分かるという結論を述べています。",
+      "actionable_takeaway": "AIエージェントを並列運用する際は、自作の管理ハーネスと公式機能を比較して適切なアプローチを選択する。",
+      "tags": [
+        "Claude Code",
+        "AI",
+        "開発ツール"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "注目を集めるAI開発ツール「Claude Code」の実践的な運用ノウハウが共有されており、開発者に有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 154
+    },
+    {
+      "title": "Fintech SaaSのログイン復旧に向けた全ユーザーセッションの失効処理",
+      "url": "https://dev.to/algernoncross4103/revoke-all-user-sessions-for-fintech-saas-login-recovery-server-ownership-boundary-9ef",
+      "source": "Dev.to",
+      "published": "2026-12-25T05:43:10+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "アカウント削除フローにおいて、バックエンド側でセッション失効を確実に管理するための境界設計について解説しています。\nアカウント所有権の検証後にセッション失効APIを呼び出し、冪等性を考慮したリトライ可能な状態機械を構築します。\nプロバイダーの変更に備えてアダプター層を挟み、ポリシー変更が全体に波及しない設計の重要性を示しています。",
+      "actionable_takeaway": "アカウント削除や復旧フローではセッション失効をバックエンド側で所有し、冪等性を持った状態機械として実装する。",
+      "tags": [
+        "セキュリティ",
+        "SaaS",
+        "認証"
+      ],
+      "category": "セキュリティ",
+      "score": 72,
+      "score_reason": "Fintechにおけるセキュリティとセッション管理の堅牢な設計手法を扱っており実務的価値が高い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
@@ -427,7 +647,31 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 144
+      "hatena_count": 248
+    },
+    {
+      "title": "育児を手助けする AI エージェントを作成してみた",
+      "url": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
+      "source": "Zenn",
+      "published": "2026-12-24T07:08:37+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "育児や家事の情報を横断的に判断し行動を提案するAIエージェント「グランメゾンパパ」の設計と実装を紹介しています。\nLINEをフロントエンドに採用し、Vertex AIのGeminiやCloud Run、Cloud Tasksを連携させています。\n受付と分析を非同期処理で切り離し、再試行や重複処理に対応した堅牢なアーキテクチャを実現しています。",
+      "actionable_takeaway": "Cloud TasksとCloud Runを組み合わせて非同期でLLM推論を実行する構成はLINE連携ボットに応用できる。",
+      "tags": [
+        "AIエージェント",
+        "Cloud Run",
+        "LINE"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "実用的なAIエージェントのアーキテクチャやGoogle Cloudを活用した実装パターンが具体的に紹介されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "暗黙知をAIで言語化する",
@@ -451,7 +695,7 @@
       "new_at": "2026-12-24T14:45:21.404772+09:00",
       "first_seen": "2026-12-24T14:45:21.404772+09:00",
       "is_hot": false,
-      "hatena_count": 43,
+      "hatena_count": 53,
       "is_prev_seen": true
     },
     {
@@ -552,7 +796,7 @@
       "new_at": "2026-12-24T14:45:21.404772+09:00",
       "first_seen": "2026-12-24T14:45:21.404772+09:00",
       "is_hot": false,
-      "hatena_count": 23,
+      "hatena_count": 24,
       "is_prev_seen": true
     },
     {
@@ -609,8 +853,8 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "published": "2026-12-23T19:17:45+00:00",
-      "hn_score": 620,
-      "hn_comments": 252,
+      "hn_score": 1303,
+      "hn_comments": 452,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -727,6 +971,30 @@
       "hatena_count": 0
     },
     {
+      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "source": "Zenn",
+      "published": "2026-12-24T15:00:06+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "Go 1.28のリリースノートの下書きに含まれる微細な変更点を検証した記事です。\nstrconv.Unquoteの挙動修正など、Go 1.27と答えが変わる仕様変更を紹介しています。\nリリース前のmaster版を用いた検証により、ライブラリの細かい挙動の違いを明らかにしています。",
+      "actionable_takeaway": "Go 1.28へのアップデート時はstrconv.Unquoteなどのライブラリの挙動の変化に注意する。",
+      "tags": [
+        "Go",
+        "プログラミング",
+        "リリースノート"
+      ],
+      "category": "プログラミング言語",
+      "score": 65,
+      "score_reason": "Goの次期バージョンの細かな挙動変更について実例を交えて解説しており、開発者にとって有益であるため。標準的な良記事。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 3
+    },
+    {
       "title": "OpenAI CodexがMIDI、楽譜、コードを通じたオリジナルの音楽作成を拒否する仕様に変更",
       "url": "https://github.com/openai/codex/issues/70477",
       "source": "Hacker News",
@@ -778,12 +1046,36 @@
       "hatena_count": 1
     },
     {
+      "title": "ヘッド ache なしで学ぶサブネット化：実践的な/24から/30ガイド",
+      "url": "https://dev.to/kirankumar_a/subnetting-without-the-headache-a-practical-24-to-30-guide-448d",
+      "source": "Dev.to",
+      "published": "2026-12-25T05:43:30+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "IPv4ネットワークにおいて、予約アドレスを除いた実用的なサブネットサイズを直感的に理解するための解説記事です。\nブランチごとのネットワーク分離やマルチブランチ構成におけるルーティング競合の回避策について説明しています。\nPowerShellを用いた現在のIPアドレスとプレフィックス長の確認方法についても触れられています。",
+      "actionable_takeaway": "マルチブランチネットワークではルーティング競合を防ぐため、各サイトに固有のクリーンなサブネットを割り当てる。",
+      "tags": [
+        "ネットワーク",
+        "IPv4",
+        "インフラ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 62,
+      "score_reason": "ネットワークの基礎的なサブネット化に関する実用的な解説であるが、既知の知識の範疇に留まる。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "オープンモデルの始め方",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News",
       "published": "2026-12-21T14:59:51+00:00",
-      "hn_score": 327,
-      "hn_comments": 43,
+      "hn_score": 885,
+      "hn_comments": 124,
       "body_fetched": true,
       "reading_min": 27,
       "source_basis": "body",
@@ -850,7 +1142,7 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "バングラデシュのBDIX VPS：なぜローカルルーティングが生スペックよりも重要なのか",
@@ -873,6 +1165,31 @@
       "analysis_status": "ok",
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ZeroTierデータセキュリティインシデント",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "source": "Hacker News",
+      "published": "2026-12-25T02:49:27+00:00",
+      "hn_score": 58,
+      "hn_comments": 24,
+      "body_fetched": true,
+      "source_basis": "body",
+      "summary": "ZeroTierのシステムステータスにてデータセキュリティインシデントに関する通知が掲載されました。\n詳細はステータスページ上で順次公開されています。\n利用者は公式のアナウンスや続報に注意する必要があります。",
+      "actionable_takeaway": "ZeroTierの公式ステータスやアナウンスを確認し、組織への影響を評価してください。",
+      "tags": [
+        "ZeroTier",
+        "セキュリティ",
+        "インシデント"
+      ],
+      "category": "セキュリティ",
+      "score": 60,
+      "score_reason": "セキュリティインシデントの告知であるが、記事本文の情報量が乏しいため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -902,6 +1219,30 @@
       "hatena_count": 0
     },
     {
+      "title": "スロークッカーがオーブンよりも電気代を抑えられる仕組み",
+      "url": "https://dev.to/kilonest/a-slow-cooker-running-for-six-hours-can-use-less-electricity-than-an-oven-running-for-two-2gpc",
+      "source": "Dev.to",
+      "published": "2026-12-25T05:43:51+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "スロークッカーは調理時間が長い一方で消費電力が小さいため、キロワット時で計算するとオーブンより電気代が安くなる場合があります。\n家電製品の比較では定格ワット数だけでなく、実際の稼働時間と平均消費電力からkWhを算出することが重要です。\n電気料金の単価を掛け合わせることで、正確なコスト比較が可能になります。",
+      "actionable_takeaway": "家電製品の比較時は定格ワット数ではなく実際の稼働時間からkWhを算出し、電気代を評価する。",
+      "tags": [
+        "省エネ",
+        "家電",
+        "電気代"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 58,
+      "score_reason": "日常生活の省エネに関する興味深い解説記事であるが、ソフトウェア開発への直接的影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "お知らせ 【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ",
       "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
       "source": "はてなブックマーク",
@@ -923,7 +1264,54 @@
       "new_at": "2026-12-25T06:45:47.202566+09:00",
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
-      "hatena_count": 71
+      "hatena_count": 193
+    },
+    {
+      "title": "3Dモデリングの用語と手法",
+      "url": "https://kotokata.makery.co.jp/modeling",
+      "source": "はてなブックマーク",
+      "published": "2026-12-24T00:54:30+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "3Dモデリングに関する用語や手法を動く立体とプロンプトを通じて学べるサイトの内容を紹介しています。\n位置や向きを伝える基本用語から、メッシュ操作、スカルプト、シェーダー表現まで幅広く網羅しています。\n用途に合わせてデータを軽くして他ソフトへ渡す手法なども解説されています。",
+      "tags": [
+        "3Dモデリング",
+        "用語集",
+        "グラフィックス"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "3Dモデリングの基礎用語や手法の概説であり、一般的なまとめ記事に該当するため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 230
+    },
+    {
+      "title": "QuickBooks OnlineとXeroの銀行明細CSVフォーマット比較",
+      "url": "https://dev.to/ledgercsv/quickbooks-online-vs-xero-bank-statement-csv-formats-exact-columns-signs-and-encoding-fixes-37nc",
+      "source": "Dev.to",
+      "published": "2026-12-25T05:43:17+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "会計ソフトによって銀行明細のCSVインポート形式や列構成、金額の符号処理が異なる問題について解説しています。\nIntuitの仕様に基づく3列または4列のフォーマットの違いや、預金と支払いの簿記上の解釈の違いを説明しています。\nアップロード前のプレビュー確認や事前のマッピング調整の重要性を示しています。",
+      "actionable_takeaway": "会計ソフトへのCSVインポート時は、銀行側と簿記上の符号の違いに注意してプレビューでマッピングを確認する。",
+      "tags": [
+        "会計ソフト",
+        "CSV",
+        "Fintech"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "特定の会計ソフト連携に関するニッチなデータフォーマットの解説であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "AIモデルはなぜ不誠実なのか？",
@@ -1069,22 +1457,170 @@
       "first_seen": "2026-12-25T06:45:47.202566+09:00",
       "is_hot": false,
       "hatena_count": 1
+    },
+    {
+      "title": "Tell HN: メリークリスマス",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News",
+      "published": "2026-12-24T15:58:26+00:00",
+      "hn_score": 1127,
+      "hn_comments": 356,
+      "body_fetched": true,
+      "reading_min": 60,
+      "source_basis": "body",
+      "summary": "1980年代の小さなチップでクリスマスチューンを再生するUM66TのメロディROMダンプに関する議論が行われました。\n6ビットのワード構造（4ビットのピッチコードと2ビットのデュレーション）で構成されています。\nJingle BellsやSanta Claus Is Coming to Townなどの楽曲データが解析されています。",
+      "tags": [
+        "ハードウェア",
+        "リバースエンジニアリング",
+        "レトロ"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 45,
+      "score_reason": "祝日の雑談的なトピックであり、実務的な技術インパクトが限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "安全な自動リサーチ",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivのプラットフォーム機能に関する一般的な説明が記載されている。\n個別具体的な論文の内容や安全な自動リサーチに関する技術詳細についての記述はない。\narXivLabsの理念やパートナーシップの方針についての紹介が行われている。",
+      "tags": [
+        "arXiv",
+        "AI",
+        "研究"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "実際の論文内容ではなく、arXivLabsの定型文のみが表示されているため新規性が低い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 4
+    },
+    {
+      "title": "ナノ医療基盤モデルの設計と分析",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivのプラットフォーム機能に関する一般的な説明が記載されている。\n個別具体的な論文の内容やナノ医療基盤モデルに関する技術詳細についての記述はない。\narXivLabsの理念やパートナーシップの方針についての紹介が行われている。",
+      "tags": [
+        "arXiv",
+        "AI",
+        "医療AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "実際の論文内容ではなく、arXivLabsの定型文のみが表示されているため新規性が低い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 4
+    },
+    {
+      "title": "移動船舶のローリング衛星スケジューリングにおけるインクリメンタル観測機会生成",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivのプラットフォーム機能に関する一般的な説明が記載されている。\n個別具体的な論文の内容や衛星スケジューリングに関する技術詳細についての記述はない。\narXivLabsの理念やパートナーシップの方針についての紹介が行われている。",
+      "tags": [
+        "arXiv",
+        "AI",
+        "最適化"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "実際の論文内容ではなく、arXivLabsの定型文のみが表示されているため新規性が低い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 4
+    },
+    {
+      "title": "スケーラビリティ則は外挿できるか？レトログラード性能曲線のクロスドメインベンチマーク",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivのプラットフォーム機能に関する一般的な説明が記載されている。\n個別具体的な論文の内容やスケーラビリティ則に関する技術詳細についての記述はない。\narXivLabsの理念やパートナーシップの方針についての紹介が行われている。",
+      "tags": [
+        "arXiv",
+        "AI",
+        "スケーラビリティ"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "実際の論文内容ではなく、arXivLabsの定型文のみが表示されているため新規性が低い。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 4
+    },
+    {
+      "title": "言語モデルエージェントがDNAおよびタンパク質モデルの重みから推論できること",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのフレームワークに関する情報が記載されており、具体的な論文の本文や詳細なデータは含まれていません。\nオープンさ、コミュニティ、プライバシーの価値観に基づいたパートナーシップに関する記述があります。\n記事本文には対象トピックに関する具体的な情報や数値は提供されていません。",
+      "tags": [
+        "AI",
+        "機械学習",
+        "バイオインフォマティクス"
+      ],
+      "category": "AI・機械学習",
+      "score": 40,
+      "score_reason": "本文に必要な内容が含まれておらず、arXivのプラットフォーム説明のみとなっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-25T14:45:21.964889+09:00",
+      "first_seen": "2026-12-25T14:45:21.964889+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-25T06:45:47.202566+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-25T14:45:21.964889+09:00",
     "summary_lines": [
-      "コーディングエージェントやMCPサーバーを活用したAI開発の高度化と、実践的な導入事例が注目を集めています。",
-      "古いiOSの脆弱性に関するセキュリティリスクや、TerraformとCloudWatchを組み合わせた運用上の知見が共有されています。",
-      "ローカルLLMの社内構築やエンジニアのキャリア戦略など、AI時代の新たな開発環境と働き方への関心が高まっています。"
+      "TLSの脆弱性を利用したゼロクリック攻撃やマイナポータルの不正アクセスなど、深刻なセキュリティインシデントが相次いで報告されています。",
+      "コーディングエージェントやMCPサーバーの活用が進み、AIを活用した開発フローやワークフローの自動化が大きな注目を集めています。",
+      "ECサイトからのクレジットカード情報漏えいやクラウド環境の適切なマルチアカウント戦略など、インフラ管理の課題が浮き彫りになりました。"
     ],
     "focus_tags": [
-      "AI",
-      "コーディングエージェント",
       "セキュリティ",
-      "Terraform",
-      "ローカルLLM"
+      "脆弱性",
+      "AI",
+      "インシデント",
+      "クラウド"
     ]
   }
 }

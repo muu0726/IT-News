@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:46:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:46:03 +0000</lastBuildDate>
     <item>
       <title>コーディングエージェントとライブラリの進化</title>
       <link>https://zenn.dev/sisiodos/articles/25b075a80f269f</link>
@@ -42,11 +42,25 @@
       <pubDate>Thu, 24 Dec 2026 10:07:04 +0000</pubDate>
     </item>
     <item>
+      <title>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話</title>
+      <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
+      <guid isPermaLink="false">https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</guid>
+      <description>[Score: 72] Claude Codeのオーケストレーション機能を自作していた筆者が、公式機能であるProjectsへ移行した経緯と設計を振り返る記事です。 / 複数のセッションを巡回・管理するボトルネックを解決するため、公式の仕組みを取り入れた知見を共有しています。 / 自作で得た経験があるからこそ公式機能のメリットがよく分かるという結論を述べています。 [実務示唆: AIエージェントを並列運用する際は、自作の管理ハーネスと公式機能を比較して適切なアプローチを選択する。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 24 Dec 2026 16:32:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>育児を手助けする AI エージェントを作成してみた</title>
+      <link>https://zenn.dev/yutakon/articles/2cf328e57dd785</link>
+      <guid isPermaLink="false">https://zenn.dev/yutakon/articles/2cf328e57dd785</guid>
+      <description>[Score: 70] 育児や家事の情報を横断的に判断し行動を提案するAIエージェント「グランメゾンパパ」の設計と実装を紹介しています。 / LINEをフロントエンドに採用し、Vertex AIのGeminiやCloud Run、Cloud Tasksを連携させています。 / 受付と分析を非同期処理で切り離し、再試行や重複処理に対応した堅牢なアーキテクチャを実現しています。 [実務示唆: Cloud TasksとCloud Runを組み合わせて非同期でLLM推論を実行する構成はLINE連携ボットに応用できる。] (Source: Zenn)</description>
+      <pubDate>Thu, 24 Dec 2026 07:08:37 +0000</pubDate>
     </item>
     <item>
       <title>暗黙知をAIで言語化する</title>
@@ -95,20 +109,6 @@
       <link>https://arxiv.org/abs/2612.37838</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.37838</guid>
       <description>[Score: 50] 本番システムにおけるAIエージェントの評価手法を提案する。 / arXivLabsの枠組みやコミュニティへの参加について記載している。 / オープンなデータプライバシーとパートナーシップの価値を強調している。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>物語のサプライチェーン：LLMの学習、蒸留、デプロイにおける行動安全性エビデンスの範囲特定</title>
-      <link>https://arxiv.org/abs/2612.37840</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37840</guid>
-      <description>[Score: 50] LLMのライフサイクル全体における行動安全性について検討している。 / arXivLabsプラットフォームの概要とパートナーシップの条件に触れている。 / オープン性とユーザーデータプライバシーの重要性を支持している。 (Source: arXiv cs.AI)</description>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MathStack-DE：実行可能な採点を備えた自然言語および記号数学コーパス</title>
-      <link>https://arxiv.org/abs/2612.37875</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37875</guid>
-      <description>[Score: 50] 数学に関する自然言語と記号的コーパスについての研究である。 / arXivLabsの機能開発とコミュニティ共有の仕組みを紹介している。 / オープンな価値観に適合するパートナーとの連携について述べている。 (Source: arXiv cs.AI)</description>
       <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
