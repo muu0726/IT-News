@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:46:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:46:32 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -21,25 +21,25 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>マルチアカウントAWS戦略：なぜ1つのアカウントでは不十分なのか</title>
-      <link>https://dev.to/mdtoufiqurrahman/multi-account-aws-strategy-why-one-account-is-never-enough-1oc6</link>
-      <guid isPermaLink="false">https://dev.to/mdtoufiqurrahman/multi-account-aws-strategy-why-one-account-is-never-enough-1oc6</guid>
-      <description>[Score: 78] 成長するチームにとって単一のAWSアカウント運用は限界があり、複数アカウントによる分離が不可欠となります。 / AWS Organizationsを活用し、管理、セキュリティ、本番、ステージング等の環境を分離するベストプラクティスを紹介しています。 / コスト管理の容易化やAPIスロットリングの分離、 blast-radius の最小化を実現できます。 [実務示唆: AWS Organizationsを活用して管理や本番、ステージング環境ごとにアカウントを分離し、権限とコスト管理を明確化する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 25 Dec 2026 05:43:23 +0000</pubDate>
+      <title>モンスト DB の Aurora 移行奮闘記</title>
+      <link>https://zenn.dev/mixi/articles/3f3206091ff47f</link>
+      <guid isPermaLink="false">https://zenn.dev/mixi/articles/3f3206091ff47f</guid>
+      <description>[Score: 82] 大規模オンプレミス環境からAWSへの移行の一環としてAurora移行を実施した。 / バックアップ機を利用した段階的な移行によりサービスへの影響を最小限に抑えた。 / 移行検証の過程で発生したMariaDBとDMS間の互換性エラーなどの課題を乗り越えた。 [実務示唆: 大規模なデータベースをAuroraへ移行する際は、レプリケーションの互換性やスキーマの差異に注意して検証を行う。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 07:01:38 +0000</pubDate>
     </item>
     <item>
-      <title>【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた</title>
-      <link>https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] CloudWatch Logsのアカウント単位の保持期間ポリシーとTerraformを併用した際の挙動を検証した記事。 / apply後も設定値とAPIの返す値の不一致により、次のplanで差分が出続ける現象が確認された。 / 差分を無視する設定やポリシーと同値にする設定など、具体的な対処方法がコード例とともに紹介されている。 [実務示唆: CloudWatch Logsの保持期間ポリシーとTerraformを併用する際は、lifecycleのignore_changes等を活用して差分対策を行うこと。] (Source: Qiita)</description>
-      <pubDate>Tue, 22 Dec 2026 15:55:51 +0000</pubDate>
+      <title>Freenet 1.0のリリース</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <guid isPermaLink="false">https://freenet.org/about/news/freenet-1-0/</guid>
+      <description>[Score: 75] Freenet 1.0がリリースされ、サーバーレスで動作する分散型ウェブプラットフォームが提供されました。 / ユーザー全員のノードが帯域やストレージを共有し、チャットやゲームなど多様なアプリをホストします。 / 1年間の稼働実績を経てバグ修正やパフォーマンス改善が行われ、Atlasなどのディレクトリで確認できます。 [実務示唆: サーバー不要の分散型Webエコシステム上で動作するアプリ開発やノード構築の可能性を検証してみましょう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 25 Dec 2026 18:01:56 +0000</pubDate>
     </item>
     <item>
-      <title>お名前.com デスクトップクラウド サービス終了のお知らせ</title>
-      <link>https://www.onamae.com/news/article/11744/</link>
-      <guid isPermaLink="false">https://www.onamae.com/news/article/11744/</guid>
-      <description>[Score: 75] お名前.com デスクトップクラウドは不正アクセスの発覚を受け安全性を最優先しサービス終了を決定した。 / 終了日は2026年12月24日でありサーバー内のデータは原則として返却や移設ができない。 / 代替サービスとしてConoHa byGMOのWindows Server RDSが案内されている。 [実務示唆: 移行を検討しつつ、サーバー内のデータは事前に自身の環境へ退避させておく必要があります。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 24 Dec 2026 10:53:59 +0000</pubDate>
+      <title>CI/CDをコツコツ改善したら半分の時間になった</title>
+      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
+      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
+      <description>[Score: 75] 開発効率化のためチームでCI/CDの継続的な改善を実施した。 / テスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。 / 検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。 [実務示唆: テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -49,39 +49,39 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>AIで実装が速くなるほど確認が詰まる、AI前提の開発環境にTiDBを選んだ理由</title>
-      <link>https://zenn.dev/aircloset/articles/4456f7ea0a979e</link>
-      <guid isPermaLink="false">https://zenn.dev/aircloset/articles/4456f7ea0a979e</guid>
-      <description>[Score: 72] AIの活用により実装スピードが向上する一方で、本番相当の環境での「確認」がボトルネックになる課題が提起されました。 / PRの数だけ検証環境を即座に立ち上げるため、安価で高速なブランチ・スケーラビリティを持つDBが求められました。 / 結果として、MySQL互換でありながら効率的な環境構築が可能なTiDBが選定されました。 [実務示唆: AIによる開発高速化のボトルネックとなる検証環境の乱立と品質担保の課題に対し、スケーラブルなDB選定を検討してください。] (Source: Zenn)</description>
-      <pubDate>Thu, 24 Dec 2026 23:38:58 +0000</pubDate>
+      <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+      <link>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</link>
+      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/42b611fb439c4b</guid>
+      <description>[Score: 70] 単体テスト偏重から統合テストやE2Eテストを重視する潮流について考察している。 / 実際のユーザーの使われ方に似せたテストが大きな自信を与えてくれると主張する。 / E2Eテストの効率化が進む現代においてその価値が再評価されている。 [実務示唆: ユーザーの実際の振る舞いに沿ったE2Eテストや統合テストの範囲を見直し、開発の確実性を高める。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 01:08:34 +0000</pubDate>
     </item>
     <item>
-      <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
-      <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
-      <guid isPermaLink="false">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
-      <description>[Score: 65] Vitestを使ったフロントエンドテストの実行時間を大幅に短縮した事例を紹介しています。 / バージョンアップとあわせて pool 設定を変更することで高速化を試みています。 / 設定変更に伴うエラーへの対処法として、node:stream/webの読み込み設定についても触れています。 [実務示唆: Vitestのpool設定をvmForks等に変更し、必要に応じてストリームのグローバル定義を追加して高速化を図る。] (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
+      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
+      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
+      <guid isPermaLink="false">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
+      <description>[Score: 68] AIが生成するUIの色合いが偏る課題に対し、デジタル庁デザインシステムをAIに読み込ませるアプローチを検証しています。 / デザイントークンや色相・段の仕組みを活用することで、抽象的な指示ではなく色名や指針に沿った正確な指定が可能になります。 / 架空の施設予約システムを用いた比較を通じて、デザインシステムを導入した効果や実用性を解説しています。 [実務示唆: AIにUI制作を依頼する際はデザインシステムの指針やトークンを渡すと色のブレを防げます。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
     </item>
     <item>
-      <title>識別しやすいVIP階級カラーの選び方：輝度コントラストチェッカー</title>
-      <link>https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</link>
-      <guid isPermaLink="false">https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</guid>
-      <description>[Score: 65] マルチティアプログラムなどで使われるランク分けの色は色相だけでなく輝度が重要となる。 / 暗い場所や視覚特性を持つユーザーが確認するためには明確な輝度差が必要である。 / WCAGの相対輝度やコントラスト比の計算式を用いた判定コードが紹介されている。 [実務示唆: UIデザインで色による階層表現を行う際は、色相だけでなく輝度のコントラスト比を検証しましょう。] (Source: Dev.to)</description>
-      <pubDate>Thu, 24 Dec 2026 21:42:09 +0000</pubDate>
+      <title>クライアントダッシュボードの読み込み失敗時に「0件」と表示される問題</title>
+      <link>https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge</link>
+      <guid isPermaLink="false">https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge</guid>
+      <description>[Score: 65] 音声AIエージェントのクライアント向けダッシュボード開発におけるエラーハンドリングの問題を取り上げています。 / フェッチ失敗時にローディング状態を解除し、フォールバックオブジェクトによりKPIの数値を「0」として描画してしまいます。 / エラーによるデータ不在と実際の「ゼロ件」が混同され、ユーザーに誤った情報や混乱を与えてしまうリスクがあります。 [実務示唆: APIリクエスト失敗時のUIでは、エラー状態と実データのゼロ件を明確に区別して表示する設計にする。] (Source: Dev.to)</description>
+      <pubDate>Fri, 25 Dec 2026 21:34:41 +0000</pubDate>
     </item>
     <item>
-      <title>ヘッド ache なしで学ぶサブネット化：実践的な/24から/30ガイド</title>
-      <link>https://dev.to/kirankumar_a/subnetting-without-the-headache-a-practical-24-to-30-guide-448d</link>
-      <guid isPermaLink="false">https://dev.to/kirankumar_a/subnetting-without-the-headache-a-practical-24-to-30-guide-448d</guid>
-      <description>[Score: 62] IPv4ネットワークにおいて、予約アドレスを除いた実用的なサブネットサイズを直感的に理解するための解説記事です。 / ブランチごとのネットワーク分離やマルチブランチ構成におけるルーティング競合の回避策について説明しています。 / PowerShellを用いた現在のIPアドレスとプレフィックス長の確認方法についても触れられています。 [実務示唆: マルチブランチネットワークではルーティング競合を防ぐため、各サイトに固有のクリーンなサブネットを割り当てる。] (Source: Dev.to)</description>
-      <pubDate>Fri, 25 Dec 2026 05:43:30 +0000</pubDate>
+      <title>Confluence Cloudの添付ファイルおよびページバージョンのストレージ容量を削減する方法</title>
+      <link>https://dev.to/kayabyte/how-to-reduce-confluence-cloud-attachment-and-page-version-storage-10c1</link>
+      <guid isPermaLink="false">https://dev.to/kayabyte/how-to-reduce-confluence-cloud-attachment-and-page-version-storage-10c1</guid>
+      <description>[Score: 62] Confluence Cloudの容量圧迫の主要因となる大容量ファイルや古い添付ファイルバージョンの削減手法を解説。 / ページバージョンと異なり添付ファイルの旧バージョンは完全なコピーとして全容量を消費するため注意が必要。 / 標準機能での一括削除の制限や、APIを活用した調査方法、サードパーティ製アプリによるポリシー管理について言及している。 [実務示唆: Confluenceの容量削減ではページではなく過去の添付ファイルバージョンをターゲットに調査・削除を行うべきである。] (Source: Dev.to)</description>
+      <pubDate>Fri, 25 Dec 2026 21:33:58 +0000</pubDate>
     </item>
     <item>
-      <title>バングラデシュのBDIX VPS：なぜローカルルーティングが生スペックよりも重要なのか</title>
-      <link>https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod</link>
-      <guid isPermaLink="false">https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod</guid>
-      <description>[Score: 60] バングラデシュ国内のトラフィックにおいて、BDIXに接続されたVPSは海外経由の通信を回避し、ローカルユーザーのレイテンシを大幅に改善する。 / 国内向けのEC、ニュース、コミュニティサイト、社内ツールなどでは、vCPUやRAMのスペックよりも国内ルーティングの有無が体感速度を左右する。 / グローバル展開するサイトでは国内エクスチェンジよりもターゲット層に近いサーバー配置やCDNの活用が重要となるため、ユーザーの所在地に応じた選定が必要である。 [実務示唆: 主要なアクセス層の所在地を把握し、サーバーのロケーションやルーティング経路を最適化することでレイテンシを改善する。] (Source: Dev.to)</description>
-      <pubDate>Thu, 24 Dec 2026 21:39:31 +0000</pubDate>
+      <title>Jira Service Managementポータルリクエストにチームを参加者として追加する機能</title>
+      <link>https://dev.to/kayabyte/let-customers-add-a-team-as-participants-on-a-jira-service-management-portal-request-1oce</link>
+      <guid isPermaLink="false">https://dev.to/kayabyte/let-customers-add-a-team-as-participants-on-a-jira-service-management-portal-request-1oce</guid>
+      <description>[Score: 60] Jira Service Managementでは、顧客がポータルから起票する際にチームやグループをリクエスト参加者に直接追加できません。 / ネイティブ機能では起票後の共有や、自動化を用いた個別のユーザー追加によるワークアラウンドが必要となります。 / サードパーティ製アプリを用いることで、ポータルフォーム上にチーム選択肢を設けて起票と同時にメンバーを参加者に追加できます。 [実務示唆: JSMのポータル起票時に複数メンバーを効率よく参加者に追加したい場合は、専用アドオンの導入を検討する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 25 Dec 2026 21:34:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
