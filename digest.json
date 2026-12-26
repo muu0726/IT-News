@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-20T06:45:23.165328+09:00",
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-20",
-  "article_count": 317,
-  "overview": "今週は、Googleの「Gemini Helium」やOpenAIの「GPT-Live-1.2」など、高速・高効率な新AIモデルの発表が相次ぎました。一方で、RedHatのKeycloakやPHP、Linuxカーネルなど重要インフラにおける深刻な脆弱性や、ヨドバシカメラ等の大規模な情報漏えい事案が多数発覚し、セキュリティ対策の徹底が強く求められる週となりました。また、AIを活用したソフトウェア開発の自動化やガバナンス構築に関する議論も引き続き活発に行われています。",
+  "generated_at": "2026-12-27T06:45:31.795720+09:00",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "article_count": 333,
+  "overview": "今週はAIエージェントの進化と実践的導入が進む一方で、マイナポータルやセカンドストリート、大手ホスティング事業者などにおける大規模な個人情報漏えいや不正アクセスのインシデントが相次ぎました。また、認証技術のセキュリティ向上を目指すDPoPの推奨や、Apple製品・iOSを標的としたゼロクリック脆弱性の発覚など、インフラからアプリケーション層にわたるセキュリティの重要性が改めて問われる週となりました。さらに、JetBrainsの新IDEやBunのAOTコンパイラ搭載など、開発環境やランタイムの効率化を図る新しい試みも多数発表されています。",
   "trends": [
-    "次世代AIモデルの高効率化とマルチモーダル化",
-    "主要OSSおよびWebフレームワークにおける深刻な脆弱性の多発",
-    "企業における大規模な情報漏えいとセキュリティ管理の課題",
-    "AIを活用したソフトウェア開発ライフサイクル（SDLC）の再構築"
+    "AIエージェントの本格的な開発・運用への適用拡大",
+    "相次ぐ大規模インシデントとセキュリティ脅威への警戒",
+    "BearerトークンからDPoPへの移行など認証技術の高度化",
+    "開発効率化を追求する新IDEやコンパイラ技術の登場"
   ],
   "highlights": [
     {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "comment": "Google DeepMindが発表した低レイテンシかつ低コストで動作する新AIモデルであり、今後の開発効率化に大きく寄与するため。"
+      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう (Zenn)",
+      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+      "comment": "従来のBearerトークンのリスクを回避し、API認証の安全性を大きく引き上げるRFC 9449標準のDPoP解説として極めて実用的です。"
     },
     {
-      "title": "米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想、AIによるSDLCの再構築を指摘",
-      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
-      "comment": "AIネイティブ開発基盤の普及によるソフトウェア開発プロセスの根本的な変化を示唆しており、業界全体の動向を占う上で重要だから。"
+      "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか (はてなブックマーク)",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+      "comment": "行政の中核システムにおける大規模な個人情報流出インシデントであり、社会的なインパクトが非常に大きいため選出しました。"
     },
     {
-      "title": "RedHatのKeycloakにおける深刻度9.6のCVEが積極的悪用中",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "comment": "認証基盤として広く利用されるKeycloakに極めて深刻な脆弱性が確認され、すでに悪用が始まっているため迅速な警戒が必要だから。"
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載 (Publickey)",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "comment": "長年親しまれてきた言語別IDEの枠組みを覆し、AIエージェントを前提とした無料の次世代統合環境として業界の大きな転換点になります。"
     },
     {
-      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個人情報保護委員会の指導で判明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-      "comment": "脆弱性診断の結果やコストを理由に修正を後回しにしたことが原因で発生したインシデントであり、組織の脆弱性管理体制に大きな教訓を残すから。"
+      "title": "TLSのバグを起点とした完全なゼロクリックAirDrop攻撃チェーン (Hacker News)",
+      "url": "https://calif.io/research/airdrop",
+      "comment": "ユーザーの操作を一切必要としないゼロクリック攻撃の仕組みが詳細に実証されており、高い警戒を要するモバイルセキュリティの重要ニュースです。"
     },
     {
-      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
-      "comment": "外部サービス連携システムを突いた不正アクセスにより1,000万件を超える大規模なメールアドレス流出が発生し、サプライチェーン全体のセキュリティ意識向上を促すから。"
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載 (Publickey)",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "comment": "JavaScriptランタイムの性能限界を押し上げ、起動速度やリソース消費の大幅な改善をもたらす注目の新機能です。"
     }
   ]
 }

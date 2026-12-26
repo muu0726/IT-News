@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:46:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:46:18 +0000</lastBuildDate>
     <item>
-      <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする</title>
-      <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
-      <guid isPermaLink="false">https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</guid>
-      <description>[Score: 78] リバースエンジニアリングチャレンジ「Flare-On Challenge」を全問攻略したアナリストの実体験に基づく。 / 難解なCTFの問題やマルウェア解析の断片的なタスクが、AI（LLM）によって驚くほど容易に解かれていく現実を描いている。 / 人間の専門家としての飯のタネがAIに奪われつつあるゲームチェンジの到来を危惧している。 [実務示唆: AIが高度なリバースエンジニアリングやマルウェア解析を補助・代替し始めている現実を受け入れ、アナリストとしての付加価値を再定義する必要がある。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 25 Dec 2026 15:08:20 +0000</pubDate>
+      <title>Proxmox VEの脆弱性により、コンテナのコンソールユーザーがホスト上でrootとしてコマンド実行可能に</title>
+      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+      <guid isPermaLink="false">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+      <description>[Score: 85] ProxmoxはSPICEおよびnoVNCコンソールの背後にあるプログラムの脆弱性を修正するため、spiceterm 3.4.3およびvncterm 1.9.3をリリースしました。 / spicetermにおける整数オーバーフローの脆弱性（CVE-2026-157312）により、単一コンテナのコンソール権限を持つユーザーがメモリを破損させることが可能です。 / これにより、ホスト上でrootとしてコマンドを実行される危険性があり、アップデートが推奨されます。 [実務示唆: Proxmox VEを使用している環境では、spicetermおよびvnctermの脆弱性に対処するため速やかにアップデートを適用する。] (Source: Hacker News)</description>
+      <pubDate>Sat, 26 Dec 2026 17:35:31 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -19,20 +19,6 @@
       <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
       <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット</title>
-      <link>https://www.rakuten-wallet.co.jp/news/2026/122404/</link>
-      <guid isPermaLink="false">https://www.rakuten-wallet.co.jp/news/2026/122404/</guid>
-      <description>[Score: 75] 楽天ウォレットにおいて、暗号資産取引を巡るセキュリティ環境の変化に対応するため認証基盤の完全移行が実施されます。 / 不正アクセス等のリスクから顧客資産を守る緊急セキュリティ対応として、Google Authenticatorが廃止されます。 / 認証基盤はパスキー認証へ完全移行されることとなります。 [実務示唆: 利用中のサービスの認証方式変更やセキュリティアナウンスに注意し、速やかにパスキー等へ移行しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 25 Dec 2026 08:58:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>技術者倫理のないバイブコーダー増えすぎじゃないですか？？</title>
-      <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 72] AIの普及に伴い個人開発やAI製プロダクトが増加する一方で、セキュリティや法律上のリスクを軽視した開発事例が見受けられる。 / マッチングアプリやSNSでの重大な情報漏洩リスク、届出を怠った通信サービスの開設といった問題点が指摘されている。 / 技術の便利さに頼るだけでなく、開発における法規制やモラル、技術者倫理の重要性が改めて問われている。 [実務示唆: AIを活用した個人開発を行う際も、セキュリティや関連法令（電気通信事業法など）の要件を事前に必ず確認しましょう。] (Source: Qiita)</description>
-      <pubDate>Wed, 23 Dec 2026 02:22:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
