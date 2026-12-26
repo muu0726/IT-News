@@ -1,11 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T06:45:26.524619+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-26T14:45:26.813311+09:00",
+  "total_count": 59,
+  "success_count": 59,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
+    {
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "source": "Zenn",
+      "published": "2026-12-25T17:30:31+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "AIが生成するUIの色合いが偏る課題に対し、デジタル庁デザインシステムをAIに読み込ませるアプローチを検証しています。\nデザイントークンや色相・段の仕組みを活用することで、抽象的な指示ではなく色名や指針に沿った正確な指定が可能になります。\n架空の施設予約システムを用いた比較を通じて、デザインシステムを導入した効果や実用性を解説しています。",
+      "actionable_takeaway": "AIにUI制作を依頼する際はデザインシステムの指針やトークンを渡すと色のブレを防げます。",
+      "tags": [
+        "AI",
+        "デザインシステム",
+        "UI/UX"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 88,
+      "score_reason": "AIを活用したUI制作の精度向上に関する実践的な知見がまとまっており、実務の参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T06:45:26.524619+09:00",
+      "first_seen": "2026-12-26T06:45:26.524619+09:00",
+      "is_hot": true,
+      "hatena_count": 77
+    },
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載",
       "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
@@ -105,7 +129,57 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 68
+    },
+    {
+      "title": "極細のニオブリン化物（NbP）ワイヤーがコンピュータチップで銅を凌駕",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "Hacker News",
+      "published": "2026-12-26T00:39:14+00:00",
+      "hn_score": 46,
+      "hn_comments": 31,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "スタンフォード大学の研究チームが、極小スケールにおいてニオブリン化物（NbP）が銅よりも優れたエネルギー効率の良い導体であることを発見した。\nこの半金属は室温で動作し、業界標準の製造技術を用いて製造できるという。\n将来のナノエレクトロニクスにおける配線や相互接続の新しいプラットフォームとなる可能性が示されている。",
+      "actionable_takeaway": "将来的なハードウェアやチップ設計の進化を見据え、新素材を用いた半導体技術の動向に注目しておきましょう。",
+      "tags": [
+        "ハードウェア",
+        "半導体",
+        "材料科学"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 82,
+      "score_reason": "将来のチップ設計やハードウェアインフラに大きな変革をもたらす可能性のある重要な基礎研究の成果であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする",
+      "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+      "source": "はてなブックマーク",
+      "published": "2026-12-25T15:08:20+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "リバースエンジニアリングチャレンジ「Flare-On Challenge」を全問攻略したアナリストの実体験に基づく。\n難解なCTFの問題やマルウェア解析の断片的なタスクが、AI（LLM）によって驚くほど容易に解かれていく現実を描いている。\n人間の専門家としての飯のタネがAIに奪われつつあるゲームチェンジの到来を危惧している。",
+      "actionable_takeaway": "AIが高度なリバースエンジニアリングやマルウェア解析を補助・代替し始めている現実を受け入れ、アナリストとしての付加価値を再定義する必要がある。",
+      "tags": [
+        "セキュリティ",
+        "マルウェア解析",
+        "AI"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "セキュリティ専門職に対するAIのインパクトを生々しく伝える体験談であり、業界に一石を投じる内容であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 209
     },
     {
       "title": "GitHub社員が毎日使っているCopilotスキル",
@@ -163,8 +237,8 @@
       "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "Hacker News",
       "published": "2026-12-25T18:01:56+00:00",
-      "hn_score": 387,
-      "hn_comments": 132,
+      "hn_score": 902,
+      "hn_comments": 308,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -206,7 +280,7 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
@@ -229,7 +303,81 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 177
+      "hatena_count": 204
+    },
+    {
+      "title": "ソフトウェアの時代の終わり",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "Hacker News",
+      "published": "2026-12-25T21:29:57+00:00",
+      "hn_score": 183,
+      "hn_comments": 182,
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "AIエージェントによる開発が加速し、ゲームの非公式ポートやOSの移植などが急速に自動化・進行している。\nこれまでの常識的なソフトウェア開発のあり方が変化しつつあるという考察が述べられている。\n技術の進展に伴い、ソフトウェアの作成や利用の境界線が大きく揺らいでいる。",
+      "actionable_takeaway": "AIエージェントの進化スピードを前提に置き、自身の開発プロセスやソフトウェアとの向き合い方を見直しましょう。",
+      "tags": [
+        "AI",
+        "ソフトウェア開発",
+        "業界動向"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 75,
+      "score_reason": "AI駆動開発の急速な普及と業界へのインパクトについて洞察を与えるエッセイであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
+      "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
+      "source": "Zenn",
+      "published": "2026-12-25T04:05:26+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "テラーノベルのアプリをSwift/KotlinのネイティブからReact Native（Expo）へ移行。\nAIエージェントを活用し、短期間で9プラットフォームをTypeScript/React Nativeに統一した。\n一人での運用負担軽減とロジック共通化を目的として一気に差し替えを行った。",
+      "actionable_takeaway": "AIエージェントに既存実装をサブモジュールとして読ませることで、大規模なクロスプラットフォーム移行を少人数で高速化できる。",
+      "tags": [
+        "React Native",
+        "Expo",
+        "TypeScript"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 75,
+      "score_reason": "実例に基づいた大規模リプレイスの知見であり、クロスプラットフォーム開発における実践的な参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "source": "Zenn",
+      "published": "2026-12-25T16:10:17+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "無人化されたソフトウェア工場（ダークファクトリー）の概念と、その構築に向けたメンタルモデルについて考察している。\n個人の業務内容やタスクの出どころなどをパラメータ化した「work profile」の定義を提案している。\nAIエージェントに業務を自律実行させるための共通基盤のあり方について論じられている。",
+      "actionable_takeaway": "自身の日常業務のロールやタスクを構造化し、AIエージェントを活用した自動化の範囲を明確に定義してみましょう。",
+      "tags": [
+        "AIエージェント",
+        "ソフトウェアファクトリー",
+        "自動化"
+      ],
+      "category": "AI・機械学習",
+      "score": 73,
+      "score_reason": "ソフトウェアの自動化やAIエージェント活用に向けた実践的な思考モデルを提示しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 11
     },
     {
       "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
@@ -303,7 +451,9 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 2,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される",
@@ -327,7 +477,31 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 49
+      "hatena_count": 94
+    },
+    {
+      "title": "順序がバラバラに到着するブローカーの約定データを正しくマッチングする方法",
+      "url": "https://dev.to/nyriaautomation/match-broker-fills-to-orders-when-they-arrive-out-of-order-jee",
+      "source": "Dev.to",
+      "published": "2026-12-26T05:38:56+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "非同期メッセージやリトライにより、取引所の約定データが順序不同で到着する問題の解決策を提示。\nメッセージの都度状態を上書きするのではなく、イベントの事実を保存してそこから状態を導出するアプローチをとる。\nPython、SQLite、Decimalを用いた軽量な元帳（Ledger）の実装コードが紹介されている。",
+      "actionable_takeaway": "順序が保証されない非同期メッセージ処理では、生データをイベントとして蓄積し、状態を都度導出する設計を採用しよう。",
+      "tags": [
+        "Python",
+        "SQLite",
+        "アーキテクチャ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "非同期データ処理における現実的なアーキテクチャの課題と、コード付きの具体的な解決策が提示されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
@@ -377,7 +551,7 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 71
+      "hatena_count": 85
     },
     {
       "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
@@ -401,7 +575,33 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 62
+      "hatena_count": 152
+    },
+    {
+      "title": "個人開発（インディハッキング）の終焉",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "source": "Hacker News",
+      "published": "2026-12-26T04:40:48+00:00",
+      "hn_score": 41,
+      "hn_comments": 16,
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "10年間にわたり個人開発でソフトウェアを販売してきた作者が、2026年における自身のビジネスの収益激減を振り返っている。\nAIの普及により人々がコードに対して従来ほどお金を払わなくなったことが原因として挙げられている。\n個人開発やインディハッキングを取り巻く環境が大きく変貌しているという内容。",
+      "actionable_takeaway": "AIによるコード生成の普及期における、個人開発やSaaSビジネスの収益モデルの変化を把握しておきましょう。",
+      "tags": [
+        "個人開発",
+        "SaaS",
+        "AI"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 70,
+      "score_reason": "AI時代の到来によるインディハッキング市場の変化を描いた実体験に基づく有益なレポートであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 2
     },
     {
       "title": "開発以外でバリューを出す",
@@ -482,30 +682,6 @@
       "hatena_count": 1
     },
     {
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "source": "Zenn",
-      "published": "2026-12-25T01:06:59+00:00",
-      "body_fetched": true,
-      "reading_min": 9,
-      "source_basis": "body",
-      "summary": "AIが生成するUIの色合いが偏る課題に対し、デジタル庁デザインシステムをAIに読み込ませるアプローチを検証しています。\nデザイントークンや色相・段の仕組みを活用することで、抽象的な指示ではなく色名や指針に沿った正確な指定が可能になります。\n架空の施設予約システムを用いた比較を通じて、デザインシステムを導入した効果や実用性を解説しています。",
-      "actionable_takeaway": "AIにUI制作を依頼する際はデザインシステムの指針やトークンを渡すと色のブレを防げます。",
-      "tags": [
-        "AI",
-        "デザインシステム",
-        "UI/UX"
-      ],
-      "category": "Web・フロントエンド",
-      "score": 68,
-      "score_reason": "AIを活用したUI制作の精度向上に関する実践的な知見がまとまっており、実務の参考になるため。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-26T06:45:26.524619+09:00",
-      "first_seen": "2026-12-26T06:45:26.524619+09:00",
-      "is_hot": false,
-      "hatena_count": 2
-    },
-    {
       "title": "Claude × Blender でクリスマスの 3D イラストを作る（スキル配布あり）",
       "url": "https://qiita.com/akimasanishida/items/939e53a56625661ce052?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
@@ -578,6 +754,56 @@
       "hatena_count": 0
     },
     {
+      "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書",
+      "url": "https://note.com/universax/n/n24a54bb0d268",
+      "source": "はてなブックマーク",
+      "published": "2026-12-25T12:08:04+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "AIの進化によりコーディングや定型業務の自動化が進み、個人の生産性を競う時代が終わりを迎えつつある。\n今後は自分自身の作業機械としての部分を完全にAIとして切り出し、人間は「暇」と「退屈」を再獲得すべきである。\nその退屈から生まれる個人の凸凹の集合が、AI時代の新しい組織の背骨になると主張している。",
+      "actionable_takeaway": "定型的な開発作業の自動化にとどまらず、自身の作業プロセスをAIに丸ごと切り出して生まれた余暇を創造的な活動に充てよう。",
+      "tags": [
+        "AI",
+        "キャリア",
+        "生産性"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "AI時代におけるエンジニアのあり方について深い洞察を与えているが、具体的な技術解説というよりエッセイに近いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 192,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "JavaScriptでタイムゾーン間の投稿ウィンドウを変換する（サマータイム対応）",
+      "url": "https://dev.to/profilescan/convert-a-posting-window-between-time-zones-in-javascript-clock-changes-included-2dne",
+      "source": "Dev.to",
+      "published": "2026-12-26T05:37:37+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "異なるタイムゾーン間での時間変換をJavaScriptで行う手法を紹介している。\nIntl.DateTimeFormatとカスタムヘルパー関数を組み合わせて正確な変換を実現する。\nクロック変更（サマータイムなど）を考慮したコード例と実行結果が示されている。",
+      "actionable_takeaway": "JavaScriptでタイムゾーン変換を行う際はIntl.DateTimeFormatを活用してサマータイムを考慮すること。",
+      "tags": [
+        "JavaScript",
+        "タイムゾーン",
+        "日時処理"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "実用的なJavaScriptのタイムゾーン処理スニペットが含まれる良記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
       "url": "https://www.publickey1.jp/blog/26/ai3040.html",
       "source": "Publickey",
@@ -598,7 +824,7 @@
       "new_at": "2026-12-24T06:45:23.256909+09:00",
       "first_seen": "2026-12-24T06:45:23.256909+09:00",
       "is_hot": false,
-      "hatena_count": 13,
+      "hatena_count": 14,
       "is_prev_seen": true
     },
     {
@@ -704,12 +930,36 @@
       "hatena_count": 0
     },
     {
+      "title": "リトライ処理が15ドルの不一致を30ドルのレビュー作業に変えてしまった理由",
+      "url": "https://dev.to/weipeng_data/why-a-retry-turned-one-15-discrepancy-into-30-of-review-work-36bj",
+      "source": "Dev.to",
+      "published": "2026-12-26T05:37:34+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Sentry Agent Tracing Challengeに向けたエージェントの挙動実験について述べている。\nローカルで動作するQwen2.5モデルを用いた決済不一致の調査エージェントの検証である。\n最初の保存処理後に応答が失われた際のリトライ挙動の問題点に焦点を当てている。",
+      "actionable_takeaway": "エージェントシステムの自動リトライ設計では重複実行や不整合を防ぐための冪等性を確保すること。",
+      "tags": [
+        "AI",
+        "エージェント",
+        "Python"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "AIエージェントの実験的検証とエラーハンドリングに関する興味深いケーススタディであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "インファレンス・コープ（Inference Cooperative）の紹介",
       "url": "https://docs.inference.coop/",
       "source": "Hacker News",
       "published": "2026-12-25T15:49:54+00:00",
-      "hn_score": 216,
-      "hn_comments": 88,
+      "hn_score": 331,
+      "hn_comments": 117,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -750,6 +1000,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "単一のPNGをリサイズしてAndroidアプリのアイコンを作成することは可能か？",
+      "url": "https://dev.to/bestaitools-fr/peut-on-creer-les-icones-dune-app-android-en-redimensionnant-un-seul-png-au-lieu-de-les-exporter-337g",
+      "source": "Dev.to",
+      "published": "2026-12-26T05:38:00+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "Androidアプリのアイコン作成において単一のPNGをリサイズする手法を検証した。\nベクターからの直接書き出しと比較し、差異や適切なリサンプリングフィルタを測定している。\nPythonのPillowやresvg-pyを用いて密度ごとの違いを分析した実験内容である。",
+      "actionable_takeaway": "Androidアプリのアイコンは画質劣化を防ぐため単一PNGのリサイズではなくベクターから書き出すべきである。",
+      "tags": [
+        "Android",
+        "Python",
+        "画像処理"
+      ],
+      "category": "モバイル",
+      "score": 62,
+      "score_reason": "特定の画像リサイズ手法に関するニッチな検証記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -850,7 +1124,7 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 213
+      "hatena_count": 233
     },
     {
       "title": "Jira Service Managementポータルリクエストにチームを参加者として追加する機能",
@@ -922,15 +1196,62 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 40
+      "hatena_count": 141
+    },
+    {
+      "title": "アプリによって礼拝時間が異なる理由：計算方法の解説",
+      "url": "https://dev.to/zakatsuitecom/why-prayer-times-differ-between-apps-calculation-methods-explained-1bom",
+      "source": "Dev.to",
+      "published": "2026-12-26T05:37:46+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "礼拝時間アプリの間でファジュル（暁の祈り）などの時間にズレが生じる理由を解説している。\n各イスラム法学派や計算機関によって採用されている太陽の角度や計算式が異なるためである。\n高緯度地域における極端な季節変動へのフォールバック規則についても言及している。",
+      "actionable_takeaway": "礼拝時間アプリのズレが生じた際は各アプリの計算方法や法学派の設定を確認すること。",
+      "tags": [
+        "計算方法",
+        "アルゴリズム",
+        "日時処理"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "特定ドメインの計算ロジックに関する解説記事であり実務への直接的影響が限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+      "url": "https://togetter.com/li/2789654",
+      "source": "はてなブックマーク",
+      "published": "2026-12-25T20:03:09+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "出版社とのシステム開発案件における、文字数や行数ベースの不合理な見積もりをめぐるエピソード。\nプログラムの価値を文章の文字単価や行数だけで評価しようとする滑稽なやり取りがSNSで話題になった。\nIT開発の専門性や価値が非エンジニアに正しく伝わらない現場の苦労が描かれている。",
+      "tags": [
+        "開発見積もり",
+        "炎上",
+        "ネタ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "開発現場のあるあるを描いた面白いエピソードだが、技術的な学びや新しい知見は特にないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 95
     },
     {
       "title": "宇宙飛行士が国際宇宙ステーション（ISS）修理のためクリスマス・イーブンスパースウォークを実施",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "source": "Hacker News",
       "published": "2026-12-25T18:32:19+00:00",
-      "hn_score": 47,
-      "hn_comments": 0,
+      "hn_score": 151,
+      "hn_comments": 15,
       "body_fetched": false,
       "source_basis": "title",
       "summary": "宇宙飛行士が国際宇宙ステーション（ISS）を修理するため、クリスマス・イブに宇宙遊走を実施しました。\n過酷な環境下での宇宙飛行士のミッション遂行に関するニュースです。\n詳細な技術的背景はタイトルのみでは言及されていません。",
@@ -947,6 +1268,80 @@
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "電話の発明から150年",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "source": "Hacker News",
+      "published": "2026-12-25T22:34:07+00:00",
+      "hn_score": 79,
+      "hn_comments": 23,
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "アレクサンダー・グラハム・ベルによる最初の電話特許から150周年を記念するイベントが開催された。\nIEEEやUSPTOなどの組織が協力し、ベルの業績や特許の歴史を振り返る仮想展示などが公開されている。\n通信技術の歴史的背景と特許の重要性について議論が行われた。",
+      "tags": [
+        "歴史",
+        "通信",
+        "IEEE"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 52,
+      "score_reason": "技術の歴史的節目を祝う記念記事であり、現在のエンジニアリング実務に対する直接的な示唆が薄いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "Hacker Newsで読まれているフィクション小説の話題（2026年）",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "published": "2026-12-25T19:53:20+00:00",
+      "hn_score": 282,
+      "hn_comments": 489,
+      "body_fetched": true,
+      "reading_min": 60,
+      "source_basis": "body",
+      "summary": "Hacker Newsユーザーの間で2026年に読まれているフィクション小説について語られている。\nチャールズ・ディケンズやドン・ウィンズローの作品などが挙げられている。\nノンフィクション偏重になりがちなハッカーコミュニティにおける小説の読書事情が共有された。",
+      "actionable_takeaway": "息抜きや教養の幅を広げるために、技術書以外のフィクション作品をエンジニアの読書リストに取り入れてみましょう。",
+      "tags": [
+        "読書",
+        "小説",
+        "Hacker News"
+      ],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "一般的な個人の読書に関する話題であり、技術的な新規性や実務への直接的影響がないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "神はChatGPT Plusユーザーだった",
+      "url": "https://anond.hatelabo.jp/20261225184750",
+      "source": "はてなブックマーク",
+      "published": "2026-12-25T10:04:40+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "神が天地創造に6日間を要した理由はChatGPT Plusの利用制限に引っかかったためとするユーモア記事。\n各日の創造プロセスをAPIの制限やモデルの切り替え、レートリミットになぞらえてユーモラスに解説している。\n全知全能の神がレートリミットに悩む仮説を通じてAIツールの日常的な制約を皮肉っている。",
+      "tags": [
+        "ChatGPT",
+        "ネタ",
+        "AI"
+      ],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "ユーモアを目的としたネタ記事であり、実務的な技術情報や新しい知見が含まれていないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T14:45:26.813311+09:00",
+      "first_seen": "2026-12-26T14:45:26.813311+09:00",
+      "is_hot": false,
+      "hatena_count": 50
     },
     {
       "title": "安全な自動リサーチ",
@@ -970,7 +1365,7 @@
       "first_seen": "2026-12-25T14:45:21.964889+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 4,
       "is_prev_seen": true
     },
@@ -996,7 +1391,7 @@
       "first_seen": "2026-12-25T14:45:21.964889+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 4,
       "is_prev_seen": true
     },
@@ -1022,7 +1417,7 @@
       "first_seen": "2026-12-25T14:45:21.964889+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 4,
       "is_prev_seen": true
     },
@@ -1048,7 +1443,7 @@
       "first_seen": "2026-12-25T14:45:21.964889+09:00",
       "is_hot": false,
       "hatena_count": 0,
-      "topic_group": 1,
+      "topic_group": 2,
       "topic_size": 4,
       "is_prev_seen": true
     },
@@ -1078,19 +1473,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-26T06:45:26.524619+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-26T14:45:26.813311+09:00",
     "summary_lines": [
-      "大規模データベースのクラウド移行やCI/CDパイプラインの高速化など、バックエンドとインフラの改善事例が多数注目を集めました。",
-      "セキュリティ面では主要サービスの認証方式変更や、AIを活用した新しいIMEや開発支援ツールのリリースが話題となっています。",
-      "AI時代のエンジニアのキャリアや、分散システム、ゲーム解析におけるAIの新たな活用法など幅広いトピックが見られます。"
+      "デジタル庁デザインシステムとClaudeの連携などAI活用の幅がフロントエンドやセキュリティ領域で急速に拡大しています。",
+      "モンストのAurora移行やCI/CDの高速化など、実運用におけるシステム基盤の効率化と改善の取り組みが注目されています。",
+      "ニオブリン化物ワイヤーによる半導体技術の進化やソフトウェアの時代に関する議論など、業界の構造変化が進んでいます。"
     ],
     "focus_tags": [
-      "AWS",
-      "CI/CD",
-      "セキュリティ",
       "AI",
-      "データベース"
+      "AWS",
+      "セキュリティ",
+      "React Native",
+      "半導体"
     ]
   }
 }

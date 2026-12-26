@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:46:03 +0000</lastBuildDate>
+    <item>
+      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
+      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
+      <guid isPermaLink="false">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
+      <description>[Score: 88] AIが生成するUIの色合いが偏る課題に対し、デジタル庁デザインシステムをAIに読み込ませるアプローチを検証しています。 / デザイントークンや色相・段の仕組みを活用することで、抽象的な指示ではなく色名や指針に沿った正確な指定が可能になります。 / 架空の施設予約システムを用いた比較を通じて、デザインシステムを導入した効果や実用性を解説しています。 [実務示唆: AIにUI制作を依頼する際はデザインシステムの指針やトークンを渡すと色のブレを防げます。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 17:30:31 +0000</pubDate>
+    </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -42,11 +49,25 @@
       <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
     </item>
     <item>
+      <title>「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した</title>
+      <link>https://zenn.dev/tellernovel_inc/articles/native-to-react-native</link>
+      <guid isPermaLink="false">https://zenn.dev/tellernovel_inc/articles/native-to-react-native</guid>
+      <description>[Score: 75] テラーノベルのアプリをSwift/KotlinのネイティブからReact Native（Expo）へ移行。 / AIエージェントを活用し、短期間で9プラットフォームをTypeScript/React Nativeに統一した。 / 一人での運用負担軽減とロジック共通化を目的として一気に差し替えを行った。 [実務示唆: AIエージェントに既存実装をサブモジュールとして読ませることで、大規模なクロスプラットフォーム移行を少人数で高速化できる。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 04:05:26 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
       <description>[Score: 72] AWSは、PostgreSQL互換の分散データベース「Amazon Aurora DSQL」の新機能を発表しました。 / ナノ秒単位で細かく時刻を指定して過去の状態を復元できる「ポイントインタイムリカバリ」が利用可能になります。 / 既存クラスタを変更せず、新規クラスタとして最大35日前まで復元することが可能です。 [実務示唆: Amazon Aurora DSQL利用時は、ナノ秒単位のPITRを活用して誤操作やバグ発生時のデータ復旧精度を高めること。] (Source: Publickey)</description>
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>順序がバラバラに到着するブローカーの約定データを正しくマッチングする方法</title>
+      <link>https://dev.to/nyriaautomation/match-broker-fills-to-orders-when-they-arrive-out-of-order-jee</link>
+      <guid isPermaLink="false">https://dev.to/nyriaautomation/match-broker-fills-to-orders-when-they-arrive-out-of-order-jee</guid>
+      <description>[Score: 72] 非同期メッセージやリトライにより、取引所の約定データが順序不同で到着する問題の解決策を提示。 / メッセージの都度状態を上書きするのではなく、イベントの事実を保存してそこから状態を導出するアプローチをとる。 / Python、SQLite、Decimalを用いた軽量な元帳（Ledger）の実装コードが紹介されている。 [実務示唆: 順序が保証されない非同期メッセージ処理では、生データをイベントとして蓄積し、状態を都度導出する設計を採用しよう。] (Source: Dev.to)</description>
+      <pubDate>Sat, 26 Dec 2026 05:38:56 +0000</pubDate>
     </item>
     <item>
       <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
@@ -56,11 +77,11 @@
       <pubDate>Fri, 25 Dec 2026 01:08:34 +0000</pubDate>
     </item>
     <item>
-      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
-      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
-      <guid isPermaLink="false">https://zenn.dev/gixo/articles/ai-digital-design-system</guid>
-      <description>[Score: 68] AIが生成するUIの色合いが偏る課題に対し、デジタル庁デザインシステムをAIに読み込ませるアプローチを検証しています。 / デザイントークンや色相・段の仕組みを活用することで、抽象的な指示ではなく色名や指針に沿った正確な指定が可能になります。 / 架空の施設予約システムを用いた比較を通じて、デザインシステムを導入した効果や実用性を解説しています。 [実務示唆: AIにUI制作を依頼する際はデザインシステムの指針やトークンを渡すと色のブレを防げます。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 01:06:59 +0000</pubDate>
+      <title>JavaScriptでタイムゾーン間の投稿ウィンドウを変換する（サマータイム対応）</title>
+      <link>https://dev.to/profilescan/convert-a-posting-window-between-time-zones-in-javascript-clock-changes-included-2dne</link>
+      <guid isPermaLink="false">https://dev.to/profilescan/convert-a-posting-window-between-time-zones-in-javascript-clock-changes-included-2dne</guid>
+      <description>[Score: 68] 異なるタイムゾーン間での時間変換をJavaScriptで行う手法を紹介している。 / Intl.DateTimeFormatとカスタムヘルパー関数を組み合わせて正確な変換を実現する。 / クロック変更（サマータイムなど）を考慮したコード例と実行結果が示されている。 [実務示唆: JavaScriptでタイムゾーン変換を行う際はIntl.DateTimeFormatを活用してサマータイムを考慮すること。] (Source: Dev.to)</description>
+      <pubDate>Sat, 26 Dec 2026 05:37:37 +0000</pubDate>
     </item>
     <item>
       <title>クライアントダッシュボードの読み込み失敗時に「0件」と表示される問題</title>
