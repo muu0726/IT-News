@@ -5,7 +5,14 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:45:55 +0000</lastBuildDate>
+    <item>
+      <title>CI/CDをコツコツ改善したら半分の時間になった</title>
+      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
+      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
+      <description>[Score: 95] 開発効率化のためチームでCI/CDの継続的な改善を実施した。 / テスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。 / 検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。 [実務示唆: テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。] (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
+    </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -28,11 +35,11 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>CI/CDをコツコツ改善したら半分の時間になった</title>
-      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
-      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
-      <description>[Score: 75] 開発効率化のためチームでCI/CDの継続的な改善を実施した。 / テスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。 / 検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。 [実務示唆: テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
+      <title>WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ</title>
+      <link>https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation</link>
+      <guid isPermaLink="false">https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation</guid>
+      <description>[Score: 78] MicrosoftがNVMe SSDへ直接命令を送る新しいネイティブNVMeドライバーの導入計画を明らかにしました。 / 従来のWindowsはHDD時代のSCSI規格に変換して処理していましたが、新ドライバーによりCPUの負荷軽減と読み込み性能の向上が期待されます。 / Windows Serverでの検証では読み込み速度や待ち時間に改善が見られ、今後はWindows 11への展開も予定されています。 [実務示唆: Windows 11環境でNVMe SSD本来の性能を引き出すため、今後のネイティブNVMeドライバーの配信状況や適用を注視しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 26 Dec 2026 01:25:00 +0000</pubDate>
     </item>
     <item>
       <title>多言語対応・ログイン不要なインタラクティブWebアプリ設計の4つの実践的レッスン</title>
@@ -75,6 +82,20 @@
       <guid isPermaLink="false">https://dev.to/moconnell90/the-empty-state-is-not-just-a-placeholder-7op</guid>
       <description>[Score: 65] アプリの初期表示やデータ未登録時の「エンプティステート」の重要性を解説。 / 単なるプレースホルダーではなく、オンボーディングの機会として活用すべきと主張。 / ユーザーを次の行動へ導くための明確なCTAの配置を提案。 [実務示唆: エンプティステートにはプレースホルダーに留まらず明確なCTAを設置してユーザーの迷いを減らす。] (Source: Dev.to)</description>
       <pubDate>Sat, 26 Dec 2026 21:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Year-end chore: check every link before 2027</title>
+      <link>https://dev.to/pittoolkit/year-end-chore-check-every-link-before-2027-15j7</link>
+      <guid isPermaLink="false">https://dev.to/pittoolkit/year-end-chore-check-every-link-before-2027-15j7</guid>
+      <description>[Score: 60] 年末のルーティンとして、公開中のサイト内にあるすべてのリンクを再確認する重要性について解説しています。 / リンク切れだけでなく、HTTPステータスが200であっても季節外れの文言や古いキャンペーン情報が残っていないか検証する手法が紹介されています。 / シェルスクリプトを用いたサイトマップのクロールと特定のキーワード検出の自動化例が示されています。 [実務示唆: 提供されているシェルスクリプトや手法を活用し、サイト内の古いキャンペーン表現やリンクの状態を定期的にチェックしましょう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 05:41:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon FBA 2027 Fee Changes (+$0.19/Unit Jan 15), TikTok Dec 31 Expiry &amp; Modeling Margin Drift in JS</title>
+      <link>https://dev.to/toolspraktis/amazon-fba-2027-fee-changes-019unit-jan-15-tiktok-dec-31-expiry-modeling-margin-drift-in-js-306n</link>
+      <guid isPermaLink="false">https://dev.to/toolspraktis/amazon-fba-2027-fee-changes-019unit-jan-15-tiktok-dec-31-expiry-modeling-margin-drift-in-js-306n</guid>
+      <description>[Score: 58] Amazon FBAの料金改定に伴い、1単位あたりの手数料が引き上げられるルールの変更について解説しています。 / 手数料の増加が利益率に与える影響を定量化し、JavaScriptを用いたマージンシミュレーションのコードが提供されています。 / 単なる固定費の増加だけでなく、販売価格に連動する紹介手数料を考慮した価格設定の必要性が示されています。 [実務示唆: ECプラットフォームの手数料変更に対応するため、提供されているJSモデル等を参考にマージンの感度分析を事前に実施しましょう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 05:41:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,11 +1,36 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T06:45:31.795720+09:00",
-  "total_count": 38,
-  "success_count": 38,
+  "generated_at": "2026-12-27T14:45:25.665723+09:00",
+  "total_count": 53,
+  "success_count": 53,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
+    {
+      "title": "CI/CDをコツコツ改善したら半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "source": "Zenn",
+      "published": "2026-12-25T07:41:16+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "開発効率化のためチームでCI/CDの継続的な改善を実施した。\nテスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。\n検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。",
+      "actionable_takeaway": "テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。",
+      "tags": [
+        "CI/CD",
+        "開発効率化",
+        "テスト"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 95,
+      "score_reason": "実務で役立つ具体的なCI/CD改善のノウハウと成果がまとまっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-26T06:45:26.524619+09:00",
+      "first_seen": "2026-12-26T06:45:26.524619+09:00",
+      "is_hot": true,
+      "hatena_count": 44,
+      "is_prev_seen": true
+    },
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載",
       "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
@@ -105,7 +130,7 @@
       "new_at": "2026-12-26T06:45:26.524619+09:00",
       "first_seen": "2026-12-26T06:45:26.524619+09:00",
       "is_hot": false,
-      "hatena_count": 84,
+      "hatena_count": 88,
       "is_prev_seen": true
     },
     {
@@ -156,7 +181,7 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 31
+      "hatena_count": 409
     },
     {
       "title": "C/C++: 超高速コンパイラ（FTLC）",
@@ -182,32 +207,32 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
-      "title": "CI/CDをコツコツ改善したら半分の時間になった",
-      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "source": "Zenn",
-      "published": "2026-12-25T07:41:16+00:00",
+      "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ",
+      "url": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+      "source": "はてなブックマーク",
+      "published": "2026-12-26T01:25:00+00:00",
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
-      "summary": "開発効率化のためチームでCI/CDの継続的な改善を実施した。\nテスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。\n検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。",
-      "actionable_takeaway": "テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。",
+      "summary": "MicrosoftがNVMe SSDへ直接命令を送る新しいネイティブNVMeドライバーの導入計画を明らかにしました。\n従来のWindowsはHDD時代のSCSI規格に変換して処理していましたが、新ドライバーによりCPUの負荷軽減と読み込み性能の向上が期待されます。\nWindows Serverでの検証では読み込み速度や待ち時間に改善が見られ、今後はWindows 11への展開も予定されています。",
+      "actionable_takeaway": "Windows 11環境でNVMe SSD本来の性能を引き出すため、今後のネイティブNVMeドライバーの配信状況や適用を注視しましょう。",
       "tags": [
-        "CI/CD",
-        "開発効率化",
-        "テスト"
+        "Windows",
+        "NVMe",
+        "SSD",
+        "ドライバー"
       ],
       "category": "バックエンド・インフラ",
-      "score": 75,
-      "score_reason": "実務で役立つ具体的なCI/CD改善のノウハウと成果がまとまっているため。",
+      "score": 78,
+      "score_reason": "OSのパフォーマンスに直結する重要なハードウェア関連のアップデート情報であり、多くのエンジニアやユーザーに関係するため。",
       "analysis_status": "ok",
-      "new_at": "2026-12-26T06:45:26.524619+09:00",
-      "first_seen": "2026-12-26T06:45:26.524619+09:00",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
       "is_hot": false,
-      "hatena_count": 4,
-      "is_prev_seen": true
+      "hatena_count": 52
     },
     {
       "title": "GitHub社員が毎日使っているCopilotスキル",
@@ -265,8 +290,8 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "published": "2026-12-26T16:19:19+00:00",
-      "hn_score": 576,
-      "hn_comments": 238,
+      "hn_score": 915,
+      "hn_comments": 371,
       "body_fetched": true,
       "reading_min": 7,
       "source_basis": "body",
@@ -332,7 +357,7 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 114
+      "hatena_count": 149
     },
     {
       "title": "多言語対応・ログイン不要なインタラクティブWebアプリ設計の4つの実践的レッスン",
@@ -359,6 +384,57 @@
       "hatena_count": 0
     },
     {
+      "title": "ESP32を搭載した自作の自動車用丸型メーター",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "source": "Hacker News",
+      "published": "2026-12-27T02:35:48+00:00",
+      "hn_score": 37,
+      "hn_comments": 12,
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "丸型AMOLEDディスプレイを搭載したESP32ボードを使用し、ライブのエンジンデータとオフラインマップを表示するメーター。\nBluetooth LEのOBDアダプターを介して車の情報を読み取り、Androidアプリから位置情報やナビを取得する。\nESP-IDF 6.1環境でビルドし、特定のハードウェアと組み合わせて実車の情報を視覚化できる。",
+      "actionable_takeaway": "ESP32とOBDアダプターを連携させたIoTデバイス開発の実装例として参考にできる。",
+      "github_repo": "zhengnanli/round-gauge",
+      "tags": [
+        "ESP32",
+        "IoT",
+        "ハードウェア"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 75,
+      "score_reason": "実用的なハードウェアハックのプロジェクトであり、GitHubリポジトリも明記されているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "人知超えるAI、迫る「知能爆発」　思考・判断を明け渡すな",
+      "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-26T23:37:14+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "米アンソロピックや米オープンAIの研究者が、AIを用いて数学の難問を証明したとの発表が相次いでいます。\nAIが自ら高度なAIを開発する「RSI（再帰的自己改善）」の実現など、シンギュラリティーの足音が聞こえてきています。\n人間が思考や判断をAIに明け渡さないための議論や、科学を担うAI時代の役割変化が指摘されています。",
+      "actionable_takeaway": "AIの急速な進化に伴い、開発や意思決定における人間の役割やガバナンスのあり方を組織内で検討しましょう。",
+      "tags": [
+        "AI",
+        "シンギュラリティー",
+        "数学"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIの最先端動向と社会的影響を扱った良質なビジネス・技術動向ニュースであるため標準的な高めのスコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 22
+    },
+    {
       "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
       "url": "https://gori.me/macbookair/174212",
       "source": "はてなブックマーク",
@@ -380,7 +456,7 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 78
+      "hatena_count": 136
     },
     {
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
@@ -404,7 +480,7 @@
       "new_at": "2026-12-26T14:45:26.813311+09:00",
       "first_seen": "2026-12-26T14:45:26.813311+09:00",
       "is_hot": false,
-      "hatena_count": 69,
+      "hatena_count": 76,
       "is_prev_seen": true
     },
     {
@@ -479,6 +555,30 @@
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査",
+      "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-26T11:23:09+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "ベネッセコーポレーションが一部の会員サイトで不正アクセスを検知したと発表しました。\n安全性の確認のため、20日時点ですべての個人向けおよび学校向けのデジタルサービスが停止されました。\n通信教育アプリや学習ソフトなど多岐にわたるサービスが影響を受けており、詳細な調査が続けられています。",
+      "actionable_takeaway": "企業システムにおける不正アクセスのリスクに備え、自社サービスのセキュリティ監視体制やインシデント対応手順を再確認しましょう。",
+      "tags": [
+        "セキュリティ",
+        "不正アクセス",
+        "インシデント"
+      ],
+      "category": "セキュリティ",
+      "score": 72,
+      "score_reason": "大規模サービスにおけるセキュリティインシデントの速報であり業界動向として重要だが、詳細な技術的分析は含まれていないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 69
     },
     {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
@@ -602,7 +702,7 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 365
+      "hatena_count": 452
     },
     {
       "title": "BreathCraft: Presage SmartSpectra SDKを活用した生体反応型オーシャンコーブ",
@@ -626,6 +726,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "新モデルの減衰：AIモデルの利用頻度の移り変わり",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "source": "Hacker News",
+      "published": "2026-12-27T04:25:33+00:00",
+      "hn_score": 20,
+      "hn_comments": 15,
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "次々と新しいAIモデルがリリースされるが、数週間後には利用されなくなる傾向がある。\n多数の主要モデルを試用した結果、リリース直後のシェアは高くても4週目には急激に低下することが分かった。\nラボのローンチ時のアピールと、実際の継続的な利用実態の間には大きな乖離が存在している。",
+      "actionable_takeaway": "新しいAIモデルの導入にあたっては、一時的な話題性だけでなく長期的な実務への適合性を評価すべきである。",
+      "tags": [
+        "AI",
+        "LLM",
+        "トレンド"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AI業界のモデル乱立と実際の利用実態に一石を投じる興味深い観察記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "TypeScriptによるドイツの2027年TVöD公共セクター給与計算の実装：BMF PAPの切り捨て、VBL SvEVの加算、16州のルール",
+      "url": "https://dev.to/ancyan/implementing-germanys-2027-tvod-public-sector-payroll-in-typescript-bmf-pap-truncation-vbl-svev-4ig4",
+      "source": "Dev.to",
+      "published": "2026-12-27T05:40:37+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "一般的な民間向け給与計算ツールは、公共セクターのTVöDやTV-Lの給与計算で月額40から120ユーロの誤差が生じる。\nこの乖離は、VBLの社会保険上の総額への加算、BMF PAPの切り捨て処理、2027年の法改正による複雑なルールに起因する。\nTypeScriptを用いたクライアント側の計算機構築において、公式のPAPや法定のVBLS/SvEVの規定に基づきエッジケースの検証を行った。",
+      "actionable_takeaway": "公的給与計算ソフトを実装する際は、標準的な民間向けロジックだけでなく、固有の切り捨て規則や社会保険料の加算ルールを網羅すること。",
+      "tags": [
+        "TypeScript",
+        "給与計算",
+        "ドイツ"
+      ],
+      "category": "プログラミング言語",
+      "score": 68,
+      "score_reason": "特定の地域・法制度に特化した複雑な給与計算ロジックの実装について詳しく解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -658,8 +808,8 @@
       "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News",
       "published": "2026-12-26T15:10:46+00:00",
-      "hn_score": 995,
-      "hn_comments": 731,
+      "hn_score": 1528,
+      "hn_comments": 1083,
       "body_fetched": true,
       "reading_min": 60,
       "source_basis": "body",
@@ -728,6 +878,32 @@
       "hatena_count": 0
     },
     {
+      "title": "任意の形状を重なり合わない手続き型の花柄模様で埋め尽くす手法",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "published": "2026-12-26T20:01:22+00:00",
+      "hn_score": 139,
+      "hn_comments": 7,
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "任意の形状にインターロックする手続き型の花柄パターンを自動で敷き詰める新規アルゴリズムが発表された。\n高頻度、平面性、可塑性という装飾美術の共通特徴を満たしつつ、タイポグラフィへの応用が可能である。\nランダムなアンカーポイントの生成を起点として、オーナメント要素を自然に配置する仕組みを構築している。",
+      "actionable_takeaway": "手続き型生成やクリエイティブコーディングにおける装飾パターンのアルゴリズム設計に応用できる。",
+      "tags": [
+        "アルゴリズム",
+        "プロシージャル",
+        "コンピュータグラフィックス"
+      ],
+      "category": "その他",
+      "score": 65,
+      "score_reason": "ユニークなアルゴリズムの解説であり技術的興味が高いが、応用範囲がやや限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Googleスプレッドシート用 無料の求職管理テンプレート（フォローアップ対象を通知）",
       "url": "https://dev.to/pawfer/free-job-application-tracker-template-for-google-sheets-that-tells-you-who-to-follow-up-with-2am6",
       "source": "Dev.to",
@@ -748,6 +924,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "OSAIディフェンス：AIに支配されるのではなく、あなたがコントロールするAI",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "published": "2026-12-27T04:16:32+00:00",
+      "hn_score": 17,
+      "hn_comments": 1,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "オープンソースとオープンな市場こそが、特定企業によるAIインフラの独占を防ぐ唯一の手段である。\nリモートプロバイダに依存したAIは価格やルールを支配される危険性がある。\nコミュニティの形成や政策トラッカーを通じて、オープンなAIの未来を守るための活動を行っている。",
+      "actionable_takeaway": "AIインフラのベンダーロックインを防ぐためにオープンソースモデルの動向を注視する必要がある。",
+      "tags": [
+        "オープンソース",
+        "AI政策",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 62,
+      "score_reason": "オープンAIの重要性を訴える啓発的な内容であり、実務的な技術詳細が少ないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "source": "Zenn",
+      "published": "2026-12-26T08:05:24+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "テスト品質向上のため、ISTQBが提供するAI関連の試験に筆者が挑戦した体験談。\n生成AIを活用したテスト手法を学ぶ試験から、AIシステム自体のテストを扱う試験まで体系的に解説。\n時代の変化に合わせたテスト理論を学ぶための有用な資格として紹介されている。",
+      "actionable_takeaway": "AIを活用したテストやAI自体のテストに関する体系的な知識を身につけるため、ISTQBのAI試験の受験を検討してみましょう。",
+      "tags": [
+        "ISTQB",
+        "QA",
+        "AIテスト"
+      ],
+      "category": "セキュリティ",
+      "score": 62,
+      "score_reason": "個人の資格試験の体験談であり、特定の技術的な実装ノウハウよりもキャリアや学習に関する内容のため標準的なスコアとした。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -798,7 +1024,7 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 3
     },
     {
       "title": "私はMuseと生きていく",
@@ -822,7 +1048,56 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 26
+      "hatena_count": 112
+    },
+    {
+      "title": "犯罪と暴力を減少させる効果的な施策を特定した最大規模のメタレビュー",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "Hacker News",
+      "published": "2026-12-27T03:47:52+00:00",
+      "hn_score": 21,
+      "hn_comments": 15,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "169件のシステマティックレビューを分析し、犯罪や暴力を軽減する効果的な11の戦略を特定した。\n厳格な評価基準であるGEARを用いてエビデンスの強さと効果を検証している。\n早期介入や警察の取り締まりなど多岐にわたる施策の中で、処罰のみの手法は失敗しやすい傾向にある。",
+      "tags": [
+        "社会科学",
+        "統計",
+        "研究"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 60,
+      "score_reason": "大規模なメタ分析の結果をまとめた社会科学系の有益なニュースであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Year-end chore: check every link before 2027",
+      "url": "https://dev.to/pittoolkit/year-end-chore-check-every-link-before-2027-15j7",
+      "source": "Dev.to",
+      "published": "2026-12-27T05:41:24+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "年末のルーティンとして、公開中のサイト内にあるすべてのリンクを再確認する重要性について解説しています。\nリンク切れだけでなく、HTTPステータスが200であっても季節外れの文言や古いキャンペーン情報が残っていないか検証する手法が紹介されています。\nシェルスクリプトを用いたサイトマップのクロールと特定のキーワード検出の自動化例が示されています。",
+      "actionable_takeaway": "提供されているシェルスクリプトや手法を活用し、サイト内の古いキャンペーン表現やリンクの状態を定期的にチェックしましょう。",
+      "tags": [
+        "シェルスクリプト",
+        "Webメンテナンス",
+        "SEO"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 60,
+      "score_reason": "年末のメンテナンスに関する実践的なTipsであり役立つ内容だが、限定的なトピックであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "新卒2年目、決められない私が「判断」について考えたこと",
@@ -850,6 +1125,31 @@
       "is_prev_seen": true
     },
     {
+      "title": "Amazon FBA 2027 Fee Changes (+$0.19/Unit Jan 15), TikTok Dec 31 Expiry & Modeling Margin Drift in JS",
+      "url": "https://dev.to/toolspraktis/amazon-fba-2027-fee-changes-019unit-jan-15-tiktok-dec-31-expiry-modeling-margin-drift-in-js-306n",
+      "source": "Dev.to",
+      "published": "2026-12-27T05:41:32+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Amazon FBAの料金改定に伴い、1単位あたりの手数料が引き上げられるルールの変更について解説しています。\n手数料の増加が利益率に与える影響を定量化し、JavaScriptを用いたマージンシミュレーションのコードが提供されています。\n単なる固定費の増加だけでなく、販売価格に連動する紹介手数料を考慮した価格設定の必要性が示されています。",
+      "actionable_takeaway": "ECプラットフォームの手数料変更に対応するため、提供されているJSモデル等を参考にマージンの感度分析を事前に実施しましょう。",
+      "tags": [
+        "JavaScript",
+        "Eコマース",
+        "Amazon FBA",
+        "料金改定"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 58,
+      "score_reason": "特定のECプラットフォームの料金改定と限定的なスクリプト解説であり、一般的な開発者への普遍性は低いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "私たちはサターンVロケットを建造した",
       "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
       "source": "Hacker News",
@@ -873,6 +1173,79 @@
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
       "hatena_count": 2
+    },
+    {
+      "title": "クリエイティブコーディングのためのプログラミング言語「Dither」",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "Hacker News",
+      "published": "2026-12-27T03:57:34+00:00",
+      "hn_score": 21,
+      "hn_comments": 2,
+      "body_fetched": true,
+      "reading_min": 51,
+      "source_basis": "body",
+      "summary": "クリエイティブコーディングを目的としたプログラミング言語「Dither」に関する情報が公開されている。\nエディタとしてCodeMirror等のコンポーネントが組み込まれており、Webブラウザ上で動作する。\n具体的な言語仕様やコード例の詳細は提供された抜粋内には含まれていない。",
+      "tags": [
+        "プログラミング言語",
+        "クリエイティブコーディング",
+        "Web"
+      ],
+      "category": "プログラミング言語",
+      "score": 55,
+      "score_reason": "新しい言語の紹介であるが、提供情報が断片的であり詳細を確認できないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "CMYKとRGBプリンターのカラーテスト：帯が証明できることとできないこと",
+      "url": "https://dev.to/testprintpagesofficial/cmyk-vs-rgb-printer-color-test-what-the-bands-can-and-cannot-prove-970",
+      "source": "Dev.to",
+      "published": "2026-12-27T05:40:54+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "CMYKテストページはシアン、マゼンタ、イエロー、ブラックの4つのインク経路を個別に分離して確認するのに役立つ。\nただし、帯のチェックはインクの供給やノズルの健康状態を確認するためのものであり、正確な色合わせを証明するものではない。\n画面のRGB表示と紙のCMYK印刷では仕組みが異なるため、色の変換時に一部の色がくすむのは仕様の範囲内である。",
+      "actionable_takeaway": "プリンターのテスト印刷で不具合を切り分ける際は、色全体の厳密な一致ではなく各インクの帯のむらや欠損に着目する。",
+      "tags": [
+        "プリンター",
+        "カラーマネジメント",
+        "トラブルシューティング"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "プリンターのテスト印刷に関する基礎的な解説であり、ITエンジニアの実務に直結する内容ではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ビジャワダでの6人制AI/MLハッカソンチームの結成（オープンソーススタック限定）",
+      "url": "https://dev.to/kushal_gorji/putting-together-a-6-person-aiml-hackathon-team-in-vijayawada-open-source-stack-only-1g4",
+      "source": "Dev.to",
+      "published": "2026-12-27T05:41:15+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "ビジャワダの学生エンジニアが、有料の商用サブスクリプションを一切使わずにAI/MLのハッカソンに参加するチームを募集している。\nPython、生成AI、エージェントシステムを中心に、無料のローカルツールやオープンソースのワークフローで実装を行う。\nシステムアーキテクチャやAPI設計は発起人が担当し、残りの役割を担う5名のチームメンバーを求めている。",
+      "actionable_takeaway": "ハッカソンなどのチーム開発では、コードを書くことよりも最後までやり遂げるメンバーを見つけることが重要である。",
+      "tags": [
+        "AI",
+        "機械学習",
+        "ハッカソン"
+      ],
+      "category": "AI・機械学習",
+      "score": 52,
+      "score_reason": "個人のチームメンバー募集に関する地域限定の内容であり、一般的な技術的有用性が低いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-27T14:45:25.665723+09:00",
+      "first_seen": "2026-12-27T14:45:25.665723+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "放射性金属を除去するために設計されたピル、初のヒト臨床試験で良好な耐性を示す",
@@ -950,19 +1323,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-27T06:45:31.795720+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-27T14:45:25.665723+09:00",
     "summary_lines": [
-      "Proxmox VEにコンテナからホストのroot権限を奪取可能な深刻な脆弱性が発見され、早急な対策が必要となっています。",
-      "Claude ProjectsやClaude Codeを活用した開発環境の効率化や、AIエージェントの自作手法にエンジニアの関心が集まっています。",
-      "MacBook上で動作する軽量かつ高速なローカルAIモデルの検証が進み、実用的な開発手法の模索が活発化しています。"
+      "Proxmox VEにコンテナからホストのroot権限を奪取できる深刻な脆弱性が発見され対策が急務となっている。",
+      "Windows 11の新ドライバーによりSSDが本来の高速性を発揮できるようになりインフラ性能の向上が期待される。",
+      "Claude ProjectsやClaude CodeなどAI開発環境の進化と実務での運用手法に関する知見が多数共有された。"
     ],
     "focus_tags": [
       "Proxmox",
+      "Security",
       "Claude",
-      "AIエージェント",
-      "ローカルAI",
-      "セキュリティ"
+      "Windows",
+      "SSD"
     ]
   }
 }
