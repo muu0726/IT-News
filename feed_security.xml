@@ -5,13 +5,27 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:45:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:46:41 +0000</lastBuildDate>
     <item>
-      <title>Proxmox VEの脆弱性により、コンテナのコンソールユーザーがホスト上でrootとしてコマンド実行可能に</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid isPermaLink="false">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
-      <description>[Score: 85] ProxmoxはSPICEおよびnoVNCコンソールの背後にあるプログラムの脆弱性を修正するため、spiceterm 3.4.3およびvncterm 1.9.3をリリースしました。 / spicetermにおける整数オーバーフローの脆弱性（CVE-2026-157312）により、単一コンテナのコンソール権限を持つユーザーがメモリを破損させることが可能です。 / これにより、ホスト上でrootとしてコマンドを実行される危険性があり、アップデートが推奨されます。 [実務示唆: Proxmox VEを使用している環境では、spicetermおよびvnctermの脆弱性に対処するため速やかにアップデートを適用する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 26 Dec 2026 17:35:31 +0000</pubDate>
+      <title>SHA-512に対する新しい衝突攻撃</title>
+      <link>https://eprint.iacr.org/2026/3595</link>
+      <guid isPermaLink="false">https://eprint.iacr.org/2026/3595</guid>
+      <description>[Score: 82] ハッシュ関数SHA-512に対する新たな衝突攻撃に関する研究論文が発表された。 / 詳細な本文やベンチマークは省略されているが、暗号学的ハッシュの安全性に関する重要なトピックである。 / セキュリティリスクの評価や今後の暗号アルゴリズムの選定に影響を与える可能性がある。 [実務示唆: 主要な暗号学的ハッシュ関数に対する最新の脆弱性や攻撃手法の研究動向を注視する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIコーディングアプリ向けゼロ依存関係セキュリティチェッカーの自作と大規模リポジトリの処理</title>
+      <link>https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</link>
+      <guid isPermaLink="false">https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</guid>
+      <description>[Score: 82] AIツールで迅速に構築されたアプリケーションに混入しがちなセキュリティミスを検出するツール「VibeGuard」の開発記事です。 / ハードコードされたAPIキーやワイルドカードCORS、SQLインジェクションの脆弱性などをチェックします。 / AIエディタへ直接貼り付けられるワンクリックの修正プロンプトを提供する機能を備えています。 [実務示唆: AI生成コードをデプロイする前に、APIキーの露出やCORS設定などの典型的な脆弱性を自動でスキャンしましょう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 21:41:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>パスキーだから安全だとは思うなよ</title>
+      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
+      <guid isPermaLink="false">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
+      <description>[Score: 78] パスキーの登録と認証を模した、サーバーサイドの処理を持たない静的なHTMLサイトを作成し検証しています。 / 利用者目線では通常のパスキーと同等の挙動を示すため、導入サイトの実装の正しさを盲信すべきではないと警鐘を鳴らしています。 / FIDOアライアンスによると「パスキー」は厳密な規格の用語ではなく広く使われるブランド名であると解説しています。 [実務示唆: パスキーを導入しているサイトの認証処理や実装が正しく行われているか、鵜呑みにせず慎重に検証すること。] [GitHub: k-ibaraki/fake-passkey] (Source: Zenn)</description>
+      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -21,25 +35,11 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/</link>
-      <guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/</guid>
-      <description>[Score: 72] ベネッセコーポレーションが一部の会員サイトで不正アクセスを検知したと発表しました。 / 安全性の確認のため、20日時点ですべての個人向けおよび学校向けのデジタルサービスが停止されました。 / 通信教育アプリや学習ソフトなど多岐にわたるサービスが影響を受けており、詳細な調査が続けられています。 [実務示唆: 企業システムにおける不正アクセスのリスクに備え、自社サービスのセキュリティ監視体制やインシデント対応手順を再確認しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 11:23:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>OSAIディフェンス：AIに支配されるのではなく、あなたがコントロールするAI</title>
-      <link>https://osaidefense.org/</link>
-      <guid isPermaLink="false">https://osaidefense.org/</guid>
-      <description>[Score: 62] オープンソースとオープンな市場こそが、特定企業によるAIインフラの独占を防ぐ唯一の手段である。 / リモートプロバイダに依存したAIは価格やルールを支配される危険性がある。 / コミュニティの形成や政策トラッカーを通じて、オープンなAIの未来を守るための活動を行っている。 [実務示唆: AIインフラのベンダーロックインを防ぐためにオープンソースモデルの動向を注視する必要がある。] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました</title>
-      <link>https://zenn.dev/bun913/articles/8445f7db219f2f</link>
-      <guid isPermaLink="false">https://zenn.dev/bun913/articles/8445f7db219f2f</guid>
-      <description>[Score: 62] テスト品質向上のため、ISTQBが提供するAI関連の試験に筆者が挑戦した体験談。 / 生成AIを活用したテスト手法を学ぶ試験から、AIシステム自体のテストを扱う試験まで体系的に解説。 / 時代の変化に合わせたテスト理論を学ぶための有用な資格として紹介されている。 [実務示唆: AIを活用したテストやAI自体のテストに関する体系的な知識を身につけるため、ISTQBのAI試験の受験を検討してみましょう。] (Source: Zenn)</description>
-      <pubDate>Sat, 26 Dec 2026 08:05:24 +0000</pubDate>
+      <title>SPUプロトコル: 検証可能なレシートはバッジではなく境界である</title>
+      <link>https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg</link>
+      <guid isPermaLink="false">https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg</guid>
+      <description>[Score: 70] 自律システムによる重要なアクションの証拠が分散する課題に対し、SPUプロトコルは検証可能でポータブルな実行レシートを提供します。 / レシートは単なる検証済みバッジではなく、発行元を信頼せずともバイト、署名、スコープを独立して検証できる構造化アーティファクトです。 / Spiral検証機能はEd25519とNIST標準化されたML-DSA-65を用いたハイブリッド署名パスを採用し、整合性と検証を担保します。 [実務示唆: 自律システムのアクション追跡において、独立して検証可能な暗号学的署名付きの実行レシート導入を検討する。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 21:41:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

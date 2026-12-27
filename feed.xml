@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:45:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:46:41 +0000</lastBuildDate>
     <item>
-      <title>CI/CDをコツコツ改善したら半分の時間になった</title>
-      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
-      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
-      <description>[Score: 95] 開発効率化のためチームでCI/CDの継続的な改善を実施した。 / テスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。 / 検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。 [実務示唆: テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
+      <title>pingはもうsetuidされていないし、raw socketも使っていない</title>
+      <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
+      <guid isPermaLink="false">https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</guid>
+      <description>[Score: 100] かつて特権が必要だったpingコマンドが、現代のLinuxディストリビューションでは異なる仕組みで動作していることを検証しています。 / UbuntuではCapabilityが利用されている一方、AlmaLinuxではそれらすら付与されていないことが確認されています。 / straceを用いた調査により、非特権環境でのソケット作成方法の変更が明らかにされています。 [実務示唆: 現代のLinuxにおけるpingの実装やネットワーク権限の仕組みをstraceなどで確認してみる。] (Source: Zenn)</description>
+      <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
     </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
@@ -28,18 +28,11 @@
       <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
     </item>
     <item>
-      <title>Proxmox VEの脆弱性により、コンテナのコンソールユーザーがホスト上でrootとしてコマンド実行可能に</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid isPermaLink="false">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
-      <description>[Score: 85] ProxmoxはSPICEおよびnoVNCコンソールの背後にあるプログラムの脆弱性を修正するため、spiceterm 3.4.3およびvncterm 1.9.3をリリースしました。 / spicetermにおける整数オーバーフローの脆弱性（CVE-2026-157312）により、単一コンテナのコンソール権限を持つユーザーがメモリを破損させることが可能です。 / これにより、ホスト上でrootとしてコマンドを実行される危険性があり、アップデートが推奨されます。 [実務示唆: Proxmox VEを使用している環境では、spicetermおよびvnctermの脆弱性に対処するため速やかにアップデートを適用する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 26 Dec 2026 17:35:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>モンスト DB の Aurora 移行奮闘記</title>
-      <link>https://zenn.dev/mixi/articles/3f3206091ff47f</link>
-      <guid isPermaLink="false">https://zenn.dev/mixi/articles/3f3206091ff47f</guid>
-      <description>[Score: 82] 大規模オンプレミス環境からAWSへの移行の一環としてAurora移行を実施した。 / バックアップ機を利用した段階的な移行によりサービスへの影響を最小限に抑えた。 / 移行検証の過程で発生したMariaDBとDMS間の互換性エラーなどの課題を乗り越えた。 [実務示唆: 大規模なデータベースをAuroraへ移行する際は、レプリケーションの互換性やスキーマの差異に注意して検証を行う。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 07:01:38 +0000</pubDate>
+      <title>さよならローカルCLI、Claude Projectsへようこそ</title>
+      <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
+      <guid isPermaLink="false">https://zenn.dev/karamage/articles/0ef44d8437e7b7</guid>
+      <description>[Score: 82] ターミナルでのローカルCLI運用から、クラウド上のClaude Projectsを活用した開発スタイルへの移行について解説している。 / Coordinatorが要件を分解し、隔離されたUbuntu VM上で複数のクラウドスレッドが並列で実作業を行う仕組みである。 / 人間は細かい手順ではなくゴールや判断原則、自己検証の手段（Quality Gate）を渡すマネジメントが重要となる。 [実務示唆: Claude Projectsのクラウド実行基盤を活用し、エージェント群を並列マネジメントする開発手法を取り入れる。] (Source: Zenn)</description>
+      <pubDate>Sat, 26 Dec 2026 08:42:17 +0000</pubDate>
     </item>
     <item>
       <title>Git 2.98のハイライト</title>
@@ -49,25 +42,32 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>さよならローカルCLI、Claude Projectsへようこそ</title>
-      <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
-      <guid isPermaLink="false">https://zenn.dev/karamage/articles/0ef44d8437e7b7</guid>
-      <description>[Score: 82] ターミナルでのローカルCLI運用から、クラウド上のClaude Projectsを活用した開発スタイルへの移行について解説している。 / Coordinatorが要件を分解し、隔離されたUbuntu VM上で複数のクラウドスレッドが並列で実作業を行う仕組みである。 / 人間は細かい手順ではなくゴールや判断原則、自己検証の手段（Quality Gate）を渡すマネジメントが重要となる。 [実務示唆: Claude Projectsのクラウド実行基盤を活用し、エージェント群を並列マネジメントする開発手法を取り入れる。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 10:29:39 +0000</pubDate>
+      <title>SHA-512に対する新しい衝突攻撃</title>
+      <link>https://eprint.iacr.org/2026/3595</link>
+      <guid isPermaLink="false">https://eprint.iacr.org/2026/3595</guid>
+      <description>[Score: 82] ハッシュ関数SHA-512に対する新たな衝突攻撃に関する研究論文が発表された。 / 詳細な本文やベンチマークは省略されているが、暗号学的ハッシュの安全性に関する重要なトピックである。 / セキュリティリスクの評価や今後の暗号アルゴリズムの選定に影響を与える可能性がある。 [実務示唆: 主要な暗号学的ハッシュ関数に対する最新の脆弱性や攻撃手法の研究動向を注視する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
     </item>
     <item>
-      <title>C/C++: 超高速コンパイラ（FTLC）</title>
-      <link>https://rysana.com/ftlc</link>
-      <guid isPermaLink="false">https://rysana.com/ftlc</guid>
-      <description>[Score: 78] x86-64、arm64、WebAssembly向けに、Linux、macOS、Windowsで動作する信頼性の高いC/C++の高速なビルドを実現するコンパイラです。 / ヘッダーの重複読み込み、オブジェクトファイル、アセンブラ、リンカのパイプラインを排除し、1つのプロセスでソースを完成したプログラムに変換します。 / GCCやClangと比較して圧倒的に高速なビルドとより小さなバイナリ出力を実現し、CIの待ち時間を短縮します。 [実務示唆: C/C++のビルドおよびCIパイプラインのボトルネックを解消するために、最適化された高速コンパイラの導入を検討する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 26 Dec 2026 20:23:20 +0000</pubDate>
+      <title>AIコーディングアプリ向けゼロ依存関係セキュリティチェッカーの自作と大規模リポジトリの処理</title>
+      <link>https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</link>
+      <guid isPermaLink="false">https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</guid>
+      <description>[Score: 82] AIツールで迅速に構築されたアプリケーションに混入しがちなセキュリティミスを検出するツール「VibeGuard」の開発記事です。 / ハードコードされたAPIキーやワイルドカードCORS、SQLインジェクションの脆弱性などをチェックします。 / AIエディタへ直接貼り付けられるワンクリックの修正プロンプトを提供する機能を備えています。 [実務示唆: AI生成コードをデプロイする前に、APIキーの露出やCORS設定などの典型的な脆弱性を自動でスキャンしましょう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 21:41:39 +0000</pubDate>
     </item>
     <item>
-      <title>WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ</title>
-      <link>https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation</link>
-      <guid isPermaLink="false">https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation</guid>
-      <description>[Score: 78] MicrosoftがNVMe SSDへ直接命令を送る新しいネイティブNVMeドライバーの導入計画を明らかにしました。 / 従来のWindowsはHDD時代のSCSI規格に変換して処理していましたが、新ドライバーによりCPUの負荷軽減と読み込み性能の向上が期待されます。 / Windows Serverでの検証では読み込み速度や待ち時間に改善が見られ、今後はWindows 11への展開も予定されています。 [実務示唆: Windows 11環境でNVMe SSD本来の性能を引き出すため、今後のネイティブNVMeドライバーの配信状況や適用を注視しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 01:25:00 +0000</pubDate>
+      <title>Pub/Subにおけるメッセージ順序保証：キーによるパーティショニングが答えである理由（システム設計）</title>
+      <link>https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</link>
+      <guid isPermaLink="false">https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</guid>
+      <description>[Score: 80] 分散型パブリッシュ/サブスクライブシステムにおいてメッセージの順序を保証するための設計手法を解説しています。 / グローバルなキューを使わず、キーごとにパーティションを分けることで水平スケーリングと順序保証を両立する方法を示しています。 / Kafkaなどのパーティションログブローカーにおけるハッシュ化の仕組みやリトライ時の挙動に触れています。 [実務示唆: 分散メッセージングで特定のエンティティ順序を保証したい場合は、グローバルキューではなくキーベースのパーティショニングを採用しましょう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 21:41:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>パスキーだから安全だとは思うなよ</title>
+      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
+      <guid isPermaLink="false">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
+      <description>[Score: 78] パスキーの登録と認証を模した、サーバーサイドの処理を持たない静的なHTMLサイトを作成し検証しています。 / 利用者目線では通常のパスキーと同等の挙動を示すため、導入サイトの実装の正しさを盲信すべきではないと警鐘を鳴らしています。 / FIDOアライアンスによると「パスキー」は厳密な規格の用語ではなく広く使われるブランド名であると解説しています。 [実務示唆: パスキーを導入しているサイトの認証処理や実装が正しく行われているか、鵜呑みにせず慎重に検証すること。] [GitHub: k-ibaraki/fake-passkey] (Source: Zenn)</description>
+      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
       <title>GitHub社員が毎日使っているCopilotスキル</title>
@@ -84,60 +84,39 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ノートPCサイズで動作するオープンなフロンティアAIモデルが約11ヶ月遅れで登場</title>
-      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <guid isPermaLink="false">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
-      <description>[Score: 75] 48GBのMacBook Proで動作する小型のオープンウェイトモデルが、フロンティアモデルの能力に追いつくまでの期間は平均11.2ヶ月となっています。 / マルチトークン予測やウェイト圧縮技術の進歩により、クラウド接続なしで高度なコーディングや推論ワークフローをローカルで実行することが現実的になっています。 / この傾向が続けば、2027年中頃にはラップトップサイズでClaude Fable 5レベルの性能を持つオープンモデルが登場する可能性があります。 [実務示唆: 48GBメモリ搭載のMacBook Proなどのローカル環境で、クラウドAPI不要の高度なAIエージェントの活用を検討する。] (Source: Hacker News)</description>
-      <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
+      <title>NvidiaのAIチップが世界のEUV露光装置容量の6〜9%を消費（2023年の1%から急増）</title>
+      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+      <guid isPermaLink="false">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
+      <description>[Score: 75] 先端半導体の製造に不可欠なASML製のEUV露光装置の容量について、NvidiaのAIチップが占める割合が推計された。 / 2023年の約1%から、2026年には6〜9%に急増しており、高帯域メモリ（HBM）の製造も需要を押し上げている。 / 世界のEUV容量の伸びを大きく上回るペースでNvidiaのチップによる消費が拡大している。 [実務示唆: AIチップの供給制約要因としてASML製EUV露光装置の容量と半導体サプライチェーンの動向を把握する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 27 Dec 2026 13:29:24 +0000</pubDate>
     </item>
     <item>
-      <title>新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～</title>
-      <link>https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] 新人の習熟度に応じてAIの利用範囲を制限する教育用仕組み「newcomer」の運用振り返りです。 / 現場の新人が実際にClaude Codeを使用する中で起きた課題やフィードバックが紹介されています。 / ルール運用の難しさや、AIツールと人間の関わり方に関する学びが共有されています。 [実務示唆: 組織でAIコーディング支援ツールを導入する際は、新人のスキルに応じた適切なガードレールとフィードバックの仕組みを整えましょう。] (Source: Qiita)</description>
-      <pubDate>Fri, 25 Dec 2026 13:58:34 +0000</pubDate>
+      <title>新しい便検査で大腸がんの90%を検出</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
+      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
+      <description>[Score: 75] スイス・ジュネーブ大学の研究者らが機械学習を活用し、腸内細菌叢の微細な違いから大腸がんを高精度に検出する方法を開発しました。 / 便サンプルを通じた分析により、費用対効果が高く負担の少ないがんスクリーニングの実現が期待されています。 / 研究成果は学術誌「Cell Host &amp; Microbe」に発表されました。 [実務示唆: 腸内細菌の分析に機械学習を活用することで、非侵襲的ながんスクリーニングの精度向上が期待できる。] (Source: Hacker News)</description>
+      <pubDate>Sun, 27 Dec 2026 18:46:34 +0000</pubDate>
     </item>
     <item>
-      <title>Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK</title>
-      <link>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</link>
-      <guid isPermaLink="false">https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</guid>
-      <description>[Score: 75] MetaがパーソナルAIエージェント「Muse」と連携するデバイスを自作するためのオープンソースSDKを公開している。 / ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、音声対話やコマンド実行などのインターフェースを開発できる。 / M5StackやWaveshareなどの開発ボードを活用した多様な製作例が紹介されている。 [実務示唆: Meta Muse GadgetsのSDKを使い、ESP32やRaspberry PiでAI連携デバイスを自作できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 03:39:32 +0000</pubDate>
+      <title>配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計</title>
+      <link>https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] モバイル環境での配送ステータス更新における二重送信と順序逆転の課題を解説する。 / PostgreSQLとNode.jsを用い、event_idのユニーク制約と状態変遷の管理を実装する。 / データの整合性を担保するための具体的なデータベーススキーマと設計方針を提示する。 [実務示唆: ネットワーク不安定な環境からのリクエストには、一意制約を活用した冪等なAPI設計を実装しよう。] (Source: Qiita)</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:14 +0000</pubDate>
     </item>
     <item>
-      <title>多言語対応・ログイン不要なインタラクティブWebアプリ設計の4つの実践的レッスン</title>
-      <link>https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5</link>
-      <guid isPermaLink="false">https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5</guid>
-      <description>[Score: 75] アカウント登録なしですぐ使える多言語Webアプリの設計アプローチを解説。 / Web Audio APIを用いたリアルタイム音声合成による軽量化を紹介。 / ランキングの公平性を保つベイジアン平滑化の活用法に言及。 [実務示唆: Web Audio APIやベイジアン平滑化を活用してログイン不要の高速な多言語Webアプリを構築する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 26 Dec 2026 21:36:47 +0000</pubDate>
+      <title>DFDガイドライン</title>
+      <link>https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</link>
+      <guid isPermaLink="false">https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</guid>
+      <description>[Score: 75] システム設計におけるデータフローダイアグラム（DFD）の作成記法や位置づけをまとめたガイドラインです。 / 業務フローや既存システムの解析結果をもとに、データの流れとプロセスを整理して設計精度を上げる手法を解説しています。 / 従来の複雑な記法は避け、ツール間で共有しやすいシンプルな表現を推奨しています。 [実務示唆: 設計時にDFDを活用してトランザクションの依存関係を視覚化し、適切なサービス分割ポイントを見極めましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 27 Dec 2026 05:13:26 +0000</pubDate>
     </item>
     <item>
-      <title>ESP32を搭載した自作の自動車用丸型メーター</title>
-      <link>https://github.com/zhengnanli/round-gauge</link>
-      <guid isPermaLink="false">https://github.com/zhengnanli/round-gauge</guid>
-      <description>[Score: 75] 丸型AMOLEDディスプレイを搭載したESP32ボードを使用し、ライブのエンジンデータとオフラインマップを表示するメーター。 / Bluetooth LEのOBDアダプターを介して車の情報を読み取り、Androidアプリから位置情報やナビを取得する。 / ESP-IDF 6.1環境でビルドし、特定のハードウェアと組み合わせて実車の情報を視覚化できる。 [実務示唆: ESP32とOBDアダプターを連携させたIoTデバイス開発の実装例として参考にできる。] [GitHub: zhengnanli/round-gauge] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 02:35:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>人知超えるAI、迫る「知能爆発」　思考・判断を明け渡すな</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/</link>
-      <guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/</guid>
-      <description>[Score: 75] 米アンソロピックや米オープンAIの研究者が、AIを用いて数学の難問を証明したとの発表が相次いでいます。 / AIが自ら高度なAIを開発する「RSI（再帰的自己改善）」の実現など、シンギュラリティーの足音が聞こえてきています。 / 人間が思考や判断をAIに明け渡さないための議論や、科学を担うAI時代の役割変化が指摘されています。 [実務示唆: AIの急速な進化に伴い、開発や意思決定における人間の役割やガバナンスのあり方を組織内で検討しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 23:37:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える</title>
-      <link>https://gori.me/macbookair/174212</link>
-      <guid isPermaLink="false">https://gori.me/macbookair/174212</guid>
-      <description>[Score: 74] Fermion Researchが公開した264億パラメータの推論モデル「Neutrino-2」について解説している。 / モデル容量が4.8GBに圧縮され、16GBのMacBook Airでも高速なローカル推論が可能となっている。 / 長文処理時のメモリを抑える技術や、ハードウェアごとの処理速度データが示されている。 [実務示唆: Fermion ResearchのNeutrino-2を導入し、軽量化された大規模モデルをローカル環境で高速に動かす。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 02:14:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>ダークファクトリーを作るためのメンタルモデルと実装例</title>
-      <link>https://zenn.dev/ito/articles/a1631a5b666a67</link>
-      <guid isPermaLink="false">https://zenn.dev/ito/articles/a1631a5b666a67</guid>
-      <description>[Score: 73] 無人化されたソフトウェア工場（ダークファクトリー）の概念と、その構築に向けたメンタルモデルについて考察している。 / 個人の業務内容やタスクの出どころなどをパラメータ化した「work profile」の定義を提案している。 / AIエージェントに業務を自律実行させるための共通基盤のあり方について論じられている。 [実務示唆: 自身の日常業務のロールやタスクを構造化し、AIエージェントを活用した自動化の範囲を明確に定義してみましょう。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 16:10:17 +0000</pubDate>
+      <title>列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装</title>
+      <link>https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 73] 複数のExcelファイルを集計する際によく起きる列名の揺れや二重投入の課題に対処する。 / PythonのpandasとSQLiteを組み合わせた最小限のコード構成による解決策を示す。 / 不整合なデータを自動で修正せず、エラーとして検知して処理を止める設計を推奨する。 [実務示唆: Excelデータの集計自動化では、列名の検証や一意性チェックを実装し異常データを早期に検知しよう。] (Source: Qiita)</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:17 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -145,6 +124,27 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
       <description>[Score: 72] AWSは、PostgreSQL互換の分散データベース「Amazon Aurora DSQL」の新機能を発表しました。 / ナノ秒単位で細かく時刻を指定して過去の状態を復元できる「ポイントインタイムリカバリ」が利用可能になります。 / 既存クラスタを変更せず、新規クラスタとして最大35日前まで復元することが可能です。 [実務示唆: Amazon Aurora DSQL利用時は、ナノ秒単位のPITRを活用して誤操作やバグ発生時のデータ復旧精度を高めること。] (Source: Publickey)</description>
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>RTX4090で日本語LLMはフルスクラッチできるのか</title>
+      <link>https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</link>
+      <guid isPermaLink="false">https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</guid>
+      <description>[Score: 72] VRAM 24GBのRTX4090を用いて約1億5000万パラメータの日本語LLMをフルスクラッチで事前学習およびSFTを行っています。 / 公開データセットのサンプリングや自前のSentencePieceトークナイザー作成などのレギュレーションを設定して検証しています。 / 生成されたモデルの応答性能を評価し、同規模モデルとの比較や実際の出力例を示しています。 [実務示唆: 限られたハードウェア環境でもLLMのフルスクラッチやSFTの実験が可能であるかを検証する際の参考にする。] (Source: Zenn)</description>
+      <pubDate>Sun, 27 Dec 2026 07:41:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話</title>
+      <link>https://note.com/howdy39/n/n993b2da71f36</link>
+      <guid isPermaLink="false">https://note.com/howdy39/n/n993b2da71f36</guid>
+      <description>[Score: 72] Anthropicの新しいClaude Projectsを活用して実際の業務を試した感想と考察の記事です。 / フォルダやリポジトリの単位を超えたプロジェクト単位での作業やAIとの協業が非常に自然であると述べています。 / AIの導入によって既存のSlackやNotionといったコミュニケーション・ドキュメントツールの役割が変化する可能性を指摘しています。 [実務示唆: プロジェクト単位でAIセッションを整理することで、複数タスクの文脈維持や作業効率の向上が図れます。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 26 Dec 2026 13:57:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
+      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:45:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:46:41 +0000</lastBuildDate>
     <item>
-      <title>CI/CDをコツコツ改善したら半分の時間になった</title>
-      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
-      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
-      <description>[Score: 95] 開発効率化のためチームでCI/CDの継続的な改善を実施した。 / テスト数が増加する中でも並列化やツール刷新によりCI時間を4割短縮した。 / 検証環境へのデプロイ時間も大幅に削減し開発のボトルネックを解消した。 [実務示唆: テストの並列化や高速なリンターの導入を段階的に進めることで、CI/CDの実行時間を大幅に短縮できる。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
+      <title>pingはもうsetuidされていないし、raw socketも使っていない</title>
+      <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
+      <guid isPermaLink="false">https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</guid>
+      <description>[Score: 100] かつて特権が必要だったpingコマンドが、現代のLinuxディストリビューションでは異なる仕組みで動作していることを検証しています。 / UbuntuではCapabilityが利用されている一方、AlmaLinuxではそれらすら付与されていないことが確認されています。 / straceを用いた調査により、非特権環境でのソケット作成方法の変更が明らかにされています。 [実務示唆: 現代のLinuxにおけるpingの実装やネットワーク権限の仕組みをstraceなどで確認してみる。] (Source: Zenn)</description>
+      <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
     </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
@@ -21,13 +21,6 @@
       <pubDate>Mon, 21 Dec 2026 15:05:17 +0000</pubDate>
     </item>
     <item>
-      <title>モンスト DB の Aurora 移行奮闘記</title>
-      <link>https://zenn.dev/mixi/articles/3f3206091ff47f</link>
-      <guid isPermaLink="false">https://zenn.dev/mixi/articles/3f3206091ff47f</guid>
-      <description>[Score: 82] 大規模オンプレミス環境からAWSへの移行の一環としてAurora移行を実施した。 / バックアップ機を利用した段階的な移行によりサービスへの影響を最小限に抑えた。 / 移行検証の過程で発生したMariaDBとDMS間の互換性エラーなどの課題を乗り越えた。 [実務示唆: 大規模なデータベースをAuroraへ移行する際は、レプリケーションの互換性やスキーマの差異に注意して検証を行う。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 07:01:38 +0000</pubDate>
-    </item>
-    <item>
       <title>Git 2.98のハイライト</title>
       <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
       <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
@@ -35,18 +28,25 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ</title>
-      <link>https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation</link>
-      <guid isPermaLink="false">https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation</guid>
-      <description>[Score: 78] MicrosoftがNVMe SSDへ直接命令を送る新しいネイティブNVMeドライバーの導入計画を明らかにしました。 / 従来のWindowsはHDD時代のSCSI規格に変換して処理していましたが、新ドライバーによりCPUの負荷軽減と読み込み性能の向上が期待されます。 / Windows Serverでの検証では読み込み速度や待ち時間に改善が見られ、今後はWindows 11への展開も予定されています。 [実務示唆: Windows 11環境でNVMe SSD本来の性能を引き出すため、今後のネイティブNVMeドライバーの配信状況や適用を注視しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 01:25:00 +0000</pubDate>
+      <title>Pub/Subにおけるメッセージ順序保証：キーによるパーティショニングが答えである理由（システム設計）</title>
+      <link>https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</link>
+      <guid isPermaLink="false">https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</guid>
+      <description>[Score: 80] 分散型パブリッシュ/サブスクライブシステムにおいてメッセージの順序を保証するための設計手法を解説しています。 / グローバルなキューを使わず、キーごとにパーティションを分けることで水平スケーリングと順序保証を両立する方法を示しています。 / Kafkaなどのパーティションログブローカーにおけるハッシュ化の仕組みやリトライ時の挙動に触れています。 [実務示唆: 分散メッセージングで特定のエンティティ順序を保証したい場合は、グローバルキューではなくキーベースのパーティショニングを採用しましょう。] (Source: Dev.to)</description>
+      <pubDate>Sun, 27 Dec 2026 21:41:31 +0000</pubDate>
     </item>
     <item>
-      <title>多言語対応・ログイン不要なインタラクティブWebアプリ設計の4つの実践的レッスン</title>
-      <link>https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5</link>
-      <guid isPermaLink="false">https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5</guid>
-      <description>[Score: 75] アカウント登録なしですぐ使える多言語Webアプリの設計アプローチを解説。 / Web Audio APIを用いたリアルタイム音声合成による軽量化を紹介。 / ランキングの公平性を保つベイジアン平滑化の活用法に言及。 [実務示唆: Web Audio APIやベイジアン平滑化を活用してログイン不要の高速な多言語Webアプリを構築する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 26 Dec 2026 21:36:47 +0000</pubDate>
+      <title>配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計</title>
+      <link>https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] モバイル環境での配送ステータス更新における二重送信と順序逆転の課題を解説する。 / PostgreSQLとNode.jsを用い、event_idのユニーク制約と状態変遷の管理を実装する。 / データの整合性を担保するための具体的なデータベーススキーマと設計方針を提示する。 [実務示唆: ネットワーク不安定な環境からのリクエストには、一意制約を活用した冪等なAPI設計を実装しよう。] (Source: Qiita)</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>DFDガイドライン</title>
+      <link>https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</link>
+      <guid isPermaLink="false">https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</guid>
+      <description>[Score: 75] システム設計におけるデータフローダイアグラム（DFD）の作成記法や位置づけをまとめたガイドラインです。 / 業務フローや既存システムの解析結果をもとに、データの流れとプロセスを整理して設計精度を上げる手法を解説しています。 / 従来の複雑な記法は避け、ツール間で共有しやすいシンプルな表現を推奨しています。 [実務示唆: 設計時にDFDを活用してトランザクションの依存関係を視覚化し、適切なサービス分割ポイントを見極めましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 27 Dec 2026 05:13:26 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -56,46 +56,18 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>デイリーダイジェストのベストマッチソート：データベースが20件を取得した後の罠</title>
-      <link>https://dev.to/nabeelbaghoor/my-daily-digest-sorts-by-best-match-after-the-database-already-picked-the-twenty-dc4</link>
-      <guid isPermaLink="false">https://dev.to/nabeelbaghoor/my-daily-digest-sorts-by-best-match-after-the-database-already-picked-the-twenty-dc4</guid>
-      <description>[Score: 72] AIスコアに基づく求人ダイジェスト機能の実装におけるクエリの落とし穴を解説。 / Firestoreのlimit(20)とメモリ上のソート処理の順序に関する問題点を指摘。 / データベースのデフォルト順序が予期せぬ結果を招く原因を説明。 [実務示唆: クエリのlimit処理とメモリ上のソート順序の依存関係に注意し、意図した順序でデータが取得されるか確認する。] (Source: Dev.to)</description>
-      <pubDate>Sat, 26 Dec 2026 21:36:41 +0000</pubDate>
+      <title>JSON Huang：GPU上でJSONをパースするアルゴリズム</title>
+      <link>http://chunkofcoal.com/posts/gpu-json/</link>
+      <guid isPermaLink="false">http://chunkofcoal.com/posts/gpu-json/</guid>
+      <description>[Score: 70] simdjsonに対抗しうる、GPU上でのJSONパース処理の高速化とエネルギー効率向上を目指したアルゴリズム。 / GPUの並列処理能力を活用して、文字列の内外を判別しつつ高速にデータを処理する仕組みを解説している。 / 今後は各段階のアルゴリズム詳細や最適化、プロファイル結果、ベンチマークが公開される予定。 [実務示唆: 大規模データの並列パース処理におけるGPU活用や最適化手法の動向に注目する。] (Source: Hacker News)</description>
+      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
     </item>
     <item>
-      <title>マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/82a7572741c218</link>
-      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/82a7572741c218</guid>
-      <description>[Score: 70] マネージャーからプレイヤーに復帰した著者が、現場での経験を通じて得た気づきを共有しています。 / AIの進化や作業効率化が進む中、2027年に向けて注目すべきGoogle Cloudの4つの技術領域を整理しています。 / 手動の細かい作業から解放され、より本質的な課題解決やストーリー構築に注力できるよう変化したことが語られています。 [実務示唆: AIツールを活用して定型作業の効率化を図り、より本質的な技術検証や課題解決に時間を配分しましょう。] (Source: Zenn)</description>
-      <pubDate>Fri, 25 Dec 2026 09:26:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>設計の重要性、むしろ高まっていませんか？</title>
-      <link>https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] AIエージェントによるコード生成が普及する中、設計不要論は明確な誤りであると指摘している。 / プロトタイピングが容易になったからこそ、分離・検証可能なソフトウェア設計の重要性が高まっている。 / システム外部と内部の不確実性を下げるため、古典的なエンジニアリングの知識や技法が不可欠である。 [実務示唆: AIによるコード生成時代こそ、分離・検証しやすいソフトウェア設計と古典的エンジニアリングが不可欠である。] (Source: Qiita)</description>
-      <pubDate>Thu, 24 Dec 2026 03:23:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>エンプティステート（空の状態）は単なるプレースホルダーではない</title>
-      <link>https://dev.to/moconnell90/the-empty-state-is-not-just-a-placeholder-7op</link>
-      <guid isPermaLink="false">https://dev.to/moconnell90/the-empty-state-is-not-just-a-placeholder-7op</guid>
-      <description>[Score: 65] アプリの初期表示やデータ未登録時の「エンプティステート」の重要性を解説。 / 単なるプレースホルダーではなく、オンボーディングの機会として活用すべきと主張。 / ユーザーを次の行動へ導くための明確なCTAの配置を提案。 [実務示唆: エンプティステートにはプレースホルダーに留まらず明確なCTAを設置してユーザーの迷いを減らす。] (Source: Dev.to)</description>
-      <pubDate>Sat, 26 Dec 2026 21:37:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Year-end chore: check every link before 2027</title>
-      <link>https://dev.to/pittoolkit/year-end-chore-check-every-link-before-2027-15j7</link>
-      <guid isPermaLink="false">https://dev.to/pittoolkit/year-end-chore-check-every-link-before-2027-15j7</guid>
-      <description>[Score: 60] 年末のルーティンとして、公開中のサイト内にあるすべてのリンクを再確認する重要性について解説しています。 / リンク切れだけでなく、HTTPステータスが200であっても季節外れの文言や古いキャンペーン情報が残っていないか検証する手法が紹介されています。 / シェルスクリプトを用いたサイトマップのクロールと特定のキーワード検出の自動化例が示されています。 [実務示唆: 提供されているシェルスクリプトや手法を活用し、サイト内の古いキャンペーン表現やリンクの状態を定期的にチェックしましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 05:41:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon FBA 2027 Fee Changes (+$0.19/Unit Jan 15), TikTok Dec 31 Expiry &amp; Modeling Margin Drift in JS</title>
-      <link>https://dev.to/toolspraktis/amazon-fba-2027-fee-changes-019unit-jan-15-tiktok-dec-31-expiry-modeling-margin-drift-in-js-306n</link>
-      <guid isPermaLink="false">https://dev.to/toolspraktis/amazon-fba-2027-fee-changes-019unit-jan-15-tiktok-dec-31-expiry-modeling-margin-drift-in-js-306n</guid>
-      <description>[Score: 58] Amazon FBAの料金改定に伴い、1単位あたりの手数料が引き上げられるルールの変更について解説しています。 / 手数料の増加が利益率に与える影響を定量化し、JavaScriptを用いたマージンシミュレーションのコードが提供されています。 / 単なる固定費の増加だけでなく、販売価格に連動する紹介手数料を考慮した価格設定の必要性が示されています。 [実務示唆: ECプラットフォームの手数料変更に対応するため、提供されているJSモデル等を参考にマージンの感度分析を事前に実施しましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 05:41:32 +0000</pubDate>
+      <title>装飾画像のaltは空（alt=</title>
+      <link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 67] デジタル庁デザインシステムβ版の代替テキストに関するアップデートが注目を集めている。 / W3Cの仕様とは異なり、サムネイルや文字画像などに具体的な代替テキストを指定する方針が示された。 / 純粋な装飾画像を除き、多くのケースでaltを空にしない運用への解釈を巡り議論が起きている。 [実務示唆: アクセシビリティ対応のガイドラインを参照し、画像の文脈に応じて適切な代替テキストを付与しよう。] (Source: Qiita)</description>
+      <pubDate>Sun, 27 Dec 2026 08:25:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
