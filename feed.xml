@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:46:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:46:11 +0000</lastBuildDate>
     <item>
       <title>pingはもうsetuidされていないし、raw socketも使っていない</title>
       <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
@@ -54,6 +54,20 @@
       <guid isPermaLink="false">https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</guid>
       <description>[Score: 82] AIツールで迅速に構築されたアプリケーションに混入しがちなセキュリティミスを検出するツール「VibeGuard」の開発記事です。 / ハードコードされたAPIキーやワイルドカードCORS、SQLインジェクションの脆弱性などをチェックします。 / AIエディタへ直接貼り付けられるワンクリックの修正プロンプトを提供する機能を備えています。 [実務示唆: AI生成コードをデプロイする前に、APIキーの露出やCORS設定などの典型的な脆弱性を自動でスキャンしましょう。] (Source: Dev.to)</description>
       <pubDate>Sun, 27 Dec 2026 21:41:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>AnthropicのエンジニアがClaude Desktopへのトロイの木馬の混入を確認</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="false">https://twitter.com/addyosmani/status/2137276318526148657</guid>
+      <description>[Score: 82] AnthropicのエンジニアがClaude Desktopアプリケーションにトロイの木馬が仕込まれたことを確認したというニュースです。 / 詳細な被害状況や影響範囲についてはタイトルからは言及されていません。 / デスクトップアプリのサプライチェーンリスクに関する重大な懸念を示唆しています。 [実務示唆: 公式チャンネルから提供されるデスクトップアプリや依存関係の整合性を常に確認するセキュリティ体制が不可欠です。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>VolumioのCVE-2026-160415修正から学ぶ入力バリデーションの教訓</title>
+      <link>https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5</link>
+      <guid isPermaLink="false">https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5</guid>
+      <description>[Score: 82] Volumioの脆弱性CVE-2026-160415を題材に入力バリデーションの重要性を解説しています。 / シェル文字列への直接的な埋め込みではなく、構造化されたプロセス実行や厳格な許可リストの利用が推奨されています。 / パッチの変更点を交えて安全な引数処理の方法論を示しています。 [実務示唆: 外部入力をシェルコマンドに直接渡さず、許可リストを用いた厳格なバリデーションと引数配列APIを利用する。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 05:40:13 +0000</pubDate>
     </item>
     <item>
       <title>Pub/Subにおけるメッセージ順序保証：キーによるパーティショニングが答えである理由（システム設計）</title>
@@ -112,39 +126,25 @@
       <pubDate>Sun, 27 Dec 2026 05:13:26 +0000</pubDate>
     </item>
     <item>
+      <title>Linux上のM4 Max：最大2.8倍のバッテリー寿命</title>
+      <link>https://axxzywastaken.github.io/aurora-feed/</link>
+      <guid isPermaLink="false">https://axxzywastaken.github.io/aurora-feed/</guid>
+      <description>[Score: 75] LinuxにおけるM4 Max搭載MacBook Proのバッテリー駆動時間を改善する取り組みについて報告しています。 / ディスプレイ、アイドル時のハードウェア、GPU、CPUの4つの領域における電力消費の最適化が行われました。 / GPUドライバの改良に加え、ディスプレイハードウェアやバックグラウンド処理の改善により消費電力が大幅に削減されています。 [実務示唆: Apple Silicon搭載機でLinuxを利用する際は、最新のグラフィックスドライバや省電力パッチの適用状況を確認することが重要です。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと</title>
+      <link>https://levtech.jp/media/detail_1005/</link>
+      <guid isPermaLink="false">https://levtech.jp/media/detail_1005/</guid>
+      <description>[Score: 75] 偽の個人情報を大量に流出して本物を埋もれさせるアイデアの現実性について専門家が考察しています。 / サイバー犯罪者の動機やダークネット上の闇市場の構造を基に影響を分析しています。 / 情報の保護と脅威インテリジェンスの観点から、単純な偽データ流出の課題を指摘しています。 [実務示唆: 個人情報の漏えい対策においては単なるデータの偽装ではなく攻撃者の動機を理解した対策が必要である。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 01:22:42 +0000</pubDate>
+    </item>
+    <item>
       <title>列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装</title>
       <link>https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 73] 複数のExcelファイルを集計する際によく起きる列名の揺れや二重投入の課題に対処する。 / PythonのpandasとSQLiteを組み合わせた最小限のコード構成による解決策を示す。 / 不整合なデータを自動で修正せず、エラーとして検知して処理を止める設計を推奨する。 [実務示唆: Excelデータの集計自動化では、列名の検証や一意性チェックを実装し異常データを早期に検知しよう。] (Source: Qiita)</description>
       <pubDate>Sat, 26 Dec 2026 00:00:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
-      <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
-      <description>[Score: 72] AWSは、PostgreSQL互換の分散データベース「Amazon Aurora DSQL」の新機能を発表しました。 / ナノ秒単位で細かく時刻を指定して過去の状態を復元できる「ポイントインタイムリカバリ」が利用可能になります。 / 既存クラスタを変更せず、新規クラスタとして最大35日前まで復元することが可能です。 [実務示唆: Amazon Aurora DSQL利用時は、ナノ秒単位のPITRを活用して誤操作やバグ発生時のデータ復旧精度を高めること。] (Source: Publickey)</description>
-      <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>RTX4090で日本語LLMはフルスクラッチできるのか</title>
-      <link>https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</link>
-      <guid isPermaLink="false">https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</guid>
-      <description>[Score: 72] VRAM 24GBのRTX4090を用いて約1億5000万パラメータの日本語LLMをフルスクラッチで事前学習およびSFTを行っています。 / 公開データセットのサンプリングや自前のSentencePieceトークナイザー作成などのレギュレーションを設定して検証しています。 / 生成されたモデルの応答性能を評価し、同規模モデルとの比較や実際の出力例を示しています。 [実務示唆: 限られたハードウェア環境でもLLMのフルスクラッチやSFTの実験が可能であるかを検証する際の参考にする。] (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 07:41:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話</title>
-      <link>https://note.com/howdy39/n/n993b2da71f36</link>
-      <guid isPermaLink="false">https://note.com/howdy39/n/n993b2da71f36</guid>
-      <description>[Score: 72] Anthropicの新しいClaude Projectsを活用して実際の業務を試した感想と考察の記事です。 / フォルダやリポジトリの単位を超えたプロジェクト単位での作業やAIとの協業が非常に自然であると述べています。 / AIの導入によって既存のSlackやNotionといったコミュニケーション・ドキュメントツールの役割が変化する可能性を指摘しています。 [実務示唆: プロジェクト単位でAIセッションを整理することで、複数タスクの文脈維持や作業効率の向上が図れます。] (Source: はてなブックマーク)</description>
-      <pubDate>Sat, 26 Dec 2026 13:57:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

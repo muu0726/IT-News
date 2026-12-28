@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:46:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:46:11 +0000</lastBuildDate>
     <item>
       <title>pingはもうsetuidされていないし、raw socketも使っていない</title>
       <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
@@ -63,11 +63,32 @@
       <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
     </item>
     <item>
+      <title>Djangoチュートリアル #14: Djangoプロジェクトのデプロイ方法（ローカルから本番環境へ）</title>
+      <link>https://dev.to/sp_randhawa/-django-tutorial-14-how-to-deploy-a-django-project-from-localhost-to-production-3flg</link>
+      <guid isPermaLink="false">https://dev.to/sp_randhawa/-django-tutorial-14-how-to-deploy-a-django-project-from-localhost-to-production-3flg</guid>
+      <description>[Score: 70] Djangoチュートリアルシリーズの第14回として本番環境へのデプロイを解説しています。 / requirements.txtを用いた依存関係の管理手順が説明されています。 / 本番環境向けにDEBUGをFalseにし、ALLOWED_HOSTSや環境変数を適切に設定する重要性が述べられています。 [実務示唆: 本番環境では必ずDEBUGをFalseにし、機密情報は環境変数で管理する。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 05:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ansible Galaxyが24時間以上停止、復旧の目処は立たず</title>
+      <link>https://status.ansible.community</link>
+      <guid isPermaLink="false">https://status.ansible.community</guid>
+      <description>[Score: 68] Ansible Galaxyのサービスが24時間以上にわたって停止している状態が続いています。 / コミュニティのステータスサイトによると、現時点で復旧の予定時刻（ETA）は明かされていません。 / ロールやコレクションの取得に依存している開発ワークフローに影響を与えています。 [実務示唆: CI/CDパイプラインやロールの依存関係管理において、外部リポジトリの障害に対する冗長性を考慮しておきましょう。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 00:46:43 +0000</pubDate>
+    </item>
+    <item>
       <title>装飾画像のaltは空（alt=</title>
       <link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 67] デジタル庁デザインシステムβ版の代替テキストに関するアップデートが注目を集めている。 / W3Cの仕様とは異なり、サムネイルや文字画像などに具体的な代替テキストを指定する方針が示された。 / 純粋な装飾画像を除き、多くのケースでaltを空にしない運用への解釈を巡り議論が起きている。 [実務示唆: アクセシビリティ対応のガイドラインを参照し、画像の文脈に応じて適切な代替テキストを付与しよう。] (Source: Qiita)</description>
       <pubDate>Sun, 27 Dec 2026 08:25:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>読者のコメントからv1.3.1とv1.3.2をリリース — CoevonのSMIハーネスの強化</title>
+      <link>https://dev.to/carson_white_52bb94614a48/from-a-reader-comment-to-shipping-v131-v132-tightening-coevons-smi-harness-2k0f</link>
+      <guid isPermaLink="false">https://dev.to/carson_white_52bb94614a48/from-a-reader-comment-to-shipping-v131-v132-tightening-coevons-smi-harness-2k0f</guid>
+      <description>[Score: 62] 読者からのコメントをきっかけにCoevonのv1.3.1およびv1.3.2がリリースされました。 / Apache-2.0ライセンスで提供されています。 / 承認監査エントリの追跡やmacOS/Linux環境での失敗実行のカウントなどの改善が行われています。 [実務示唆: ユーザーフィードバックやコメントを取り入れてOSSの継続的な改善とパッチリリースを行う。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 05:39:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

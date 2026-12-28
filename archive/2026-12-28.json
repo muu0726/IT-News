@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T06:45:47.500102+09:00",
-  "total_count": 37,
-  "success_count": 37,
+  "generated_at": "2026-12-28T14:45:29.171168+09:00",
+  "total_count": 55,
+  "success_count": 55,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -28,7 +28,7 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": true,
-      "hatena_count": 119
+      "hatena_count": 169
     },
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載",
@@ -103,7 +103,7 @@
       "new_at": "2026-12-27T06:45:31.795720+09:00",
       "first_seen": "2026-12-27T06:45:31.795720+09:00",
       "is_hot": false,
-      "hatena_count": 548,
+      "hatena_count": 559,
       "is_prev_seen": true,
       "topic_group": 1,
       "topic_size": 2
@@ -184,6 +184,55 @@
       "hatena_count": 0
     },
     {
+      "title": "AnthropicのエンジニアがClaude Desktopへのトロイの木馬の混入を確認",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "published": "2026-12-28T02:32:15+00:00",
+      "hn_score": 687,
+      "hn_comments": 189,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "AnthropicのエンジニアがClaude Desktopアプリケーションにトロイの木馬が仕込まれたことを確認したというニュースです。\n詳細な被害状況や影響範囲についてはタイトルからは言及されていません。\nデスクトップアプリのサプライチェーンリスクに関する重大な懸念を示唆しています。",
+      "actionable_takeaway": "公式チャンネルから提供されるデスクトップアプリや依存関係の整合性を常に確認するセキュリティ体制が不可欠です。",
+      "tags": [
+        "セキュリティ",
+        "AI",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "主要なAIデスクトップアプリにおけるセキュリティインシデントに関する注目度の高いニュースであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "VolumioのCVE-2026-160415修正から学ぶ入力バリデーションの教訓",
+      "url": "https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5",
+      "source": "Dev.to",
+      "published": "2026-12-28T05:40:13+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Volumioの脆弱性CVE-2026-160415を題材に入力バリデーションの重要性を解説しています。\nシェル文字列への直接的な埋め込みではなく、構造化されたプロセス実行や厳格な許可リストの利用が推奨されています。\nパッチの変更点を交えて安全な引数処理の方法論を示しています。",
+      "actionable_takeaway": "外部入力をシェルコマンドに直接渡さず、許可リストを用いた厳格なバリデーションと引数配列APIを利用する。",
+      "tags": [
+        "セキュリティ",
+        "脆弱性",
+        "入力検証"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "具体的な脆弱性と修正パッチを通じたセキュアコーディングの教訓が得られるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Pub/Subにおけるメッセージ順序保証：キーによるパーティショニングが答えである理由（システム設計）",
       "url": "https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk",
       "source": "Dev.to",
@@ -230,7 +279,7 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "GitHub社員が毎日使っているCopilotスキル",
@@ -381,7 +430,57 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 164
+      "hatena_count": 215
+    },
+    {
+      "title": "Linux上のM4 Max：最大2.8倍のバッテリー寿命",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:56:44+00:00",
+      "hn_score": 326,
+      "hn_comments": 169,
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "LinuxにおけるM4 Max搭載MacBook Proのバッテリー駆動時間を改善する取り組みについて報告しています。\nディスプレイ、アイドル時のハードウェア、GPU、CPUの4つの領域における電力消費の最適化が行われました。\nGPUドライバの改良に加え、ディスプレイハードウェアやバックグラウンド処理の改善により消費電力が大幅に削減されています。",
+      "actionable_takeaway": "Apple Silicon搭載機でLinuxを利用する際は、最新のグラフィックスドライバや省電力パッチの適用状況を確認することが重要です。",
+      "tags": [
+        "Linux",
+        "Apple Silicon",
+        "省電力"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 75,
+      "score_reason": "Apple SiliconのLinuxにおけるハードウェア最適化の具体的な成果を示す技術的に有益な記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと",
+      "url": "https://levtech.jp/media/detail_1005/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T01:22:42+00:00",
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "偽の個人情報を大量に流出して本物を埋もれさせるアイデアの現実性について専門家が考察しています。\nサイバー犯罪者の動機やダークネット上の闇市場の構造を基に影響を分析しています。\n情報の保護と脅威インテリジェンスの観点から、単純な偽データ流出の課題を指摘しています。",
+      "actionable_takeaway": "個人情報の漏えい対策においては単なるデータの偽装ではなく攻撃者の動機を理解した対策が必要である。",
+      "tags": [
+        "セキュリティ",
+        "サイバー犯罪",
+        "脅威インテリジェンス"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "サイバーセキュリティの専門家によるダークネットの視点を含んだ実用的な考察のため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 75
     },
     {
       "title": "列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装",
@@ -478,9 +577,33 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 77,
+      "hatena_count": 154,
       "topic_group": 1,
       "topic_size": 2
+    },
+    {
+      "title": "データ構造とメモリ表現によるSwiftコードの最適化",
+      "url": "https://zenn.dev/iceman/articles/e4385f9f1bd5a1",
+      "source": "Zenn",
+      "published": "2026-12-27T15:22:38+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "iOSアプリの探索処理を高速化するために行ったSwiftの最適化事例を紹介しています。\n辞書型の代わりに配列ベースの独自カスタムコレクションを導入する手法を解説しています。\nメモリ表現やデータ構造の見直しによるパフォーマンス改善の実践的なアプローチを示しています。",
+      "actionable_takeaway": "要素数が少ない辞書型は配列ベースのカスタム構造体への置き換えを検討する。",
+      "tags": [
+        "Swift",
+        "パフォーマンス",
+        "iOS"
+      ],
+      "category": "プログラミング言語",
+      "score": 72,
+      "score_reason": "具体的なデータ構造の改善によるパフォーマンスチューニングのノウハウが有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
@@ -532,7 +655,7 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
@@ -556,7 +679,7 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 382
+      "hatena_count": 540
     },
     {
       "title": "SPUプロトコル: 検証可能なレシートはバッジではなく境界である",
@@ -579,6 +702,80 @@
       "analysis_status": "ok",
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "アリゾナ大学、サイバーインシデントによりシステムが停止",
+      "url": "https://it.arizona.edu/incident",
+      "source": "Hacker News",
+      "published": "2026-12-28T03:45:35+00:00",
+      "hn_score": 26,
+      "hn_comments": 2,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "アリゾナ大学がサイバーインシデントの影響により、Wi-FiやMicrosoft 365などの主要システムが利用不能になっていると発表しました。\n大学はクリティカルインシデント対応チームを動員し、外部の専門家と協力して復旧作業と影響調査を進めています。\n冬季セッションの授業や各種オンラインサービスに遅れや影響が出ています。",
+      "actionable_takeaway": "組織のシステム管理者は、多要素認証の徹底やインシデントレスポンス体制の準備を再確認する必要があります。",
+      "tags": [
+        "セキュリティ",
+        "インシデント",
+        "インフラ"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "教育機関における大規模なシステム障害とサイバーインシデントの発生を伝える時事ニュースであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AI時代、若手エンジニアの未来は思っている以上に明るい",
+      "url": "https://note.com/gaijineers/n/n8812444dfd43",
+      "source": "はてなブックマーク",
+      "published": "2026-12-26T16:44:59+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "AIの急速な発展が若手エンジニアのキャリアや採用市場に与える影響について論じています。\n実務経験年数によるアドバンテージが薄れ、ツールを活用した下剋上が起きやすくなっていると指摘しています。\n新しい技術スタックへの挑戦ハードルが下がり、ジュニア層の成長スピードが加速している背景を解説しています。",
+      "actionable_takeaway": "AIコーディング支援ツールを活用して未経験領域の実装や学習スピードを最大化する。",
+      "tags": [
+        "キャリア",
+        "AI",
+        "ソフトウェアエンジニアリング"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 70,
+      "score_reason": "AI時代のエンジニアのキャリア形成について示唆に富む考察がなされているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 180
+    },
+    {
+      "title": "Djangoチュートリアル #14: Djangoプロジェクトのデプロイ方法（ローカルから本番環境へ）",
+      "url": "https://dev.to/sp_randhawa/-django-tutorial-14-how-to-deploy-a-django-project-from-localhost-to-production-3flg",
+      "source": "Dev.to",
+      "published": "2026-12-28T05:40:00+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "Djangoチュートリアルシリーズの第14回として本番環境へのデプロイを解説しています。\nrequirements.txtを用いた依存関係の管理手順が説明されています。\n本番環境向けにDEBUGをFalseにし、ALLOWED_HOSTSや環境変数を適切に設定する重要性が述べられています。",
+      "actionable_takeaway": "本番環境では必ずDEBUGをFalseにし、機密情報は環境変数で管理する。",
+      "tags": [
+        "Django",
+        "Python",
+        "デプロイ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "Djangoの基本的なデプロイ手順や設定の注意点が分かりやすくまとまっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -630,7 +827,7 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "机の上のAI専用ボックスでゲームのアセットを生成している話",
@@ -679,6 +876,55 @@
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "Ansible Galaxyが24時間以上停止、復旧の目処は立たず",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:46:43+00:00",
+      "hn_score": 109,
+      "hn_comments": 42,
+      "body_fetched": true,
+      "source_basis": "body",
+      "summary": "Ansible Galaxyのサービスが24時間以上にわたって停止している状態が続いています。\nコミュニティのステータスサイトによると、現時点で復旧の予定時刻（ETA）は明かされていません。\nロールやコレクションの取得に依存している開発ワークフローに影響を与えています。",
+      "actionable_takeaway": "CI/CDパイプラインやロールの依存関係管理において、外部リポジトリの障害に対する冗長性を考慮しておきましょう。",
+      "tags": [
+        "Ansible",
+        "インフラ",
+        "障害情報"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "主要なインフラツール関連のサービス停止であり、実務的な影響範囲が広いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "型落ちのiPhone/iPadでLinuxがネイティブ動作する事実",
+      "url": "https://bunkei.tech/pcs-computing-20261227-440/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T22:57:39+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "古いiPad Pro上でLinuxがネイティブ動作する環境構築の事例を紹介しています。\nApple純正カメラアダプタを用いてUSB機器やDisplayLinkによるマルチモニタ化を実現しています。\n型落ちデバイスの再利用やエンスージアスト的なエンジニアリングの面白さを伝えています。",
+      "actionable_takeaway": "型落ちのモバイル端末をLinux環境や周辺機器と組み合わせて再活用を試みる。",
+      "tags": [
+        "Linux",
+        "iPad",
+        "ハードウェア"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 68,
+      "score_reason": "型落ちデバイスでのLinux動作や周辺機器活用のユニークな実践レポートであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 81
     },
     {
       "title": "装飾画像のaltは空（alt=",
@@ -755,12 +1001,62 @@
       "hatena_count": 1
     },
     {
+      "title": "2050年のAI：3つの執着とユートピア",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "published": "2026-12-28T00:19:36+00:00",
+      "hn_score": 82,
+      "hn_comments": 49,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "2050年におけるAIの社会的な恩恵と発展の歴史について考察しています。\nAIエージェントにIDやパスポートの概念を導入することで説明責任を果たした経緯を描いています。\n技術の進展に伴うセキュリティやガバナンスのあり方について論じています。",
+      "actionable_takeaway": "AIエージェントのガバナンス設計において身元確認やトレーサビリティの重要性を意識する。",
+      "tags": [
+        "AI",
+        "ガバナンス",
+        "未来予測"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "AIのガバナンスや未来像に関する興味深いオピニオン記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "100ルピー払うと109ルピー戻ってくる：実際に販売されているものの正体",
+      "url": "https://dev.to/loknath7082/pay-100-get-109-back-every-time-heres-what-youre-actually-selling-16fk",
+      "source": "Dev.to",
+      "published": "2026-12-28T05:39:33+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "UPI送金を利用して高額なリターンをうたう怪しいAndroidアプリの挙動を検証しています。\nアプリ内で送金とスクリーンショットのアップロードを行う仕組みが解説されています。\nマニフェストファイルを解析し、許可された危険な権限の存在を明らかにしています。",
+      "actionable_takeaway": "不審なアプリの権限要求や、画面オーバーレイを利用した挙動に警戒する。",
+      "tags": [
+        "Android",
+        "セキュリティ",
+        "リバースエンジニアリング"
+      ],
+      "category": "セキュリティ",
+      "score": 65,
+      "score_reason": "怪しいアプリの挙動解析として興味深い内容だが、特定の脆弱性解説等ではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "梯子を外され、未来を固定化する",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "source": "Hacker News",
       "published": "2026-12-27T15:02:38+00:00",
-      "hn_score": 540,
-      "hn_comments": 227,
+      "hn_score": 1287,
+      "hn_comments": 574,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -802,7 +1098,7 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
@@ -826,7 +1122,33 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 258
+      "hatena_count": 354,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "読者のコメントからv1.3.1とv1.3.2をリリース — CoevonのSMIハーネスの強化",
+      "url": "https://dev.to/carson_white_52bb94614a48/from-a-reader-comment-to-shipping-v131-v132-tightening-coevons-smi-harness-2k0f",
+      "source": "Dev.to",
+      "published": "2026-12-28T05:39:55+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "読者からのコメントをきっかけにCoevonのv1.3.1およびv1.3.2がリリースされました。\nApache-2.0ライセンスで提供されています。\n承認監査エントリの追跡やmacOS/Linux環境での失敗実行のカウントなどの改善が行われています。",
+      "actionable_takeaway": "ユーザーフィードバックやコメントを取り入れてOSSの継続的な改善とパッチリリースを行う。",
+      "tags": [
+        "OSS",
+        "リリース",
+        "Coevon"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 62,
+      "score_reason": "小規模なOSSのアップデート情報であり、一般的な開発者への影響が限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "2026年にPublickeyでよく読まれた記事はどれ？年間人気記事トップ10発表",
@@ -874,6 +1196,82 @@
       "analysis_status": "ok",
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Museの人気爆発はなぜ起きた？無料・かわいいだけではない強さ",
+      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-27T23:54:58+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "MetaのパーソナルAIエージェント「Muse」が急成長を遂げた背景について考察しています。\n日本でも受け入れられるキャラクターやアバターのカスタマイズ性が支持を集めている要因を解説しています。\n無料ですぐに利用できるサービス設計の重要性について述べています。",
+      "actionable_takeaway": "AIプロダクトの普及において親しみやすいキャラクターやアクセシビリティの設計が重要である。",
+      "tags": [
+        "AI",
+        "Meta",
+        "UIUX"
+      ],
+      "category": "AI・機械学習",
+      "score": 60,
+      "score_reason": "特定のAIサービスの人気要因を分析したマーケティング寄りの記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 143,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "Ask HN: クリスマス休暇に何を作っていますか？",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "source": "Hacker News",
+      "published": "2026-12-28T01:14:56+00:00",
+      "hn_score": 55,
+      "hn_comments": 120,
+      "body_fetched": true,
+      "reading_min": 34,
+      "source_basis": "body",
+      "summary": "Hacker Newsのユーザーがクリスマス休暇中に開発している個人プロジェクトについて共有し合うスレッドです。\nレトロゲームのクローン、ブラウザゲーム、記念日追跡アプリ、ステッカー管理用Webスイートなどが紹介されています。\n開発者が個人的な興味や技術探求のために制作している多彩な成果物が見られます。",
+      "actionable_takeaway": "長期休暇を活用して新しい技術スタックやAIの描画能力などを試す個人開発に取り組むと良いでしょう。",
+      "tags": [
+        "個人開発",
+        "コミュニティ",
+        "プログラミング"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "開発者の個人プロジェクトの共有トピックであり、コミュニティの動向把握には役立つが技術的新規性はないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "Regressing with OpenBSD",
+      "url": "https://dev.to/one_girl_one_vintage_tube_amp/regressing-with-openbsd-50bk",
+      "source": "Dev.to",
+      "published": "2026-12-28T05:40:22+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "AI全盛の時代にオフラインのコンピュータ環境やマニュアルの活用を模索する試みです。\nPowerbook G4とOpenBSDの組み合わせを選んだ理由と過去の経験が語られています。\nレトロハードウェアとシンプルなOSを用いた原点回帰のスタイルを紹介しています。",
+      "actionable_takeaway": "レトロハードウェアやシンプルなOS環境を通じて、コンピューティングの原点を見つめ直す。",
+      "tags": [
+        "OpenBSD",
+        "PowerPC",
+        "オフライン"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "著者の個人的な回想や試みが中心であり、実務に直結する技術解説ではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -927,22 +1325,72 @@
       "new_at": "2026-12-28T06:45:47.500102+09:00",
       "first_seen": "2026-12-28T06:45:47.500102+09:00",
       "is_hot": false,
-      "hatena_count": 18
+      "hatena_count": 19
+    },
+    {
+      "title": "書くことが思考につながる",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "source": "Hacker News",
+      "published": "2026-12-28T02:59:06+00:00",
+      "hn_score": 103,
+      "hn_comments": 17,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "執筆という行為が人間の思考プロセスにどのように影響を与えるかについての論考です。\n文章に文字として落とし込むことで、曖昧だったアイデアが明確になり、深い思考が促されます。\n思考の整理や深化における書くことの重要性を指摘しています。",
+      "actionable_takeaway": "考えをまとめるために、早い段階からドキュメントやコードコメントとして文字に書き出す習慣をつけましょう。",
+      "tags": [
+        "思考法",
+        "執筆",
+        "生産性"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "一般的な思考法に関するエッセイであり、実務に直接的な技術的インパクトは限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "2026年「はてなブックマーク年間ランキング」トップ100 - はてなニュース",
+      "url": "https://hatenanews.com/articles/hatenabookmark2026",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T03:28:07+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "はてなブックマーク年間ランキングの2026年版が発表されました。\n集計期間は2025年12月11日から2026年12月10日までです。\n上位トップ100の記事がピックアップされ公開されています。",
+      "actionable_takeaway": "過去1年間に注目を集めた話題や技術的トレンドを振り返るために活用する。",
+      "tags": [
+        "はてなブックマーク",
+        "トレンド",
+        "まとめ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "年間を通じた話題のまとめ記事であり、直接的な技術的知見は含まれないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-28T14:45:29.171168+09:00",
+      "first_seen": "2026-12-28T14:45:29.171168+09:00",
+      "is_hot": false,
+      "hatena_count": 43
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-28T06:45:47.500102+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-28T14:45:29.171168+09:00",
     "summary_lines": [
-      "Linuxのpingにおける実装変更やSHA-512への新しい衝突攻撃など、インフラとセキュリティ領域の最新動向が注目を集めました。",
-      "AIコーディング向けのゼロ依存関係セキュリティチェッカーの自作や、パスキーの安全性に対する警鐘など実践的な話題が多く見られます。",
-      "Pub/Subシステムのメッセージ順序保証やPostgreSQLを活用した冪等なAPI設計など、堅牢なシステム構築の知見が共有されています。"
+      "Linuxのpingコマンド実装変更や新しいSHA-512衝突攻撃など、インフラとセキュリティに関する重要な議論が活発化しています。",
+      "Claude Desktopへの脆弱性確認やAIコーディング向けセキュリティチェッカーなど、AIツールを取り巻く安全対策が急務となっています。",
+      "PostgreSQLを活用した冪等なAPI設計や分散システムにおけるメッセージ順序保証など、堅牢なバックエンド構築手法が注目されています。"
     ],
     "focus_tags": [
       "セキュリティ",
+      "Linux",
+      "AI",
       "システム設計",
-      "バックエンド",
-      "ネットワーク"
+      "暗号学"
     ]
   }
 }
