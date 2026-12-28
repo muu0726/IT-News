@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
     <item>
-      <title>pingはもうsetuidされていないし、raw socketも使っていない</title>
-      <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
-      <guid isPermaLink="false">https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</guid>
-      <description>[Score: 100] かつて特権が必要だったpingコマンドが、現代のLinuxディストリビューションでは異なる仕組みで動作していることを検証しています。 / UbuntuではCapabilityが利用されている一方、AlmaLinuxではそれらすら付与されていないことが確認されています。 / straceを用いた調査により、非特権環境でのソケット作成方法の変更が明らかにされています。 [実務示唆: 現代のLinuxにおけるpingの実装やネットワーク権限の仕組みをstraceなどで確認してみる。] (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
+      <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
+      <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 88] AIコーディングエージェントの普及により誰もが簡単にアプリを作れる時代になった。 / しかし個人開発者同士が互いの作品を使わず、客席に誰もいない状態が生まれている。 / インターネットの技術系アーリーアダプター層の変化を映し出す現象として議論を呼んでいる。 [実務示唆: 個人開発アプリの公開時は、開発者層以外の一般ユーザーに届く動線設計やマーケティングを意識する。] (Source: Qiita)</description>
+      <pubDate>Sun, 27 Dec 2026 01:25:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ansibleの公式レジストリで重大な侵害が発生</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
+      <description>[Score: 88] Lavaは12月26日にAnsible Galaxyのプロダクションインフラが侵害されたことを発見しました。 / ゼロデイ脆弱性が悪用され、信頼されたコレクションを通じた悪意あるアップデートの配布リスクが高まっています。 / Ansible Galaxyは現在オフラインとなっており、ダウンロードした組織は整合性の検証が推奨されています。 [実務示唆: 12月7日以降にAnsible Galaxyから取得したコレクションがある場合、Ansible Checkなどでコードや設定の検証を行ってください。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
     </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
@@ -28,60 +35,11 @@
       <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
     </item>
     <item>
-      <title>さよならローカルCLI、Claude Projectsへようこそ</title>
-      <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
-      <guid isPermaLink="false">https://zenn.dev/karamage/articles/0ef44d8437e7b7</guid>
-      <description>[Score: 82] ターミナルでのローカルCLI運用から、クラウド上のClaude Projectsを活用した開発スタイルへの移行について解説している。 / Coordinatorが要件を分解し、隔離されたUbuntu VM上で複数のクラウドスレッドが並列で実作業を行う仕組みである。 / 人間は細かい手順ではなくゴールや判断原則、自己検証の手段（Quality Gate）を渡すマネジメントが重要となる。 [実務示唆: Claude Projectsのクラウド実行基盤を活用し、エージェント群を並列マネジメントする開発手法を取り入れる。] (Source: Zenn)</description>
-      <pubDate>Sat, 26 Dec 2026 08:42:17 +0000</pubDate>
-    </item>
-    <item>
       <title>Git 2.98のハイライト</title>
       <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
       <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
       <description>[Score: 82] 大規模リポジトリへのプッシュの高速化や、オブジェクトを共有するリポジトリのパフォーマンス改善が行われたGit 2.98がリリースされました。 / 今回のバージョン番号の大きな跳躍は、Git 3.0が近づいていることを示すシグナルとなっています。 / Git 3.0ではSHA-256のデフォルト化やreftableの採用、ソースからのビルドへのRust必須化などの破壊的変更が予定されています。 [実務示唆: 将来のGit 3.0での破壊的変更やSHA-256への移行に備え、事前に関連ツールの互換性テストを実施しましょう。] [GitHub: git/git] (Source: GitHub Blog)</description>
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>SHA-512に対する新しい衝突攻撃</title>
-      <link>https://eprint.iacr.org/2026/3595</link>
-      <guid isPermaLink="false">https://eprint.iacr.org/2026/3595</guid>
-      <description>[Score: 82] ハッシュ関数SHA-512に対する新たな衝突攻撃に関する研究論文が発表された。 / 詳細な本文やベンチマークは省略されているが、暗号学的ハッシュの安全性に関する重要なトピックである。 / セキュリティリスクの評価や今後の暗号アルゴリズムの選定に影響を与える可能性がある。 [実務示唆: 主要な暗号学的ハッシュ関数に対する最新の脆弱性や攻撃手法の研究動向を注視する。] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIコーディングアプリ向けゼロ依存関係セキュリティチェッカーの自作と大規模リポジトリの処理</title>
-      <link>https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</link>
-      <guid isPermaLink="false">https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</guid>
-      <description>[Score: 82] AIツールで迅速に構築されたアプリケーションに混入しがちなセキュリティミスを検出するツール「VibeGuard」の開発記事です。 / ハードコードされたAPIキーやワイルドカードCORS、SQLインジェクションの脆弱性などをチェックします。 / AIエディタへ直接貼り付けられるワンクリックの修正プロンプトを提供する機能を備えています。 [実務示唆: AI生成コードをデプロイする前に、APIキーの露出やCORS設定などの典型的な脆弱性を自動でスキャンしましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 21:41:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>AnthropicのエンジニアがClaude Desktopへのトロイの木馬の混入を確認</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <guid isPermaLink="false">https://twitter.com/addyosmani/status/2137276318526148657</guid>
-      <description>[Score: 82] AnthropicのエンジニアがClaude Desktopアプリケーションにトロイの木馬が仕込まれたことを確認したというニュースです。 / 詳細な被害状況や影響範囲についてはタイトルからは言及されていません。 / デスクトップアプリのサプライチェーンリスクに関する重大な懸念を示唆しています。 [実務示唆: 公式チャンネルから提供されるデスクトップアプリや依存関係の整合性を常に確認するセキュリティ体制が不可欠です。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>VolumioのCVE-2026-160415修正から学ぶ入力バリデーションの教訓</title>
-      <link>https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5</link>
-      <guid isPermaLink="false">https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5</guid>
-      <description>[Score: 82] Volumioの脆弱性CVE-2026-160415を題材に入力バリデーションの重要性を解説しています。 / シェル文字列への直接的な埋め込みではなく、構造化されたプロセス実行や厳格な許可リストの利用が推奨されています。 / パッチの変更点を交えて安全な引数処理の方法論を示しています。 [実務示唆: 外部入力をシェルコマンドに直接渡さず、許可リストを用いた厳格なバリデーションと引数配列APIを利用する。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 05:40:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pub/Subにおけるメッセージ順序保証：キーによるパーティショニングが答えである理由（システム設計）</title>
-      <link>https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</link>
-      <guid isPermaLink="false">https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</guid>
-      <description>[Score: 80] 分散型パブリッシュ/サブスクライブシステムにおいてメッセージの順序を保証するための設計手法を解説しています。 / グローバルなキューを使わず、キーごとにパーティションを分けることで水平スケーリングと順序保証を両立する方法を示しています。 / Kafkaなどのパーティションログブローカーにおけるハッシュ化の仕組みやリトライ時の挙動に触れています。 [実務示唆: 分散メッセージングで特定のエンティティ順序を保証したい場合は、グローバルキューではなくキーベースのパーティショニングを採用しましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 21:41:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>パスキーだから安全だとは思うなよ</title>
-      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
-      <guid isPermaLink="false">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
-      <description>[Score: 78] パスキーの登録と認証を模した、サーバーサイドの処理を持たない静的なHTMLサイトを作成し検証しています。 / 利用者目線では通常のパスキーと同等の挙動を示すため、導入サイトの実装の正しさを盲信すべきではないと警鐘を鳴らしています。 / FIDOアライアンスによると「パスキー」は厳密な規格の用語ではなく広く使われるブランド名であると解説しています。 [実務示唆: パスキーを導入しているサイトの認証処理や実装が正しく行われているか、鵜呑みにせず慎重に検証すること。] [GitHub: k-ibaraki/fake-passkey] (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
       <title>GitHub社員が毎日使っているCopilotスキル</title>
@@ -98,53 +56,95 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NvidiaのAIチップが世界のEUV露光装置容量の6〜9%を消費（2023年の1%から急増）</title>
-      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-      <guid isPermaLink="false">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
-      <description>[Score: 75] 先端半導体の製造に不可欠なASML製のEUV露光装置の容量について、NvidiaのAIチップが占める割合が推計された。 / 2023年の約1%から、2026年には6〜9%に急増しており、高帯域メモリ（HBM）の製造も需要を押し上げている。 / 世界のEUV容量の伸びを大きく上回るペースでNvidiaのチップによる消費が拡大している。 [実務示唆: AIチップの供給制約要因としてASML製EUV露光装置の容量と半導体サプライチェーンの動向を把握する。] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 13:29:24 +0000</pubDate>
+      <title>Claudeの隠しモジュールがデバイスで実行されたか確認する方法</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check</guid>
+      <description>[Score: 75] Claude Desktopに搭載されていた暗号化モジュール「Umber Finch」の実行有無を確認するスクリプトが公開されました。 / Anthropicはアカウントファームや転売対策のテストであったと説明し、現在は削除されています。 / 提供されたスクリプトを利用してローカルのログや記録を確認することが可能です。 [実務示唆: 公開されている確認スクリプトを活用して、該当バージョンのClaude Desktopがインストールされた端末のログを監査しましょう。] [GitHub: LayoutXML/Umber-Finch-check] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
     </item>
     <item>
-      <title>新しい便検査で大腸がんの90%を検出</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
-      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
-      <description>[Score: 75] スイス・ジュネーブ大学の研究者らが機械学習を活用し、腸内細菌叢の微細な違いから大腸がんを高精度に検出する方法を開発しました。 / 便サンプルを通じた分析により、費用対効果が高く負担の少ないがんスクリーニングの実現が期待されています。 / 研究成果は学術誌「Cell Host &amp; Microbe」に発表されました。 [実務示唆: 腸内細菌の分析に機械学習を活用することで、非侵襲的ながんスクリーニングの精度向上が期待できる。] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 18:46:34 +0000</pubDate>
+      <title>Three.jsによるクレイアニメーション制作キット</title>
+      <link>https://github.com/fournarin/claymation</link>
+      <guid isPermaLink="false">https://github.com/fournarin/claymation</guid>
+      <description>[Score: 75] Three.jsとコーディングエージェント向けのクレイアニメーション制作キットが登場しました。 / テキストでシーンを記述すると、エージェントが彫刻・ライティング・アニメーション化をコードで行います。 / インストール不要でブラウザ上で動作し、npmパッケージやClaude Code向けのスキルとして利用可能です。 [実務示唆: npx skills add fournarin/claymationでエージェントにクレイアニメーション制作スキルを導入できます。] [GitHub: fournarin/claymation] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
     </item>
     <item>
-      <title>配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計</title>
-      <link>https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] モバイル環境での配送ステータス更新における二重送信と順序逆転の課題を解説する。 / PostgreSQLとNode.jsを用い、event_idのユニーク制約と状態変遷の管理を実装する。 / データの整合性を担保するための具体的なデータベーススキーマと設計方針を提示する。 [実務示唆: ネットワーク不安定な環境からのリクエストには、一意制約を活用した冪等なAPI設計を実装しよう。] (Source: Qiita)</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:14 +0000</pubDate>
+      <title>これから10年で人類が全勝しなければならないAI時代の7つの戦い</title>
+      <link>https://note.com/takahiroanno/n/n3e38ba985fbb</link>
+      <guid isPermaLink="false">https://note.com/takahiroanno/n/n3e38ba985fbb</guid>
+      <description>[Score: 75] AIの急速な進化に伴い、今後10年間で人類が直面する7つの重大な戦いについて考察している。 / 悪用や富の偏在、超大国の暴走、野良AI、超知能、地球環境、そして人間の存在意義との戦いを挙げている。 / 歴史に先例のない知性の登場に対して、社会や文明がいかに備えるべきかという課題を提示している。 (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 13:54:15 +0000</pubDate>
     </item>
     <item>
-      <title>DFDガイドライン</title>
-      <link>https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</link>
-      <guid isPermaLink="false">https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</guid>
-      <description>[Score: 75] システム設計におけるデータフローダイアグラム（DFD）の作成記法や位置づけをまとめたガイドラインです。 / 業務フローや既存システムの解析結果をもとに、データの流れとプロセスを整理して設計精度を上げる手法を解説しています。 / 従来の複雑な記法は避け、ツール間で共有しやすいシンプルな表現を推奨しています。 [実務示唆: 設計時にDFDを活用してトランザクションの依存関係を視覚化し、適切なサービス分割ポイントを見極めましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 27 Dec 2026 05:13:26 +0000</pubDate>
+      <title>2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い</title>
+      <link>https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</link>
+      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</guid>
+      <description>[Score: 75] 2026年の国内サイバー攻撃による情報漏えい事案や、平時の棚卸し不足に起因するセキュリティ課題を総括している。 / 認証情報や個人情報の漏えいが多数発生する中、ゼロデイ脆弱性よりも保守切れや委託先管理などの基本対応の重要性が浮き彫りとなった。 / 年末年始も対応に追われるエンジニアへの労いとともに、次年度に向けた期限や委託先の棚卸しの必要性を説いている。 [実務示唆: 年末年始や来期に向け、システムの保守期限や外部委託先のセキュリティ状況の棚卸しを計画的に実施しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 27 Dec 2026 21:26:50 +0000</pubDate>
     </item>
     <item>
-      <title>Linux上のM4 Max：最大2.8倍のバッテリー寿命</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <guid isPermaLink="false">https://axxzywastaken.github.io/aurora-feed/</guid>
-      <description>[Score: 75] LinuxにおけるM4 Max搭載MacBook Proのバッテリー駆動時間を改善する取り組みについて報告しています。 / ディスプレイ、アイドル時のハードウェア、GPU、CPUの4つの領域における電力消費の最適化が行われました。 / GPUドライバの改良に加え、ディスプレイハードウェアやバックグラウンド処理の改善により消費電力が大幅に削減されています。 [実務示唆: Apple Silicon搭載機でLinuxを利用する際は、最新のグラフィックスドライバや省電力パッチの適用状況を確認することが重要です。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
+      <title>GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="false">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <description>[Score: 75] GitHubは、複雑化した内部DNSインフラのトラブルシューティングの難しさや運用の非効率を解消するため、DNSアーキテクチャを再構築しました。 / 複数の独立したコンポーネントを統合した新システム「Excelsior」では、PowerDNSを採用し、各ホストがローカルのレコードから直接クエリに応答できるようにしました。 / 本番トラフィックの切替前に、実際のワークロードを用いて新スタックの挙動やパフォーマンスの検証を徹底して行っています。 [実務示唆: 大規模インフラにおけるDNS障害時の原因特定と運用負荷を軽減するため、コンポーネントの統合やローカルキャッシュの活用といった設計アプローチが参考になります。] [GitHub: engineering/architecture-optimization] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと</title>
-      <link>https://levtech.jp/media/detail_1005/</link>
-      <guid isPermaLink="false">https://levtech.jp/media/detail_1005/</guid>
-      <description>[Score: 75] 偽の個人情報を大量に流出して本物を埋もれさせるアイデアの現実性について専門家が考察しています。 / サイバー犯罪者の動機やダークネット上の闇市場の構造を基に影響を分析しています。 / 情報の保護と脅威インテリジェンスの観点から、単純な偽データ流出の課題を指摘しています。 [実務示唆: 個人情報の漏えい対策においては単なるデータの偽装ではなく攻撃者の動機を理解した対策が必要である。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 01:22:42 +0000</pubDate>
+      <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
+      <description>[Score: 72] AWSは、PostgreSQL互換の分散データベース「Amazon Aurora DSQL」の新機能を発表しました。 / ナノ秒単位で細かく時刻を指定して過去の状態を復元できる「ポイントインタイムリカバリ」が利用可能になります。 / 既存クラスタを変更せず、新規クラスタとして最大35日前まで復元することが可能です。 [実務示唆: Amazon Aurora DSQL利用時は、ナノ秒単位のPITRを活用して誤操作やバグ発生時のデータ復旧精度を高めること。] (Source: Publickey)</description>
+      <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装</title>
-      <link>https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 73] 複数のExcelファイルを集計する際によく起きる列名の揺れや二重投入の課題に対処する。 / PythonのpandasとSQLiteを組み合わせた最小限のコード構成による解決策を示す。 / 不整合なデータを自動で修正せず、エラーとして検知して処理を止める設計を推奨する。 [実務示唆: Excelデータの集計自動化では、列名の検証や一意性チェックを実装し異常データを早期に検知しよう。] (Source: Qiita)</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:17 +0000</pubDate>
+      <title>WindowsでAIに作業させて踏んだ文字コードとシェルの罠をCP932で8つ再現</title>
+      <link>https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps</link>
+      <guid isPermaLink="false">https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps</guid>
+      <description>[Score: 72] Windows環境でAIにコードを実行させた際に発生する文字コードやシェルのトラブルを解説しています。 / Pythonがコンソールとファイル入出力で異なるコードページを使用することによるUnicodeEncodeErrorなどを検証しています。 / 環境変数と隔離モード（-I）を併用する際の注意点や、-X utf8オプションによる具体的な回避策が示されています。 [実務示唆: Windows環境でAIにPythonスクリプトを実行させる際は、ファイル出力時の文字化けを防ぐためにpython -X utf8を使用してください。] (Source: Zenn)</description>
+      <pubDate>Mon, 28 Dec 2026 17:01:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIエージェントに専用のメールアドレスを持たせる方法</title>
+      <link>https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k</link>
+      <guid isPermaLink="false">https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k</guid>
+      <description>[Score: 72] サービスへの登録や確認コードの受信などを行うAIエージェントに、安全な専用メールアドレスをAPI経由で即座に発行する方法を解説している。 / DelivrieのAPIやMCPを活用して、専用の受信箱を作成し、エージェント自身に読込や返信を行わせる手順が示されている。 / 個人のメインメールを共有するリスクを避けつつ、エージェントが独立してメールでのやり取りを完結できるようにする。 [実務示唆: AIエージェントにメール機能を持たせる際は、メインのメールボックスを共有せず専用のAPI経由でアドレスを発行しましょう。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 23:28:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
+      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>自作 IME に切り替えた</title>
+      <link>https://voluntas.ghost.io/jisaku-ime/</link>
+      <guid isPermaLink="false">https://voluntas.ghost.io/jisaku-ime/</guid>
+      <description>[Score: 70] LLMの恩恵を受けて自分専用のIMEをSwiftで自作し、日常的に使用している体験を綴っている。 / Hugging Faceで公開されている軽量モデルを利用し、速度と軽さを最優先に実装している。 / 変換の不満点をLLM側で容易に調整できるため、既製品のIMEに我慢して使う必要がなくなったと評価している。 [実務示唆: LLMとカスタム推論エンジンを組み合わせることで、自分好みのIMEを実用レベルで自作できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 11:46:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Codeの待辦清單會隨工作階段消失，任務可以放的四個地方，包括osFoundry</title>
+      <link>https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d</link>
+      <guid isPermaLink="false">https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d</guid>
+      <description>[Score: 70] Claude Codeのタスクリストがセッション終了後に消える仕様とその理由、および永続化するための4つの代替手段を比較検討している。 / タスクツールの仕様や環境変数による管理の限界に触れ、リポジトリ内のファイルやGitHub Issuesなどを紹介している。 / セッションを跨いでタスクを管理・共有するための実践的なアプローチが整理されている。 [実務示唆: Claude Codeでセッションを跨ぐタスク管理を行うには、TODO.mdやGitHub Issuesなどの外部ストレージを活用しましょう。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 23:28:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linuxのman-pagesが資金不足のためメンテナンス停止</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
+      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</guid>
+      <description>[Score: 68] Linuxのman-pagesプロジェクトが資金不足を理由にもはやメンテナンスされていないと報じられています。 / OSや標準ライブラリのドキュメントに影響を与える可能性があります。 / 詳細な背景や今後のサポート体制については記事タイトルから確認できません。 (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 20:16:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>AngularでNative Federationを試してみる</title>
+      <link>https://zenn.dev/sayoi341/articles/angular-native-federation</link>
+      <guid isPermaLink="false">https://zenn.dev/sayoi341/articles/angular-native-federation</guid>
+      <description>[Score: 68] Angular v22とNative Federation v4、pnpm workspaceを使用してマイクロフロントエンド構成を構築する手順を解説しています。 / HostとRemoteの間でカウンターアプリを共有し、個別に開発・リリースできる構成を実現しています。 / @angular-architects/native-federationのビルダー設定を通じて、モジュールの公開方法を紹介しています。 [実務示唆: Angularでマイクロフロントエンドを導入する際は、Native Federationとpnpm workspaceの組み合わせを検討してください。] [GitHub: sayoi341/nf-tutorial] (Source: Zenn)</description>
+      <pubDate>Mon, 28 Dec 2026 17:21:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

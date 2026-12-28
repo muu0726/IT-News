@@ -5,14 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:46:11 +0000</lastBuildDate>
-    <item>
-      <title>pingはもうsetuidされていないし、raw socketも使っていない</title>
-      <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
-      <guid isPermaLink="false">https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</guid>
-      <description>[Score: 100] かつて特権が必要だったpingコマンドが、現代のLinuxディストリビューションでは異なる仕組みで動作していることを検証しています。 / UbuntuではCapabilityが利用されている一方、AlmaLinuxではそれらすら付与されていないことが確認されています。 / straceを用いた調査により、非特権環境でのソケット作成方法の変更が明らかにされています。 [実務示唆: 現代のLinuxにおけるpingの実装やネットワーク権限の仕組みをstraceなどで確認してみる。] (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -28,25 +21,11 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>Pub/Subにおけるメッセージ順序保証：キーによるパーティショニングが答えである理由（システム設計）</title>
-      <link>https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</link>
-      <guid isPermaLink="false">https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk</guid>
-      <description>[Score: 80] 分散型パブリッシュ/サブスクライブシステムにおいてメッセージの順序を保証するための設計手法を解説しています。 / グローバルなキューを使わず、キーごとにパーティションを分けることで水平スケーリングと順序保証を両立する方法を示しています。 / Kafkaなどのパーティションログブローカーにおけるハッシュ化の仕組みやリトライ時の挙動に触れています。 [実務示唆: 分散メッセージングで特定のエンティティ順序を保証したい場合は、グローバルキューではなくキーベースのパーティショニングを採用しましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 21:41:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計</title>
-      <link>https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] モバイル環境での配送ステータス更新における二重送信と順序逆転の課題を解説する。 / PostgreSQLとNode.jsを用い、event_idのユニーク制約と状態変遷の管理を実装する。 / データの整合性を担保するための具体的なデータベーススキーマと設計方針を提示する。 [実務示唆: ネットワーク不安定な環境からのリクエストには、一意制約を活用した冪等なAPI設計を実装しよう。] (Source: Qiita)</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>DFDガイドライン</title>
-      <link>https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</link>
-      <guid isPermaLink="false">https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html</guid>
-      <description>[Score: 75] システム設計におけるデータフローダイアグラム（DFD）の作成記法や位置づけをまとめたガイドラインです。 / 業務フローや既存システムの解析結果をもとに、データの流れとプロセスを整理して設計精度を上げる手法を解説しています。 / 従来の複雑な記法は避け、ツール間で共有しやすいシンプルな表現を推奨しています。 [実務示唆: 設計時にDFDを活用してトランザクションの依存関係を視覚化し、適切なサービス分割ポイントを見極めましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 27 Dec 2026 05:13:26 +0000</pubDate>
+      <title>GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="false">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
+      <description>[Score: 75] GitHubは、複雑化した内部DNSインフラのトラブルシューティングの難しさや運用の非効率を解消するため、DNSアーキテクチャを再構築しました。 / 複数の独立したコンポーネントを統合した新システム「Excelsior」では、PowerDNSを採用し、各ホストがローカルのレコードから直接クエリに応答できるようにしました。 / 本番トラフィックの切替前に、実際のワークロードを用いて新スタックの挙動やパフォーマンスの検証を徹底して行っています。 [実務示唆: 大規模インフラにおけるDNS障害時の原因特定と運用負荷を軽減するため、コンポーネントの統合やローカルキャッシュの活用といった設計アプローチが参考になります。] [GitHub: engineering/architecture-optimization] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -56,25 +35,18 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>JSON Huang：GPU上でJSONをパースするアルゴリズム</title>
-      <link>http://chunkofcoal.com/posts/gpu-json/</link>
-      <guid isPermaLink="false">http://chunkofcoal.com/posts/gpu-json/</guid>
-      <description>[Score: 70] simdjsonに対抗しうる、GPU上でのJSONパース処理の高速化とエネルギー効率向上を目指したアルゴリズム。 / GPUの並列処理能力を活用して、文字列の内外を判別しつつ高速にデータを処理する仕組みを解説している。 / 今後は各段階のアルゴリズム詳細や最適化、プロファイル結果、ベンチマークが公開される予定。 [実務示唆: 大規模データの並列パース処理におけるGPU活用や最適化手法の動向に注目する。] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
+      <title>Linuxのman-pagesが資金不足のためメンテナンス停止</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
+      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</guid>
+      <description>[Score: 68] Linuxのman-pagesプロジェクトが資金不足を理由にもはやメンテナンスされていないと報じられています。 / OSや標準ライブラリのドキュメントに影響を与える可能性があります。 / 詳細な背景や今後のサポート体制については記事タイトルから確認できません。 (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 20:16:25 +0000</pubDate>
     </item>
     <item>
-      <title>Djangoチュートリアル #14: Djangoプロジェクトのデプロイ方法（ローカルから本番環境へ）</title>
-      <link>https://dev.to/sp_randhawa/-django-tutorial-14-how-to-deploy-a-django-project-from-localhost-to-production-3flg</link>
-      <guid isPermaLink="false">https://dev.to/sp_randhawa/-django-tutorial-14-how-to-deploy-a-django-project-from-localhost-to-production-3flg</guid>
-      <description>[Score: 70] Djangoチュートリアルシリーズの第14回として本番環境へのデプロイを解説しています。 / requirements.txtを用いた依存関係の管理手順が説明されています。 / 本番環境向けにDEBUGをFalseにし、ALLOWED_HOSTSや環境変数を適切に設定する重要性が述べられています。 [実務示唆: 本番環境では必ずDEBUGをFalseにし、機密情報は環境変数で管理する。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 05:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ansible Galaxyが24時間以上停止、復旧の目処は立たず</title>
-      <link>https://status.ansible.community</link>
-      <guid isPermaLink="false">https://status.ansible.community</guid>
-      <description>[Score: 68] Ansible Galaxyのサービスが24時間以上にわたって停止している状態が続いています。 / コミュニティのステータスサイトによると、現時点で復旧の予定時刻（ETA）は明かされていません。 / ロールやコレクションの取得に依存している開発ワークフローに影響を与えています。 [実務示唆: CI/CDパイプラインやロールの依存関係管理において、外部リポジトリの障害に対する冗長性を考慮しておきましょう。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 00:46:43 +0000</pubDate>
+      <title>AngularでNative Federationを試してみる</title>
+      <link>https://zenn.dev/sayoi341/articles/angular-native-federation</link>
+      <guid isPermaLink="false">https://zenn.dev/sayoi341/articles/angular-native-federation</guid>
+      <description>[Score: 68] Angular v22とNative Federation v4、pnpm workspaceを使用してマイクロフロントエンド構成を構築する手順を解説しています。 / HostとRemoteの間でカウンターアプリを共有し、個別に開発・リリースできる構成を実現しています。 / @angular-architects/native-federationのビルダー設定を通じて、モジュールの公開方法を紹介しています。 [実務示唆: Angularでマイクロフロントエンドを導入する際は、Native Federationとpnpm workspaceの組み合わせを検討してください。] [GitHub: sayoi341/nf-tutorial] (Source: Zenn)</description>
+      <pubDate>Mon, 28 Dec 2026 17:21:03 +0000</pubDate>
     </item>
     <item>
       <title>装飾画像のaltは空（alt=</title>
@@ -84,11 +56,39 @@
       <pubDate>Sun, 27 Dec 2026 08:25:45 +0000</pubDate>
     </item>
     <item>
-      <title>読者のコメントからv1.3.1とv1.3.2をリリース — CoevonのSMIハーネスの強化</title>
-      <link>https://dev.to/carson_white_52bb94614a48/from-a-reader-comment-to-shipping-v131-v132-tightening-coevons-smi-harness-2k0f</link>
-      <guid isPermaLink="false">https://dev.to/carson_white_52bb94614a48/from-a-reader-comment-to-shipping-v131-v132-tightening-coevons-smi-harness-2k0f</guid>
-      <description>[Score: 62] 読者からのコメントをきっかけにCoevonのv1.3.1およびv1.3.2がリリースされました。 / Apache-2.0ライセンスで提供されています。 / 承認監査エントリの追跡やmacOS/Linux環境での失敗実行のカウントなどの改善が行われています。 [実務示唆: ユーザーフィードバックやコメントを取り入れてOSSの継続的な改善とパッチリリースを行う。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 05:39:55 +0000</pubDate>
+      <title>データ指向アプリケーションデザインを読んでみた！</title>
+      <link>https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] 名著『データ指向アプリケーションデザイン』を年末の期間を決めて読破し、学びやプロジェクト作成の感想を共有している。 / 分散システムやデータモデル、レプリケーションの知識が技術選定や設計の幅を広げるのに役立つと述べている。 / 設計に完璧な正解はなく、トレードオフを理解した上で要件に応じた最善の意思決定を下す重要性を強調している。 [実務示唆: 大規模システムでなくとも分散システムの基礎やトレードオフの概念を学ぶことで技術選定の判断軸が広がる。] (Source: Qiita)</description>
+      <pubDate>Mon, 28 Dec 2026 08:13:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>バイリンガルディレクトリサイトにおける正しいhreflangの設定方法</title>
+      <link>https://dev.to/directorybuilder/getting-hreflang-right-on-a-bilingual-directory-26fp</link>
+      <guid isPermaLink="false">https://dev.to/directorybuilder/getting-hreflang-right-on-a-bilingual-directory-26fp</guid>
+      <description>[Score: 65] 2言語で展開するディレクトリサイトにおいて、検索エンジンに言語とURLの関係を正しく伝えるためのシグナリング層の設定を解説している。 / 仏語・英語のサイト構成を例に、互いにリンクし合う相互性ルールやx-defaultフォールバックの重要性を説明している。 / ISO 639-1コードを用いた適切なalternateタグの記述により、検索エンジンの誤認識を防ぐ方法がわかる。 [実務示唆: 多言語サイトを構築する際は、hreflangタグの相互参照ルールを守り、全言語バージョンを正しく指定しましょう。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 23:27:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>国別ディレクトリサイトにおける都市・地域URLの設計手法</title>
+      <link>https://dev.to/directorybuilder/designing-city-and-region-urls-for-a-country-directory-1ca2</link>
+      <guid isPermaLink="false">https://dev.to/directorybuilder/designing-city-and-region-urls-for-a-country-directory-1ca2</guid>
+      <description>[Score: 64] 国別ディレクトリサイトの成長に伴う、都市や地域ページのURL構造とデータモデルの設計について解説している。 / AstroとCloudflareを用いた静的ビルド環境を前提に、都市やメトロエリアなどのロケーション情報をどうモデル化するかを論じている。 / URLスラッグ変更時のリスクを見据えた、安定した内部キー（ID）設計の重要性が示されている。 [実務示唆: 地域ディレクトリを設計する際は、URLのスラッグに依存せず、変更に強い安定した内部IDモデルを採用しましょう。] (Source: Dev.to)</description>
+      <pubDate>Mon, 28 Dec 2026 23:27:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>SNSの隅に小さな広場を作った話</title>
+      <link>https://zenn.dev/betoneto/articles/1b889f15b82c84</link>
+      <guid isPermaLink="false">https://zenn.dev/betoneto/articles/1b889f15b82c84</guid>
+      <description>[Score: 62] Nostrクライアントに「うろうろ」というキャラクターが動く小さな広場機能を追加した開発の記録。 / 専用のゲームサーバーを使わず、Nostrのリレーや各端末のローカル処理で状態を再現している。 / 投稿やリアクションなどのイベントデータを活用し、今そこにいる感覚を生み出す仕組みを解説している。 [実務示唆: Nostrプロトコルのイベントを活用してリアルタイムな空間演出を実装する手法を学べる。] (Source: Zenn)</description>
+      <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>デザインシステム・ガイドライン集 2026</title>
+      <link>https://zenn.dev/15/articles/1899635124a266</link>
+      <guid isPermaLink="false">https://zenn.dev/15/articles/1899635124a266</guid>
+      <description>[Score: 58] 国内外の有名な企業や政府機関が公開しているデザインシステムおよびガイドラインのURLをまとめた個人用メモ。 / AppleやGoogle、Microsoftなどの主要プラットフォームに加え、日本の行政や各種企業の事例が網羅されている。 / IT企業の知名度を基準に選定されており、UI/UXデザインの参考資料として活用できる。 (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 08:20:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

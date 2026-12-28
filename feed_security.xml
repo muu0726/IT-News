@@ -5,41 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
     <item>
-      <title>SHA-512に対する新しい衝突攻撃</title>
-      <link>https://eprint.iacr.org/2026/3595</link>
-      <guid isPermaLink="false">https://eprint.iacr.org/2026/3595</guid>
-      <description>[Score: 82] ハッシュ関数SHA-512に対する新たな衝突攻撃に関する研究論文が発表された。 / 詳細な本文やベンチマークは省略されているが、暗号学的ハッシュの安全性に関する重要なトピックである。 / セキュリティリスクの評価や今後の暗号アルゴリズムの選定に影響を与える可能性がある。 [実務示唆: 主要な暗号学的ハッシュ関数に対する最新の脆弱性や攻撃手法の研究動向を注視する。] (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIコーディングアプリ向けゼロ依存関係セキュリティチェッカーの自作と大規模リポジトリの処理</title>
-      <link>https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</link>
-      <guid isPermaLink="false">https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225</guid>
-      <description>[Score: 82] AIツールで迅速に構築されたアプリケーションに混入しがちなセキュリティミスを検出するツール「VibeGuard」の開発記事です。 / ハードコードされたAPIキーやワイルドカードCORS、SQLインジェクションの脆弱性などをチェックします。 / AIエディタへ直接貼り付けられるワンクリックの修正プロンプトを提供する機能を備えています。 [実務示唆: AI生成コードをデプロイする前に、APIキーの露出やCORS設定などの典型的な脆弱性を自動でスキャンしましょう。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 21:41:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>AnthropicのエンジニアがClaude Desktopへのトロイの木馬の混入を確認</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <guid isPermaLink="false">https://twitter.com/addyosmani/status/2137276318526148657</guid>
-      <description>[Score: 82] AnthropicのエンジニアがClaude Desktopアプリケーションにトロイの木馬が仕込まれたことを確認したというニュースです。 / 詳細な被害状況や影響範囲についてはタイトルからは言及されていません。 / デスクトップアプリのサプライチェーンリスクに関する重大な懸念を示唆しています。 [実務示唆: 公式チャンネルから提供されるデスクトップアプリや依存関係の整合性を常に確認するセキュリティ体制が不可欠です。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>VolumioのCVE-2026-160415修正から学ぶ入力バリデーションの教訓</title>
-      <link>https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5</link>
-      <guid isPermaLink="false">https://dev.to/alexanderthornbury/input-validation-lessons-from-the-volumio-cve-2026-160415-fix-dg5</guid>
-      <description>[Score: 82] Volumioの脆弱性CVE-2026-160415を題材に入力バリデーションの重要性を解説しています。 / シェル文字列への直接的な埋め込みではなく、構造化されたプロセス実行や厳格な許可リストの利用が推奨されています。 / パッチの変更点を交えて安全な引数処理の方法論を示しています。 [実務示唆: 外部入力をシェルコマンドに直接渡さず、許可リストを用いた厳格なバリデーションと引数配列APIを利用する。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 05:40:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>パスキーだから安全だとは思うなよ</title>
-      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
-      <guid isPermaLink="false">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
-      <description>[Score: 78] パスキーの登録と認証を模した、サーバーサイドの処理を持たない静的なHTMLサイトを作成し検証しています。 / 利用者目線では通常のパスキーと同等の挙動を示すため、導入サイトの実装の正しさを盲信すべきではないと警鐘を鳴らしています。 / FIDOアライアンスによると「パスキー」は厳密な規格の用語ではなく広く使われるブランド名であると解説しています。 [実務示唆: パスキーを導入しているサイトの認証処理や実装が正しく行われているか、鵜呑みにせず慎重に検証すること。] [GitHub: k-ibaraki/fake-passkey] (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
+      <title>Ansibleの公式レジストリで重大な侵害が発生</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
+      <description>[Score: 88] Lavaは12月26日にAnsible Galaxyのプロダクションインフラが侵害されたことを発見しました。 / ゼロデイ脆弱性が悪用され、信頼されたコレクションを通じた悪意あるアップデートの配布リスクが高まっています。 / Ansible Galaxyは現在オフラインとなっており、ダウンロードした組織は整合性の検証が推奨されています。 [実務示唆: 12月7日以降にAnsible Galaxyから取得したコレクションがある場合、Ansible Checkなどでコードや設定の検証を行ってください。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -49,32 +21,18 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>偽の個人情報を流し本物を埋もれさせると、何が起きる？専門家が闇市場と対話してわかったこと</title>
-      <link>https://levtech.jp/media/detail_1005/</link>
-      <guid isPermaLink="false">https://levtech.jp/media/detail_1005/</guid>
-      <description>[Score: 75] 偽の個人情報を大量に流出して本物を埋もれさせるアイデアの現実性について専門家が考察しています。 / サイバー犯罪者の動機やダークネット上の闇市場の構造を基に影響を分析しています。 / 情報の保護と脅威インテリジェンスの観点から、単純な偽データ流出の課題を指摘しています。 [実務示唆: 個人情報の漏えい対策においては単なるデータの偽装ではなく攻撃者の動機を理解した対策が必要である。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 01:22:42 +0000</pubDate>
+      <title>Claudeの隠しモジュールがデバイスで実行されたか確認する方法</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check</guid>
+      <description>[Score: 75] Claude Desktopに搭載されていた暗号化モジュール「Umber Finch」の実行有無を確認するスクリプトが公開されました。 / Anthropicはアカウントファームや転売対策のテストであったと説明し、現在は削除されています。 / 提供されたスクリプトを利用してローカルのログや記録を確認することが可能です。 [実務示唆: 公開されている確認スクリプトを活用して、該当バージョンのClaude Desktopがインストールされた端末のログを監査しましょう。] [GitHub: LayoutXML/Umber-Finch-check] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
     </item>
     <item>
-      <title>SPUプロトコル: 検証可能なレシートはバッジではなく境界である</title>
-      <link>https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg</link>
-      <guid isPermaLink="false">https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg</guid>
-      <description>[Score: 70] 自律システムによる重要なアクションの証拠が分散する課題に対し、SPUプロトコルは検証可能でポータブルな実行レシートを提供します。 / レシートは単なる検証済みバッジではなく、発行元を信頼せずともバイト、署名、スコープを独立して検証できる構造化アーティファクトです。 / Spiral検証機能はEd25519とNIST標準化されたML-DSA-65を用いたハイブリッド署名パスを採用し、整合性と検証を担保します。 [実務示唆: 自律システムのアクション追跡において、独立して検証可能な暗号学的署名付きの実行レシート導入を検討する。] (Source: Dev.to)</description>
-      <pubDate>Sun, 27 Dec 2026 21:41:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>アリゾナ大学、サイバーインシデントによりシステムが停止</title>
-      <link>https://it.arizona.edu/incident</link>
-      <guid isPermaLink="false">https://it.arizona.edu/incident</guid>
-      <description>[Score: 70] アリゾナ大学がサイバーインシデントの影響により、Wi-FiやMicrosoft 365などの主要システムが利用不能になっていると発表しました。 / 大学はクリティカルインシデント対応チームを動員し、外部の専門家と協力して復旧作業と影響調査を進めています。 / 冬季セッションの授業や各種オンラインサービスに遅れや影響が出ています。 [実務示唆: 組織のシステム管理者は、多要素認証の徹底やインシデントレスポンス体制の準備を再確認する必要があります。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 03:45:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>100ルピー払うと109ルピー戻ってくる：実際に販売されているものの正体</title>
-      <link>https://dev.to/loknath7082/pay-100-get-109-back-every-time-heres-what-youre-actually-selling-16fk</link>
-      <guid isPermaLink="false">https://dev.to/loknath7082/pay-100-get-109-back-every-time-heres-what-youre-actually-selling-16fk</guid>
-      <description>[Score: 65] UPI送金を利用して高額なリターンをうたう怪しいAndroidアプリの挙動を検証しています。 / アプリ内で送金とスクリーンショットのアップロードを行う仕組みが解説されています。 / マニフェストファイルを解析し、許可された危険な権限の存在を明らかにしています。 [実務示唆: 不審なアプリの権限要求や、画面オーバーレイを利用した挙動に警戒する。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 05:39:33 +0000</pubDate>
+      <title>2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い</title>
+      <link>https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</link>
+      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</guid>
+      <description>[Score: 75] 2026年の国内サイバー攻撃による情報漏えい事案や、平時の棚卸し不足に起因するセキュリティ課題を総括している。 / 認証情報や個人情報の漏えいが多数発生する中、ゼロデイ脆弱性よりも保守切れや委託先管理などの基本対応の重要性が浮き彫りとなった。 / 年末年始も対応に追われるエンジニアへの労いとともに、次年度に向けた期限や委託先の棚卸しの必要性を説いている。 [実務示唆: 年末年始や来期に向け、システムの保守期限や外部委託先のセキュリティ状況の棚卸しを計画的に実施しましょう。] (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 27 Dec 2026 21:26:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
