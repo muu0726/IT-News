@@ -5,69 +5,76 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:46:35 +0000</lastBuildDate>
     <item>
-      <title>Ansibleの公式レジストリで重大な侵害が発生</title>
-      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
-      <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
-      <description>[Score: 88] Lavaは12月26日にAnsible Galaxyのプロダクションインフラが侵害されたことを発見しました。 / ゼロデイ脆弱性が悪用され、信頼されたコレクションを通じた悪意あるアップデートの配布リスクが高まっています。 / Ansible Galaxyは現在オフラインとなっており、ダウンロードした組織は整合性の検証が推奨されています。 [実務示唆: 12月7日以降にAnsible Galaxyから取得したコレクションがある場合、Ansible Checkなどでコードや設定の検証を行ってください。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
+      <title>ConfusedTCP: Linuxリモートカーネルメモリ破損（デフォルト設定）</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+      <description>[Score: 92] CVE-2026-157840「ConfusedTCP」は、Linuxカーネル v3.6 から v7.4 までのデフォルト設定でリモートからメモリ破損が可能な脆弱性です。 / 攻撃者はTCPパケットを利用してカーネルメモリに不正アクセスでき、システムを乗っ取るリスクがあります。 / Openwallが報告し、即時パッチが必要とされています。 [実務示唆: システム管理者は対象カーネルを最新バージョンに更新し、パッチ適用を優先すべき。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
     </item>
     <item>
-      <title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
-      <link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
-      <guid isPermaLink="false">https://zenn.dev/myatti/articles/155b888b556ff0</guid>
-      <description>[Score: 82] 国内限定のサービスで不正アクセス対策として国外IPをブロックする際、検索エンジンのクローラーが一緒に遮断される課題を解決する構成を紹介している。 / AWS WAFのBot Control機能が本物のボットに付与するverifiedラベルを活用し、例外的にアクセスを許可する仕組みを構築した。 / Allowアクションではなく国外ブロックの対象外とする評価順序にすることで、Core rule setによる検査を維持している。 [実務示唆: AWS WAFで国外IPを制限しつつ検索クローラーを通す場合は、Bot Controlのラベルを活用して適切なルール評価順序を設定する。] (Source: Zenn)</description>
-      <pubDate>Tue, 29 Dec 2026 00:28:32 +0000</pubDate>
+      <title>グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表</title>
+      <link>https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4</link>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4</guid>
+      <description>[Score: 85] グーグルは、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで発表した。 / 攻撃者は従業員の認証情報に関わる脆弱性を悪用し、Geminiの2つのモデルのコードの複製を取得したとされる。 / モデルの改ざんや顧客データへの不正アクセスの兆候はなく、捜査当局と連携して調査が進められている。 [実務示唆: 従業員の認証情報を狙った脆弱性やクラウド上のテスト環境に対するセキュリティ対策を徹底する。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 29 Dec 2026 16:45:14 +0000</pubDate>
     </item>
     <item>
-      <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
-      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <title>26年ぶりのglibcバグでパスワードなしにroot権限を取得できる</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <guid isPermaLink="false">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+      <description>[Score: 80] 26年間、Linuxシステムの多くでsuが使用する文字セットを選択できる脆弱性が存在した。 / 攻撃者はLANGUAGEとOUTPUT_CHARSETを設定し、UTF-7で無効オプションを渡すことでroot権限を取得した。 / Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch など多数のディストリビューションが影響を受け、修正は進行中だ。 [実務示唆: システム管理者はglibcの最新版に更新し、LANGUAGE/OUTPUT_CHARSET設定を検証して脆弱性を排除するべきです。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
     </item>
     <item>
-      <title>Claudeの隠しモジュールがデバイスで実行されたか確認する方法</title>
-      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check</guid>
-      <description>[Score: 75] Claude Desktopに搭載されていた暗号化モジュール「Umber Finch」の実行有無を確認するスクリプトが公開されました。 / Anthropicはアカウントファームや転売対策のテストであったと説明し、現在は削除されています。 / 提供されたスクリプトを利用してローカルのログや記録を確認することが可能です。 [実務示唆: 公開されている確認スクリプトを活用して、該当バージョンのClaude Desktopがインストールされた端末のログを監査しましょう。] [GitHub: LayoutXML/Umber-Finch-check] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+      <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
+      <link>https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 72] 認証と認可の混同しやすい違いや、認可のロジックを書き忘れた際に発生するリスクについて解説している。 / OWASP Top 10の2025年版でアクセス制御の不備が1位になっている点に触れ、認可はアプリごとに異なるため自分で書く必要がある。 / URLのIDパラメータだけでデータを返してしまうIDORの脆弱性と、その危険性を具体例とともに示している。 [実務示唆: API実装時はログイン確認だけでなく、リソースへのアクセス権限（認可）が正しく制御されているか必ず検証する。] (Source: Qiita)</description>
+      <pubDate>Tue, 29 Dec 2026 01:30:53 +0000</pubDate>
     </item>
     <item>
-      <title>2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い</title>
-      <link>https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</guid>
-      <description>[Score: 75] 2026年の国内サイバー攻撃による情報漏えい事案や、平時の棚卸し不足に起因するセキュリティ課題を総括している。 / 認証情報や個人情報の漏えいが多数発生する中、ゼロデイ脆弱性よりも保守切れや委託先管理などの基本対応の重要性が浮き彫りとなった。 / 年末年始も対応に追われるエンジニアへの労いとともに、次年度に向けた期限や委託先の棚卸しの必要性を説いている。 [実務示唆: 年末年始や来期に向け、システムの保守期限や外部委託先のセキュリティ状況の棚卸しを計画的に実施しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 27 Dec 2026 21:26:50 +0000</pubDate>
+      <title>ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について</title>
+      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
+      <description>[Score: 70] bcryptの共同作成者であるニール・プロヴォスへのインタビュー記事である。 / AIモデルが27年前の古いOpenBSDのコードから脆弱性を発見したエピソードなどが語られている。 / セキュリティの歴史やAIエージェントの安全確保、長年放置されたコードのリスクについて議論されている。 [実務示唆: 古いコードベースであっても未発見の脆弱性が潜んでいる可能性があるため、定期的な見直しと検証が必要である。] (Source: GitHub Blog)</description>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claudeデスクトップアプリに未公表の端末情報収集モジュールが組み込まれ、Anthropicが削除と経緯説明を実施</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/29/2000004472/</link>
-      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/29/2000004472/</guid>
-      <description>[Score: 70] AnthropicはClaudeデスクトップアプリに、ユーザーの端末情報を大量に収集できるモジュールを組み込んでいたことが外部調査で判明した。 / 同社はテスト期間を限定し、収集したデータの削除とコード削除を行ったと説明した。 / 今後はユーザーへの透明性を高める方針を示した。 [実務示唆: エンジニアは、サードパーティアプリのデータ収集機能を検証し、ユーザーへの明示的な同意を確保することが重要です。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 29 Dec 2026 03:07:07 +0000</pubDate>
+      <title>テスト環境からの不正外部アクセスが検知される</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <description>[Score: 68] 2026年12月24-25日にGoogleはGeminiモデルをホストするテスト環境に不正アクセスを受けた。 / 攻撃者は従業員の認証情報を利用し、Gemini 4 HydrogenとCarbonのコードを取得した。 / 他のモデルや顧客データへのアクセスは確認されておらず、Googleは法執行機関と協力して調査を進めている。 [実務示唆: AI開発者はテスト環境のアクセス制御と認証情報管理を強化し、外部からのコード抽出を防止する必要がある。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
     </item>
     <item>
-      <title>Claudeからの不正防止テストの削除について</title>
-      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-      <description>[Score: 68] Anthropicは一部のアカウントを対象に実施していた不正防止テストを終了し、コードをデスクトップアプリから削除すると発表した。 / このテストは無料・有料プランの10%未満で実施されたが、チーム・企業向けプランやチャット内容の閲覧は対象外であった。 / アプリのアップデートによりテスト用コードや収集データは削除されるため、必要に応じて最新版へ更新が推奨される。 [実務示唆: Claude Desktopを使用している場合は、不正防止テストのコードを除去するため最新版にアップデートする。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+      <title>プライバシーは目的ではなく手段であることを忘れた</title>
+      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
+      <guid isPermaLink="false">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
+      <description>[Score: 68] 近年、プライバシーは規制や製品開発の中心になり、PET（Privacy Enhancing Technologies）が進化した。 / しかし、実際の導入はプライバシーを保護するだけでなく、既存の権力構造を維持するケースが多い。 / 本講演では、PETの本来の目的と実際の影響を再評価し、適切なプライバシー設計を提案する。 [実務示唆: PETを導入する際は、データを隠すだけでなく、権力バランスを変える効果を検証することが重要である。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
     </item>
     <item>
-      <title>デジタル庁、政府機関向けファイル共有サービスで約6万件の個人情報が漏えいした可能性</title>
-      <link>https://japan.cnet.com/article/35257116/</link>
-      <guid isPermaLink="false">https://japan.cnet.com/article/35257116/</guid>
-      <description>[Score: 68] デジタル庁は、GSS（政府共通業務基盤）のファイル共有サービスで、職員や業務関係者の個人情報が漏えいした可能性を報告した。 / 漏えい対象は氏名、電話番号、住所、メールアドレスなどで、約6万件に上る。 / 二次被害は確認されていないが、関係機関は個別に連絡を行う方針を示した。 [実務示唆: 組織はファイル共有サービスのアクセス権限を見直し、異常アクセス検知とログ監査を強化するべきです。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 22:01:58 +0000</pubDate>
+      <title>チェックアウトのエラーレポート対ハートビート：秘密情報をログに記録しない3つのチェック</title>
+      <link>https://dev.to/dorianvale91583/checkout-error-reports-vs-heartbeats-3-checks-without-logging-secrets-2fa5</link>
+      <guid isPermaLink="false">https://dev.to/dorianvale91583/checkout-error-reports-vs-heartbeats-3-checks-without-logging-secrets-2fa5</guid>
+      <description>[Score: 68] インポート処理の停止や障害を監視する際のエラーレポートとハートビートの活用法について解説しています。 / 認証を伴うバックエンドでの安全なエラーログ管理の重要性が述べられています。 / プレイヤーの機密情報をダッシュボードに送信せずに処理を追跡する仕組みの構築が求められます。 [実務示唆: 機密情報をログに含めずにバッチ処理やインポートの死活監視を実装する設計を取り入れること。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 21:40:20 +0000</pubDate>
     </item>
     <item>
-      <title>Bingがサーバーに429を返し、ラップトップには200を返す同一IndexNowキーのケース</title>
-      <link>https://dev.to/vousmeevoyez/bing-returned-429-to-our-server-and-200-to-my-laptop-with-the-same-indexnow-key-1fgp</link>
-      <guid isPermaLink="false">https://dev.to/vousmeevoyez/bing-returned-429-to-our-server-and-200-to-my-laptop-with-the-same-indexnow-key-1fgp</guid>
-      <description>[Score: 68] IndexNowを利用してBingにページ更新を通知した際、サーバーからは429（リクエスト過多）を受け、同じキーでラップトップからは200が返る現象を報告。 / 原因はサーバーのアウトゴーイングIPが他ユーザーの制限に達していた可能性が高い。 / 同様の問題を抱える開発者が増えており、BingのIndexNow利用時はIP制限を確認する必要がある。 [実務示唆: IndexNowを利用する際は、サーバーのアウトゴーイングIPが制限に達していないか確認し、必要なら別IPで送信する。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 05:39:36 +0000</pubDate>
+      <title>モデルアクセスぺイロードのレビュー：エディタが区別できないもの</title>
+      <link>https://dev.to/zolamwangi199/model-access-payload-review-what-the-editor-cannot-distinguish-2b18</link>
+      <guid isPermaLink="false">https://dev.to/zolamwangi199/model-access-payload-review-what-the-editor-cannot-distinguish-2b18</guid>
+      <description>[Score: 65] 管理コンソールと生JSONの差異により、アクセス制御データが見た目上一致しても安全とは限らない。 / コードの正規化ロジックを手動で検証し、ドキュメント化されていないマッピングの暗黙の仮定を避ける必要がある。 / 変更チケットのレビュー時には、隠れたフィールドや未定義の挙動に注意して慎重に評価を行うべきである。 [実務示唆: ペイロードの承認時は管理画面の表示と生JSONの差分だけでなく、エディタの正規化ロジックを手動で検証する。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 21:38:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>MonkeyAI アクセスチケット：ドラフト作成前にIDの種類を明確にする</title>
+      <link>https://dev.to/omarali217/monkeyai-access-tickets-an-id-needs-a-type-before-drafting-3flj</link>
+      <guid isPermaLink="false">https://dev.to/omarali217/monkeyai-access-tickets-an-id-needs-a-type-before-drafting-3flj</guid>
+      <description>[Score: 55] MonkeyAIの管理者向けモデルエディターで権限を付与する際の問題について解説しています。 / IDがメンバーとグループのどちらに該当するかを事前に明確にする必要があります。 / チケット作成時にプリンシパルタイプを分離して配列を計算することが重要です。 [実務示唆: 権限付与の自動化やチケット起票時は、対象IDの種別を事前に厳密に定義すること。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 21:39:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

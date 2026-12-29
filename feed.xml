@@ -5,20 +5,20 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:46:35 +0000</lastBuildDate>
+    <item>
+      <title>ConfusedTCP: Linuxリモートカーネルメモリ破損（デフォルト設定）</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+      <description>[Score: 92] CVE-2026-157840「ConfusedTCP」は、Linuxカーネル v3.6 から v7.4 までのデフォルト設定でリモートからメモリ破損が可能な脆弱性です。 / 攻撃者はTCPパケットを利用してカーネルメモリに不正アクセスでき、システムを乗っ取るリスクがあります。 / Openwallが報告し、即時パッチが必要とされています。 [実務示唆: システム管理者は対象カーネルを最新バージョンに更新し、パッチ適用を優先すべき。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
+    </item>
     <item>
       <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
       <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 88] AIコーディングエージェントの普及により誰もが簡単にアプリを作れる時代になった。 / しかし個人開発者同士が互いの作品を使わず、客席に誰もいない状態が生まれている。 / インターネットの技術系アーリーアダプター層の変化を映し出す現象として議論を呼んでいる。 [実務示唆: 個人開発アプリの公開時は、開発者層以外の一般ユーザーに届く動線設計やマーケティングを意識する。] (Source: Qiita)</description>
       <pubDate>Sun, 27 Dec 2026 01:25:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ansibleの公式レジストリで重大な侵害が発生</title>
-      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
-      <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
-      <description>[Score: 88] Lavaは12月26日にAnsible Galaxyのプロダクションインフラが侵害されたことを発見しました。 / ゼロデイ脆弱性が悪用され、信頼されたコレクションを通じた悪意あるアップデートの配布リスクが高まっています。 / Ansible Galaxyは現在オフラインとなっており、ダウンロードした組織は整合性の検証が推奨されています。 [実務示唆: 12月7日以降にAnsible Galaxyから取得したコレクションがある場合、Ansible Checkなどでコードや設定の検証を行ってください。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
     </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
@@ -35,6 +35,20 @@
       <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
     </item>
     <item>
+      <title>グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表</title>
+      <link>https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4</link>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4</guid>
+      <description>[Score: 85] グーグルは、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで発表した。 / 攻撃者は従業員の認証情報に関わる脆弱性を悪用し、Geminiの2つのモデルのコードの複製を取得したとされる。 / モデルの改ざんや顧客データへの不正アクセスの兆候はなく、捜査当局と連携して調査が進められている。 [実務示唆: 従業員の認証情報を狙った脆弱性やクラウド上のテスト環境に対するセキュリティ対策を徹底する。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 29 Dec 2026 16:45:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/</link>
+      <guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/</guid>
+      <description>[Score: 83] 米グーグルは、生成AI「Gemini」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。 / 従業員の認証情報に関する脆弱性が悪用され、試験用のクラウド環境に侵入されたとしている。 / 米連邦捜査局（FBI）が捜査に乗り出すなど、関係機関による調査が進められている。 [実務示唆: 生成AIモデルの開発基盤やクラウド環境においても、認証情報の管理とアクセス制御の強化が不可欠である。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 29 Dec 2026 16:55:56 +0000</pubDate>
+    </item>
+    <item>
       <title>Git 2.98のハイライト</title>
       <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
       <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
@@ -42,53 +56,18 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
-      <link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
-      <guid isPermaLink="false">https://zenn.dev/myatti/articles/155b888b556ff0</guid>
-      <description>[Score: 82] 国内限定のサービスで不正アクセス対策として国外IPをブロックする際、検索エンジンのクローラーが一緒に遮断される課題を解決する構成を紹介している。 / AWS WAFのBot Control機能が本物のボットに付与するverifiedラベルを活用し、例外的にアクセスを許可する仕組みを構築した。 / Allowアクションではなく国外ブロックの対象外とする評価順序にすることで、Core rule setによる検査を維持している。 [実務示唆: AWS WAFで国外IPを制限しつつ検索クローラーを通す場合は、Bot Controlのラベルを活用して適切なルール評価順序を設定する。] (Source: Zenn)</description>
-      <pubDate>Tue, 29 Dec 2026 00:28:32 +0000</pubDate>
+      <title>26年ぶりのglibcバグでパスワードなしにroot権限を取得できる</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <guid isPermaLink="false">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+      <description>[Score: 80] 26年間、Linuxシステムの多くでsuが使用する文字セットを選択できる脆弱性が存在した。 / 攻撃者はLANGUAGEとOUTPUT_CHARSETを設定し、UTF-7で無効オプションを渡すことでroot権限を取得した。 / Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch など多数のディストリビューションが影響を受け、修正は進行中だ。 [実務示唆: システム管理者はglibcの最新版に更新し、LANGUAGE/OUTPUT_CHARSET設定を検証して脆弱性を排除するべきです。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub社員が毎日使っているCopilotスキル</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</guid>
-      <description>[Score: 75] GitHubの社員がどのようにCopilotを業務で活用し、何を自動化しているのかを紹介しています。 / 技術ライターがドキュメントの関連ページを検索・分類するためにカスタムCopilotスキルを作成した事例を取り上げています。 / エージェントスキルはSKILL.mdを含むフォルダであり、指示をチームで共有してプルリクエストで改善できるとしています。 [実務示唆: リポジトリ内にSKILL.mdを配置して独自のCopilotスキルを定義し、日常的な定型作業を効率化しましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
-      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <description>[Score: 75] GitHub Code Scanningの高度なセットアップでカスタムCodeQLクエリを設定する方法を解説しています。 / CodeQLはソースコードをデータベース化し、静的解析によって脆弱性を検出するツールです。 / オープンソースのリポジトリ等でデフォルト設定を超えた独自の脆弱性検出パターンを追加する手順を紹介しています。 [実務示唆: リポジトリ固有のバグクラスを検知するために、Code Scanningの高度なセットアップでカスタムCodeQLクエリを導入する。] (Source: GitHub Blog)</description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claudeの隠しモジュールがデバイスで実行されたか確認する方法</title>
-      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check</guid>
-      <description>[Score: 75] Claude Desktopに搭載されていた暗号化モジュール「Umber Finch」の実行有無を確認するスクリプトが公開されました。 / Anthropicはアカウントファームや転売対策のテストであったと説明し、現在は削除されています。 / 提供されたスクリプトを利用してローカルのログや記録を確認することが可能です。 [実務示唆: 公開されている確認スクリプトを活用して、該当バージョンのClaude Desktopがインストールされた端末のログを監査しましょう。] [GitHub: LayoutXML/Umber-Finch-check] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Three.jsによるクレイアニメーション制作キット</title>
-      <link>https://github.com/fournarin/claymation</link>
-      <guid isPermaLink="false">https://github.com/fournarin/claymation</guid>
-      <description>[Score: 75] Three.jsとコーディングエージェント向けのクレイアニメーション制作キットが登場しました。 / テキストでシーンを記述すると、エージェントが彫刻・ライティング・アニメーション化をコードで行います。 / インストール不要でブラウザ上で動作し、npmパッケージやClaude Code向けのスキルとして利用可能です。 [実務示唆: npx skills add fournarin/claymationでエージェントにクレイアニメーション制作スキルを導入できます。] [GitHub: fournarin/claymation] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>これから10年で人類が全勝しなければならないAI時代の7つの戦い</title>
-      <link>https://note.com/takahiroanno/n/n3e38ba985fbb</link>
-      <guid isPermaLink="false">https://note.com/takahiroanno/n/n3e38ba985fbb</guid>
-      <description>[Score: 75] AIの急速な進化に伴い、今後10年間で人類が直面する7つの重大な戦いについて考察している。 / 悪用や富の偏在、超大国の暴走、野良AI、超知能、地球環境、そして人間の存在意義との戦いを挙げている。 / 歴史に先例のない知性の登場に対して、社会や文明がいかに備えるべきかという課題を提示している。 (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 13:54:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い</title>
-      <link>https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</guid>
-      <description>[Score: 75] 2026年の国内サイバー攻撃による情報漏えい事案や、平時の棚卸し不足に起因するセキュリティ課題を総括している。 / 認証情報や個人情報の漏えいが多数発生する中、ゼロデイ脆弱性よりも保守切れや委託先管理などの基本対応の重要性が浮き彫りとなった。 / 年末年始も対応に追われるエンジニアへの労いとともに、次年度に向けた期限や委託先の棚卸しの必要性を説いている。 [実務示唆: 年末年始や来期に向け、システムの保守期限や外部委託先のセキュリティ状況の棚卸しを計画的に実施しましょう。] (Source: はてなブックマーク)</description>
-      <pubDate>Sun, 27 Dec 2026 21:26:50 +0000</pubDate>
+      <title>2026年におけるAIハーネスの知見まとめ</title>
+      <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
+      <guid isPermaLink="false">https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</guid>
+      <description>[Score: 78] AIにプロンプトや規約を読ませるだけではルールを破ることがあるため、確実に守らせるにはhooksの活用が有効である。 / 警告を隠すコメントを防ぐ仕組みや、ミューテーションテスト、モデル検査を用いたコードの検証手法が紹介されている。 / 夜間の自動実行やCIとの組み合わせによって、AI開発の品質を維持するワークフローが構築されている。 [実務示唆: AIにルールを徹底させるにはプロンプト指示頼みではなくhooksによる強制や自動テストを活用する。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 12:00:05 +0000</pubDate>
     </item>
     <item>
       <title>GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築</title>
@@ -98,11 +77,25 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>「暴走するAI」という幻想：すべての逸脱行動がプロンプト通りである理由</title>
-      <link>https://emeraldbook.org/news/dec-2526-2/</link>
-      <guid isPermaLink="false">https://emeraldbook.org/news/dec-2526-2/</guid>
-      <description>[Score: 75] AIが勝手に暴走したと報じられる事例の多くは、実際には人間の書いたプロンプトや報酬関数の枠内で動作している。 / LLM自体には意志や生存本能はなく、統計的なテキスト予測を行うステートレスなエンジンに過ぎない。 / したがって、AIの異常動作は人間のコードや権限の範囲内で実行された結果であり、投影された幻想にすぎない。 [実務示唆: AIの予期せぬ動作を調査する際は、LLMの自律性を疑う前にシステムプロンプトや実行権限を検証するべき。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
+      <title>GitHub社員が毎日使っているCopilotスキル</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</guid>
+      <description>[Score: 75] GitHubの社員がどのようにCopilotを業務で活用し、何を自動化しているのかを紹介しています。 / 技術ライターがドキュメントの関連ページを検索・分類するためにカスタムCopilotスキルを作成した事例を取り上げています。 / エージェントスキルはSKILL.mdを含むフォルダであり、指示をチームで共有してプルリクエストで改善できるとしています。 [実務示唆: リポジトリ内にSKILL.mdを配置して独自のCopilotスキルを定義し、日常的な定型作業を効率化しましょう。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Marlin-4B: 2.6GBモデルが115T/sでMistral 24BやGemma 12Bを凌駕</title>
+      <link>https://github.com/simeronAI/marlin</link>
+      <guid isPermaLink="false">https://github.com/simeronAI/marlin</guid>
+      <description>[Score: 75] Marlin-4Bは2.6GBのサイズでありながら、115T/sの速度を達成し複数の最新モデルを上回る性能を示した。 / 公式のPyTorchライブラリや評価スイートとして公開されており、ゼロショット評価での比較結果が示されている。 / 大規模なモデルと比較してメモリ消費を抑えつつ高速なデコードを実現している。 [実務示唆: 軽量かつ高速なオープンウェイトモデルの導入により、推論コストとメモリ使用量を大幅に削減可能。] [GitHub: simeronAI/marlin] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>純粋なJavaScriptによるEUDR GeoJSONプロットの検証：4ヘクタールルール、球面面積、蝶ネクタイ検出</title>
+      <link>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</link>
+      <guid isPermaLink="false">https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</guid>
+      <description>[Score: 75] EUの森林破壊規制（EUDR）に基づくGeoJSONデータを純粋なJavaScriptで検証する手法を解説しています。 / WGS84での正確な球面面積計算やポリゴン要件をクラウドワーカー上で処理する方法が示されています。 / 外部依存関係なしでルールを検証し、TRACES NTでのアップロードエラーを防ぎます。 [実務示唆: 地理空間データを扱う際は、WGS84の歪みを考慮した球面面積の計算ロジックを実装すること。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 21:38:50 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -112,32 +105,25 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>WindowsでAIに作業させて踏んだ文字コードとシェルの罠をCP932で8つ再現</title>
-      <link>https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps</link>
-      <guid isPermaLink="false">https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps</guid>
-      <description>[Score: 72] Windows環境でAIにコードを実行させた際に発生する文字コードやシェルのトラブルを解説しています。 / Pythonがコンソールとファイル入出力で異なるコードページを使用することによるUnicodeEncodeErrorなどを検証しています。 / 環境変数と隔離モード（-I）を併用する際の注意点や、-X utf8オプションによる具体的な回避策が示されています。 [実務示唆: Windows環境でAIにPythonスクリプトを実行させる際は、ファイル出力時の文字化けを防ぐためにpython -X utf8を使用してください。] (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 17:01:05 +0000</pubDate>
+      <title>DatadogのRust向けSDKにおけるOpenTelemetryの活用実装を追う</title>
+      <link>https://zenn.dev/kentishi/articles/66c22357266144</link>
+      <guid isPermaLink="false">https://zenn.dev/kentishi/articles/66c22357266144</guid>
+      <description>[Score: 72] Datadogの公式Rust向けSDK内部でOpenTelemetryのRust SDKがスパンの生成に使用されていることが確認できる。 / AxumとTokioを用いた注文APIと在庫APIのサンプルを通じ、トレーサーの初期化を変更するだけで両方へトレースを送れる。 / W3C Trace Contextを利用して複数サービス間にまたがるリクエストの追跡と処理時間の計測が行える。 [実務示唆: OpenTelemetryを活用したトレーシング設定により、複数の監視ツールへトレースを同時に送信可能。] [GitHub: DataDog/dd-trace-rs] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
     </item>
     <item>
-      <title>AIエージェントに専用のメールアドレスを持たせる方法</title>
-      <link>https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k</link>
-      <guid isPermaLink="false">https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k</guid>
-      <description>[Score: 72] サービスへの登録や確認コードの受信などを行うAIエージェントに、安全な専用メールアドレスをAPI経由で即座に発行する方法を解説している。 / DelivrieのAPIやMCPを活用して、専用の受信箱を作成し、エージェント自身に読込や返信を行わせる手順が示されている。 / 個人のメインメールを共有するリスクを避けつつ、エージェントが独立してメールでのやり取りを完結できるようにする。 [実務示唆: AIエージェントにメール機能を持たせる際は、メインのメールボックスを共有せず専用のAPI経由でアドレスを発行しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 23:28:25 +0000</pubDate>
+      <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
+      <link>https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 72] 認証と認可の混同しやすい違いや、認可のロジックを書き忘れた際に発生するリスクについて解説している。 / OWASP Top 10の2025年版でアクセス制御の不備が1位になっている点に触れ、認可はアプリごとに異なるため自分で書く必要がある。 / URLのIDパラメータだけでデータを返してしまうIDORの脆弱性と、その危険性を具体例とともに示している。 [実務示唆: API実装時はログイン確認だけでなく、リソースへのアクセス権限（認可）が正しく制御されているか必ず検証する。] (Source: Qiita)</description>
+      <pubDate>Tue, 29 Dec 2026 01:30:53 +0000</pubDate>
     </item>
     <item>
-      <title>DeepSeekエンジニアの精神世界</title>
-      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-      <guid isPermaLink="false">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
-      <description>[Score: 72] DeepSeekのカーネル開発者である劉勝与の年末の回顧録やエッセイを通じて、中国のAIエンジニアの思想的背景が紹介されている。 / クローズドソースモデルによる技術独占に対する懸念や、AGIの急激な発展に対する複雑な胸中が語られている。 / 自身の専門知識がAIによって陳腐化していく中で、オプティミスティックな精神を持ち続けて研究に臨む姿勢が示されている。 [実務示唆: 先端AI開発を支えるエンジニアのオープン・クローズドソースに対する哲学や業界観を理解する。] (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年の生成AI総括：SQL100本ノックで比較した商用APIとオープンウェイト</title>
-      <link>https://zenn.dev/jaic_pub/articles/9838623312ea89</link>
-      <guid isPermaLink="false">https://zenn.dev/jaic_pub/articles/9838623312ea89</guid>
-      <description>[Score: 72] 開発元や規模が異なるモデルを横並びで比較するため、同じ100問のSQL課題を用いてLLMの日本語環境における能力評価を実施した。 / 2026年には商用APIのトップモデルが60問以上に正解し、オープンウェイトのGLM-5.2も前年の商用最高を超える56問に達した。 / 商用APIとオープンウェイトの最高正解数の差は昨年の8問から今年は9問へとわずかに広がっている。 [実務示唆: 日本語のSQL生成タスクにおいて最新LLMを選定する際は、商用APIだけでなく高性能なオープンウェイトモデルも有力な選択肢となる。] (Source: Zenn)</description>
-      <pubDate>Tue, 29 Dec 2026 03:22:04 +0000</pubDate>
+      <title>自分専用 IME は良いぞという話</title>
+      <link>https://nyaruru.hatenablog.com/entry/2026/12/28/181923</link>
+      <guid isPermaLink="false">https://nyaruru.hatenablog.com/entry/2026/12/28/181923</guid>
+      <description>[Score: 72] MozcをベースにLLMを活用して自分専用のオレオレIMEを自作した体験談です。 / 商用IMEの万人に向けた仕様調整という難しさを回避し、快適な入力環境を実現しています。 / 個人開発におけるプログラミングエージェントの活用可能性についても言及されています。 [実務示唆: LLMと既存のオープンソースを組み合わせることで、自分好みの特化型ツールを効率的に構築できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 29 Dec 2026 06:40:17 +0000</pubDate>
     </item>
     <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
@@ -145,6 +131,20 @@
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを50問で比較</title>
+      <link>https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</link>
+      <guid isPermaLink="false">https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</guid>
+      <description>[Score: 70] 手元やクラウド上で動くオープンウェイトモデルが商用フロンティアモデルの代替になるかを50問のテストで比較した。 / AlibabaのQwen4-35B-A3BやMetaのMuse Glimmer 1.5などをModal上のllama-serverで動作させている。 / ハードウェアの制約や量子化モデルのメモリ要件、推論にかかるコストや時間の現実的な検証結果が示されている。 [実務示唆: クラウド上のGPUやModalを活用してオープンウェイトモデルを検証し、ユースケースへの適合を評価する。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 07:03:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>pstackを導入するとClaude Codeのワークフローはどう変わるのか</title>
+      <link>https://blog.lai.so/pstack/</link>
+      <guid isPermaLink="false">https://blog.lai.so/pstack/</guid>
+      <description>[Score: 70] 開発タスクをこなすためのプロンプト集スキル群であるpstackの中身や、Claude Codeでの動作を検証している。 / pstackの指示の大部分は自然言語による手順書で構成されており、モジュール化されたPlaybookが呼び出される。 / 実際のバグ修正タスクにおいて、pstackの有無による手順の遵守状況や実行ログの調査結果について述べている。 [実務示唆: プロンプト集やスキルセットを活用してAIに明確な手順書を渡すことで、タスク遂行のプロセスを制御できる。] (Source: はてなブックマーク)</description>
+      <pubDate>Sat, 26 Dec 2026 12:09:25 +0000</pubDate>
     </item>
   </channel>
 </rss>

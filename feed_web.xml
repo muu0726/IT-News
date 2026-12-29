@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:46:35 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -28,6 +28,13 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>純粋なJavaScriptによるEUDR GeoJSONプロットの検証：4ヘクタールルール、球面面積、蝶ネクタイ検出</title>
+      <link>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</link>
+      <guid isPermaLink="false">https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</guid>
+      <description>[Score: 75] EUの森林破壊規制（EUDR）に基づくGeoJSONデータを純粋なJavaScriptで検証する手法を解説しています。 / WGS84での正確な球面面積計算やポリゴン要件をクラウドワーカー上で処理する方法が示されています。 / 外部依存関係なしでルールを検証し、TRACES NTでのアップロードエラーを防ぎます。 [実務示唆: 地理空間データを扱う際は、WGS84の歪みを考慮した球面面積の計算ロジックを実装すること。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 21:38:50 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
@@ -35,81 +42,18 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>Linuxのman-pagesが資金不足のためメンテナンス停止</title>
-      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
-      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</guid>
-      <description>[Score: 68] Linuxのman-pagesプロジェクトが資金不足を理由にもはやメンテナンスされていないと報じられています。 / OSや標準ライブラリのドキュメントに影響を与える可能性があります。 / 詳細な背景や今後のサポート体制については記事タイトルから確認できません。 (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 20:16:25 +0000</pubDate>
+      <title>DatadogのRust向けSDKにおけるOpenTelemetryの活用実装を追う</title>
+      <link>https://zenn.dev/kentishi/articles/66c22357266144</link>
+      <guid isPermaLink="false">https://zenn.dev/kentishi/articles/66c22357266144</guid>
+      <description>[Score: 72] Datadogの公式Rust向けSDK内部でOpenTelemetryのRust SDKがスパンの生成に使用されていることが確認できる。 / AxumとTokioを用いた注文APIと在庫APIのサンプルを通じ、トレーサーの初期化を変更するだけで両方へトレースを送れる。 / W3C Trace Contextを利用して複数サービス間にまたがるリクエストの追跡と処理時間の計測が行える。 [実務示唆: OpenTelemetryを活用したトレーシング設定により、複数の監視ツールへトレースを同時に送信可能。] [GitHub: DataDog/dd-trace-rs] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
     </item>
     <item>
-      <title>AngularでNative Federationを試してみる</title>
-      <link>https://zenn.dev/sayoi341/articles/angular-native-federation</link>
-      <guid isPermaLink="false">https://zenn.dev/sayoi341/articles/angular-native-federation</guid>
-      <description>[Score: 68] Angular v22とNative Federation v4、pnpm workspaceを使用してマイクロフロントエンド構成を構築する手順を解説しています。 / HostとRemoteの間でカウンターアプリを共有し、個別に開発・リリースできる構成を実現しています。 / @angular-architects/native-federationのビルダー設定を通じて、モジュールの公開方法を紹介しています。 [実務示唆: Angularでマイクロフロントエンドを導入する際は、Native Federationとpnpm workspaceの組み合わせを検討してください。] [GitHub: sayoi341/nf-tutorial] (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 17:21:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon ASIN検索APIで誤ったバリアントを検出する方法</title>
-      <link>https://dev.to/li_li/how-to-check-an-amazon-asin-lookup-api-for-the-wrong-variant-3jp6</link>
-      <guid isPermaLink="false">https://dev.to/li_li/how-to-check-an-amazon-asin-lookup-api-for-the-wrong-variant-3jp6</guid>
-      <description>[Score: 68] AmazonのASIN検索APIで、正しい子ASINに対して誤った価格が返るバグを検出するテスト手法を紹介。 / 検索結果のファミリー内で同一親ASINを持つ複数子アイテムの価格差を確認し、リクエスト時に必要情報をレコード化して差分を検知。 / ページネーション時は検索URLと詳細URLを別々に保持し、データの由来を追跡できるようにする。 [実務示唆: 検索APIを利用する際は、子ASINと価格情報を個別に保持し、リクエスト更新で差分が消失しないように注意する。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 05:39:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>装飾画像のaltは空（alt=</title>
-      <link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 67] デジタル庁デザインシステムβ版の代替テキストに関するアップデートが注目を集めている。 / W3Cの仕様とは異なり、サムネイルや文字画像などに具体的な代替テキストを指定する方針が示された。 / 純粋な装飾画像を除き、多くのケースでaltを空にしない運用への解釈を巡り議論が起きている。 [実務示唆: アクセシビリティ対応のガイドラインを参照し、画像の文脈に応じて適切な代替テキストを付与しよう。] (Source: Qiita)</description>
-      <pubDate>Sun, 27 Dec 2026 08:25:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>データ指向アプリケーションデザインを読んでみた！</title>
-      <link>https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 65] 名著『データ指向アプリケーションデザイン』を年末の期間を決めて読破し、学びやプロジェクト作成の感想を共有している。 / 分散システムやデータモデル、レプリケーションの知識が技術選定や設計の幅を広げるのに役立つと述べている。 / 設計に完璧な正解はなく、トレードオフを理解した上で要件に応じた最善の意思決定を下す重要性を強調している。 [実務示唆: 大規模システムでなくとも分散システムの基礎やトレードオフの概念を学ぶことで技術選定の判断軸が広がる。] (Source: Qiita)</description>
-      <pubDate>Mon, 28 Dec 2026 08:13:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>バイリンガルディレクトリサイトにおける正しいhreflangの設定方法</title>
-      <link>https://dev.to/directorybuilder/getting-hreflang-right-on-a-bilingual-directory-26fp</link>
-      <guid isPermaLink="false">https://dev.to/directorybuilder/getting-hreflang-right-on-a-bilingual-directory-26fp</guid>
-      <description>[Score: 65] 2言語で展開するディレクトリサイトにおいて、検索エンジンに言語とURLの関係を正しく伝えるためのシグナリング層の設定を解説している。 / 仏語・英語のサイト構成を例に、互いにリンクし合う相互性ルールやx-defaultフォールバックの重要性を説明している。 / ISO 639-1コードを用いた適切なalternateタグの記述により、検索エンジンの誤認識を防ぐ方法がわかる。 [実務示唆: 多言語サイトを構築する際は、hreflangタグの相互参照ルールを守り、全言語バージョンを正しく指定しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 23:27:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>国別ディレクトリサイトにおける都市・地域URLの設計手法</title>
-      <link>https://dev.to/directorybuilder/designing-city-and-region-urls-for-a-country-directory-1ca2</link>
-      <guid isPermaLink="false">https://dev.to/directorybuilder/designing-city-and-region-urls-for-a-country-directory-1ca2</guid>
-      <description>[Score: 64] 国別ディレクトリサイトの成長に伴う、都市や地域ページのURL構造とデータモデルの設計について解説している。 / AstroとCloudflareを用いた静的ビルド環境を前提に、都市やメトロエリアなどのロケーション情報をどうモデル化するかを論じている。 / URLスラッグ変更時のリスクを見据えた、安定した内部キー（ID）設計の重要性が示されている。 [実務示唆: 地域ディレクトリを設計する際は、URLのスラッグに依存せず、変更に強い安定した内部IDモデルを採用しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 23:27:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>SNSの隅に小さな広場を作った話</title>
-      <link>https://zenn.dev/betoneto/articles/1b889f15b82c84</link>
-      <guid isPermaLink="false">https://zenn.dev/betoneto/articles/1b889f15b82c84</guid>
-      <description>[Score: 62] Nostrクライアントに「うろうろ」というキャラクターが動く小さな広場機能を追加した開発の記録。 / 専用のゲームサーバーを使わず、Nostrのリレーや各端末のローカル処理で状態を再現している。 / 投稿やリアクションなどのイベントデータを活用し、今そこにいる感覚を生み出す仕組みを解説している。 [実務示唆: Nostrプロトコルのイベントを活用してリアルタイムな空間演出を実装する手法を学べる。] (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>rm -rf /usr (2011年)</title>
-      <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
-      <guid isPermaLink="false">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
-      <description>[Score: 60] UbuntuのNVIDIAドライバインストールスクリプトの誤記により、/usrディレクトリが削除される深刻なバグが発生した。 / インストールスクリプト内のコマンドに余分なスペースが含まれていたことが原因で、多くのユーザーがOSの再インストールを余儀なくされた。 / 開発者は疲労困憊の中でのミスであることを認め、コミュニティの間で伝説的なバグとして語り継がれている。 [実務示唆: シェルスクリプトでrmコマンドを使用する際は、誤ってシステムディレクトリを指定しないよう細心の注意を払う。] [GitHub: MrMEEE/bumblebee] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 05:28:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>デザインシステム・ガイドライン集 2026</title>
-      <link>https://zenn.dev/15/articles/1899635124a266</link>
-      <guid isPermaLink="false">https://zenn.dev/15/articles/1899635124a266</guid>
-      <description>[Score: 58] 国内外の有名な企業や政府機関が公開しているデザインシステムおよびガイドラインのURLをまとめた個人用メモ。 / AppleやGoogle、Microsoftなどの主要プラットフォームに加え、日本の行政や各種企業の事例が網羅されている。 / IT企業の知名度を基準に選定されており、UI/UXデザインの参考資料として活用できる。 (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 08:20:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>NetBSD: 引退を拒むオペレーティングシステム</title>
-      <link>https://yespress.io/netbsd</link>
-      <guid isPermaLink="false">https://yespress.io/netbsd</guid>
-      <description>[Score: 55] NetBSDは長年にわたり開発が続けられており、今なお現役で稼働し続けるユニークなオペレーティングシステムである。 / 多様なアーキテクチャへの高い移植性を誇り、独自の地位を築きながら現在もコミュニティによって支えられている。 / (※記事本文や抜粋が存在しないため、タイトルが示すOSの特徴の範囲内で要約) (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 08:02:30 +0000</pubDate>
+      <title>自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴</title>
+      <link>https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 68] 無料枠のあるCloudflareを活用して小さなSNSアプリをデプロイし、各サービスの役割やAWSとの違いを解説している。 / Workers、D1、R2などのCloudflare上のサービスを使ってアプリケーションを構築する手順を紹介している。 / 手元のローカル環境と公開側のデータが別物である点や、デプロイ時の注意点について触れている。 [実務示唆: CloudflareでD1などのデータベースを利用する際は、ローカルとリモートの環境差異やスキーマ反映に注意する。] (Source: Qiita)</description>
+      <pubDate>Tue, 29 Dec 2026 01:30:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
