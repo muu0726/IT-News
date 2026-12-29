@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
     <item>
       <title>Ansibleの公式レジストリで重大な侵害が発生</title>
       <link>https://lava.security/blog/ansible-galaxy-compromise</link>
       <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
       <description>[Score: 88] Lavaは12月26日にAnsible Galaxyのプロダクションインフラが侵害されたことを発見しました。 / ゼロデイ脆弱性が悪用され、信頼されたコレクションを通じた悪意あるアップデートの配布リスクが高まっています。 / Ansible Galaxyは現在オフラインとなっており、ダウンロードした組織は整合性の検証が推奨されています。 [実務示唆: 12月7日以降にAnsible Galaxyから取得したコレクションがある場合、Ansible Checkなどでコードや設定の検証を行ってください。] (Source: Hacker News)</description>
       <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
+      <link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
+      <guid isPermaLink="false">https://zenn.dev/myatti/articles/155b888b556ff0</guid>
+      <description>[Score: 82] 国内限定のサービスで不正アクセス対策として国外IPをブロックする際、検索エンジンのクローラーが一緒に遮断される課題を解決する構成を紹介している。 / AWS WAFのBot Control機能が本物のボットに付与するverifiedラベルを活用し、例外的にアクセスを許可する仕組みを構築した。 / Allowアクションではなく国外ブロックの対象外とする評価順序にすることで、Core rule setによる検査を維持している。 [実務示唆: AWS WAFで国外IPを制限しつつ検索クローラーを通す場合は、Bot Controlのラベルを活用して適切なルール評価順序を設定する。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 00:28:32 +0000</pubDate>
     </item>
     <item>
       <title>コードスキャンへのカスタムCodeQLクエリの追加方法</title>
@@ -33,6 +40,34 @@
       <guid isPermaLink="false">https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c</guid>
       <description>[Score: 75] 2026年の国内サイバー攻撃による情報漏えい事案や、平時の棚卸し不足に起因するセキュリティ課題を総括している。 / 認証情報や個人情報の漏えいが多数発生する中、ゼロデイ脆弱性よりも保守切れや委託先管理などの基本対応の重要性が浮き彫りとなった。 / 年末年始も対応に追われるエンジニアへの労いとともに、次年度に向けた期限や委託先の棚卸しの必要性を説いている。 [実務示唆: 年末年始や来期に向け、システムの保守期限や外部委託先のセキュリティ状況の棚卸しを計画的に実施しましょう。] (Source: はてなブックマーク)</description>
       <pubDate>Sun, 27 Dec 2026 21:26:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claudeデスクトップアプリに未公表の端末情報収集モジュールが組み込まれ、Anthropicが削除と経緯説明を実施</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/29/2000004472/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/29/2000004472/</guid>
+      <description>[Score: 70] AnthropicはClaudeデスクトップアプリに、ユーザーの端末情報を大量に収集できるモジュールを組み込んでいたことが外部調査で判明した。 / 同社はテスト期間を限定し、収集したデータの削除とコード削除を行ったと説明した。 / 今後はユーザーへの透明性を高める方針を示した。 [実務示唆: エンジニアは、サードパーティアプリのデータ収集機能を検証し、ユーザーへの明示的な同意を確保することが重要です。] (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 29 Dec 2026 03:07:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claudeからの不正防止テストの削除について</title>
+      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+      <guid isPermaLink="false">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
+      <description>[Score: 68] Anthropicは一部のアカウントを対象に実施していた不正防止テストを終了し、コードをデスクトップアプリから削除すると発表した。 / このテストは無料・有料プランの10%未満で実施されたが、チーム・企業向けプランやチャット内容の閲覧は対象外であった。 / アプリのアップデートによりテスト用コードや収集データは削除されるため、必要に応じて最新版へ更新が推奨される。 [実務示唆: Claude Desktopを使用している場合は、不正防止テストのコードを除去するため最新版にアップデートする。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>デジタル庁、政府機関向けファイル共有サービスで約6万件の個人情報が漏えいした可能性</title>
+      <link>https://japan.cnet.com/article/35257116/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35257116/</guid>
+      <description>[Score: 68] デジタル庁は、GSS（政府共通業務基盤）のファイル共有サービスで、職員や業務関係者の個人情報が漏えいした可能性を報告した。 / 漏えい対象は氏名、電話番号、住所、メールアドレスなどで、約6万件に上る。 / 二次被害は確認されていないが、関係機関は個別に連絡を行う方針を示した。 [実務示唆: 組織はファイル共有サービスのアクセス権限を見直し、異常アクセス検知とログ監査を強化するべきです。] (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 22:01:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bingがサーバーに429を返し、ラップトップには200を返す同一IndexNowキーのケース</title>
+      <link>https://dev.to/vousmeevoyez/bing-returned-429-to-our-server-and-200-to-my-laptop-with-the-same-indexnow-key-1fgp</link>
+      <guid isPermaLink="false">https://dev.to/vousmeevoyez/bing-returned-429-to-our-server-and-200-to-my-laptop-with-the-same-indexnow-key-1fgp</guid>
+      <description>[Score: 68] IndexNowを利用してBingにページ更新を通知した際、サーバーからは429（リクエスト過多）を受け、同じキーでラップトップからは200が返る現象を報告。 / 原因はサーバーのアウトゴーイングIPが他ユーザーの制限に達していた可能性が高い。 / 同様の問題を抱える開発者が増えており、BingのIndexNow利用時はIP制限を確認する必要がある。 [実務示唆: IndexNowを利用する際は、サーバーのアウトゴーイングIPが制限に達していないか確認し、必要なら別IPで送信する。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 05:39:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

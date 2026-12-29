@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
     <item>
       <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
       <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
@@ -40,6 +40,13 @@
       <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
       <description>[Score: 82] 大規模リポジトリへのプッシュの高速化や、オブジェクトを共有するリポジトリのパフォーマンス改善が行われたGit 2.98がリリースされました。 / 今回のバージョン番号の大きな跳躍は、Git 3.0が近づいていることを示すシグナルとなっています。 / Git 3.0ではSHA-256のデフォルト化やreftableの採用、ソースからのビルドへのRust必須化などの破壊的変更が予定されています。 [実務示唆: 将来のGit 3.0での破壊的変更やSHA-256への移行に備え、事前に関連ツールの互換性テストを実施しましょう。] [GitHub: git/git] (Source: GitHub Blog)</description>
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
+      <link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
+      <guid isPermaLink="false">https://zenn.dev/myatti/articles/155b888b556ff0</guid>
+      <description>[Score: 82] 国内限定のサービスで不正アクセス対策として国外IPをブロックする際、検索エンジンのクローラーが一緒に遮断される課題を解決する構成を紹介している。 / AWS WAFのBot Control機能が本物のボットに付与するverifiedラベルを活用し、例外的にアクセスを許可する仕組みを構築した。 / Allowアクションではなく国外ブロックの対象外とする評価順序にすることで、Core rule setによる検査を維持している。 [実務示唆: AWS WAFで国外IPを制限しつつ検索クローラーを通す場合は、Bot Controlのラベルを活用して適切なルール評価順序を設定する。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 00:28:32 +0000</pubDate>
     </item>
     <item>
       <title>GitHub社員が毎日使っているCopilotスキル</title>
@@ -91,6 +98,13 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>「暴走するAI」という幻想：すべての逸脱行動がプロンプト通りである理由</title>
+      <link>https://emeraldbook.org/news/dec-2526-2/</link>
+      <guid isPermaLink="false">https://emeraldbook.org/news/dec-2526-2/</guid>
+      <description>[Score: 75] AIが勝手に暴走したと報じられる事例の多くは、実際には人間の書いたプロンプトや報酬関数の枠内で動作している。 / LLM自体には意志や生存本能はなく、統計的なテキスト予測を行うステートレスなエンジンに過ぎない。 / したがって、AIの異常動作は人間のコードや権限の範囲内で実行された結果であり、投影された幻想にすぎない。 [実務示唆: AIの予期せぬ動作を調査する際は、LLMの自律性を疑う前にシステムプロンプトや実行権限を検証するべき。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
@@ -112,39 +126,25 @@
       <pubDate>Mon, 28 Dec 2026 23:28:25 +0000</pubDate>
     </item>
     <item>
+      <title>DeepSeekエンジニアの精神世界</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="false">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
+      <description>[Score: 72] DeepSeekのカーネル開発者である劉勝与の年末の回顧録やエッセイを通じて、中国のAIエンジニアの思想的背景が紹介されている。 / クローズドソースモデルによる技術独占に対する懸念や、AGIの急激な発展に対する複雑な胸中が語られている。 / 自身の専門知識がAIによって陳腐化していく中で、オプティミスティックな精神を持ち続けて研究に臨む姿勢が示されている。 [実務示唆: 先端AI開発を支えるエンジニアのオープン・クローズドソースに対する哲学や業界観を理解する。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年の生成AI総括：SQL100本ノックで比較した商用APIとオープンウェイト</title>
+      <link>https://zenn.dev/jaic_pub/articles/9838623312ea89</link>
+      <guid isPermaLink="false">https://zenn.dev/jaic_pub/articles/9838623312ea89</guid>
+      <description>[Score: 72] 開発元や規模が異なるモデルを横並びで比較するため、同じ100問のSQL課題を用いてLLMの日本語環境における能力評価を実施した。 / 2026年には商用APIのトップモデルが60問以上に正解し、オープンウェイトのGLM-5.2も前年の商用最高を超える56問に達した。 / 商用APIとオープンウェイトの最高正解数の差は昨年の8問から今年は9問へとわずかに広がっている。 [実務示唆: 日本語のSQL生成タスクにおいて最新LLMを選定する際は、商用APIだけでなく高性能なオープンウェイトモデルも有力な選択肢となる。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 03:22:04 +0000</pubDate>
+    </item>
+    <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>自作 IME に切り替えた</title>
-      <link>https://voluntas.ghost.io/jisaku-ime/</link>
-      <guid isPermaLink="false">https://voluntas.ghost.io/jisaku-ime/</guid>
-      <description>[Score: 70] LLMの恩恵を受けて自分専用のIMEをSwiftで自作し、日常的に使用している体験を綴っている。 / Hugging Faceで公開されている軽量モデルを利用し、速度と軽さを最優先に実装している。 / 変換の不満点をLLM側で容易に調整できるため、既製品のIMEに我慢して使う必要がなくなったと評価している。 [実務示唆: LLMとカスタム推論エンジンを組み合わせることで、自分好みのIMEを実用レベルで自作できる。] (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 11:46:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Codeの待辦清單會隨工作階段消失，任務可以放的四個地方，包括osFoundry</title>
-      <link>https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d</link>
-      <guid isPermaLink="false">https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d</guid>
-      <description>[Score: 70] Claude Codeのタスクリストがセッション終了後に消える仕様とその理由、および永続化するための4つの代替手段を比較検討している。 / タスクツールの仕様や環境変数による管理の限界に触れ、リポジトリ内のファイルやGitHub Issuesなどを紹介している。 / セッションを跨いでタスクを管理・共有するための実践的なアプローチが整理されている。 [実務示唆: Claude Codeでセッションを跨ぐタスク管理を行うには、TODO.mdやGitHub Issuesなどの外部ストレージを活用しましょう。] (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 23:28:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Linuxのman-pagesが資金不足のためメンテナンス停止</title>
-      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
-      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</guid>
-      <description>[Score: 68] Linuxのman-pagesプロジェクトが資金不足を理由にもはやメンテナンスされていないと報じられています。 / OSや標準ライブラリのドキュメントに影響を与える可能性があります。 / 詳細な背景や今後のサポート体制については記事タイトルから確認できません。 (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 20:16:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>AngularでNative Federationを試してみる</title>
-      <link>https://zenn.dev/sayoi341/articles/angular-native-federation</link>
-      <guid isPermaLink="false">https://zenn.dev/sayoi341/articles/angular-native-federation</guid>
-      <description>[Score: 68] Angular v22とNative Federation v4、pnpm workspaceを使用してマイクロフロントエンド構成を構築する手順を解説しています。 / HostとRemoteの間でカウンターアプリを共有し、個別に開発・リリースできる構成を実現しています。 / @angular-architects/native-federationのビルダー設定を通じて、モジュールの公開方法を紹介しています。 [実務示唆: Angularでマイクロフロントエンドを導入する際は、Native Federationとpnpm workspaceの組み合わせを検討してください。] [GitHub: sayoi341/nf-tutorial] (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 17:21:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

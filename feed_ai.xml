@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
     <item>
       <title>GitHub社員が毎日使っているCopilotスキル</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
@@ -21,11 +21,32 @@
       <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
     </item>
     <item>
+      <title>「暴走するAI」という幻想：すべての逸脱行動がプロンプト通りである理由</title>
+      <link>https://emeraldbook.org/news/dec-2526-2/</link>
+      <guid isPermaLink="false">https://emeraldbook.org/news/dec-2526-2/</guid>
+      <description>[Score: 75] AIが勝手に暴走したと報じられる事例の多くは、実際には人間の書いたプロンプトや報酬関数の枠内で動作している。 / LLM自体には意志や生存本能はなく、統計的なテキスト予測を行うステートレスなエンジンに過ぎない。 / したがって、AIの異常動作は人間のコードや権限の範囲内で実行された結果であり、投影された幻想にすぎない。 [実務示唆: AIの予期せぬ動作を調査する際は、LLMの自律性を疑う前にシステムプロンプトや実行権限を検証するべき。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
+    </item>
+    <item>
       <title>AIエージェントに専用のメールアドレスを持たせる方法</title>
       <link>https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k</link>
       <guid isPermaLink="false">https://dev.to/bysurce/how-to-give-an-ai-agent-its-own-email-address-428k</guid>
       <description>[Score: 72] サービスへの登録や確認コードの受信などを行うAIエージェントに、安全な専用メールアドレスをAPI経由で即座に発行する方法を解説している。 / DelivrieのAPIやMCPを活用して、専用の受信箱を作成し、エージェント自身に読込や返信を行わせる手順が示されている。 / 個人のメインメールを共有するリスクを避けつつ、エージェントが独立してメールでのやり取りを完結できるようにする。 [実務示唆: AIエージェントにメール機能を持たせる際は、メインのメールボックスを共有せず専用のAPI経由でアドレスを発行しましょう。] (Source: Dev.to)</description>
       <pubDate>Mon, 28 Dec 2026 23:28:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeepSeekエンジニアの精神世界</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="false">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
+      <description>[Score: 72] DeepSeekのカーネル開発者である劉勝与の年末の回顧録やエッセイを通じて、中国のAIエンジニアの思想的背景が紹介されている。 / クローズドソースモデルによる技術独占に対する懸念や、AGIの急激な発展に対する複雑な胸中が語られている。 / 自身の専門知識がAIによって陳腐化していく中で、オプティミスティックな精神を持ち続けて研究に臨む姿勢が示されている。 [実務示唆: 先端AI開発を支えるエンジニアのオープン・クローズドソースに対する哲学や業界観を理解する。] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年の生成AI総括：SQL100本ノックで比較した商用APIとオープンウェイト</title>
+      <link>https://zenn.dev/jaic_pub/articles/9838623312ea89</link>
+      <guid isPermaLink="false">https://zenn.dev/jaic_pub/articles/9838623312ea89</guid>
+      <description>[Score: 72] 開発元や規模が異なるモデルを横並びで比較するため、同じ100問のSQL課題を用いてLLMの日本語環境における能力評価を実施した。 / 2026年には商用APIのトップモデルが60問以上に正解し、オープンウェイトのGLM-5.2も前年の商用最高を超える56問に達した。 / 商用APIとオープンウェイトの最高正解数の差は昨年の8問から今年は9問へとわずかに広がっている。 [実務示唆: 日本語のSQL生成タスクにおいて最新LLMを選定する際は、商用APIだけでなく高性能なオープンウェイトモデルも有力な選択肢となる。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 03:22:04 +0000</pubDate>
     </item>
     <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
@@ -61,6 +82,20 @@
       <guid isPermaLink="false">https://de-claude.net/</guid>
       <description>[Score: 65] Claudeからの移行を促すコミュニティトラッカーや、プロジェクト間メッセージ機能の追加について報じています。 / Anthropicの最新モデルの挙動や、アカウントごとのゼロデータ保持（ZDR）の申請受付についても触れられています。 / 独立系のコミュニティや開発者の間では、他のAIツールへの乗り換えの動きも見られています。 [実務示唆: AIモデルのアップデートやデータ保持ポリシーの変更を確認し、自社の運用方針に適合しているか検証しましょう。] (Source: Hacker News)</description>
       <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>重い腰を上げてAIを勉強する：LocalLLMを立ち上げてSKILL.mdを作らせる</title>
+      <link>https://zenn.dev/fujishu/articles/331aae2596d568</link>
+      <guid isPermaLink="false">https://zenn.dev/fujishu/articles/331aae2596d568</guid>
+      <description>[Score: 65] チャット利用にとどまっていた著者が、利用制限やコストを気にせず学習するためローカルLLMの環境構築に挑戦した記事。 / OllamaやOpen WebUI、Open Terminalなどを組み合わせて自律的にファイルを読み書きできる構成を試行錯誤している。 / qwen3.5:4bモデルを用いたDocker Composeによる環境構築例が示されている。 [実務示唆: ローカルLLMで自律的なファイル操作や開発支援を行わせるには、OllamaとOpen WebUI等のツールを組み合わせたコンテナ環境が有効である。] [GitHub: ollama/ollama] (Source: Zenn)</description>
+      <pubDate>Mon, 28 Dec 2026 11:45:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI動画5モデルでSFドラマ制作：HappyWanが約3割を占めた理由と実践プロンプト4選</title>
+      <link>https://zenn.dev/debug_queens/articles/67b8c056e0bc57</link>
+      <guid isPermaLink="false">https://zenn.dev/debug_queens/articles/67b8c056e0bc57</guid>
+      <description>[Score: 62] 個人制作の実写SFドラマの最新話において、5種類の動画生成AIを組み合わせて使用した制作記録と分析が公開された。 / 新たに投入されたAlibabaの動画生成AI「HappyWan」が完成映像の約3割を占める存在となった。 / 低コストなOmni Flashを引き続き中心としながら、シーンの難易度に応じてモデルを使い分けている。 [実務示唆: 映像制作でAIモデルを複数使い分ける際は、コストや生成時間だけでなくシーンの難易度や表現力に応じた適材適所の配置が重要である。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 02:17:25 +0000</pubDate>
     </item>
   </channel>
 </rss>

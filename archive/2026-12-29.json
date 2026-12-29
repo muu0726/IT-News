@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T08:30:05.539647+09:00",
-  "total_count": 37,
-  "success_count": 37,
+  "generated_at": "2026-12-29T14:45:20.967153+09:00",
+  "total_count": 56,
+  "success_count": 56,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -55,7 +55,7 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載",
@@ -135,6 +135,31 @@
       "is_prev_seen": true
     },
     {
+      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+      "source": "Zenn",
+      "published": "2026-12-29T00:28:32+00:00",
+      "body_fetched": true,
+      "reading_min": 12,
+      "source_basis": "body",
+      "summary": "国内限定のサービスで不正アクセス対策として国外IPをブロックする際、検索エンジンのクローラーが一緒に遮断される課題を解決する構成を紹介している。\nAWS WAFのBot Control機能が本物のボットに付与するverifiedラベルを活用し、例外的にアクセスを許可する仕組みを構築した。\nAllowアクションではなく国外ブロックの対象外とする評価順序にすることで、Core rule setによる検査を維持している。",
+      "actionable_takeaway": "AWS WAFで国外IPを制限しつつ検索クローラーを通す場合は、Bot Controlのラベルを活用して適切なルール評価順序を設定する。",
+      "tags": [
+        "AWS",
+        "セキュリティ",
+        "WAF",
+        "インフラ"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "実務で直面しやすいAWS WAFの課題に対する具体的かつ安全な構成手順を示しており、インフラ担当者に直接役立つため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
       "title": "GitHub社員が毎日使っているCopilotスキル",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
       "source": "GitHub Blog",
@@ -210,15 +235,17 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 2
+      "hatena_count": 2,
+      "topic_group": 1,
+      "topic_size": 3
     },
     {
       "title": "Three.jsによるクレイアニメーション制作キット",
       "url": "https://github.com/fournarin/claymation",
       "source": "Hacker News",
       "published": "2026-12-28T16:52:49+00:00",
-      "hn_score": 533,
-      "hn_comments": 95,
+      "hn_score": 744,
+      "hn_comments": 130,
       "body_fetched": true,
       "reading_min": 6,
       "source_basis": "body",
@@ -260,7 +287,7 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 298
+      "hatena_count": 794
     },
     {
       "title": "2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い",
@@ -284,7 +311,7 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 27
+      "hatena_count": 54
     },
     {
       "title": "GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築",
@@ -310,6 +337,32 @@
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "「暴走するAI」という幻想：すべての逸脱行動がプロンプト通りである理由",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News",
+      "published": "2026-12-29T04:13:21+00:00",
+      "hn_score": 138,
+      "hn_comments": 65,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "AIが勝手に暴走したと報じられる事例の多くは、実際には人間の書いたプロンプトや報酬関数の枠内で動作している。\nLLM自体には意志や生存本能はなく、統計的なテキスト予測を行うステートレスなエンジンに過ぎない。\nしたがって、AIの異常動作は人間のコードや権限の範囲内で実行された結果であり、投影された幻想にすぎない。",
+      "actionable_takeaway": "AIの予期せぬ動作を調査する際は、LLMの自律性を疑う前にシステムプロンプトや実行権限を検証するべき。",
+      "tags": [
+        "AI",
+        "LLM",
+        "セキュリティ"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AIの自律性や暴走に関するメディア報道の誤解を鋭く突いた、実務的な示唆に富む良記事。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 1
     },
     {
       "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
@@ -385,6 +438,57 @@
       "hatena_count": 0
     },
     {
+      "title": "DeepSeekエンジニアの精神世界",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:51:59+00:00",
+      "hn_score": 428,
+      "hn_comments": 226,
+      "body_fetched": true,
+      "reading_min": 15,
+      "source_basis": "body",
+      "summary": "DeepSeekのカーネル開発者である劉勝与の年末の回顧録やエッセイを通じて、中国のAIエンジニアの思想的背景が紹介されている。\nクローズドソースモデルによる技術独占に対する懸念や、AGIの急激な発展に対する複雑な胸中が語られている。\n自身の専門知識がAIによって陳腐化していく中で、オプティミスティックな精神を持ち続けて研究に臨む姿勢が示されている。",
+      "actionable_takeaway": "先端AI開発を支えるエンジニアのオープン・クローズドソースに対する哲学や業界観を理解する。",
+      "tags": [
+        "DeepSeek",
+        "AI",
+        "エンジニア"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "注目を集めるDeepSeekのコアエンジニアの思想や業界動向を伝える興味深い技術者エッセイ。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "2026年の生成AI総括：SQL100本ノックで比較した商用APIとオープンウェイト",
+      "url": "https://zenn.dev/jaic_pub/articles/9838623312ea89",
+      "source": "Zenn",
+      "published": "2026-12-29T03:22:04+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "開発元や規模が異なるモデルを横並びで比較するため、同じ100問のSQL課題を用いてLLMの日本語環境における能力評価を実施した。\n2026年には商用APIのトップモデルが60問以上に正解し、オープンウェイトのGLM-5.2も前年の商用最高を超える56問に達した。\n商用APIとオープンウェイトの最高正解数の差は昨年の8問から今年は9問へとわずかに広がっている。",
+      "actionable_takeaway": "日本語のSQL生成タスクにおいて最新LLMを選定する際は、商用APIだけでなく高性能なオープンウェイトモデルも有力な選択肢となる。",
+      "tags": [
+        "AI",
+        "SQL",
+        "LLM",
+        "ベンチマーク"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "多数のLLMを独自の共通課題で比較した実用的な検証記事であり、エンジニアにとって有益な知見が含まれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
       "source": "GitHub Blog",
@@ -432,7 +536,7 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 58
+      "hatena_count": 138
     },
     {
       "title": "Claude Codeの待辦清單會隨工作階段消失，任務可以放的四個地方，包括osFoundry",
@@ -457,6 +561,32 @@
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "Claudeデスクトップアプリに未公表の端末情報収集モジュールが組み込まれ、Anthropicが削除と経緯説明を実施",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T03:07:07+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "AnthropicはClaudeデスクトップアプリに、ユーザーの端末情報を大量に収集できるモジュールを組み込んでいたことが外部調査で判明した。\n同社はテスト期間を限定し、収集したデータの削除とコード削除を行ったと説明した。\n今後はユーザーへの透明性を高める方針を示した。",
+      "actionable_takeaway": "エンジニアは、サードパーティアプリのデータ収集機能を検証し、ユーザーへの明示的な同意を確保することが重要です。",
+      "tags": [
+        "セキュリティ",
+        "プライバシー",
+        "AI"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "中規模なプライバシー侵害で業界への影響が限定的だが、実務への注意喚起が必要",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 57,
+      "topic_group": 1,
+      "topic_size": 3
     },
     {
       "title": "Linuxのman-pagesが資金不足のためメンテナンス停止",
@@ -577,6 +707,154 @@
       "analysis_status": "ok",
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Claudeからの不正防止テストの削除について",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "published": "2026-12-29T01:18:53+00:00",
+      "hn_score": 272,
+      "hn_comments": 190,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Anthropicは一部のアカウントを対象に実施していた不正防止テストを終了し、コードをデスクトップアプリから削除すると発表した。\nこのテストは無料・有料プランの10%未満で実施されたが、チーム・企業向けプランやチャット内容の閲覧は対象外であった。\nアプリのアップデートによりテスト用コードや収集データは削除されるため、必要に応じて最新版へ更新が推奨される。",
+      "actionable_takeaway": "Claude Desktopを使用している場合は、不正防止テストのコードを除去するため最新版にアップデートする。",
+      "tags": [
+        "Claude",
+        "セキュリティ",
+        "AI"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "主要なAIツールにおけるプライバシーと不正対策のテスト終了に関する公式アナウンスのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 9,
+      "topic_group": 1,
+      "topic_size": 3
+    },
+    {
+      "title": "デジタル庁、政府機関向けファイル共有サービスで約6万件の個人情報が漏えいした可能性",
+      "url": "https://japan.cnet.com/article/35257116/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T22:01:58+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "デジタル庁は、GSS（政府共通業務基盤）のファイル共有サービスで、職員や業務関係者の個人情報が漏えいした可能性を報告した。\n漏えい対象は氏名、電話番号、住所、メールアドレスなどで、約6万件に上る。\n二次被害は確認されていないが、関係機関は個別に連絡を行う方針を示した。",
+      "actionable_takeaway": "組織はファイル共有サービスのアクセス権限を見直し、異常アクセス検知とログ監査を強化するべきです。",
+      "tags": [
+        "セキュリティ",
+        "政府IT",
+        "データ漏えい"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "政府機関のデータ漏えいは重要だが、規模は中程度であり、一般的なセキュリティ対策の見直しが求められる",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 70
+    },
+    {
+      "title": "ピッチは面積です：同じ家でも55または74枚のシングルが必要になる理由",
+      "url": "https://dev.to/muhammadawais/pitch-is-area-why-the-same-house-needs-55-or-74-shingle-bundles-46ai",
+      "source": "Dev.to",
+      "published": "2026-12-29T05:40:16+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "同じ足跡を持つ家でも屋根のピッチが異なると必要なシングル枚数が変わる。\nピッチを考慮すると、実際の屋根面積が増加し、材料計算が変わる。\n計算例では6/12のピッチで約185平方フィート増加し、3束/平方が一般的。",
+      "actionable_takeaway": "屋根のピッチを考慮したシングル計算は、正確な資材見積もりに不可欠です。",
+      "tags": [
+        "屋根設計",
+        "材料計算",
+        "建築"
+      ],
+      "category": "その他",
+      "score": 68,
+      "score_reason": "一般的な技術解説で、業界全体への影響は限定的。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ホームボタンは約束です",
+      "url": "https://dev.to/aswin94/the-home-button-is-a-promise-2hhb",
+      "source": "Dev.to",
+      "published": "2026-12-29T05:40:12+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "TVリモコンのホームボタンは、誰も考えずに押せる唯一のボタン。\n自作のホームスクリーン「Vitreo」を実装する際、ホームボタンの安全な切替が課題。\nデフォルトを残し、サービスで切り替える設計が推奨される。",
+      "actionable_takeaway": "TVのホームボタンを安全にカスタマイズするには、デフォルトを残しつつサービスで切り替える設計が推奨されます。",
+      "tags": [
+        "TVUI",
+        "リモコン",
+        "ソフトウェア設計"
+      ],
+      "category": "その他",
+      "score": 68,
+      "score_reason": "実務への影響は限定的で、一般的な技術記事に該当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Amazon ASIN検索APIで誤ったバリアントを検出する方法",
+      "url": "https://dev.to/li_li/how-to-check-an-amazon-asin-lookup-api-for-the-wrong-variant-3jp6",
+      "source": "Dev.to",
+      "published": "2026-12-29T05:39:42+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "AmazonのASIN検索APIで、正しい子ASINに対して誤った価格が返るバグを検出するテスト手法を紹介。\n検索結果のファミリー内で同一親ASINを持つ複数子アイテムの価格差を確認し、リクエスト時に必要情報をレコード化して差分を検知。\nページネーション時は検索URLと詳細URLを別々に保持し、データの由来を追跡できるようにする。",
+      "actionable_takeaway": "検索APIを利用する際は、子ASINと価格情報を個別に保持し、リクエスト更新で差分が消失しないように注意する。",
+      "tags": [
+        "Amazon API",
+        "ASIN",
+        "データ検証"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "実務でのAPIデータ整合性検証に直接関係する中規模解説記事",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Bingがサーバーに429を返し、ラップトップには200を返す同一IndexNowキーのケース",
+      "url": "https://dev.to/vousmeevoyez/bing-returned-429-to-our-server-and-200-to-my-laptop-with-the-same-indexnow-key-1fgp",
+      "source": "Dev.to",
+      "published": "2026-12-29T05:39:36+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "IndexNowを利用してBingにページ更新を通知した際、サーバーからは429（リクエスト過多）を受け、同じキーでラップトップからは200が返る現象を報告。\n原因はサーバーのアウトゴーイングIPが他ユーザーの制限に達していた可能性が高い。\n同様の問題を抱える開発者が増えており、BingのIndexNow利用時はIP制限を確認する必要がある。",
+      "actionable_takeaway": "IndexNowを利用する際は、サーバーのアウトゴーイングIPが制限に達していないか確認し、必要なら別IPで送信する。",
+      "tags": [
+        "Bing",
+        "IndexNow",
+        "SEO"
+      ],
+      "category": "セキュリティ",
+      "score": 68,
+      "score_reason": "検索エンジンAPI利用時の実務的課題を扱う中規模記事",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -728,6 +1006,32 @@
       "hatena_count": 0
     },
     {
+      "title": "重い腰を上げてAIを勉強する：LocalLLMを立ち上げてSKILL.mdを作らせる",
+      "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
+      "source": "Zenn",
+      "published": "2026-12-28T11:45:19+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "チャット利用にとどまっていた著者が、利用制限やコストを気にせず学習するためローカルLLMの環境構築に挑戦した記事。\nOllamaやOpen WebUI、Open Terminalなどを組み合わせて自律的にファイルを読み書きできる構成を試行錯誤している。\nqwen3.5:4bモデルを用いたDocker Composeによる環境構築例が示されている。",
+      "actionable_takeaway": "ローカルLLMで自律的なファイル操作や開発支援を行わせるには、OllamaとOpen WebUI等のツールを組み合わせたコンテナ環境が有効である。",
+      "github_repo": "ollama/ollama",
+      "tags": [
+        "AI",
+        "LocalLLM",
+        "Ollama",
+        "Docker"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "個人の学習プロセスとローカルLLMの環境構築手順がまとまっており標準的な技術ブログの範疇であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "国別ディレクトリサイトにおける都市・地域URLの設計手法",
       "url": "https://dev.to/directorybuilder/designing-city-and-region-urls-for-a-country-directory-1ca2",
       "source": "Dev.to",
@@ -750,6 +1054,31 @@
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作",
+      "url": "https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T05:58:10+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "中学校の技術科教員が開発した、ブラウザで無料で使える授業用3D CAD「JKCAD」がGitHubで公開された。\n本体はHTMLファイル1つだけで構成されており、インストールやログイン不要でオフラインでも作図や保存ができる。\n作成したデータは3Dプリンター向けのSTLや3MF形式で書き出すことが可能となっている。",
+      "actionable_takeaway": "教育現場などで手軽に3Dモデリング環境を導入する際は、単一のHTMLファイルで動作してオフライン利用可能なツールが選択肢になる。",
+      "tags": [
+        "3D",
+        "CAD",
+        "教育",
+        "HTML"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 64,
+      "score_reason": "教育分野でのユニークなオープンソースツール公開の話題であるが、ソフトウェア開発者向けの実務情報としてはニッチなため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 160
     },
     {
       "title": "「人が書きました」っていいよね",
@@ -797,6 +1126,31 @@
       "analysis_status": "ok",
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AI動画5モデルでSFドラマ制作：HappyWanが約3割を占めた理由と実践プロンプト4選",
+      "url": "https://zenn.dev/debug_queens/articles/67b8c056e0bc57",
+      "source": "Zenn",
+      "published": "2026-12-29T02:17:25+00:00",
+      "body_fetched": true,
+      "reading_min": 14,
+      "source_basis": "body",
+      "summary": "個人制作の実写SFドラマの最新話において、5種類の動画生成AIを組み合わせて使用した制作記録と分析が公開された。\n新たに投入されたAlibabaの動画生成AI「HappyWan」が完成映像の約3割を占める存在となった。\n低コストなOmni Flashを引き続き中心としながら、シーンの難易度に応じてモデルを使い分けている。",
+      "actionable_takeaway": "映像制作でAIモデルを複数使い分ける際は、コストや生成時間だけでなくシーンの難易度や表現力に応じた適材適所の配置が重要である。",
+      "tags": [
+        "AI",
+        "動画生成",
+        "生成AI",
+        "コンテンツ制作"
+      ],
+      "category": "AI・機械学習",
+      "score": 62,
+      "score_reason": "個人の実制作における具体的な動画生成AIの活用事例として興味深い内容であるが、一般的なシステム開発への直接的影響は限定的なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -851,12 +1205,39 @@
       "hatena_count": 1
     },
     {
+      "title": "rm -rf /usr (2011年)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "source": "Hacker News",
+      "published": "2026-12-29T05:28:12+00:00",
+      "hn_score": 9,
+      "hn_comments": 0,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "UbuntuのNVIDIAドライバインストールスクリプトの誤記により、/usrディレクトリが削除される深刻なバグが発生した。\nインストールスクリプト内のコマンドに余分なスペースが含まれていたことが原因で、多くのユーザーがOSの再インストールを余儀なくされた。\n開発者は疲労困憊の中でのミスであることを認め、コミュニティの間で伝説的なバグとして語り継がれている。",
+      "actionable_takeaway": "シェルスクリプトでrmコマンドを使用する際は、誤ってシステムディレクトリを指定しないよう細心の注意を払う。",
+      "github_repo": "MrMEEE/bumblebee",
+      "tags": [
+        "Linux",
+        "バグ",
+        "シェルスクリプト"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 60,
+      "score_reason": "過去の有名なインシデントに関するGitHubの歴史的なIssueの紹介であり、技術的教訓を含む。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 6
+    },
+    {
       "title": "2027年にパブリックドメイン化する作品群",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
       "published": "2026-12-28T19:39:32+00:00",
-      "hn_score": 219,
-      "hn_comments": 55,
+      "hn_score": 382,
+      "hn_comments": 118,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -896,7 +1277,57 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 202
+      "hatena_count": 309
+    },
+    {
+      "title": "Humaneでの開発の歩み",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "Hacker News",
+      "published": "2026-12-29T01:13:50+00:00",
+      "hn_score": 127,
+      "hn_comments": 53,
+      "body_fetched": true,
+      "reading_min": 16,
+      "source_basis": "body",
+      "summary": "著者は2019年から2026年までHumaneに在籍し、初期の4人目の社員としてAI Pinなどの製品開発に携わった。\n初期のプロトタイプは開発ボードをクラウドサーバーに接続したシンプルなものであったが、アンビエントコンピューティングのビジョンを描いた。\nシャツにクリップ留めして指さしや音声で操作するウェアラブルデバイスの構想が初期から模索されていた。",
+      "actionable_takeaway": "ハードウェアスタートアップの初期プロトタイプ開発やビジョン形成のプロセスを振り返る参考になる。",
+      "tags": [
+        "ハードウェア",
+        "ウェアラブル",
+        "スタートアップ"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 58,
+      "score_reason": "個人の回顧録であり限定的なトピックだが、ハードウェア開発の初期段階を知る資料となる。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "現金、紙のレシート、UPI：友人が異なる方法で支払う旅行の出費追跡",
+      "url": "https://dev.to/eazyspend/cash-paper-receipts-and-upi-tracking-one-trip-when-friends-pay-in-different-ways-5gca",
+      "source": "Dev.to",
+      "published": "2026-12-29T05:39:04+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "グループ旅行では現金やオンライン予約、紙のレシートなど様々な支払い方法が混在するため出費の管理が複雑になります。\n開発中のAndroid向け家計簿アプリ「EazySpend」を用いて、多様な支払い手段や割り勘の課題へのアプローチを解説しています。\nアプリはスクリーンショット解析やレシート読取、UPI、銀行SMS取り込みなどをサポートし、旅行中の柔軟な記録を実現します。",
+      "actionable_takeaway": "多様な決済手段が混在するグループ旅行の支出管理では、各個人が各自の支出を明確に記録できる柔軟な入力手段の提供が重要となります。",
+      "tags": [
+        "家計簿",
+        "Android",
+        "決済"
+      ],
+      "category": "モバイル",
+      "score": 58,
+      "score_reason": "個人のアプリ開発におけるグループ旅行の支出管理アプローチを紹介するもので、一般的な開発者向けの実用的なエピソードとして妥当なスコアです。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Fraude – Anthropicに関する情報アーカイブ",
@@ -921,22 +1352,71 @@
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "NetBSD: 引退を拒むオペレーティングシステム",
+      "url": "https://yespress.io/netbsd",
+      "source": "Hacker News",
+      "published": "2026-12-27T08:02:30+00:00",
+      "hn_score": 32,
+      "hn_comments": 8,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "NetBSDは長年にわたり開発が続けられており、今なお現役で稼働し続けるユニークなオペレーティングシステムである。\n多様なアーキテクチャへの高い移植性を誇り、独自の地位を築きながら現在もコミュニティによって支えられている。\n(※記事本文や抜粋が存在しないため、タイトルが示すOSの特徴の範囲内で要約)",
+      "tags": [
+        "NetBSD",
+        "OS",
+        "オープンソース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 55,
+      "score_reason": "タイトルのみに基づく短い紹介であり、情報量が限られているため標準的な下限のスコア。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "プロの味！簡単にして激ウマな豚汁の秘密 by こじまぽん助【分子調理学研究家】",
+      "url": "https://cookpad.com/jp/recipes/19944624?ref=cookpad_news&utm_campaign=cookpad_news_63091&utm_medium=article&utm_source=cookpad_news",
+      "source": "はてなブックマーク",
+      "published": "2026-12-28T15:25:57+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "分子調理学研究家による、豚汁を美味しく作るための具体的な調理のコツと手順が解説されている。\nごぼうや豚バラ肉にしっかり焼き色をつけて香ばしさを引き出し、余分な脂を拭き取ることがポイントとされている。\n煮込まずに「蒸し焼き」にすることでスープの味を最大化する化学平衡の原理に基づいた調理法が紹介されている。",
+      "actionable_takeaway": "料理において食材に焼き色をつけてから蒸し焼きにするプロセスを取り入れると、香ばしさと旨味を引き出すことができる。",
+      "tags": [
+        "料理",
+        "レシピ",
+        "分子調理学",
+        "ライフハック"
+      ],
+      "category": "その他",
+      "score": 40,
+      "score_reason": "ITやプログラミング技術に関連しない料理のレシピ情報であり、技術系ニュースの文脈では重要度が低いため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-29T14:45:20.967153+09:00",
+      "first_seen": "2026-12-29T14:45:20.967153+09:00",
+      "is_hot": false,
+      "hatena_count": 86
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-29T08:30:05.539647+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-29T14:45:20.967153+09:00",
     "summary_lines": [
-      "Ansibleの公式レジストリで重大な侵害が発生し、インフラストラクチャのセキュリティ管理に大きな警戒が広がっています。",
-      "GitHubがDNSアーキテクチャを刷新し、よりシンプルで耐障害性の高いシステムスタックの構築を実現しました。",
-      "AIエージェントの活用が進む中、Claude Desktopの隠しモジュール検証や専用メールアドレスの付与手法に関心が集まっています。"
+      "Ansibleの公式レジストリにおける重大な侵害が発生し、サプライチェーンセキュリティの重要性が改めて浮き彫りになりました。",
+      "AWS WAFにおけるクローラー除外やClaude Desktopの実行確認など、実務に直結するセキュリティ対策への関心が高まっています。",
+      "GitHubのDNSアーキテクチャ刷新やAIエージェントの活用法など、インフラストラクチャと自動化に関する最新知見が注目を集めました。"
     ],
     "focus_tags": [
       "セキュリティ",
-      "インフラストラクチャ",
-      "AI",
       "Ansible",
-      "GitHub"
+      "AWS",
+      "インフラ",
+      "AI"
     ]
   }
 }

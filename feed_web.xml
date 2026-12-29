@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:46:27 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -49,6 +49,13 @@
       <pubDate>Mon, 28 Dec 2026 17:21:03 +0000</pubDate>
     </item>
     <item>
+      <title>Amazon ASIN検索APIで誤ったバリアントを検出する方法</title>
+      <link>https://dev.to/li_li/how-to-check-an-amazon-asin-lookup-api-for-the-wrong-variant-3jp6</link>
+      <guid isPermaLink="false">https://dev.to/li_li/how-to-check-an-amazon-asin-lookup-api-for-the-wrong-variant-3jp6</guid>
+      <description>[Score: 68] AmazonのASIN検索APIで、正しい子ASINに対して誤った価格が返るバグを検出するテスト手法を紹介。 / 検索結果のファミリー内で同一親ASINを持つ複数子アイテムの価格差を確認し、リクエスト時に必要情報をレコード化して差分を検知。 / ページネーション時は検索URLと詳細URLを別々に保持し、データの由来を追跡できるようにする。 [実務示唆: 検索APIを利用する際は、子ASINと価格情報を個別に保持し、リクエスト更新で差分が消失しないように注意する。] (Source: Dev.to)</description>
+      <pubDate>Tue, 29 Dec 2026 05:39:42 +0000</pubDate>
+    </item>
+    <item>
       <title>装飾画像のaltは空（alt=</title>
       <link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -84,11 +91,25 @@
       <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
     </item>
     <item>
+      <title>rm -rf /usr (2011年)</title>
+      <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
+      <guid isPermaLink="false">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
+      <description>[Score: 60] UbuntuのNVIDIAドライバインストールスクリプトの誤記により、/usrディレクトリが削除される深刻なバグが発生した。 / インストールスクリプト内のコマンドに余分なスペースが含まれていたことが原因で、多くのユーザーがOSの再インストールを余儀なくされた。 / 開発者は疲労困憊の中でのミスであることを認め、コミュニティの間で伝説的なバグとして語り継がれている。 [実務示唆: シェルスクリプトでrmコマンドを使用する際は、誤ってシステムディレクトリを指定しないよう細心の注意を払う。] [GitHub: MrMEEE/bumblebee] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 05:28:12 +0000</pubDate>
+    </item>
+    <item>
       <title>デザインシステム・ガイドライン集 2026</title>
       <link>https://zenn.dev/15/articles/1899635124a266</link>
       <guid isPermaLink="false">https://zenn.dev/15/articles/1899635124a266</guid>
       <description>[Score: 58] 国内外の有名な企業や政府機関が公開しているデザインシステムおよびガイドラインのURLをまとめた個人用メモ。 / AppleやGoogle、Microsoftなどの主要プラットフォームに加え、日本の行政や各種企業の事例が網羅されている。 / IT企業の知名度を基準に選定されており、UI/UXデザインの参考資料として活用できる。 (Source: はてなブックマーク)</description>
       <pubDate>Mon, 28 Dec 2026 08:20:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>NetBSD: 引退を拒むオペレーティングシステム</title>
+      <link>https://yespress.io/netbsd</link>
+      <guid isPermaLink="false">https://yespress.io/netbsd</guid>
+      <description>[Score: 55] NetBSDは長年にわたり開発が続けられており、今なお現役で稼働し続けるユニークなオペレーティングシステムである。 / 多様なアーキテクチャへの高い移植性を誇り、独自の地位を築きながら現在もコミュニティによって支えられている。 / (※記事本文や抜粋が存在しないため、タイトルが示すOSの特徴の範囲内で要約) (Source: Hacker News)</description>
+      <pubDate>Sun, 27 Dec 2026 08:02:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
