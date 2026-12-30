@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:46:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:46:52 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -21,6 +21,13 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
+      <title>Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否</title>
+      <link>https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal</link>
+      <guid isPermaLink="false">https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal</guid>
+      <description>[Score: 78] Ubuntu 26.04環境のKubernetesノードでDNSテストを実行した際、Pod内のnslookupやdigが異常終了する問題が発生しました。 / 原因はAppArmorのプロファイルがstackになり、自分自身へ送るシグナルが拒否されることによるものです。 / AppArmorの仕組みとコンテナ内でのシグナル制限に関する詳細な解説です。 [実務示唆: Ubuntu 26.04環境でコンテナ内の名前解決ツールが落ちる場合はAppArmorのシグナル制限を確認しましょう。] (Source: Zenn)</description>
+      <pubDate>Wed, 30 Dec 2026 16:36:20 +0000</pubDate>
+    </item>
+    <item>
       <title>GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築</title>
       <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
       <guid isPermaLink="false">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
@@ -28,18 +35,11 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>純粋なJavaScriptによるEUDR GeoJSONプロットの検証：4ヘクタールルール、球面面積、蝶ネクタイ検出</title>
-      <link>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</link>
-      <guid isPermaLink="false">https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</guid>
-      <description>[Score: 75] EUの森林破壊規制（EUDR）に基づくGeoJSONデータを純粋なJavaScriptで検証する手法を解説しています。 / WGS84での正確な球面面積計算やポリゴン要件をクラウドワーカー上で処理する方法が示されています。 / 外部依存関係なしでルールを検証し、TRACES NTでのアップロードエラーを防ぎます。 [実務示唆: 地理空間データを扱う際は、WGS84の歪みを考慮した球面面積の計算ロジックを実装すること。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 21:38:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>ライブWebカメラ向けHLS vs JPEGスナップショット：帯域幅、遅延、そして何を配信すべきか</title>
-      <link>https://dev.to/worldeye_app/hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve-1ik</link>
-      <guid isPermaLink="false">https://dev.to/worldeye_app/hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve-1ik</guid>
-      <description>[Score: 74] ウェブ上のライブWebカメラでHLSストリーミングとJPEGスナップショットのどちらを採用すべきか、コストと遅延の観点から比較している。 / HLSは滑らかな動画を提供する一方で帯域コストが数倍高く、スナップショットは安価で即座に読み込めるというトレードオフがある。 / 実際のWebカメラサービスでの運用経験を基に、ハイブリッドなアプローチの重要性を解説している。 [実務示唆: 大規模なビジュアルデータを配信する際は、ユーザーの要求仕様と帯域コストのバランスを考慮して技術選定を行う。] (Source: Dev.to)</description>
-      <pubDate>Wed, 30 Dec 2026 05:39:03 +0000</pubDate>
+      <title>AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた</title>
+      <link>https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</link>
+      <guid isPermaLink="false">https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</guid>
+      <description>[Score: 75] AIエージェントにE2Eテストの一部操作や判定を任せる実験を行った記事です。 / 金額や注文数などの重要な判定はコードに残し、操作の一部のみをAIに任せるのが有効としています。 / 割引コードの適用ミスなどを検出するために、E2E Analyzerを作成してログを確認しています。 [実務示唆: AIにE2Eテストを任せる際は、金額や注文数などの厳密な判定をコード側に残し、操作のみを委譲するべきである。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 30 Dec 2026 12:35:21 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -49,32 +49,25 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>DatadogのRust向けSDKにおけるOpenTelemetryの活用実装を追う</title>
-      <link>https://zenn.dev/kentishi/articles/66c22357266144</link>
-      <guid isPermaLink="false">https://zenn.dev/kentishi/articles/66c22357266144</guid>
-      <description>[Score: 72] Datadogの公式Rust向けSDK内部でOpenTelemetryのRust SDKがスパンの生成に使用されていることが確認できる。 / AxumとTokioを用いた注文APIと在庫APIのサンプルを通じ、トレーサーの初期化を変更するだけで両方へトレースを送れる。 / W3C Trace Contextを利用して複数サービス間にまたがるリクエストの追跡と処理時間の計測が行える。 [実務示唆: OpenTelemetryを活用したトレーシング設定により、複数の監視ツールへトレースを同時に送信可能。] [GitHub: DataDog/dd-trace-rs] (Source: Zenn)</description>
-      <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
+      <title>LadybirdがWindows版をリリース</title>
+      <link>https://ladybird.org/posts/windows-alpha/</link>
+      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha/</guid>
+      <description>[Score: 68] Ladybirdのアルファ版がWindows向けにリリースされました。 / x64 PC向けのネイティブビルドで、Direct3Dでページ描画、GPUで動画デコードを行います。 / まだ初期段階でバグがある可能性があるため、報告は歓迎されます。 [実務示唆: Windows環境でのテストやデバッグを行う際は、Ladybirdのバグ報告機能を活用し、安定性向上に貢献できる。] (Source: Hacker News)</description>
+      <pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
     </item>
     <item>
-      <title>既存システムへのAI組み込み：タイムアウト、フォールバック、およびスイッチオフ機能</title>
-      <link>https://dev.to/tirumala_rao_42902c822616/adding-ai-to-a-system-you-already-run-timeouts-fallbacks-and-a-switch-off-471l</link>
-      <guid isPermaLink="false">https://dev.to/tirumala_rao_42902c822616/adding-ai-to-a-system-you-already-run-timeouts-fallbacks-and-a-switch-off-471l</guid>
-      <description>[Score: 72] 既存の稼働中システムへ新たにAI機能を導入する際の設計上の課題について解説している。 / モデルの遅延や障害、不正な応答に対応するため、タイムアウトやフォールバック、機能のオフスイッチが不可欠である。 / サポートチケットAPIのデモを例に、既存システムの契約や可用性を保つためのリリース要件の重要性を示している。 [実務示唆: 既存システムにAIを組み込む際は、モデルの障害に備えたフォールバックと完全なオフスイッチ機能を必ず実装しましょう。] (Source: Dev.to)</description>
-      <pubDate>Wed, 30 Dec 2026 05:38:15 +0000</pubDate>
+      <title>実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
+      <link>https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] OpenStreetMapや3D描画エンジンを活用し、実在の路線を走れる鉄道ブラウザゲームをClaude Codeで一から再構築した。 / 全国どこでも同じ仕組みで動作させる方針とし、緯度経度データから線路や高低差を推定して自動生成している。 / Node.jsやPython環境を用いてローカル実行や路線データのダウンロードも可能となっている。 [実務示唆: AIコーディングツールを活用して複雑な3Dブラウザゲームや地理データ処理アプリを素早く開発する。] (Source: Qiita)</description>
+      <pubDate>Tue, 29 Dec 2026 17:09:10 +0000</pubDate>
     </item>
     <item>
-      <title>自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴</title>
-      <link>https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] 無料枠のあるCloudflareを活用して小さなSNSアプリをデプロイし、各サービスの役割やAWSとの違いを解説している。 / Workers、D1、R2などのCloudflare上のサービスを使ってアプリケーションを構築する手順を紹介している。 / 手元のローカル環境と公開側のデータが別物である点や、デプロイ時の注意点について触れている。 [実務示唆: CloudflareでD1などのデータベースを利用する際は、ローカルとリモートの環境差異やスキーマ反映に注意する。] (Source: Qiita)</description>
-      <pubDate>Tue, 29 Dec 2026 01:30:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Djangoチュートリアル #15：完全なDjangoプロジェクトの構築 | 実践的初心者ガイド</title>
-      <link>https://dev.to/sp_randhawa/-django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide-4o23</link>
-      <guid isPermaLink="false">https://dev.to/sp_randhawa/-django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide-4o23</guid>
-      <description>[Score: 65] Djangoチュートリアルシリーズの最終回として、タスク管理アプリケーションを構築する実践ガイドを提供している。 / プロジェクトの初期化からアプリケーションの作成、モデルの定義、マイグレーションの実行までの手順を解説している。 / Userモデルとのリレーションを含むTaskモデルの具体的なコード例を示している。 [実務示唆: Djangoで新規プロジェクトを始める際は、公式の手順に従って初期設定とモデル定義、マイグレーションを正しく行う。] (Source: Dev.to)</description>
-      <pubDate>Wed, 30 Dec 2026 05:39:00 +0000</pubDate>
+      <title>複数のアクワイアラーにまたがるMIDごとのチャージバック率モニターの構築</title>
+      <link>https://dev.to/chargebacks911/building-a-per-mid-chargeback-ratio-monitor-across-multiple-acquirers-lg5</link>
+      <guid isPermaLink="false">https://dev.to/chargebacks911/building-a-per-mid-chargeback-ratio-monitor-across-multiple-acquirers-lg5</guid>
+      <description>[Score: 65] 複数の決済代行会社やブランドを利用している企業向けのチャージバック率監視システム構築の解説です。 / 全体を合算した平均値だけでなく、加盟店ID（MID）ごとの個別の比率を監視することの重要性を述べています。 / 各社から異なる形式で送られてくる紛争データを正規化し、正確な指標を算出するアプローチを示しています。 [実務示唆: 複数アクワイアラー環境では全体平均のチャージバック率に頼らず、個別のMIDごとに閾値を監視する仕組みを構築する。] (Source: Dev.to)</description>
+      <pubDate>Wed, 30 Dec 2026 21:42:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

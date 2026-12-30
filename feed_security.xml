@@ -5,27 +5,13 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:46:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:46:52 +0000</lastBuildDate>
     <item>
-      <title>ConfusedTCP: Linuxリモートカーネルメモリ破損（デフォルト設定）</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-      <description>[Score: 92] CVE-2026-157840「ConfusedTCP」は、Linuxカーネル v3.6 から v7.4 までのデフォルト設定でリモートからメモリ破損が可能な脆弱性です。 / 攻撃者はTCPパケットを利用してカーネルメモリに不正アクセスでき、システムを乗っ取るリスクがあります。 / Openwallが報告し、即時パッチが必要とされています。 [実務示唆: システム管理者は対象カーネルを最新バージョンに更新し、パッチ適用を優先すべき。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表</title>
-      <link>https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4</link>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4</guid>
-      <description>[Score: 85] グーグルは、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで発表した。 / 攻撃者は従業員の認証情報に関わる脆弱性を悪用し、Geminiの2つのモデルのコードの複製を取得したとされる。 / モデルの改ざんや顧客データへの不正アクセスの兆候はなく、捜査当局と連携して調査が進められている。 [実務示唆: 従業員の認証情報を狙った脆弱性やクラウド上のテスト環境に対するセキュリティ対策を徹底する。] (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 29 Dec 2026 16:45:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>26年ぶりのglibcバグでパスワードなしにroot権限を取得できる</title>
-      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-      <guid isPermaLink="false">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-      <description>[Score: 80] 26年間、Linuxシステムの多くでsuが使用する文字セットを選択できる脆弱性が存在した。 / 攻撃者はLANGUAGEとOUTPUT_CHARSETを設定し、UTF-7で無効オプションを渡すことでroot権限を取得した。 / Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch など多数のディストリビューションが影響を受け、修正は進行中だ。 [実務示唆: システム管理者はglibcの最新版に更新し、LANGUAGE/OUTPUT_CHARSET設定を検証して脆弱性を排除するべきです。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
+      <title>ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか</title>
+      <link>https://zenn.dev/loglass/articles/acbc2877bf6d42</link>
+      <guid isPermaLink="false">https://zenn.dev/loglass/articles/acbc2877bf6d42</guid>
+      <description>[Score: 75] ワンタイムパスワード（TOTP）を用いた多要素認証はフィッシング耐性を持たない仕様上の課題がある。 / パスキーはサイトごとに秘密鍵・公開鍵のペアを生成し暗号署名を行うためフィッシングを防げる。 / NISTのガイドラインでは出力を暗号でセッションや検証者に結びつける方式のみを耐性ありとみなす。 [実務示唆: フィッシング対策を強化するため、TOTPなどの手入力型認証からパスキー認証への移行を検討する。] (Source: Zenn)</description>
+      <pubDate>Wed, 30 Dec 2026 02:08:33 +0000</pubDate>
     </item>
     <item>
       <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
@@ -42,53 +28,11 @@
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>テスト環境からの不正外部アクセスが検知される</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <description>[Score: 68] 2026年12月24-25日にGoogleはGeminiモデルをホストするテスト環境に不正アクセスを受けた。 / 攻撃者は従業員の認証情報を利用し、Gemini 4 HydrogenとCarbonのコードを取得した。 / 他のモデルや顧客データへのアクセスは確認されておらず、Googleは法執行機関と協力して調査を進めている。 [実務示唆: AI開発者はテスト環境のアクセス制御と認証情報管理を強化し、外部からのコード抽出を防止する必要がある。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>プライバシーは目的ではなく手段であることを忘れた</title>
-      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
-      <guid isPermaLink="false">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
-      <description>[Score: 68] 近年、プライバシーは規制や製品開発の中心になり、PET（Privacy Enhancing Technologies）が進化した。 / しかし、実際の導入はプライバシーを保護するだけでなく、既存の権力構造を維持するケースが多い。 / 本講演では、PETの本来の目的と実際の影響を再評価し、適切なプライバシー設計を提案する。 [実務示唆: PETを導入する際は、データを隠すだけでなく、権力バランスを変える効果を検証することが重要である。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>チェックアウトのエラーレポート対ハートビート：秘密情報をログに記録しない3つのチェック</title>
-      <link>https://dev.to/dorianvale91583/checkout-error-reports-vs-heartbeats-3-checks-without-logging-secrets-2fa5</link>
-      <guid isPermaLink="false">https://dev.to/dorianvale91583/checkout-error-reports-vs-heartbeats-3-checks-without-logging-secrets-2fa5</guid>
-      <description>[Score: 68] インポート処理の停止や障害を監視する際のエラーレポートとハートビートの活用法について解説しています。 / 認証を伴うバックエンドでの安全なエラーログ管理の重要性が述べられています。 / プレイヤーの機密情報をダッシュボードに送信せずに処理を追跡する仕組みの構築が求められます。 [実務示唆: 機密情報をログに含めずにバッチ処理やインポートの死活監視を実装する設計を取り入れること。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 21:40:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>モデルアクセスぺイロードのレビュー：エディタが区別できないもの</title>
-      <link>https://dev.to/zolamwangi199/model-access-payload-review-what-the-editor-cannot-distinguish-2b18</link>
-      <guid isPermaLink="false">https://dev.to/zolamwangi199/model-access-payload-review-what-the-editor-cannot-distinguish-2b18</guid>
-      <description>[Score: 65] 管理コンソールと生JSONの差異により、アクセス制御データが見た目上一致しても安全とは限らない。 / コードの正規化ロジックを手動で検証し、ドキュメント化されていないマッピングの暗黙の仮定を避ける必要がある。 / 変更チケットのレビュー時には、隠れたフィールドや未定義の挙動に注意して慎重に評価を行うべきである。 [実務示唆: ペイロードの承認時は管理画面の表示と生JSONの差分だけでなく、エディタの正規化ロジックを手動で検証する。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 21:38:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>KrebsOnSecurityが創立17周年を迎える</title>
-      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
-      <description>[Score: 65] セキュリティブログ「KrebsOnSecurity」が創立17周年を迎えました。 / 2025年末から2026年にかけて猛威を振るったKimwolfボットネットや住宅用プロキシの悪用について振り返っています。 / 多数のサイバー犯罪の追跡や摘発に貢献した1年となりました。 [実務示唆: 住宅用プロキシサービスを悪用したボットネットの動向や脅威に注意する。] (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>フランス国民議会のウェブサイトが改ざん被害</title>
-      <link>https://www.assemblee-nationale.fr/</link>
-      <guid isPermaLink="false">https://www.assemblee-nationale.fr/</guid>
-      <description>[Score: 62] フランス国民議会の公式ウェブサイトが「0xRuby」を名乗る人物によって改ざんされました。 / 該当ユーザーのオンionリンクやクリアウェブのフォーラム情報が残されました。 / サイトのセキュリティと脆弱性対策の重要性を示しています。 [実務示唆: 公開ウェブサイトの脆弱性管理やアクセス権限の監査を徹底する。] (Source: Hacker News)</description>
-      <pubDate>Wed, 30 Dec 2026 04:01:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>MonkeyAI アクセスチケット：ドラフト作成前にIDの種類を明確にする</title>
-      <link>https://dev.to/omarali217/monkeyai-access-tickets-an-id-needs-a-type-before-drafting-3flj</link>
-      <guid isPermaLink="false">https://dev.to/omarali217/monkeyai-access-tickets-an-id-needs-a-type-before-drafting-3flj</guid>
-      <description>[Score: 55] MonkeyAIの管理者向けモデルエディターで権限を付与する際の問題について解説しています。 / IDがメンバーとグループのどちらに該当するかを事前に明確にする必要があります。 / チケット作成時にプリンシパルタイプを分離して配列を計算することが重要です。 [実務示唆: 権限付与の自動化やチケット起票時は、対象IDの種別を事前に厳密に定義すること。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 21:39:53 +0000</pubDate>
+      <title>Ask HN: コーディングテストでフルディスクアクセスを要求されるのは普通ですか？</title>
+      <link>https://news.ycombinator.com/item?id=51090202</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51090202</guid>
+      <description>[Score: 68] macOS上でHackerRankのデスクトップアプリを使用する際、フルディスクアクセスや画面録画などの権限が必要になる。 / 応募者はこの権限要求をセキュリティリスクと感じ、辞退を検討している。 / 質問は、こうした権限要求が一般的かどうかを尋ねている。 (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 16:44:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
