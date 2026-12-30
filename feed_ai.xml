@@ -5,13 +5,27 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:46:19 +0000</lastBuildDate>
     <item>
       <title>2026年におけるAIハーネスの知見まとめ</title>
       <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
       <guid isPermaLink="false">https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</guid>
-      <description>[Score: 78] AIにプロンプトや規約を読ませるだけではルールを破ることがあるため、確実に守らせるにはhooksの活用が有効である。 / 警告を隠すコメントを防ぐ仕組みや、ミューテーションテスト、モデル検査を用いたコードの検証手法が紹介されている。 / 夜間の自動実行やCIとの組み合わせによって、AI開発の品質を維持するワークフローが構築されている。 [実務示唆: AIにルールを徹底させるにはプロンプト指示頼みではなくhooksによる強制や自動テストを活用する。] (Source: Zenn)</description>
+      <description>[Score: 98] AIにプロンプトや規約を読ませるだけではルールを破ることがあるため、確実に守らせるにはhooksの活用が有効である。 / 警告を隠すコメントを防ぐ仕組みや、ミューテーションテスト、モデル検査を用いたコードの検証手法が紹介されている。 / 夜間の自動実行やCIとの組み合わせによって、AI開発の品質を維持するワークフローが構築されている。 [実務示唆: AIにルールを徹底させるにはプロンプト指示頼みではなくhooksによる強制や自動テストを活用する。] (Source: Zenn)</description>
       <pubDate>Tue, 29 Dec 2026 12:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
+      <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
+      <guid isPermaLink="false">https://zenn.dev/tenkei/articles/f38419c42e18ab</guid>
+      <description>[Score: 85] AI前提の開発における大量のアウトプットや短い納期による疲弊感を解消するため、様々な工夫を行った体験談。 / ClaudeのMaxプランへの課金による制限回避や、コードレビューツールCritの活用を紹介している。 / また、AIとの長期的セッションを避け、タスクごとに短く使い捨てるスタイルへ変更したことで効率が向上した。 [実務示唆: AI開発のセッションは長期的維持を避け、タスクごとに短く区切って使い捨てることで効率が向上する。] (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 05:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>最も安いLLMが、次のターンでも常に最も安いとは限らない</title>
+      <link>https://dev.to/sanukhandev/the-cheapest-llm-is-not-always-the-cheapest-next-turn-46dn</link>
+      <guid isPermaLink="false">https://dev.to/sanukhandev/the-cheapest-llm-is-not-always-the-cheapest-next-turn-46dn</guid>
+      <description>[Score: 82] AIエージェントの運用において、会話の文脈やキャッシュされたコンテキストの経済性を考慮する必要性について解説している。 / 単純なルーターがメッセージ単位で安価なモデルを選択すると、過去の文脈を再処理するコストが発生する場合がある。 / VercelによるAuto Routing機能の発表を背景に、エージェントプラットフォームにおけるモデル選択の課題を考察している。 [実務示唆: LLMルーティングを設計する際は、単一メッセージの難易度だけでなく、蓄積されたコンテキストの再処理コストも考慮する。] (Source: Dev.to)</description>
+      <pubDate>Wed, 30 Dec 2026 05:39:25 +0000</pubDate>
     </item>
     <item>
       <title>GitHub社員が毎日使っているCopilotスキル</title>
@@ -26,6 +40,20 @@
       <guid isPermaLink="false">https://github.com/simeronAI/marlin</guid>
       <description>[Score: 75] Marlin-4Bは2.6GBのサイズでありながら、115T/sの速度を達成し複数の最新モデルを上回る性能を示した。 / 公式のPyTorchライブラリや評価スイートとして公開されており、ゼロショット評価での比較結果が示されている。 / 大規模なモデルと比較してメモリ消費を抑えつつ高速なデコードを実現している。 [実務示唆: 軽量かつ高速なオープンウェイトモデルの導入により、推論コストとメモリ使用量を大幅に削減可能。] [GitHub: simeronAI/marlin] (Source: Hacker News)</description>
       <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004475/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/30/2000004475/</guid>
+      <description>[Score: 75] 動画生成AIの急速な進化により、アニメの未放送部分や続きをファンがAIで先回りして制作・公開する動きが出てきている。 / 著作権侵害や無許諾利用を巡り、国内外のプラットフォームや権利者団体との間で対応や協議が続いている。 / クリエイターの間からは、AI生成コンテンツによる作品表現への影響を懸念する声が上がっている。 [実務示唆: 生成AIによる既存IPや動画の模倣問題に対しては、国内外の著作権動向やプラットフォームの規約変更に注意を払う。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 30 Dec 2026 04:01:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>ソフトウェアイノベーションの次の波は抽象化レイヤーの削除にある</title>
+      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
+      <guid isPermaLink="false">https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
+      <description>[Score: 72] プログラミングの歴史において抽象化レイヤーを重ねることで複雑性に対処してきましたが、今後は過剰なレイヤーが増加しています。 / AIエージェントの台頭により、今後はレイヤーを「削除する」ことが次のソフトウェア革新を生み出すと主張しています。 / 複雑化したシステムの構造を見直すパラダイムシフトが予想されます。 [実務示唆: AIエージェントの活用を見据え、システム内の過剰な抽象化や不要なレイヤーの削減を検討する。] (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 15:33:56 +0000</pubDate>
     </item>
     <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
@@ -56,13 +84,6 @@
       <pubDate>Sun, 27 Dec 2026 17:04:48 +0000</pubDate>
     </item>
     <item>
-      <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
-      <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
-      <guid isPermaLink="false">https://zenn.dev/tenkei/articles/f38419c42e18ab</guid>
-      <description>[Score: 65] AI前提の開発における大量のアウトプットや短い納期による疲弊感を解消するため、様々な工夫を行った体験談。 / ClaudeのMaxプランへの課金による制限回避や、コードレビューツールCritの活用を紹介している。 / また、AIとの長期的セッションを避け、タスクごとに短く使い捨てるスタイルへ変更したことで効率が向上した。 [実務示唆: AI開発のセッションは長期的維持を避け、タスクごとに短く区切って使い捨てることで効率が向上する。] (Source: Zenn)</description>
-      <pubDate>Tue, 29 Dec 2026 05:06:29 +0000</pubDate>
-    </item>
-    <item>
       <title>小さく、気まぐれで、手がかかる：ゼロからの言語モデル構築</title>
       <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
       <guid isPermaLink="false">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
@@ -70,46 +91,25 @@
       <pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
     </item>
     <item>
-      <title>MonkeyAI モデルエディターの user_ids と memberIds のマッピング確認</title>
-      <link>https://dev.to/oscarandersson418/monkeyai-model-editor-maps-userids-to-memberids-check-the-mapping-oof</link>
-      <guid isPermaLink="false">https://dev.to/oscarandersson418/monkeyai-model-editor-maps-userids-to-memberids-check-the-mapping-oof</guid>
-      <description>[Score: 55] MonkeyAIのモデルエディターにおいて、user_idsがmemberIdsにマッピングされる仕様について解説しています。 / エディター上の状態管理とサーバー側のアクセス制御の決定が異なる点に注意が必要です。 / キー名の変更によってグループやユーザーの割り当て先が変わるため事前の確認が不可欠です。 [実務示唆: APIやエディターの内部マッピング仕様を確認し、アクセス権限の誤認を防ぐこと。] (Source: Dev.to)</description>
-      <pubDate>Tue, 29 Dec 2026 21:40:14 +0000</pubDate>
+      <title>How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System</title>
+      <link>https://arxiv.org/abs/2612.45484</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45484</guid>
+      <description>[Score: 60] 本番環境のマルチエージェントルーティングシステムにおける精度、レイテンシ、コストの検証を行っている。 / LLMがルーティングできるエージェントの数と性能の関係について調査した研究論文である。 / arXivLabsを通じて公開されたプレプリントとして提供されている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ReBound：効率的なMambaプレフィルに向けた読み出し対応境界プルーニング</title>
-      <link>https://arxiv.org/abs/2612.41482</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41482</guid>
-      <description>[Score: 45] arXivLabsのプレースホルダー情報のみが提供されており、論文の具体的な詳細や本文は記載されていない。 / コミュニティ主導のプロジェクトやOpennessに関する標準的なarXivの共通記述が含まれている。 / 論文の具体的なアルゴリズムやベンチマーク結果に関する情報は含まれていない。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+      <title>Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network</title>
+      <link>https://arxiv.org/abs/2612.45468</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45468</guid>
+      <description>[Score: 58] 固定された手法を用いない選好 elicitation に関する研究論文である。 / 事前データ適合ネットワークを用いて、多基準手法とそのパラメータを推論するアプローチを提案している。 / arXivLabsのフレームワークを介して共有されたプレプリント論文のデータに基づいている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ペネロペチェス：勝利への二つの道</title>
-      <link>https://arxiv.org/abs/2612.41516</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41516</guid>
-      <description>[Score: 45] arXivLabsのプラットフォーム紹介および共通方針に関する記述のみが掲載されている。 / チェスや具体的なAI手法に関する本文の内容は含まれていない。 / 情報の大部分がarXivの標準テキストで占められている。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>正確なPositivstellensatz証明、等式文字列表現、および循環不等式のLean 4形式検証：DMVK検証カーネルの機能駆動型アップグレードのケーススタディ</title>
-      <link>https://arxiv.org/abs/2612.41536</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41536</guid>
-      <description>[Score: 45] arXivLabsのフレームワークに関する共通の免責事項と説明が記載されている。 / 対象論文の具体的な数式証明やLean 4の実装詳細は本文に含まれていない。 / オープン性とプライバシーに関するarXivのポリシーが言及されている。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI支援によるパーソナライズされたヨガ：全体的な個人および公衆衛生改善のための課題と機会</title>
-      <link>https://arxiv.org/abs/2612.41541</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41541</guid>
-      <description>[Score: 45] arXivLabsにおけるプロジェクト共有フレームワークの紹介が記載されている。 / AIを活用したヨガ指導や健康管理に関する具体的な論文の本文データは含まれていない。 / プライバシーやコミュニティの価値観に関するarXivの基本方針が示されている。 (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>非アルコール性脂肪性肝疾患のシステマティック・リサーチスクリーニングに向けた大規模言語モデルによるマルチレベルアンサンブル学習: バギングとメタ学習のフレームワーク</title>
-      <link>https://arxiv.org/abs/2612.41563</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41563</guid>
-      <description>[Score: 45] 非アルコール性脂肪性肝疾患の文献スクリーニングを対象とした研究に関する論文情報が含まれています。 / arXivLabsの枠組みや運営方針、パートナーシップについての説明が記載されています。 / コミュニティへの価値提供やプライバシー保護を重視したオープンな開発姿勢が示されています。 [実務示唆: arXivLabsの仕組みやオープンな開発パートナーシップに関する基本方針を確認できる。] (Source: arXiv cs.AI)</description>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+      <title>The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents</title>
+      <link>https://arxiv.org/abs/2612.45506</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45506</guid>
+      <description>[Score: 58] エンタープライズ向けエージェントにおけるLLMジャッジの評価方法を見直す研究論文である。 / ラベルが真実とは限らないという前提のもとで、LLMベースの評価のあり方を再考している。 / arXivLabs上で公開されているプレプリント情報に基づいている。 (Source: arXiv cs.AI)</description>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

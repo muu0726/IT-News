@@ -1,11 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T06:45:22.059242+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2026-12-30T14:45:24.404548+09:00",
+  "total_count": 61,
+  "success_count": 61,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
+    {
+      "title": "2026年におけるAIハーネスの知見まとめ",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "source": "Zenn",
+      "published": "2026-12-29T12:00:05+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "AIにプロンプトや規約を読ませるだけではルールを破ることがあるため、確実に守らせるにはhooksの活用が有効である。\n警告を隠すコメントを防ぐ仕組みや、ミューテーションテスト、モデル検査を用いたコードの検証手法が紹介されている。\n夜間の自動実行やCIとの組み合わせによって、AI開発の品質を維持するワークフローが構築されている。",
+      "actionable_takeaway": "AIにルールを徹底させるにはプロンプト指示頼みではなくhooksによる強制や自動テストを活用する。",
+      "tags": [
+        "AI",
+        "テスト",
+        "開発手法"
+      ],
+      "category": "AI・機械学習",
+      "score": 98,
+      "score_reason": "AI開発における実用的なガードレールや検証の知見が具体的にまとめられているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T06:45:22.059242+09:00",
+      "first_seen": "2026-12-30T06:45:22.059242+09:00",
+      "is_hot": true,
+      "hatena_count": 148
+    },
     {
       "title": "ConfusedTCP: Linuxリモートカーネルメモリ破損（デフォルト設定）",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
@@ -130,9 +154,33 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 23,
+      "hatena_count": 68,
       "topic_group": 1,
       "topic_size": 3
+    },
+    {
+      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "source": "Zenn",
+      "published": "2026-12-29T05:06:29+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "AI前提の開発における大量のアウトプットや短い納期による疲弊感を解消するため、様々な工夫を行った体験談。\nClaudeのMaxプランへの課金による制限回避や、コードレビューツールCritの活用を紹介している。\nまた、AIとの長期的セッションを避け、タスクごとに短く使い捨てるスタイルへ変更したことで効率が向上した。",
+      "actionable_takeaway": "AI開発のセッションは長期的維持を避け、タスクごとに短く区切って使い捨てることで効率が向上する。",
+      "tags": [
+        "AI",
+        "Claude",
+        "開発手法"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "AIを活用した開発フローの工夫や体験談として実用的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T06:45:22.059242+09:00",
+      "first_seen": "2026-12-30T06:45:22.059242+09:00",
+      "is_hot": true,
+      "hatena_count": 170
     },
     {
       "title": "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で",
@@ -156,7 +204,7 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 10,
+      "hatena_count": 164,
       "topic_group": 1,
       "topic_size": 3
     },
@@ -187,12 +235,36 @@
       "is_prev_seen": true
     },
     {
+      "title": "最も安いLLMが、次のターンでも常に最も安いとは限らない",
+      "url": "https://dev.to/sanukhandev/the-cheapest-llm-is-not-always-the-cheapest-next-turn-46dn",
+      "source": "Dev.to",
+      "published": "2026-12-30T05:39:25+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "AIエージェントの運用において、会話の文脈やキャッシュされたコンテキストの経済性を考慮する必要性について解説している。\n単純なルーターがメッセージ単位で安価なモデルを選択すると、過去の文脈を再処理するコストが発生する場合がある。\nVercelによるAuto Routing機能の発表を背景に、エージェントプラットフォームにおけるモデル選択の課題を考察している。",
+      "actionable_takeaway": "LLMルーティングを設計する際は、単一メッセージの難易度だけでなく、蓄積されたコンテキストの再処理コストも考慮する。",
+      "tags": [
+        "LLM",
+        "AIエージェント",
+        "アーキテクチャ"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "LLMを活用したエージェントシステムの実務的なコスト最適化に関する重要な示唆を含んでいるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "26年ぶりのglibcバグでパスワードなしにroot権限を取得できる",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News",
       "published": "2026-12-29T20:01:30+00:00",
-      "hn_score": 245,
-      "hn_comments": 62,
+      "hn_score": 936,
+      "hn_comments": 380,
       "body_fetched": true,
       "reading_min": 9,
       "source_basis": "body",
@@ -211,30 +283,6 @@
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
       "hatena_count": 0
-    },
-    {
-      "title": "2026年におけるAIハーネスの知見まとめ",
-      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "source": "Zenn",
-      "published": "2026-12-29T12:00:05+00:00",
-      "body_fetched": true,
-      "reading_min": 9,
-      "source_basis": "body",
-      "summary": "AIにプロンプトや規約を読ませるだけではルールを破ることがあるため、確実に守らせるにはhooksの活用が有効である。\n警告を隠すコメントを防ぐ仕組みや、ミューテーションテスト、モデル検査を用いたコードの検証手法が紹介されている。\n夜間の自動実行やCIとの組み合わせによって、AI開発の品質を維持するワークフローが構築されている。",
-      "actionable_takeaway": "AIにルールを徹底させるにはプロンプト指示頼みではなくhooksによる強制や自動テストを活用する。",
-      "tags": [
-        "AI",
-        "テスト",
-        "開発手法"
-      ],
-      "category": "AI・機械学習",
-      "score": 78,
-      "score_reason": "AI開発における実用的なガードレールや検証の知見が具体的にまとめられているため。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-30T06:45:22.059242+09:00",
-      "first_seen": "2026-12-30T06:45:22.059242+09:00",
-      "is_hot": false,
-      "hatena_count": 1
     },
     {
       "title": "GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築",
@@ -340,6 +388,54 @@
       "hatena_count": 0
     },
     {
+      "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T04:01:48+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "動画生成AIの急速な進化により、アニメの未放送部分や続きをファンがAIで先回りして制作・公開する動きが出てきている。\n著作権侵害や無許諾利用を巡り、国内外のプラットフォームや権利者団体との間で対応や協議が続いている。\nクリエイターの間からは、AI生成コンテンツによる作品表現への影響を懸念する声が上がっている。",
+      "actionable_takeaway": "生成AIによる既存IPや動画の模倣問題に対しては、国内外の著作権動向やプラットフォームの規約変更に注意を払う。",
+      "tags": [
+        "AI",
+        "アニメ",
+        "著作権"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "生成AIの進化と著作権・エンタメ業界への影響を捉えたタイムリーなトピックであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 44
+    },
+    {
+      "title": "ライブWebカメラ向けHLS vs JPEGスナップショット：帯域幅、遅延、そして何を配信すべきか",
+      "url": "https://dev.to/worldeye_app/hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve-1ik",
+      "source": "Dev.to",
+      "published": "2026-12-30T05:39:03+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "ウェブ上のライブWebカメラでHLSストリーミングとJPEGスナップショットのどちらを採用すべきか、コストと遅延の観点から比較している。\nHLSは滑らかな動画を提供する一方で帯域コストが数倍高く、スナップショットは安価で即座に読み込めるというトレードオフがある。\n実際のWebカメラサービスでの運用経験を基に、ハイブリッドなアプローチの重要性を解説している。",
+      "actionable_takeaway": "大規模なビジュアルデータを配信する際は、ユーザーの要求仕様と帯域コストのバランスを考慮して技術選定を行う。",
+      "tags": [
+        "Web",
+        "ストリーミング",
+        "インフラ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 74,
+      "score_reason": "実務的なアーキテクチャ選定におけるコストとパフォーマンスのトレードオフを具体的に解説しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
       "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
       "source": "Publickey",
@@ -435,7 +531,57 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 150
+      "hatena_count": 168
+    },
+    {
+      "title": "ソフトウェアイノベーションの次の波は抽象化レイヤーの削除にある",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Hacker News",
+      "published": "2026-12-29T15:33:56+00:00",
+      "hn_score": 190,
+      "hn_comments": 95,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "プログラミングの歴史において抽象化レイヤーを重ねることで複雑性に対処してきましたが、今後は過剰なレイヤーが増加しています。\nAIエージェントの台頭により、今後はレイヤーを「削除する」ことが次のソフトウェア革新を生み出すと主張しています。\n複雑化したシステムの構造を見直すパラダイムシフトが予想されます。",
+      "actionable_takeaway": "AIエージェントの活用を見据え、システム内の過剰な抽象化や不要なレイヤーの削減を検討する。",
+      "tags": [
+        "AI",
+        "ソフトウェアアーキテクチャ",
+        "抽象化"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AI時代の開発パラダイムの変化を突いた示唆に富むオピニオン記事であり、エンジニアの設計思想に影響を与えるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "既存システムへのAI組み込み：タイムアウト、フォールバック、およびスイッチオフ機能",
+      "url": "https://dev.to/tirumala_rao_42902c822616/adding-ai-to-a-system-you-already-run-timeouts-fallbacks-and-a-switch-off-471l",
+      "source": "Dev.to",
+      "published": "2026-12-30T05:38:15+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "既存の稼働中システムへ新たにAI機能を導入する際の設計上の課題について解説している。\nモデルの遅延や障害、不正な応答に対応するため、タイムアウトやフォールバック、機能のオフスイッチが不可欠である。\nサポートチケットAPIのデモを例に、既存システムの契約や可用性を保つためのリリース要件の重要性を示している。",
+      "actionable_takeaway": "既存システムにAIを組み込む際は、モデルの障害に備えたフォールバックと完全なオフスイッチ機能を必ず実装しましょう。",
+      "tags": [
+        "AI",
+        "アーキテクチャ",
+        "API設計"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "既存システムへのAI統合における現実的なリスク管理と設計プラクティスを扱った実用的な記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "Qubot：リクエスト間で学習するデータ分析エージェント",
@@ -509,7 +655,7 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 88
+      "hatena_count": 159
     },
     {
       "title": "ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について",
@@ -566,8 +712,8 @@
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
       "published": "2026-12-29T14:16:35+00:00",
-      "hn_score": 1345,
-      "hn_comments": 711,
+      "hn_score": 1615,
+      "hn_comments": 809,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -585,7 +731,7 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 20,
+      "hatena_count": 35,
       "topic_group": 1,
       "topic_size": 3
     },
@@ -594,8 +740,8 @@
       "url": "https://380kv.eu/",
       "source": "Hacker News",
       "published": "2026-12-29T16:56:17+00:00",
-      "hn_score": 441,
-      "hn_comments": 188,
+      "hn_score": 643,
+      "hn_comments": 270,
       "body_fetched": true,
       "source_basis": "body",
       "summary": "ヨーロッパ各国の電力供給と消費をリアルタイムで表示するマップです。\n発電所から消費地への電力フローを可視化します。\nサイトは国別に分かれ、現在の電力状況を確認できます。",
@@ -645,8 +791,8 @@
       "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News",
       "published": "2026-12-29T20:50:58+00:00",
-      "hn_score": 21,
-      "hn_comments": 11,
+      "hn_score": 439,
+      "hn_comments": 330,
       "body_fetched": true,
       "reading_min": 2,
       "source_basis": "body",
@@ -687,7 +833,7 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 7
+      "hatena_count": 28
     },
     {
       "title": "自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴",
@@ -738,6 +884,30 @@
       "hatena_count": 0
     },
     {
+      "title": "振る舞いを保証するテストツール（Spock、Cucumber、Concordion）の比較",
+      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+      "source": "Zenn",
+      "published": "2026-12-30T00:53:30+00:00",
+      "body_fetched": true,
+      "reading_min": 11,
+      "source_basis": "body",
+      "summary": "JavaのテストツールとしてSpock、Cucumber、Concordionの特徴や仕様を比較しています。\nSpockはGiven-When-Then構文による高い可読性やwhere句による表形式のデータ駆動テストが強みです。\n一方で、Groovyで記述するためJavaとは異なる構文を覚える必要がある点がデメリットとなります。",
+      "actionable_takeaway": "Javaプロジェクトでテストの可読性を高めるためにSpockなどのBDDツール導入を検討する。",
+      "tags": [
+        "Java",
+        "テスト",
+        "Spock"
+      ],
+      "category": "プログラミング言語",
+      "score": 68,
+      "score_reason": "Java向けテストツールの実践的な比較検証であり、テスト設計の参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
       "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
       "url": "https://www.publickey1.jp/blog/26/ai3040.html",
       "source": "Publickey",
@@ -762,30 +932,6 @@
       "is_prev_seen": true
     },
     {
-      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
-      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "source": "Zenn",
-      "published": "2026-12-29T05:06:29+00:00",
-      "body_fetched": true,
-      "reading_min": 5,
-      "source_basis": "body",
-      "summary": "AI前提の開発における大量のアウトプットや短い納期による疲弊感を解消するため、様々な工夫を行った体験談。\nClaudeのMaxプランへの課金による制限回避や、コードレビューツールCritの活用を紹介している。\nまた、AIとの長期的セッションを避け、タスクごとに短く使い捨てるスタイルへ変更したことで効率が向上した。",
-      "actionable_takeaway": "AI開発のセッションは長期的維持を避け、タスクごとに短く区切って使い捨てることで効率が向上する。",
-      "tags": [
-        "AI",
-        "Claude",
-        "開発手法"
-      ],
-      "category": "AI・機械学習",
-      "score": 65,
-      "score_reason": "AIを活用した開発フローの工夫や体験談として実用的であるため。",
-      "analysis_status": "ok",
-      "new_at": "2026-12-30T06:45:22.059242+09:00",
-      "first_seen": "2026-12-30T06:45:22.059242+09:00",
-      "is_hot": false,
-      "hatena_count": 2
-    },
-    {
       "title": "モデルアクセスぺイロードのレビュー：エディタが区別できないもの",
       "url": "https://dev.to/zolamwangi199/model-access-payload-review-what-the-editor-cannot-distinguish-2b18",
       "source": "Dev.to",
@@ -806,6 +952,56 @@
       "analysis_status": "ok",
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "KrebsOnSecurityが創立17周年を迎える",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "published": "2026-12-29T23:33:38+00:00",
+      "hn_score": 215,
+      "hn_comments": 18,
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "セキュリティブログ「KrebsOnSecurity」が創立17周年を迎えました。\n2025年末から2026年にかけて猛威を振るったKimwolfボットネットや住宅用プロキシの悪用について振り返っています。\n多数のサイバー犯罪の追跡や摘発に貢献した1年となりました。",
+      "actionable_takeaway": "住宅用プロキシサービスを悪用したボットネットの動向や脅威に注意する。",
+      "tags": [
+        "セキュリティ",
+        "ボットネット",
+        "IoT"
+      ],
+      "category": "セキュリティ",
+      "score": 65,
+      "score_reason": "セキュリティブログの周年記念記事であり、過去の脅威トレンドの振り返りが中心のため実務的即効性は高くないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "Djangoチュートリアル #15：完全なDjangoプロジェクトの構築 | 実践的初心者ガイド",
+      "url": "https://dev.to/sp_randhawa/-django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide-4o23",
+      "source": "Dev.to",
+      "published": "2026-12-30T05:39:00+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "Djangoチュートリアルシリーズの最終回として、タスク管理アプリケーションを構築する実践ガイドを提供している。\nプロジェクトの初期化からアプリケーションの作成、モデルの定義、マイグレーションの実行までの手順を解説している。\nUserモデルとのリレーションを含むTaskモデルの具体的なコード例を示している。",
+      "actionable_takeaway": "Djangoで新規プロジェクトを始める際は、公式の手順に従って初期設定とモデル定義、マイグレーションを正しく行う。",
+      "tags": [
+        "Django",
+        "Python",
+        "Web開発"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 65,
+      "score_reason": "一般的なDjangoの入門向けチュートリアルの内容であり、目新しい技術的発見はないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -861,6 +1057,31 @@
       "hatena_count": 1
     },
     {
+      "title": "フランス国民議会のウェブサイトが改ざん被害",
+      "url": "https://www.assemblee-nationale.fr/",
+      "source": "Hacker News",
+      "published": "2026-12-30T04:01:11+00:00",
+      "hn_score": 40,
+      "hn_comments": 11,
+      "body_fetched": true,
+      "source_basis": "body",
+      "summary": "フランス国民議会の公式ウェブサイトが「0xRuby」を名乗る人物によって改ざんされました。\n該当ユーザーのオンionリンクやクリアウェブのフォーラム情報が残されました。\nサイトのセキュリティと脆弱性対策の重要性を示しています。",
+      "actionable_takeaway": "公開ウェブサイトの脆弱性管理やアクセス権限の監査を徹底する。",
+      "tags": [
+        "セキュリティ",
+        "Web",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 62,
+      "score_reason": "著名な組織のWebサイト改ざん事件の速報でありインシデント事例として参考になるが、詳細な技術的解説が不足しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 4
+    },
+    {
       "title": "2026年にPublickeyでよく読まれた記事はどれ？年間人気記事トップ10発表",
       "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
       "source": "Publickey",
@@ -886,6 +1107,53 @@
       "is_prev_seen": true
     },
     {
+      "title": "20%OFFの後に10%OFFが30%ではなく28%になる理由",
+      "url": "https://dev.to/adawati_43/why-20-off-then-10-off-is-28-not-30-33li",
+      "source": "Dev.to",
+      "published": "2026-12-30T05:39:23+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "連続した割引率の計算方法や、プログラミングや日常で見落としがちなパーセンテージの罠について解説している。\n割引は乗数であり、2回目の割引は元の価格ではなく値引き後の価格に対して適用される仕組みを説明している。\n数量に応じた割引やBOGO（買ったら1つ無料）の比較など、実際の計算式を示している。",
+      "actionable_takeaway": "連続する割引や変動を計算する際は、単純な足し算ではなく乗数を用いた計算式をコードに正しく実装する。",
+      "tags": [
+        "数学",
+        "プログラミング",
+        "アルゴリズム"
+      ],
+      "category": "プログラミング言語",
+      "score": 60,
+      "score_reason": "基本的な数学的トピックの解説であり、実務的な基礎知識の範囲にとどまるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "本番環境のマルチエージェントルーティングシステムにおける精度、レイテンシ、コストの検証を行っている。\nLLMがルーティングできるエージェントの数と性能の関係について調査した研究論文である。\narXivLabsを通じて公開されたプレプリントとして提供されている。",
+      "tags": [
+        "AI",
+        "LLM",
+        "マルチエージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 60,
+      "score_reason": "本文の詳細内容が含まれておらずタイトルと定型文のみであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "みんなの買ってよかったもの 2026",
       "url": "https://minnano-best-buy-2026.yusuke.run/",
       "source": "はてなブックマーク",
@@ -907,7 +1175,149 @@
       "new_at": "2026-12-30T06:45:22.059242+09:00",
       "first_seen": "2026-12-30T06:45:22.059242+09:00",
       "is_hot": false,
-      "hatena_count": 75
+      "hatena_count": 135
+    },
+    {
+      "title": "QRコード開発者の原昌宏氏、父親と遊んだ囲碁から着想を得た原点",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "published": "2026-12-29T17:06:32+00:00",
+      "hn_score": 251,
+      "hn_comments": 30,
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "世界中で利用されているQRコードを開発した原昌宏氏の生い立ちと開発の背景が紹介されています。\n父親との囲碁の思い出や「自ら行動しなければ何も始まらない」という教えがエンジニアとしての原点となりました。\nバーコードの限界を突破する2次元コードの開発へとつながりました。",
+      "actionable_takeaway": "技術的な課題に直面した際は、異分野の経験や発想からヒントを得る視点を持つ。",
+      "tags": [
+        "QRコード",
+        "エンジニア",
+        "歴史"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "著名な発明の背景にある個人的なストーリーであり読み物として有益だが、直接的な技術的知見は含まれないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
+      "url": "https://togetter.com/li/2791883",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T01:21:16+00:00",
+      "body_fetched": true,
+      "reading_min": 3,
+      "source_basis": "body",
+      "summary": "印刷業界において「入稿データをAIで作った」という発言の真意確認に関する話題。\nアドビのIllustratorを「AI」と呼ぶ慣習と生成AIの混同が原因となっている。\n電話でのやり取りや保存形式の確認に手間取る現場の実態が語られている。",
+      "actionable_takeaway": "業務上の略称や専門用語の食い違いによるコミュニケーションロスを防ぐため、保存形式やツール名を明確に確認する。",
+      "tags": [
+        "印刷業界",
+        "Adobe Illustrator",
+        "生成AI"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "業界内の特定のコミュニケーションの課題を取り上げた日常的なエピソードのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 65
+    },
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "固定された手法を用いない選好 elicitation に関する研究論文である。\n事前データ適合ネットワークを用いて、多基準手法とそのパラメータを推論するアプローチを提案している。\narXivLabsのフレームワークを介して共有されたプレプリント論文のデータに基づいている。",
+      "tags": [
+        "AI",
+        "機械学習",
+        "論文"
+      ],
+      "category": "AI・機械学習",
+      "score": 58,
+      "score_reason": "本文の大部分がarXivLabsの定型文であり具体的な詳細が不明なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "エンタープライズ向けエージェントにおけるLLMジャッジの評価方法を見直す研究論文である。\nラベルが真実とは限らないという前提のもとで、LLMベースの評価のあり方を再考している。\narXivLabs上で公開されているプレプリント情報に基づいている。",
+      "tags": [
+        "AI",
+        "評価",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 58,
+      "score_reason": "本文の詳細な論文内容が記載されていないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "構造ベースの創薬を目的としたマルチスケールグラフ散乱強化拡散モデルに関する研究論文である。\nScattSBDDという手法を通じて、グラフ構造と拡散モデルを組み合わせたアプローチを提案している。\narXivLabsの枠組みを利用して公開されたプレプリントである。",
+      "tags": [
+        "AI",
+        "創薬",
+        "グラフニューラルネットワーク"
+      ],
+      "category": "AI・機械学習",
+      "score": 58,
+      "score_reason": "提供されたテキストがarXivLabsの定型文のみであり、本文の詳細がないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "建物管理に対してAIを統合した総合的なアプローチを提案する研究論文である。\nAIを活用したビルメンテナンスの効率化や全体的なアプローチについて議論している。\narXivLabsを通じて共有されたプレプリントの情報に基づいている。",
+      "tags": [
+        "AI",
+        "ビルメンテナンス",
+        "IoT"
+      ],
+      "category": "AI・機械学習",
+      "score": 58,
+      "score_reason": "本文の内容が含まれておらず、定型文のみの提供となっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "MonkeyAI モデルエディターの user_ids と memberIds のマッピング確認",
@@ -960,6 +1370,30 @@
       "hatena_count": 0,
       "topic_group": 2,
       "topic_size": 2
+    },
+    {
+      "title": "インターネット激動の30年・300の出来事全リスト（INTERNET Watch創刊30周年）",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2165645.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-29T21:20:30+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "INTERNET Watchの創刊30周年を記念し、1996年から2025年までの30年間の主要トピック300本を総覧する特集記事です。\n各年の技術トレンドやインターネットの歴史的変遷をバックナンバーの記事とともに振り返ることができます。\nインターネットの歩みを網羅的に確認できる貴重なアーカイブ資料となっています。",
+      "actionable_takeaway": "過去のインターネット技術の変遷を振り返り、技術トレンドの長期的な流れを把握する。",
+      "tags": [
+        "インターネット",
+        "歴史",
+        "トレンド"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "インターネットの歴史的アーカイブの総集編であり資料的価値は高いが、日々の開発実務に直接役立つものではないため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-30T14:45:24.404548+09:00",
+      "first_seen": "2026-12-30T14:45:24.404548+09:00",
+      "is_hot": false,
+      "hatena_count": 190
     },
     {
       "title": "ReBound：効率的なMambaプレフィルに向けた読み出し対応境界プルーニング",
@@ -1079,19 +1513,19 @@
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-30T06:45:22.059242+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-30T14:45:24.404548+09:00",
     "summary_lines": [
-      "Linuxのデフォルト設定におけるリモートカーネルメモリ破損や26年ぶりのglibcバグなど重大なセキュリティ脅威が複数発覚しました。",
-      "GoogleのGeminiテスト環境がサイバー攻撃を受け、コードの複製が取得されるという重大なインシデントが発生しています。",
-      "超軽量なMarlin-4Bモデルの高効率推論やAIハーネスの最新知見など、機械学習分野における実用的な技術共有が進んでいます。"
+      "AI開発の効率化と運用コストに関する新たな知見が共有される一方、GoogleのGeminiコード流出や26年ぶりとなるglibcの深刻な脆弱性が発覚するなど、セキュリティインデシデントが相次ぎました。",
+      "LinuxカーネルのConfusedTCP脆弱性や大規模言語モデルを巡るコスト最適化の議論など、インフラからアプリケーション層まで幅広い実務的課題が浮き彫りになりました。",
+      "純粋なJavaScriptによる地理空間データの検証手法や、AI生成コンテンツが著作権やアニメ業界に与える影響など、技術と社会の境界領域における議論も活発化しています。"
     ],
     "focus_tags": [
+      "AI",
       "セキュリティ",
       "Linux",
       "Gemini",
-      "AI",
-      "CVE"
+      "開発手法"
     ]
   }
 }

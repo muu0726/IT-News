@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:46:19 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -35,6 +35,13 @@
       <pubDate>Tue, 29 Dec 2026 21:38:50 +0000</pubDate>
     </item>
     <item>
+      <title>ライブWebカメラ向けHLS vs JPEGスナップショット：帯域幅、遅延、そして何を配信すべきか</title>
+      <link>https://dev.to/worldeye_app/hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve-1ik</link>
+      <guid isPermaLink="false">https://dev.to/worldeye_app/hls-vs-jpeg-snapshots-for-live-webcams-bandwidth-latency-and-what-to-serve-1ik</guid>
+      <description>[Score: 74] ウェブ上のライブWebカメラでHLSストリーミングとJPEGスナップショットのどちらを採用すべきか、コストと遅延の観点から比較している。 / HLSは滑らかな動画を提供する一方で帯域コストが数倍高く、スナップショットは安価で即座に読み込めるというトレードオフがある。 / 実際のWebカメラサービスでの運用経験を基に、ハイブリッドなアプローチの重要性を解説している。 [実務示唆: 大規模なビジュアルデータを配信する際は、ユーザーの要求仕様と帯域コストのバランスを考慮して技術選定を行う。] (Source: Dev.to)</description>
+      <pubDate>Wed, 30 Dec 2026 05:39:03 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
@@ -49,11 +56,25 @@
       <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
     </item>
     <item>
+      <title>既存システムへのAI組み込み：タイムアウト、フォールバック、およびスイッチオフ機能</title>
+      <link>https://dev.to/tirumala_rao_42902c822616/adding-ai-to-a-system-you-already-run-timeouts-fallbacks-and-a-switch-off-471l</link>
+      <guid isPermaLink="false">https://dev.to/tirumala_rao_42902c822616/adding-ai-to-a-system-you-already-run-timeouts-fallbacks-and-a-switch-off-471l</guid>
+      <description>[Score: 72] 既存の稼働中システムへ新たにAI機能を導入する際の設計上の課題について解説している。 / モデルの遅延や障害、不正な応答に対応するため、タイムアウトやフォールバック、機能のオフスイッチが不可欠である。 / サポートチケットAPIのデモを例に、既存システムの契約や可用性を保つためのリリース要件の重要性を示している。 [実務示唆: 既存システムにAIを組み込む際は、モデルの障害に備えたフォールバックと完全なオフスイッチ機能を必ず実装しましょう。] (Source: Dev.to)</description>
+      <pubDate>Wed, 30 Dec 2026 05:38:15 +0000</pubDate>
+    </item>
+    <item>
       <title>自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴</title>
       <link>https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 68] 無料枠のあるCloudflareを活用して小さなSNSアプリをデプロイし、各サービスの役割やAWSとの違いを解説している。 / Workers、D1、R2などのCloudflare上のサービスを使ってアプリケーションを構築する手順を紹介している。 / 手元のローカル環境と公開側のデータが別物である点や、デプロイ時の注意点について触れている。 [実務示唆: CloudflareでD1などのデータベースを利用する際は、ローカルとリモートの環境差異やスキーマ反映に注意する。] (Source: Qiita)</description>
       <pubDate>Tue, 29 Dec 2026 01:30:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Djangoチュートリアル #15：完全なDjangoプロジェクトの構築 | 実践的初心者ガイド</title>
+      <link>https://dev.to/sp_randhawa/-django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide-4o23</link>
+      <guid isPermaLink="false">https://dev.to/sp_randhawa/-django-tutorial-15-build-a-complete-django-project-a-practical-beginners-guide-4o23</guid>
+      <description>[Score: 65] Djangoチュートリアルシリーズの最終回として、タスク管理アプリケーションを構築する実践ガイドを提供している。 / プロジェクトの初期化からアプリケーションの作成、モデルの定義、マイグレーションの実行までの手順を解説している。 / Userモデルとのリレーションを含むTaskモデルの具体的なコード例を示している。 [実務示唆: Djangoで新規プロジェクトを始める際は、公式の手順に従って初期設定とモデル定義、マイグレーションを正しく行う。] (Source: Dev.to)</description>
+      <pubDate>Wed, 30 Dec 2026 05:39:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
