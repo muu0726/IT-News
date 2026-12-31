@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T06:45:25.518650+09:00",
-  "total_count": 42,
-  "success_count": 42,
+  "generated_at": "2026-12-31T14:45:28.132546+09:00",
+  "total_count": 68,
+  "success_count": 68,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -82,6 +82,32 @@
       "is_prev_seen": true
     },
     {
+      "title": "NIST：暗号アルゴリズムの移行",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "published": "2026-12-30T22:47:32+00:00",
+      "hn_score": 462,
+      "hn_comments": 302,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "NISTは特定の用途における暗号アルゴリズムや鍵サイズ等の承認状況と移行期限を公開しています。\n量子コンピュータの発展や新たな暗号解析の進展に伴い、耐量子暗号（PQC）への移行が急務となっています。\nRSAや楕円曲線暗号などの脆弱な公開鍵アルゴリズムからML-KEM等への移行が加速されています。",
+      "actionable_takeaway": "組織内の暗号資産を棚卸しし、NISTのガイドラインに従って早期に耐量子暗号（PQC）への移行計画を策定する。",
+      "tags": [
+        "暗号技術",
+        "NIST",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "業界全体のセキュリティ基盤に関わるNISTの重要な暗号移行方針であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 2
+    },
+    {
       "title": "Git 2.98のハイライト",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "source": "GitHub Blog",
@@ -129,7 +155,7 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 21
+      "hatena_count": 119
     },
     {
       "title": "なぜ「バイブコーディング」は本番環境で失敗するのか（私たちが解決のために作ったCLI）",
@@ -227,7 +253,7 @@
       "new_at": "2026-12-29T08:30:05.539647+09:00",
       "first_seen": "2026-12-29T08:30:05.539647+09:00",
       "is_hot": false,
-      "hatena_count": 1,
+      "hatena_count": 2,
       "is_prev_seen": true
     },
     {
@@ -276,7 +302,7 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
@@ -300,7 +326,33 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 22
+      "hatena_count": 58
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "source": "Hacker News",
+      "published": "2026-12-31T01:19:32+00:00",
+      "hn_score": 110,
+      "hn_comments": 38,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "SSHキーを用いて即座にアクセス可能な小さなLinux環境を提供するサービスです。\nCloudflare Durable Object上でWebAssemblyにコンパイルされたLinuxが動作します。\n外部APIキー不要でAIコーディングエージェントをゲスト環境内で実行することができます。",
+      "actionable_takeaway": "SSHキー認証とWebAssemblyを活用した軽量なLinux環境およびAIエージェントの実験に活用できる。",
+      "tags": [
+        "Linux",
+        "WebAssembly",
+        "Cloudflare"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "エッジコンピュートとAIエージェントを組み合わせた興味深い実用的な実験サービスのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 2
     },
     {
       "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
@@ -350,7 +402,9 @@
       "first_seen": "2026-12-23T06:45:23.459132+09:00",
       "is_hot": false,
       "hatena_count": 5,
-      "is_prev_seen": true
+      "is_prev_seen": true,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
@@ -401,7 +455,79 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 88
+      "hatena_count": 134
+    },
+    {
+      "title": "WAFのブロックがCORSエラーに見える問題の直し方を、API Gateway・ALB・CloudFrontで比較する",
+      "url": "https://zenn.dev/myatti/articles/c41d7e90ab52f3",
+      "source": "Zenn",
+      "published": "2026-12-31T02:57:35+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "フロントエンドとバックエンドのドメインが分かれている環境において、AWS WAFがリクエストをブロックして403を返すとCORSヘッダーが付かないため、ブラウザでCORSエラーとして検知される問題が発生します。\nAPI Gateway、ALB、CloudFrontの各サービスでWAFの403応答に対してCORSヘッダーを付与する設定方法を比較・検証しました。\nALBやCloudFrontではブロック応答かどうかにかかわらずCORSヘッダーを毎回付与することで、アプリ側の修正なしに対処可能です。",
+      "actionable_takeaway": "WAF導入時はブロック時の403応答にもCORSヘッダーが付くよう各AWSサービスで設定を行いましょう。",
+      "tags": [
+        "AWS WAF",
+        "CORS",
+        "CloudFront"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "クラウド環境での実務的なトラブルシューティングとして非常に有益なため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+      "url": "https://note.com/suthio/n/n19184f0b19e5",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T03:32:35+00:00",
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "2026年の1年間におけるAIモデルの進化とソフトウェア開発への影響について振り返っています。\nTerminal-Benchなどのベンチマーク結果を用いて、AIのタスク成功率が半年余りで大幅に向上したことを示しています。\nUberなどの実例を挙げながらコーディングエージェントの活用が日常化している現状を解説しています。",
+      "actionable_takeaway": "最新のコーディングエージェントのベンチマークや進化速度を把握し、開発プロセスへの導入を最適化する。",
+      "tags": [
+        "AI",
+        "ソフトウェア開発",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AIコーディングモデルのベンチマークや実例を交えた客観的な現在地の分析が行われているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 30
+    },
+    {
+      "title": "AWS Glue Table Definitions: Stop Relying on Crawlers for Production",
+      "url": "https://dev.to/aniketsoni/aws-glue-table-definitions-stop-relying-on-crawlers-for-production-32pa",
+      "source": "Dev.to",
+      "published": "2026-12-31T05:42:43+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "本番環境のデータレイクにおいてAWS Glue Crawlerに依存することのリスクと課題を指摘しています。\n自動スキーマ推論による予期せぬ型変更が下流のダッシュボードやクエリを破壊する原因を説明しています。\nAWS CDKを用いて明示的なGlueテーブル定義を行い、データコントラクトをコードで管理する方法を提案しています。",
+      "actionable_takeaway": "本番のデータパイプラインではGlue Crawlerの自動推論を避け、AWS CDK等で明示的なテーブル定義を行う。",
+      "tags": [
+        "AWS",
+        "AWS Glue",
+        "データエンジニアリング"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "データ基盤運用におけるアンチパターンの指摘と堅牢な構成への移行方法が実用的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について",
@@ -479,12 +605,38 @@
       "hatena_count": 0
     },
     {
+      "title": "How to Safely Execute Point-in-Time Recovery for RDS and Aurora",
+      "url": "https://dev.to/aniketsoni/how-to-safely-execute-point-in-time-recovery-for-rds-and-aurora-1en1",
+      "source": "Dev.to",
+      "published": "2026-12-31T05:42:54+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "誤ったデプロイによるデータ破壊に対して、ポイントインタイムリカバリ（PITR）を実行する手順を解説しています。\nストレージボリュームスナップショットとトランザクションログを組み合わせて特定の秒数に復元するメカニズムを説明しています。\nAWS CLIを使用した復旧手順を通じてデータベースの整合性を確保する方法を提示しています。",
+      "actionable_takeaway": "障害発生時はAWS CLIを用いてRDSやAuroraを適切なトランザクションログ時点へ素早くリストアする。",
+      "tags": [
+        "AWS",
+        "Amazon RDS",
+        "データベース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "実務で役立つAWSのデータベース復旧手法についての明確な解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
       "title": "LadybirdがWindows版をリリース",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
       "published": "2026-12-30T16:50:14+00:00",
-      "hn_score": 705,
-      "hn_comments": 341,
+      "hn_score": 1040,
+      "hn_comments": 487,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -509,8 +661,8 @@
       "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
       "published": "2026-12-30T16:38:29+00:00",
-      "hn_score": 495,
-      "hn_comments": 98,
+      "hn_score": 892,
+      "hn_comments": 191,
       "body_fetched": true,
       "reading_min": 18,
       "source_basis": "body",
@@ -528,7 +680,7 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 3
     },
     {
       "title": "RSSは最高のソーシャルメディアネットワーク／プラットフォーム／プロトコルです",
@@ -554,7 +706,7 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "Ask HN: コーディングテストでフルディスクアクセスを要求されるのは普通ですか？",
@@ -602,6 +754,78 @@
       "analysis_status": "ok",
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "AIに研究を任せるということ― 研究エージェントの権限設計・手順統制・適合性検証 ―①",
+      "url": "https://zenn.dev/schutzz/articles/1a3f9c4fd7fb22",
+      "source": "Zenn",
+      "published": "2026-12-31T02:21:41+00:00",
+      "body_fetched": true,
+      "reading_min": 18,
+      "source_basis": "body",
+      "summary": "AIに研究作業を任せる際の手順書（Skill）の設計や、エージェントの権限設計・手順統制について考察しています。\nAIにGitのcommit前に許可を求めるよう指示したものの、文書の状態管理の整合性が崩れておりテストが不合格になった事例を挙げています。\n自動化された作業においてAIが指示通りの状態管理や手順を厳密に守ることの難しさを解説しています。",
+      "actionable_takeaway": "AIエージェントに自律的な作業を任せる際は、手順だけでなく状態の整合性まで検証する仕組みを作りましょう。",
+      "tags": [
+        "AIエージェント",
+        "セキュリティ",
+        "自動化"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "AIエージェントの運用における実務的な課題と検証の重要性を扱っているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "開発環境現状確認 2026/12",
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+      "source": "はてなブックマーク",
+      "published": "2026-12-31T01:29:21+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "2026年12月時点における筆者の開発環境の変遷と現在の構成をまとめています。\nエディタをZedからNeovimへ移行し、ターミナルやブラウザ、ドキュメント管理ツールなどの採用ツールを紹介しています。\nNix Flakesやdevenvを活用した宣言的な開発環境の構築方法について触れられています。",
+      "actionable_takeaway": "Nix Flakesやdevenvを活用して環境構築を宣言的に管理し、再現性の高い開発環境を維持する。",
+      "tags": [
+        "開発環境",
+        "Neovim",
+        "Nix"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "最新のツール選定や環境構築手法が具体的にまとまっており、実務的な参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 34
+    },
+    {
+      "title": "シングルファイルオフラインツールの保存データにバージョン管理を導入する方法",
+      "url": "https://dev.to/kannoindietools/versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports-2a76",
+      "source": "Dev.to",
+      "published": "2026-12-31T05:42:35+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "サーバーレスのオフラインツールにおいて古いバックアップデータのインポートを可能にする仕組みを解説しています。\nスキーマバージョン番号を付与し、古いバージョンから順にデータを移行するマイグレーションパターンを採用しています。\nNからN+1へと段階的に変換する設計により、複雑なバージョン間の変換ミスを防ぐことができます。",
+      "actionable_takeaway": "バックアップデータにはスキーマバージョンを付与し、段階的なマイグレーション関数を用意することで長期的な互換性を維持できます。",
+      "tags": [
+        "JavaScript",
+        "JSON",
+        "Architecture"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "オフラインツールのデータ互換性を保つための実践的な設計パターンが簡潔にまとまっているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -727,6 +951,102 @@
       "hatena_count": 1
     },
     {
+      "title": "Chromiumの中のプロセス分離",
+      "url": "https://zenn.dev/a_kawashiro/articles/b68d53f200ab35",
+      "source": "Zenn",
+      "published": "2026-12-31T02:39:30+00:00",
+      "body_fetched": true,
+      "reading_min": 13,
+      "source_basis": "body",
+      "summary": "Google ChromeやChromiumなどのウェブブラウザは、複数のプロセスを連携させて動作するマルチプロセスアーキテクチャを採用しています。\nYouTubeへのアクセスを例に、ProcInShツールを使用してLinux上でプロセスの親子関係やプロセス間通信の様子を可視化・観察しています。\nタブを開いた時点でのプロセス数や、レンダラープロセス、ネットワークサービスの役割と動作を具体的なPIDや起動引数とともに解説しています。",
+      "actionable_takeaway": "ProcInSh等のツールを用いてブラウザのプロセス分離構造やプロセス間通信を可視化してみましょう。",
+      "tags": [
+        "Chromium",
+        "ブラウザ",
+        "プロセス"
+      ],
+      "category": "その他",
+      "score": 65,
+      "score_reason": "ブラウザの内部構造に関する興味深い技術解説記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "プログラマ廃業へのカウントダウン",
+      "url": "https://anond.hatelabo.jp/20261230233652",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T15:04:17+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "年末の長期休暇にAIエージェントの現状を調査した体験からコーディングや設計におけるAIの優位性を指摘しています。\n2027年には運用業務や開発プロセス全般の把握が重要となり、多くのエンジニアが価値を失うと予測しています。\n産業への貢献を前提とするプログラマの存在意義が問われる中で今後の生き残りについて言及しています。",
+      "actionable_takeaway": "AIによる自動化の進展を見据え、単なるコード記述から上流工程や開発プロセス全体を俯瞰するスキルへシフトする。",
+      "tags": [
+        "AIエージェント",
+        "プログラマ",
+        "キャリア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "AIがソフトウェア開発に与える影響について個人の強い懸念と考察が述べられており、標準的な考察記事として妥当。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 103
+    },
+    {
+      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T22:26:22+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "メール要約や移動検知など日常のあらゆる場面にAIエージェントを常駐させる筆者の活用法を紹介しています。\n自作スマホアプリや電子ペーパー端末などと連携し、音声やテキストでエージェントと対話する環境を構築しています。\n個人開発のアプリ改修や検証においてもエージェント経由の指示がスムーズであると語られています。",
+      "actionable_takeaway": "移動検知やメール要約などのライフログとAIエージェントを常駐連携させることで日常の効率化を図る。",
+      "tags": [
+        "AIエージェント",
+        "個人開発",
+        "ライフハック"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "個人のユニークなAIエージェント常駐環境の構築事例として有益な技術的体験談。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 83
+    },
+    {
+      "title": "人生シミュレーター「RerollMyLife」のタレントシステムの構築方法",
+      "url": "https://dev.to/jay_rerollmylife/how-i-built-the-talent-system-behind-rerollmylifes-life-simulator-talents-11cl",
+      "source": "Dev.to",
+      "published": "2026-12-31T05:40:56+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "ブラウザで動作するテキストベースの人生シミュレーターにおけるタレント（才能）レイヤーの設計について解説しています。\nタレントは不変のデータレコードとして定義され、シミュレーション開始前にステータスへの影響やイベントの重み付けを行います。\n翻訳の効率化のためロケールマップを内包し、条件評価には柔軟な文字列ベースの小さなマッチャーを使用しています。",
+      "actionable_takeaway": "ゲーム内の特性やモディファイアは、スキルツリーではなく宣言的なデータ構造として定義することでシリアライズや拡張が容易になります。",
+      "tags": [
+        "GameDev",
+        "JavaScript",
+        "Architecture"
+      ],
+      "category": "その他",
+      "score": 65,
+      "score_reason": "ゲーム開発におけるデータ駆動型の設計アプローチとして有益な知見が含まれているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "USB-Cの深い沼",
       "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
@@ -773,6 +1093,30 @@
       "analysis_status": "ok",
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "1.0の前に、名前の決まりを書いた ― 頭にtg-を付けただけでは、そろわなかった",
+      "url": "https://zenn.dev/tssdev/articles/tssgrid-naming-rules",
+      "source": "Zenn",
+      "published": "2026-12-31T01:57:20+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "TssGridのバージョン1.0.0リリースに向け、命名規則や関数の形を全面的に整理し直した経緯について語られています。\n0.2.0および0.3.0の段階で、CSSのクラス名やコールバック関数の引数の並びなどを統一するための破壊的変更を行ったことが説明されています。\n外部のCSSとの衝突を防ぐためにプレフィックスをそろえるなど、ライブラリの設計思想が紹介されています。",
+      "actionable_takeaway": "メジャーリリース前にはAPIやクラス名の命名規則を徹底的に統一し、将来的な矛盾を防ぎましょう。",
+      "tags": [
+        "JavaScript",
+        "UI",
+        "設計"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 62,
+      "score_reason": "ライブラリ開発における命名規則の見直しと設計判断の記録として参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -870,6 +1214,80 @@
       "analysis_status": "ok",
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Claudeデータの請求",
+      "url": "https://declauding.org/",
+      "source": "Hacker News",
+      "published": "2026-12-31T04:22:03+00:00",
+      "hn_score": 106,
+      "hn_comments": 3,
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "Claudeのアカウントアドレスからプライバシー窓口へメールを送信することでデータ請求が行えます。\n居住地を明記し、テスト記録の確認と保存を要求することが求められています。\nAnthropicのポリシーに則って手続きを進める必要があります。",
+      "actionable_takeaway": "Anthropicのプライバシーポリシーに従い、必要に応じて自身のClaudeデータの開示や保存を請求できる。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "プライバシー"
+      ],
+      "category": "セキュリティ",
+      "score": 60,
+      "score_reason": "個人データの請求手順に関する限定的なトピックであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "2026年末最新のローカルLLM、イチオシはGemma 4!",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-local-llm-2026-ranking",
+      "source": "Zenn",
+      "published": "2026-12-31T02:29:33+00:00",
+      "body_fetched": false,
+      "source_basis": "excerpt",
+      "summary": "最近のローカルLLM7モデルを公開ベンチマークの点数と推論待ち時間で比較しています。\n2026年末のイチオシとしてGemma 4が挙げられており、Mac(M4 Max)環境での高速な処理速度が特徴です。\nメモリ容量や用途に応じたおすすめモデルについても言及されています。",
+      "actionable_takeaway": "ローカルLLMを選ぶ際はベンチマークだけでなく実環境での推論速度も考慮しましょう。",
+      "tags": [
+        "LLM",
+        "AI",
+        "ベンチマーク"
+      ],
+      "category": "AI・機械学習",
+      "score": 60,
+      "score_reason": "未来の時期を前提とした話題が含まれるが、ローカルLLM選定の視点として参考になるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "私の2026年アーカイブ：開発、ハッカソン、そしてアンバサダーへの道",
+      "url": "https://dev.to/vishal_042006/my-2026-archive-building-hackathons-and-becoming-an-ambassador-2e4n",
+      "source": "Dev.to",
+      "published": "2026-12-31T05:41:08+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "コンピュータサイエンス専攻の学生が2026年に取り組んだプロジェクトやハッカソンの成果を振り返っています。\nダム決壊の洪水リスク予測プロジェクトや、詐欺師と対話するAIハニーポット「Netra」の開発経験が紹介されています。\n実社会の問題解決や、システムにおける信頼性と安全性のガードレールの重要性を学んだことが述べられています。",
+      "actionable_takeaway": "実用的なAIアプリケーション開発では、機能実装の前にセキュリティのガードレールと信頼性の確保を優先すべきです。",
+      "github_repo": "Vishal042006/Netra-Scam-the-Scammers",
+      "tags": [
+        "AI",
+        "Hackathon",
+        "Security"
+      ],
+      "category": "AI・機械学習",
+      "score": 60,
+      "score_reason": "個人の振り返り記事であり限定的なトピックであるが、AIハニーポットの実践例などが含まれるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -1019,6 +1437,55 @@
       "hatena_count": 0
     },
     {
+      "title": "私たちは質の悪いSF映画の中に生きている",
+      "url": "https://galshaya.com/sci-fi",
+      "source": "Hacker News",
+      "published": "2026-12-31T04:10:11+00:00",
+      "hn_score": 41,
+      "hn_comments": 7,
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "映画「エターナル・サンシャイン」では記憶を部分的に消去できる設定が描かれていますが現実世界への影響が描かれていません。\nしかし、現実に登場した強力なAIは科学の難問を解決するなど世界に計り知れない変化をもたらしています。\n日常を離れて一歩外に出ればその圧倒的な変化の存在を改めて実感することになります。",
+      "actionable_takeaway": "AI技術の急速な発展が社会や常識に与える本質的なインパクトについて多角的に考察する。",
+      "tags": [
+        "AI",
+        "社会",
+        "考察"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "技術的な実務情報というよりは、AIの社会的影響に関するエッセイ的トピックのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
+      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-30T23:50:31+00:00",
+      "body_fetched": false,
+      "source_basis": "excerpt",
+      "summary": "Macでシステムを使い続けると動作が重くなる不具合の原因の一つとして、外観モードの「自動」設定が挙げられています。\n見えないウィンドウが長期間蓄積される現象が確認されています。\n画面共有や画面収録など全ウィンドウの一覧を取得するアプリにおいて影響が出る可能性があります。",
+      "actionable_takeaway": "Macの動作が重くなった際は、外観モードの設定やバックグラウンドで蓄積されるウィンドウの状況を確認しましょう。",
+      "tags": [
+        "Mac",
+        "macOS",
+        "トラブルシューティング"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 58,
+      "score_reason": "特定の環境における不具合情報として実用的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 190
+    },
+    {
       "title": "Mac を買い替えたときのメモ 2026",
       "url": "https://onishi.hatenablog.com/entry/2026/12/30/075137",
       "source": "はてなブックマーク",
@@ -1040,23 +1507,193 @@
       "new_at": "2026-12-31T06:45:25.518650+09:00",
       "first_seen": "2026-12-31T06:45:25.518650+09:00",
       "is_hot": false,
-      "hatena_count": 72
+      "hatena_count": 113
+    },
+    {
+      "title": "野菜の栄養価が60年前の半分に低下",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "Hacker News",
+      "published": "2026-12-30T16:38:42+00:00",
+      "hn_score": 291,
+      "hn_comments": 135,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "土壌の質の低下により、小麦やリンゴ、ニンジンなどの栄養価が1960年代に比べて大幅に減少しているという研究結果が出ています。\n現在では同じ量のミネラルを摂取するためには2倍の果物や野菜を食べる必要があると指摘されています。\n食料安全保障の指標をカロリーだけでなく栄養の質にも広げ、土壌の健康や品種改良に取り組む重要性が高まっています。",
+      "actionable_takeaway": "食料の栄養価低下に関する最新の調査結果を把握し、食事の栄養バランスやフードセキュリティの課題を認識する。",
+      "tags": [
+        "健康",
+        "農業",
+        "環境"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "IT技術とは直接関係しない一般的なニュース・研究トピックのため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Anthropicがスパイウェア「Umber Finch」を別の「Glistening Summit」に置き換え",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "published": "2026-12-31T01:14:32+00:00",
+      "hn_score": 321,
+      "hn_comments": 86,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "Anthropic社に関する話題として、あるソフトウェアが別のものに置き換えられたことが言及されています。\n本文や抜粋が提供されていないため、タイトルの内容のみに限定して把握する必要があります。\n詳細な技術的背景や仕様については公開されたソース内で確認できません。",
+      "tags": [
+        "Anthropic",
+        "AI",
+        "セキュリティ"
+      ],
+      "category": "AI・機械学習",
+      "score": 50,
+      "score_reason": "本文が存在せずタイトルのみの不十分な情報であるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "材料シミュレーション向けエージェントAIのベンチマーク、スキル、ワークフロー",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsプラットフォームを通じて公開された材料シミュレーション向けエージェントAIに関する論文情報です。\n本文にはarXivLabsの概要や共同研究の枠組みについての標準的な案内文のみが記載されています。\n具体的なベンチマークやアルゴリズムの詳細なデータは含まれていません。",
+      "tags": [
+        "AI",
+        "Research",
+        "Materials Science"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "arXivのプレプリントページであり本文情報が不足しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "意味的最小性から導く文脈的確率：意思決定における厳密な情報コスト",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsプラットフォームを通じて公開された意思決定と情報コストに関する論文情報です。\n本文にはarXivLabsの枠組みやデータプライバシーに関する標準的な案内文のみが記載されています。\n具体的な理論の数式や実験結果は提供されていません。",
+      "tags": [
+        "AI",
+        "Research",
+        "Decision Making"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "arXivのプレプリントページであり本文情報が不足しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "実行可能なガイドライングラフによる急性骨髄性白血病の大規模言語モデル意思決定の改善",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsプラットフォームを通じて公開された医療分野におけるLLMの意思決定改善に関する論文情報です。\n本文にはarXivLabsのプラットフォームとコミュニティの価値観に関する標準的な案内文のみが記載されています。\n医療診断やガイドライングラフに関する具体的な手法は本文に含まれていません。",
+      "tags": [
+        "AI",
+        "Healthcare",
+        "Research"
+      ],
+      "category": "AI・機械学習",
+      "score": 45,
+      "score_reason": "arXivのプレプリントページであり本文情報が不足しているため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsの仕組みについて説明しています。\nパートナーや開発者がarXivの機能を拡張するためのフレームワークです。\nオープン性やデータプライバシーの価値観を共有する協力を求めています。",
+      "actionable_takeaway": "arXivLabsへの機能提案やコラボレーションに関心がある開発者はプロジェクトページを確認するとよい。",
+      "tags": [
+        "arXiv",
+        "研究",
+        "オープンソース"
+      ],
+      "category": "その他",
+      "score": 45,
+      "score_reason": "具体的な技術的ブレークスルーや実務に直結する内容ではなく、arXivLabsの紹介にとどまるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "Looped-RSI: 部分の総和よりも大きな全体の統合",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T05:00:00+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "arXivLabsのプラットフォームの概要を解説しています。\nコミュニティ主導で新機能を開発・共有するためのフレームワークです。\nオープン性とユーザーデータのプライバシーを重視したパートナーシップを推進しています。",
+      "actionable_takeaway": "arXivのプラットフォームを活用した外部ツールの開発に関心がある場合に参考となる。",
+      "tags": [
+        "arXiv",
+        "AI",
+        "論文"
+      ],
+      "category": "その他",
+      "score": 45,
+      "score_reason": "論文固有の研究内容に関する記述がなく、arXivLabsの定型的な案内文のみであるため。",
+      "analysis_status": "ok",
+      "new_at": "2026-12-31T14:45:28.132546+09:00",
+      "first_seen": "2026-12-31T14:45:28.132546+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2026-12-31T06:45:25.518650+09:00",
+    "edition": "夕刊",
+    "generated_at": "2026-12-31T14:45:28.132546+09:00",
     "summary_lines": [
-      "AIを活用した開発手法やコードレビューの変遷など、生成AIが開発プロセスに与える影響と実践的な課題に関する議論が活発化しています。",
-      "UbuntuのAppArmor起因のトラブルシューティングやGo言語によるHNSWインデックス高速化など、インフラとパフォーマンス最適化の知見が共有されました。",
-      "パスキーによる認証強化やバイブコーディングの限界など、セキュリティと実運用上のリスクに焦点を当てたトピックが注目を集めています。"
+      "AIを活用した開発手法やコードレビュープロセスの再設計に関する議論が活発化しています。",
+      "NISTの暗号アルゴリズム移行やパスキーによる認証強化などセキュリティ動向が注目されています。",
+      "Go言語によるパフォーマンス最適化やUbuntuのAppArmor関連のインフラ課題が報告されています。"
     ],
     "focus_tags": [
-      "生成AI",
-      "コードレビュー",
+      "AI",
       "セキュリティ",
-      "パフォーマンス最適化",
-      "認証"
+      "開発プロセス",
+      "パフォーマンス最適化"
     ]
   }
 }

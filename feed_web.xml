@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:46:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:46:17 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -42,6 +42,13 @@
       <pubDate>Wed, 30 Dec 2026 12:35:21 +0000</pubDate>
     </item>
     <item>
+      <title>Computer, Please</title>
+      <link>https://computerplease.dev/</link>
+      <guid isPermaLink="false">https://computerplease.dev/</guid>
+      <description>[Score: 75] SSHキーを用いて即座にアクセス可能な小さなLinux環境を提供するサービスです。 / Cloudflare Durable Object上でWebAssemblyにコンパイルされたLinuxが動作します。 / 外部APIキー不要でAIコーディングエージェントをゲスト環境内で実行することができます。 [実務示唆: SSHキー認証とWebAssemblyを活用した軽量なLinux環境およびAIエージェントの実験に活用できる。] (Source: Hacker News)</description>
+      <pubDate>Thu, 31 Dec 2026 01:19:32 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
@@ -49,11 +56,46 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
+      <title>WAFのブロックがCORSエラーに見える問題の直し方を、API Gateway・ALB・CloudFrontで比較する</title>
+      <link>https://zenn.dev/myatti/articles/c41d7e90ab52f3</link>
+      <guid isPermaLink="false">https://zenn.dev/myatti/articles/c41d7e90ab52f3</guid>
+      <description>[Score: 72] フロントエンドとバックエンドのドメインが分かれている環境において、AWS WAFがリクエストをブロックして403を返すとCORSヘッダーが付かないため、ブラウザでCORSエラーとして検知される問題が発生します。 / API Gateway、ALB、CloudFrontの各サービスでWAFの403応答に対してCORSヘッダーを付与する設定方法を比較・検証しました。 / ALBやCloudFrontではブロック応答かどうかにかかわらずCORSヘッダーを毎回付与することで、アプリ側の修正なしに対処可能です。 [実務示唆: WAF導入時はブロック時の403応答にもCORSヘッダーが付くよう各AWSサービスで設定を行いましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 31 Dec 2026 02:57:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS Glue Table Definitions: Stop Relying on Crawlers for Production</title>
+      <link>https://dev.to/aniketsoni/aws-glue-table-definitions-stop-relying-on-crawlers-for-production-32pa</link>
+      <guid isPermaLink="false">https://dev.to/aniketsoni/aws-glue-table-definitions-stop-relying-on-crawlers-for-production-32pa</guid>
+      <description>[Score: 72] 本番環境のデータレイクにおいてAWS Glue Crawlerに依存することのリスクと課題を指摘しています。 / 自動スキーマ推論による予期せぬ型変更が下流のダッシュボードやクエリを破壊する原因を説明しています。 / AWS CDKを用いて明示的なGlueテーブル定義を行い、データコントラクトをコードで管理する方法を提案しています。 [実務示唆: 本番のデータパイプラインではGlue Crawlerの自動推論を避け、AWS CDK等で明示的なテーブル定義を行う。] (Source: Dev.to)</description>
+      <pubDate>Thu, 31 Dec 2026 05:42:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to Safely Execute Point-in-Time Recovery for RDS and Aurora</title>
+      <link>https://dev.to/aniketsoni/how-to-safely-execute-point-in-time-recovery-for-rds-and-aurora-1en1</link>
+      <guid isPermaLink="false">https://dev.to/aniketsoni/how-to-safely-execute-point-in-time-recovery-for-rds-and-aurora-1en1</guid>
+      <description>[Score: 70] 誤ったデプロイによるデータ破壊に対して、ポイントインタイムリカバリ（PITR）を実行する手順を解説しています。 / ストレージボリュームスナップショットとトランザクションログを組み合わせて特定の秒数に復元するメカニズムを説明しています。 / AWS CLIを使用した復旧手順を通じてデータベースの整合性を確保する方法を提示しています。 [実務示唆: 障害発生時はAWS CLIを用いてRDSやAuroraを適切なトランザクションログ時点へ素早くリストアする。] (Source: Dev.to)</description>
+      <pubDate>Thu, 31 Dec 2026 05:42:54 +0000</pubDate>
+    </item>
+    <item>
       <title>LadybirdがWindows版をリリース</title>
       <link>https://ladybird.org/posts/windows-alpha/</link>
       <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha/</guid>
       <description>[Score: 68] Ladybirdのアルファ版がWindows向けにリリースされました。 / x64 PC向けのネイティブビルドで、Direct3Dでページ描画、GPUで動画デコードを行います。 / まだ初期段階でバグがある可能性があるため、報告は歓迎されます。 [実務示唆: Windows環境でのテストやデバッグを行う際は、Ladybirdのバグ報告機能を活用し、安定性向上に貢献できる。] (Source: Hacker News)</description>
       <pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>開発環境現状確認 2026/12</title>
+      <link>https://zenn.dev/smartcamp/articles/ee8b50090c294b</link>
+      <guid isPermaLink="false">https://zenn.dev/smartcamp/articles/ee8b50090c294b</guid>
+      <description>[Score: 68] 2026年12月時点における筆者の開発環境の変遷と現在の構成をまとめています。 / エディタをZedからNeovimへ移行し、ターミナルやブラウザ、ドキュメント管理ツールなどの採用ツールを紹介しています。 / Nix Flakesやdevenvを活用した宣言的な開発環境の構築方法について触れられています。 [実務示唆: Nix Flakesやdevenvを活用して環境構築を宣言的に管理し、再現性の高い開発環境を維持する。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 31 Dec 2026 01:29:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>シングルファイルオフラインツールの保存データにバージョン管理を導入する方法</title>
+      <link>https://dev.to/kannoindietools/versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports-2a76</link>
+      <guid isPermaLink="false">https://dev.to/kannoindietools/versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports-2a76</guid>
+      <description>[Score: 68] サーバーレスのオフラインツールにおいて古いバックアップデータのインポートを可能にする仕組みを解説しています。 / スキーマバージョン番号を付与し、古いバージョンから順にデータを移行するマイグレーションパターンを採用しています。 / NからN+1へと段階的に変換する設計により、複雑なバージョン間の変換ミスを防ぐことができます。 [実務示唆: バックアップデータにはスキーマバージョンを付与し、段階的なマイグレーション関数を用意することで長期的な互換性を維持できます。] (Source: Dev.to)</description>
+      <pubDate>Thu, 31 Dec 2026 05:42:35 +0000</pubDate>
     </item>
     <item>
       <title>実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>

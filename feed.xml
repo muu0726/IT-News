@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:46:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:46:17 +0000</lastBuildDate>
     <item>
       <title>私の AGENTS.md を紹介します</title>
       <link>https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
@@ -26,6 +26,13 @@
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</guid>
       <description>[Score: 85] JavaScriptランタイムのBunは最新のバージョン1.5でAOTコンパイラを新機能として搭載した。 / 新コマンドにより、npmパッケージを含むコードをマシンコードへ事前に変換し高速実行が可能になる。 / ウォームアップが不要となり起動速度が大幅に向上するほか、メモリとCPUの消費量を削減できる。 [実務示唆: Bunの「bun compile」を活用してJavaScriptアプリケーションを事前コンパイルし、起動速度の向上やリソース削減を図る.] [GitHub: oven-sh/bun] (Source: Publickey)</description>
       <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>NIST：暗号アルゴリズムの移行</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <guid isPermaLink="false">https://csrc.nist.gov/projects/crypto-transitions</guid>
+      <description>[Score: 85] NISTは特定の用途における暗号アルゴリズムや鍵サイズ等の承認状況と移行期限を公開しています。 / 量子コンピュータの発展や新たな暗号解析の進展に伴い、耐量子暗号（PQC）への移行が急務となっています。 / RSAや楕円曲線暗号などの脆弱な公開鍵アルゴリズムからML-KEM等への移行が加速されています。 [実務示唆: 組織内の暗号資産を棚卸しし、NISTのガイドラインに従って早期に耐量子暗号（PQC）への移行計画を策定する。] (Source: Hacker News)</description>
+      <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
     </item>
     <item>
       <title>Git 2.98のハイライト</title>
@@ -91,6 +98,13 @@
       <pubDate>Wed, 30 Dec 2026 12:35:21 +0000</pubDate>
     </item>
     <item>
+      <title>Computer, Please</title>
+      <link>https://computerplease.dev/</link>
+      <guid isPermaLink="false">https://computerplease.dev/</guid>
+      <description>[Score: 75] SSHキーを用いて即座にアクセス可能な小さなLinux環境を提供するサービスです。 / Cloudflare Durable Object上でWebAssemblyにコンパイルされたLinuxが動作します。 / 外部APIキー不要でAIコーディングエージェントをゲスト環境内で実行することができます。 [実務示唆: SSHキー認証とWebAssemblyを活用した軽量なLinux環境およびAIエージェントの実験に活用できる。] (Source: Hacker News)</description>
+      <pubDate>Thu, 31 Dec 2026 01:19:32 +0000</pubDate>
+    </item>
+    <item>
       <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
       <link>https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -119,32 +133,18 @@
       <pubDate>Wed, 30 Dec 2026 10:40:03 +0000</pubDate>
     </item>
     <item>
-      <title>ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について</title>
-      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
-      <description>[Score: 70] bcryptの共同作成者であるニール・プロヴォスへのインタビュー記事である。 / AIモデルが27年前の古いOpenBSDのコードから脆弱性を発見したエピソードなどが語られている。 / セキュリティの歴史やAIエージェントの安全確保、長年放置されたコードのリスクについて議論されている。 [実務示唆: 古いコードベースであっても未発見の脆弱性が潜んでいる可能性があるため、定期的な見直しと検証が必要である。] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+      <title>WAFのブロックがCORSエラーに見える問題の直し方を、API Gateway・ALB・CloudFrontで比較する</title>
+      <link>https://zenn.dev/myatti/articles/c41d7e90ab52f3</link>
+      <guid isPermaLink="false">https://zenn.dev/myatti/articles/c41d7e90ab52f3</guid>
+      <description>[Score: 72] フロントエンドとバックエンドのドメインが分かれている環境において、AWS WAFがリクエストをブロックして403を返すとCORSヘッダーが付かないため、ブラウザでCORSエラーとして検知される問題が発生します。 / API Gateway、ALB、CloudFrontの各サービスでWAFの403応答に対してCORSヘッダーを付与する設定方法を比較・検証しました。 / ALBやCloudFrontではブロック応答かどうかにかかわらずCORSヘッダーを毎回付与することで、アプリ側の修正なしに対処可能です。 [実務示唆: WAF導入時はブロック時の403応答にもCORSヘッダーが付くよう各AWSサービスで設定を行いましょう。] (Source: Zenn)</description>
+      <pubDate>Thu, 31 Dec 2026 02:57:35 +0000</pubDate>
     </item>
     <item>
-      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【制約と誓約】強い制約を課してHaskellが得た「遅延評価」の正体とは？ 〜遅延評価の光と闇に迫る〜</title>
-      <link>https://qiita.com/sigma_devsecops/items/533a27b13e9d7f2c0887?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/sigma_devsecops/items/533a27b13e9d7f2c0887?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 70] Haskellの最大の特徴である「遅延評価」の仕組みとその光と闇について解説している。 / ファイルから1行だけ読み込む処理をJavaと比較し、遅延評価が不要なリソース消費を防ぐ仕組みを説明している。 / 値が必要になるまで評価を先送りすることで効率的な処理を実現する背景に迫っている。 [実務示唆: 遅延評価のメリットとメモリ効率の仕組みを理解し、大規模データのストリーム処理に活かす。] (Source: Qiita)</description>
-      <pubDate>Tue, 29 Dec 2026 07:14:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>LadybirdがWindows版をリリース</title>
-      <link>https://ladybird.org/posts/windows-alpha/</link>
-      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha/</guid>
-      <description>[Score: 68] Ladybirdのアルファ版がWindows向けにリリースされました。 / x64 PC向けのネイティブビルドで、Direct3Dでページ描画、GPUで動画デコードを行います。 / まだ初期段階でバグがある可能性があるため、報告は歓迎されます。 [実務示唆: Windows環境でのテストやデバッグを行う際は、Ladybirdのバグ報告機能を活用し、安定性向上に貢献できる。] (Source: Hacker News)</description>
-      <pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
+      <title>2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
+      <link>https://note.com/suthio/n/n19184f0b19e5</link>
+      <guid isPermaLink="false">https://note.com/suthio/n/n19184f0b19e5</guid>
+      <description>[Score: 72] 2026年の1年間におけるAIモデルの進化とソフトウェア開発への影響について振り返っています。 / Terminal-Benchなどのベンチマーク結果を用いて、AIのタスク成功率が半年余りで大幅に向上したことを示しています。 / Uberなどの実例を挙げながらコーディングエージェントの活用が日常化している現状を解説しています。 [実務示唆: 最新のコーディングエージェントのベンチマークや進化速度を把握し、開発プロセスへの導入を最適化する。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 31 Dec 2026 03:32:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
