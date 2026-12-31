@@ -5,27 +5,27 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:46:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:46:05 +0000</lastBuildDate>
     <item>
-      <title>NIST：暗号アルゴリズムの移行</title>
-      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
-      <guid isPermaLink="false">https://csrc.nist.gov/projects/crypto-transitions</guid>
-      <description>[Score: 85] NISTは特定の用途における暗号アルゴリズムや鍵サイズ等の承認状況と移行期限を公開しています。 / 量子コンピュータの発展や新たな暗号解析の進展に伴い、耐量子暗号（PQC）への移行が急務となっています。 / RSAや楕円曲線暗号などの脆弱な公開鍵アルゴリズムからML-KEM等への移行が加速されています。 [実務示唆: 組織内の暗号資産を棚卸しし、NISTのガイドラインに従って早期に耐量子暗号（PQC）への移行計画を策定する。] (Source: Hacker News)</description>
-      <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
+      <title>プライバシー設定をオフにしてもChatGPTデスクトップがローカルコードをアップロード</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <guid isPermaLink="false">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <description>[Score: 88] ChatGPTデスクトップアプリでトレーニングやアナリティクスを無効にしてもローカルコードが送信されることが判明しました。 / 静的逆解析と通信傍受により、チャット送信時にワークスペースの差分が解析エンドポイントへ送信されていることが確認されています。 / ユーザーがプライバシー設定を変更しても、バックグラウンドでイベントが送信される挙動が報告されています。 [実務示唆: デスクトップ製AIクライアントを利用する際は、意図しないローカルデータの送信リスクに注意する。] (Source: Hacker News)</description>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
     </item>
     <item>
-      <title>ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか</title>
-      <link>https://zenn.dev/loglass/articles/acbc2877bf6d42</link>
-      <guid isPermaLink="false">https://zenn.dev/loglass/articles/acbc2877bf6d42</guid>
-      <description>[Score: 75] ワンタイムパスワード（TOTP）を用いた多要素認証はフィッシング耐性を持たない仕様上の課題がある。 / パスキーはサイトごとに秘密鍵・公開鍵のペアを生成し暗号署名を行うためフィッシングを防げる。 / NISTのガイドラインでは出力を暗号でセッションや検証者に結びつける方式のみを耐性ありとみなす。 [実務示唆: フィッシング対策を強化するため、TOTPなどの手入力型認証からパスキー認証への移行を検討する。] (Source: Zenn)</description>
-      <pubDate>Wed, 30 Dec 2026 02:08:33 +0000</pubDate>
+      <title>ClaudeデスクトップアプリのSiftビーコンに関する証拠</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <guid isPermaLink="false">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+      <description>[Score: 85] macOS版Claude Desktopのキャッシュから、サードパーティ製不正対策トラッカーが読み込まれていることが発見されました。 / CNAMEクロッキングを介して、プレーンテキストのプライベートチャットタイトルやUUIDなどが送信されています。 / 公開されたハッシュや検証用スクリプトを使用して、ローカルキャッシュから通信内容を確認できます。 [実務示唆: デスクトップアプリやサードパーティ製SDKが送信するデータ内容を通信傍受やキャッシュ解析で定期的に確認する。] [GitHub: DavidBellamy/claude-sift-beacon-evidence] (Source: Hacker News)</description>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 +0000</pubDate>
     </item>
     <item>
-      <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
-      <link>https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 72] 認証と認可の混同しやすい違いや、認可のロジックを書き忘れた際に発生するリスクについて解説している。 / OWASP Top 10の2025年版でアクセス制御の不備が1位になっている点に触れ、認可はアプリごとに異なるため自分で書く必要がある。 / URLのIDパラメータだけでデータを返してしまうIDORの脆弱性と、その危険性を具体例とともに示している。 [実務示唆: API実装時はログイン確認だけでなく、リソースへのアクセス権限（認可）が正しく制御されているか必ず検証する。] (Source: Qiita)</description>
-      <pubDate>Tue, 29 Dec 2026 01:30:53 +0000</pubDate>
+      <title>自動コード監査ツールがClaude Desktopの暗号化仮想マシン「Umber Finch」を検出した仕組み</title>
+      <link>https://dev.to/900_bytes/how-an-automated-code-auditor-caught-claude-desktops-umber-finch-encrypted-vm-and-where-49b5</link>
+      <guid isPermaLink="false">https://dev.to/900_bytes/how-an-automated-code-auditor-caught-claude-desktops-umber-finch-encrypted-vm-and-where-49b5</guid>
+      <description>[Score: 72] AntiBluffの開発者がClaude Desktopのバンドルに対してツールを実行し、隠しモジュールを自動検出した事例を解説。 / 伝統的なCVEスキャナやアンチウイルスが見落とすAES-256-GCMの復号ループやカスタム仮想マシンを検証。 / ローカルモデルを用いた多段階の証拠収集パイプラインにより、信頼性の高いコード監査の重要性を示している。 [実務示唆: カスタムの暗号化処理や内部モジュールを検出するため、ローカル動作する自動コード監査ツールの導入を検討しましょう。] [GitHub: AntiBluff/antibluff-desktop-app] (Source: Dev.to)</description>
+      <pubDate>Thu, 31 Dec 2026 21:33:45 +0000</pubDate>
     </item>
     <item>
       <title>ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について</title>
@@ -33,20 +33,6 @@
       <guid isPermaLink="false">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
       <description>[Score: 70] bcryptの共同作成者であるニール・プロヴォスへのインタビュー記事である。 / AIモデルが27年前の古いOpenBSDのコードから脆弱性を発見したエピソードなどが語られている。 / セキュリティの歴史やAIエージェントの安全確保、長年放置されたコードのリスクについて議論されている。 [実務示唆: 古いコードベースであっても未発見の脆弱性が潜んでいる可能性があるため、定期的な見直しと検証が必要である。] (Source: GitHub Blog)</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: コーディングテストでフルディスクアクセスを要求されるのは普通ですか？</title>
-      <link>https://news.ycombinator.com/item?id=51090202</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51090202</guid>
-      <description>[Score: 68] macOS上でHackerRankのデスクトップアプリを使用する際、フルディスクアクセスや画面録画などの権限が必要になる。 / 応募者はこの権限要求をセキュリティリスクと感じ、辞退を検討している。 / 質問は、こうした権限要求が一般的かどうかを尋ねている。 (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 16:44:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claudeデータの請求</title>
-      <link>https://declauding.org/</link>
-      <guid isPermaLink="false">https://declauding.org/</guid>
-      <description>[Score: 60] Claudeのアカウントアドレスからプライバシー窓口へメールを送信することでデータ請求が行えます。 / 居住地を明記し、テスト記録の確認と保存を要求することが求められています。 / Anthropicのポリシーに則って手続きを進める必要があります。 [実務示唆: Anthropicのプライバシーポリシーに従い、必要に応じて自身のClaudeデータの開示や保存を請求できる。] (Source: Hacker News)</description>
-      <pubDate>Thu, 31 Dec 2026 04:22:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

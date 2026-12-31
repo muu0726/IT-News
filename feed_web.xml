@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:46:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:46:05 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -21,32 +21,11 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
-      <title>Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否</title>
-      <link>https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal</link>
-      <guid isPermaLink="false">https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal</guid>
-      <description>[Score: 78] Ubuntu 26.04環境のKubernetesノードでDNSテストを実行した際、Pod内のnslookupやdigが異常終了する問題が発生しました。 / 原因はAppArmorのプロファイルがstackになり、自分自身へ送るシグナルが拒否されることによるものです。 / AppArmorの仕組みとコンテナ内でのシグナル制限に関する詳細な解説です。 [実務示唆: Ubuntu 26.04環境でコンテナ内の名前解決ツールが落ちる場合はAppArmorのシグナル制限を確認しましょう。] (Source: Zenn)</description>
-      <pubDate>Wed, 30 Dec 2026 16:36:20 +0000</pubDate>
-    </item>
-    <item>
       <title>GitHubのDNSアーキテクチャの刷新：よりシンプルで耐障害性の高いスタックの構築</title>
       <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
       <guid isPermaLink="false">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</guid>
       <description>[Score: 75] GitHubは、複雑化した内部DNSインフラのトラブルシューティングの難しさや運用の非効率を解消するため、DNSアーキテクチャを再構築しました。 / 複数の独立したコンポーネントを統合した新システム「Excelsior」では、PowerDNSを採用し、各ホストがローカルのレコードから直接クエリに応答できるようにしました。 / 本番トラフィックの切替前に、実際のワークロードを用いて新スタックの挙動やパフォーマンスの検証を徹底して行っています。 [実務示唆: 大規模インフラにおけるDNS障害時の原因特定と運用負荷を軽減するため、コンポーネントの統合やローカルキャッシュの活用といった設計アプローチが参考になります。] [GitHub: engineering/architecture-optimization] (Source: GitHub Blog)</description>
       <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた</title>
-      <link>https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</link>
-      <guid isPermaLink="false">https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</guid>
-      <description>[Score: 75] AIエージェントにE2Eテストの一部操作や判定を任せる実験を行った記事です。 / 金額や注文数などの重要な判定はコードに残し、操作の一部のみをAIに任せるのが有効としています。 / 割引コードの適用ミスなどを検出するために、E2E Analyzerを作成してログを確認しています。 [実務示唆: AIにE2Eテストを任せる際は、金額や注文数などの厳密な判定をコード側に残し、操作のみを委譲するべきである。] (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 30 Dec 2026 12:35:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Computer, Please</title>
-      <link>https://computerplease.dev/</link>
-      <guid isPermaLink="false">https://computerplease.dev/</guid>
-      <description>[Score: 75] SSHキーを用いて即座にアクセス可能な小さなLinux環境を提供するサービスです。 / Cloudflare Durable Object上でWebAssemblyにコンパイルされたLinuxが動作します。 / 外部APIキー不要でAIコーディングエージェントをゲスト環境内で実行することができます。 [実務示唆: SSHキー認証とWebAssemblyを活用した軽量なLinux環境およびAIエージェントの実験に活用できる。] (Source: Hacker News)</description>
-      <pubDate>Thu, 31 Dec 2026 01:19:32 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -56,60 +35,25 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>WAFのブロックがCORSエラーに見える問題の直し方を、API Gateway・ALB・CloudFrontで比較する</title>
-      <link>https://zenn.dev/myatti/articles/c41d7e90ab52f3</link>
-      <guid isPermaLink="false">https://zenn.dev/myatti/articles/c41d7e90ab52f3</guid>
-      <description>[Score: 72] フロントエンドとバックエンドのドメインが分かれている環境において、AWS WAFがリクエストをブロックして403を返すとCORSヘッダーが付かないため、ブラウザでCORSエラーとして検知される問題が発生します。 / API Gateway、ALB、CloudFrontの各サービスでWAFの403応答に対してCORSヘッダーを付与する設定方法を比較・検証しました。 / ALBやCloudFrontではブロック応答かどうかにかかわらずCORSヘッダーを毎回付与することで、アプリ側の修正なしに対処可能です。 [実務示唆: WAF導入時はブロック時の403応答にもCORSヘッダーが付くよう各AWSサービスで設定を行いましょう。] (Source: Zenn)</description>
-      <pubDate>Thu, 31 Dec 2026 02:57:35 +0000</pubDate>
+      <title>通話ごとのメール配信が追いつかない：30コールのうち週10件送信漏れが発生する問題</title>
+      <link>https://dev.to/nabeelbaghoor/my-per-call-emails-promise-within-a-minute-at-30-calls-a-day-ten-a-week-never-send-5e10</link>
+      <guid isPermaLink="false">https://dev.to/nabeelbaghoor/my-per-call-emails-promise-within-a-minute-at-30-calls-a-day-ten-a-week-never-send-5e10</guid>
+      <description>[Score: 72] AI音声エージェントの監視におけるサイレント障害の事例と対策が紹介されています。 /  Retellを活用した音声エージェントプラットフォームで、通話終了後のメール通知が追いつかなくなる課題が取り上げられています。 /  Prismaを用いたデータベースクエリや、Webhook処理におけるスライス処理の実装上の課題が示されています。 [実務示唆: 大量のWebhookや非同期処理を扱う際は、バックログやレートリミットを考慮したスライス処理を実装する。] (Source: Dev.to)</description>
+      <pubDate>Thu, 31 Dec 2026 21:36:14 +0000</pubDate>
     </item>
     <item>
-      <title>AWS Glue Table Definitions: Stop Relying on Crawlers for Production</title>
-      <link>https://dev.to/aniketsoni/aws-glue-table-definitions-stop-relying-on-crawlers-for-production-32pa</link>
-      <guid isPermaLink="false">https://dev.to/aniketsoni/aws-glue-table-definitions-stop-relying-on-crawlers-for-production-32pa</guid>
-      <description>[Score: 72] 本番環境のデータレイクにおいてAWS Glue Crawlerに依存することのリスクと課題を指摘しています。 / 自動スキーマ推論による予期せぬ型変更が下流のダッシュボードやクエリを破壊する原因を説明しています。 / AWS CDKを用いて明示的なGlueテーブル定義を行い、データコントラクトをコードで管理する方法を提案しています。 [実務示唆: 本番のデータパイプラインではGlue Crawlerの自動推論を避け、AWS CDK等で明示的なテーブル定義を行う。] (Source: Dev.to)</description>
-      <pubDate>Thu, 31 Dec 2026 05:42:43 +0000</pubDate>
+      <title>詳解 筑波大学学園祭を支えた生配信インフラの全貌</title>
+      <link>https://zenn.dev/sohosai/articles/9701b483ebd0e0</link>
+      <guid isPermaLink="false">https://zenn.dev/sohosai/articles/9701b483ebd0e0</guid>
+      <description>[Score: 65] 筑波大学の学園祭「雙峰祭」において、大規模な生配信とネットワークインフラを構築した事例の解説です。 / 情報メディアシステム局の学生チームによる、Webシステムや配信機材の運用体制が紹介されています。 / 長年の取り組みの歴史や、昨年度からの技術的進化について詳細に振り返られています。 [実務示唆: 学生主体の大規模イベントにおけるネットワーク構築や配信インフラの運用事例を参考にする。] (Source: Zenn)</description>
+      <pubDate>Thu, 31 Dec 2026 08:38:19 +0000</pubDate>
     </item>
     <item>
-      <title>How to Safely Execute Point-in-Time Recovery for RDS and Aurora</title>
-      <link>https://dev.to/aniketsoni/how-to-safely-execute-point-in-time-recovery-for-rds-and-aurora-1en1</link>
-      <guid isPermaLink="false">https://dev.to/aniketsoni/how-to-safely-execute-point-in-time-recovery-for-rds-and-aurora-1en1</guid>
-      <description>[Score: 70] 誤ったデプロイによるデータ破壊に対して、ポイントインタイムリカバリ（PITR）を実行する手順を解説しています。 / ストレージボリュームスナップショットとトランザクションログを組み合わせて特定の秒数に復元するメカニズムを説明しています。 / AWS CLIを使用した復旧手順を通じてデータベースの整合性を確保する方法を提示しています。 [実務示唆: 障害発生時はAWS CLIを用いてRDSやAuroraを適切なトランザクションログ時点へ素早くリストアする。] (Source: Dev.to)</description>
-      <pubDate>Thu, 31 Dec 2026 05:42:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>LadybirdがWindows版をリリース</title>
-      <link>https://ladybird.org/posts/windows-alpha/</link>
-      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha/</guid>
-      <description>[Score: 68] Ladybirdのアルファ版がWindows向けにリリースされました。 / x64 PC向けのネイティブビルドで、Direct3Dでページ描画、GPUで動画デコードを行います。 / まだ初期段階でバグがある可能性があるため、報告は歓迎されます。 [実務示唆: Windows環境でのテストやデバッグを行う際は、Ladybirdのバグ報告機能を活用し、安定性向上に貢献できる。] (Source: Hacker News)</description>
-      <pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>開発環境現状確認 2026/12</title>
-      <link>https://zenn.dev/smartcamp/articles/ee8b50090c294b</link>
-      <guid isPermaLink="false">https://zenn.dev/smartcamp/articles/ee8b50090c294b</guid>
-      <description>[Score: 68] 2026年12月時点における筆者の開発環境の変遷と現在の構成をまとめています。 / エディタをZedからNeovimへ移行し、ターミナルやブラウザ、ドキュメント管理ツールなどの採用ツールを紹介しています。 / Nix Flakesやdevenvを活用した宣言的な開発環境の構築方法について触れられています。 [実務示唆: Nix Flakesやdevenvを活用して環境構築を宣言的に管理し、再現性の高い開発環境を維持する。] (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 31 Dec 2026 01:29:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>シングルファイルオフラインツールの保存データにバージョン管理を導入する方法</title>
-      <link>https://dev.to/kannoindietools/versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports-2a76</link>
-      <guid isPermaLink="false">https://dev.to/kannoindietools/versioning-the-saved-data-of-a-single-file-offline-tool-so-last-years-backup-still-imports-2a76</guid>
-      <description>[Score: 68] サーバーレスのオフラインツールにおいて古いバックアップデータのインポートを可能にする仕組みを解説しています。 / スキーマバージョン番号を付与し、古いバージョンから順にデータを移行するマイグレーションパターンを採用しています。 / NからN+1へと段階的に変換する設計により、複雑なバージョン間の変換ミスを防ぐことができます。 [実務示唆: バックアップデータにはスキーマバージョンを付与し、段階的なマイグレーション関数を用意することで長期的な互換性を維持できます。] (Source: Dev.to)</description>
-      <pubDate>Thu, 31 Dec 2026 05:42:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
-      <link>https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 65] OpenStreetMapや3D描画エンジンを活用し、実在の路線を走れる鉄道ブラウザゲームをClaude Codeで一から再構築した。 / 全国どこでも同じ仕組みで動作させる方針とし、緯度経度データから線路や高低差を推定して自動生成している。 / Node.jsやPython環境を用いてローカル実行や路線データのダウンロードも可能となっている。 [実務示唆: AIコーディングツールを活用して複雑な3Dブラウザゲームや地理データ処理アプリを素早く開発する。] (Source: Qiita)</description>
-      <pubDate>Tue, 29 Dec 2026 17:09:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>複数のアクワイアラーにまたがるMIDごとのチャージバック率モニターの構築</title>
-      <link>https://dev.to/chargebacks911/building-a-per-mid-chargeback-ratio-monitor-across-multiple-acquirers-lg5</link>
-      <guid isPermaLink="false">https://dev.to/chargebacks911/building-a-per-mid-chargeback-ratio-monitor-across-multiple-acquirers-lg5</guid>
-      <description>[Score: 65] 複数の決済代行会社やブランドを利用している企業向けのチャージバック率監視システム構築の解説です。 / 全体を合算した平均値だけでなく、加盟店ID（MID）ごとの個別の比率を監視することの重要性を述べています。 / 各社から異なる形式で送られてくる紛争データを正規化し、正確な指標を算出するアプローチを示しています。 [実務示唆: 複数アクワイアラー環境では全体平均のチャージバック率に頼らず、個別のMIDごとに閾値を監視する仕組みを構築する。] (Source: Dev.to)</description>
-      <pubDate>Wed, 30 Dec 2026 21:42:23 +0000</pubDate>
+      <title>増えすぎたタスクの進み具合を、Notion のタイムラインで一覧する</title>
+      <link>https://zenn.dev/ag_tb_yn7o/articles/atyt-notion-timeline-gantt</link>
+      <guid isPermaLink="false">https://zenn.dev/ag_tb_yn7o/articles/atyt-notion-timeline-gantt</guid>
+      <description>[Score: 60] Markdownファイルで管理されたタスクの進捗工程をNotionのタイムラインに一方向で同期して一覧化します。 / エージェント等による自動化を前提とし、Notionを表示専用として活用するアプローチです。 / 無料プランの制限やデータベースの仕様を考慮した実装手法が解説されています。 [実務示唆: Markdownを正本としNotionをビューとして活用するタスク管理の仕組みを取り入れる。] (Source: Zenn)</description>
+      <pubDate>Thu, 31 Dec 2026 16:16:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
