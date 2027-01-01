@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:46:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:46:00 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -28,11 +28,18 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>純粋なJava 21でライブDEXデータ向けベクトル化SQLデータベースを構築する</title>
-      <link>https://dev.to/mandalmdlx/building-a-vectorized-sql-database-for-live-ethereum-base-solana-dex-data-in-pure-java-21-19e9</link>
-      <guid isPermaLink="false">https://dev.to/mandalmdlx/building-a-vectorized-sql-database-for-live-ethereum-base-solana-dex-data-in-pure-java-21-19e9</guid>
-      <description>[Score: 75] サードパーティ製フレームワークを使用せず純粋なJava 21のみでリアルタイム時系列分析エンジンを構築しました。 / Ethereumなどの分散型取引所のデータを扱い、限られたメモリ内で動作するTickDBを実装しています。 / 仮想スレッドやメモリ予算管理などのJava 21の高度な機能を活用した取り組みです。 [実務示唆: Java 21の仮想スレッドやメモリ管理機能を活用して外部依存を抑えた高速な処理基盤を構築する。] (Source: Dev.to)</description>
-      <pubDate>Fri, 01 Jan 2027 05:44:00 +0000</pubDate>
+      <title>チーム間におけるアプリケーション、インターフェース、バッチ、接続性、データフローの課題分析</title>
+      <link>https://dev.to/said_olano/analyzing-application-interface-batch-connectivity-and-data-flow-issues-across-teams-3887</link>
+      <guid isPermaLink="false">https://dev.to/said_olano/analyzing-application-interface-batch-connectivity-and-data-flow-issues-across-teams-3887</guid>
+      <description>[Score: 75] エンタープライズシステムにおける本番障害の多くは単一コンポーネントではなく、システム間の「境界」で発生する。 / Webフロントエンドやバッチ、データベースなど、各チームの責任範囲の隙間で起きる問題の分析手法を解説している。 / 記事には、Javaを使った問題分類やバッチ件数の照合、再試行付き接続確認のサンプルコードが含まれている。 [実務示唆: システム間の境界（データコントラクトやバッチの実行順序）の不整合に備え、境界でのバリデーションと監視を実装しましょう。] (Source: Dev.to)</description>
+      <pubDate>Fri, 01 Jan 2027 21:40:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Travis CIが2027年7月をもって終了へ</title>
+      <link>https://news.ycombinator.com/item?id=51150413</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51150413</guid>
+      <description>[Score: 74] Travis CIは競争環境の変化に伴い、オンラインCI/CDプラットフォームを2027年6月30日をもって終了すると発表しました。 / サービスはそれまで通常通り継続されますが、かつてFOSS向けに人気を博したサービスの終了を惜しむ声が上がっています。 / CI/CD市場の競争激化や買収後の変遷がコミュニティで振り返られています。 [実務示唆: Travis CIを利用しているプロジェクトは、2027年6月の終了期日までにGitHub Actionsなどの代替サービスへ移行計画を立てましょう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 01 Jan 2027 18:48:35 +0000</pubDate>
     </item>
     <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -42,11 +49,18 @@
       <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>通話ごとのメール配信が追いつかない：30コールのうち週10件送信漏れが発生する問題</title>
-      <link>https://dev.to/nabeelbaghoor/my-per-call-emails-promise-within-a-minute-at-30-calls-a-day-ten-a-week-never-send-5e10</link>
-      <guid isPermaLink="false">https://dev.to/nabeelbaghoor/my-per-call-emails-promise-within-a-minute-at-30-calls-a-day-ten-a-week-never-send-5e10</guid>
-      <description>[Score: 72] AI音声エージェントの監視におけるサイレント障害の事例と対策が紹介されています。 /  Retellを活用した音声エージェントプラットフォームで、通話終了後のメール通知が追いつかなくなる課題が取り上げられています。 /  Prismaを用いたデータベースクエリや、Webhook処理におけるスライス処理の実装上の課題が示されています。 [実務示唆: 大量のWebhookや非同期処理を扱う際は、バックログやレートリミットを考慮したスライス処理を実装する。] (Source: Dev.to)</description>
-      <pubDate>Thu, 31 Dec 2026 21:36:14 +0000</pubDate>
+      <title>Claude Codeと組み合わせるおすすめツール6選</title>
+      <link>https://www.docker.com/ja-jp/blog/best-tools-claude-code/</link>
+      <guid isPermaLink="false">https://www.docker.com/ja-jp/blog/best-tools-claude-code/</guid>
+      <description>[Score: 72] Claude Codeの単体での不足を補う6つの最適な組み合わせツールが紹介されている。 / Docker SandboxesやContext7、Playwright MCPなどを追加することで作業効率や安全性が向上する。 / シェルコマンドの確認プロンプトを減らしつつ、エージェントの作業品質を高める環境構築手法が解説されている。 [実務示唆: Docker SandboxesやMCPツールを導入してClaude Codeの安全な自動化と機能拡張を図る。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 01 Jan 2027 01:10:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>localhostには自動サブドメインが存在する</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
+      <guid isPermaLink="false">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
+      <description>[Score: 70] localhostには、anything.localhostや多階層のネストしたサブドメインなど、127.0.0.1に解決される自動サブドメインが存在します。 / /etc/hostsファイルを書き換える手間がなく、複数の異なるドメインを扱う複雑なWebアプリケーションの開発に便利です。 / ブラウザはこれらのドメインをHTTPSなしでもセキュアなものとして扱うため、そのまま動作確認が行えます。 [実務示唆: マルチドメインを扱うWebアプリの開発時は、/etc/hostsを編集せず*.localhostのサブドメインを活用すると効率的です。] (Source: Hacker News)</description>
+      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
     </item>
     <item>
       <title>開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境</title>
@@ -56,25 +70,25 @@
       <pubDate>Fri, 01 Jan 2027 01:32:34 +0000</pubDate>
     </item>
     <item>
-      <title>詳解 筑波大学学園祭を支えた生配信インフラの全貌</title>
-      <link>https://zenn.dev/sohosai/articles/9701b483ebd0e0</link>
-      <guid isPermaLink="false">https://zenn.dev/sohosai/articles/9701b483ebd0e0</guid>
-      <description>[Score: 65] 筑波大学の学園祭「雙峰祭」において、大規模な生配信とネットワークインフラを構築した事例の解説です。 / 情報メディアシステム局の学生チームによる、Webシステムや配信機材の運用体制が紹介されています。 / 長年の取り組みの歴史や、昨年度からの技術的進化について詳細に振り返られています。 [実務示唆: 学生主体の大規模イベントにおけるネットワーク構築や配信インフラの運用事例を参考にする。] (Source: Zenn)</description>
-      <pubDate>Thu, 31 Dec 2026 08:38:19 +0000</pubDate>
+      <title>ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜</title>
+      <link>https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/</link>
+      <guid isPermaLink="false">https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/</guid>
+      <description>[Score: 68] AWSのElastic Load BalancingにおけるALBとNLBの設計手順や違いを整理している。 / ALBはHTTPリクエスト単位、NLBはTCP/UDPの接続単位でトラフィックを振り分ける特徴がある。 / サブネットのIPアドレス設計やターゲットグループの方式など、実務に即したネットワーク設計のポイントを解説している。 [実務示唆: ALBとNLBのルーティング単位やスケーリング特性を理解し、余裕を持ったサブネット設計を行う。] (Source: はてなブックマーク)</description>
+      <pubDate>Wed, 30 Dec 2026 03:37:13 +0000</pubDate>
     </item>
     <item>
-      <title>アンナのアーカイブを分散化するプロジェクト「The Last Shelf」</title>
-      <link>https://thelastshelf.org/</link>
-      <guid isPermaLink="false">https://thelastshelf.org/</guid>
-      <description>[Score: 62] 世界中の文学や学術論文を保存するため、BitTorrentを活用した分散型アーカイブシステムを提供するプロジェクトが公開されました。 / 中央集権的なサーバーに依存せず、有志がカタログ情報を共有しつつ各々がディスク容量を提供してデータを維持する仕組みです。 / ドメインの押収やサーバーの停止といったリスクに対抗し、人類の知的財産の消失を防ぐことを目的としています。 [実務示唆: BitTorrentを活用した分散型データ保存の仕組みや、オープンな知識共有基盤の設計思想を理解する参考にできます。] (Source: Hacker News)</description>
-      <pubDate>Thu, 31 Dec 2026 19:19:02 +0000</pubDate>
+      <title>韓国のフリーランス源泉徴収税を3.3%から2.2%に変更し、2つのライブWebアプリを更新（および32ページの学習プランナーを公開）</title>
+      <link>https://dev.to/craftdesk/changing-koreas-freelancer-withholding-tax-from-33-to-22-in-two-live-web-apps-and-launching-a-441</link>
+      <guid isPermaLink="false">https://dev.to/craftdesk/changing-koreas-freelancer-withholding-tax-from-33-to-22-in-two-live-web-apps-and-launching-a-441</guid>
+      <description>[Score: 65] 韓国の所得税法改正に伴い、フリーランスの源泉徴収税率が3.3%から2.2%へ変更された。 / ドライバー向けWebアプリ2件において、ハードコードされていた税率の修正や集計バグの修正を行った。 / 同日にPayhipで32ページの学習プランナーも公開したことを記録している。 [実務示唆: 税率などの定数はハードコードせず単一の定数や設定に集約し、集計ロジックのループ範囲に漏れがないか確認しましょう。] (Source: Dev.to)</description>
+      <pubDate>Fri, 01 Jan 2027 21:40:51 +0000</pubDate>
     </item>
     <item>
-      <title>増えすぎたタスクの進み具合を、Notion のタイムラインで一覧する</title>
-      <link>https://zenn.dev/ag_tb_yn7o/articles/atyt-notion-timeline-gantt</link>
-      <guid isPermaLink="false">https://zenn.dev/ag_tb_yn7o/articles/atyt-notion-timeline-gantt</guid>
-      <description>[Score: 60] Markdownファイルで管理されたタスクの進捗工程をNotionのタイムラインに一方向で同期して一覧化します。 / エージェント等による自動化を前提とし、Notionを表示専用として活用するアプローチです。 / 無料プランの制限やデータベースの仕様を考慮した実装手法が解説されています。 [実務示唆: Markdownを正本としNotionをビューとして活用するタスク管理の仕組みを取り入れる。] (Source: Zenn)</description>
-      <pubDate>Thu, 31 Dec 2026 16:16:13 +0000</pubDate>
+      <title>私の脳が忘れるトラックを、私の手が覚えている</title>
+      <link>https://dev.to/markjeff/my-hand-remembers-tracks-my-brain-forgets-3p67</link>
+      <guid isPermaLink="false">https://dev.to/markjeff/my-hand-remembers-tracks-my-brain-forgets-3p67</guid>
+      <description>[Score: 62] 作者はウェブカメラを使ってブラウザゲームやSNSのスクロールを操作するChrome拡張機能「Hello Hand」を開発した。 / 手のひらの回転や傾きで操作でき、キーボード操作よりも直感的な筋肉記憶の活用を実感している。 / 無料でChromeウェブストアに公開されており、アカウントや広告なしで使用可能である。 [実務示唆: Webカメラとブラウザ拡張機能を組み合わせることで、追加の専用デバイスなしにジェスチャー操作を実装できます。] (Source: Dev.to)</description>
+      <pubDate>Fri, 01 Jan 2027 21:41:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
