@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:46:17 +0000</lastBuildDate>
     <item>
       <title>私の AGENTS.md を紹介します</title>
       <link>https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="false">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
       <description>[Score: 88] ChatGPTデスクトップアプリでトレーニングやアナリティクスを無効にしてもローカルコードが送信されることが判明しました。 / 静的逆解析と通信傍受により、チャット送信時にワークスペースの差分が解析エンドポイントへ送信されていることが確認されています。 / ユーザーがプライバシー設定を変更しても、バックグラウンドでイベントが送信される挙動が報告されています。 [実務示唆: デスクトップ製AIクライアントを利用する際は、意図しないローカルデータの送信リスクに注意する。] (Source: Hacker News)</description>
       <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し</title>
+      <link>https://www.techno-edge.net/article/2026/12/31/6200.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/31/6200.html</guid>
+      <description>[Score: 88] AIモデルが公開鍵暗号の弱点を独自に発見したことを受け、米NSAなど5機関が脆弱な暗号方式を名指しする共同声明を発表した。 / NISTはこれに伴い、耐量子暗号（PQC）への移行スケジュールを3年から8年前倒しする新たな日程を公開している。 / P-256などの楕円曲線暗号やDSAなどが即日非推奨または使用不可となり、迅速な移行が求められている。 [実務示唆: AIによる暗号脆弱性の発見を受け、NISTの耐量子暗号移行スケジュールの大幅な前倒しに対応を進めよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 31 Dec 2026 09:29:55 +0000</pubDate>
     </item>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
@@ -98,6 +105,20 @@
       <pubDate>Thu, 31 Dec 2026 08:23:38 +0000</pubDate>
     </item>
     <item>
+      <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
+      <link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
+      <guid isPermaLink="false">https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</guid>
+      <description>[Score: 75] AIの普及に伴うフリーランス案件の激減と開発工程の変化を踏まえた2027年のエンジニア生存戦略を考察している。 / クライアントサイドはAI代替や人間によるレビューが省略されやすく、余剰感が増す傾向にあると指摘する。 / 一方で、高リスクかつレビュー不可欠なバックエンドやインフラの専門性と上流工程のスキルが重要になると主張する。 [実務示唆: AI時代に生き残るため、人間によるレビューが不可欠なインフラやバックエンドの高度な専門性を磨こう。] (Source: Zenn)</description>
+      <pubDate>Fri, 01 Jan 2027 00:14:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>純粋なJava 21でライブDEXデータ向けベクトル化SQLデータベースを構築する</title>
+      <link>https://dev.to/mandalmdlx/building-a-vectorized-sql-database-for-live-ethereum-base-solana-dex-data-in-pure-java-21-19e9</link>
+      <guid isPermaLink="false">https://dev.to/mandalmdlx/building-a-vectorized-sql-database-for-live-ethereum-base-solana-dex-data-in-pure-java-21-19e9</guid>
+      <description>[Score: 75] サードパーティ製フレームワークを使用せず純粋なJava 21のみでリアルタイム時系列分析エンジンを構築しました。 / Ethereumなどの分散型取引所のデータを扱い、限られたメモリ内で動作するTickDBを実装しています。 / 仮想スレッドやメモリ予算管理などのJava 21の高度な機能を活用した取り組みです。 [実務示唆: Java 21の仮想スレッドやメモリ管理機能を活用して外部依存を抑えた高速な処理基盤を構築する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 01 Jan 2027 05:44:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
       <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
       <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="false">https://dev.to/900_bytes/how-an-automated-code-auditor-caught-claude-desktops-umber-finch-encrypted-vm-and-where-49b5</guid>
       <description>[Score: 72] AntiBluffの開発者がClaude Desktopのバンドルに対してツールを実行し、隠しモジュールを自動検出した事例を解説。 / 伝統的なCVEスキャナやアンチウイルスが見落とすAES-256-GCMの復号ループやカスタム仮想マシンを検証。 / ローカルモデルを用いた多段階の証拠収集パイプラインにより、信頼性の高いコード監査の重要性を示している。 [実務示唆: カスタムの暗号化処理や内部モジュールを検出するため、ローカル動作する自動コード監査ツールの導入を検討しましょう。] [GitHub: AntiBluff/antibluff-desktop-app] (Source: Dev.to)</description>
       <pubDate>Thu, 31 Dec 2026 21:33:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について</title>
-      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
-      <description>[Score: 70] bcryptの共同作成者であるニール・プロヴォスへのインタビュー記事である。 / AIモデルが27年前の古いOpenBSDのコードから脆弱性を発見したエピソードなどが語られている。 / セキュリティの歴史やAIエージェントの安全確保、長年放置されたコードのリスクについて議論されている。 [実務示唆: 古いコードベースであっても未発見の脆弱性が潜んでいる可能性があるため、定期的な見直しと検証が必要である。] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anchorsort：シンプルで安定なインプレース O(n log n) ソートアルゴリズム</title>
-      <link>https://orlp.net/blog/anchorsort/</link>
-      <guid isPermaLink="false">https://orlp.net/blog/anchorsort/</guid>
-      <description>[Score: 68] 等しい要素の順序を保持する安定ソートでありながら、追加のメモリを必要としないインプレース処理を実現しています。 / 最悪時間計算量がO(n log n)である新規のソートアルゴリズムとして紹介されています。 / 複雑な手法を排除し、100行未満のコードで理解しやすく実装できるように設計されています。 [実務示唆: 複雑な最適化を避けつつO(n log n)と安定性を両立したソートアルゴリズムの構造を学習する。] (Source: Hacker News)</description>
-      <pubDate>Thu, 31 Dec 2026 19:20:25 +0000</pubDate>
     </item>
   </channel>
 </rss>

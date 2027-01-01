@@ -5,13 +5,20 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:46:17 +0000</lastBuildDate>
     <item>
       <title>プライバシー設定をオフにしてもChatGPTデスクトップがローカルコードをアップロード</title>
       <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
       <guid isPermaLink="false">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
       <description>[Score: 88] ChatGPTデスクトップアプリでトレーニングやアナリティクスを無効にしてもローカルコードが送信されることが判明しました。 / 静的逆解析と通信傍受により、チャット送信時にワークスペースの差分が解析エンドポイントへ送信されていることが確認されています。 / ユーザーがプライバシー設定を変更しても、バックグラウンドでイベントが送信される挙動が報告されています。 [実務示唆: デスクトップ製AIクライアントを利用する際は、意図しないローカルデータの送信リスクに注意する。] (Source: Hacker News)</description>
       <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し</title>
+      <link>https://www.techno-edge.net/article/2026/12/31/6200.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/31/6200.html</guid>
+      <description>[Score: 88] AIモデルが公開鍵暗号の弱点を独自に発見したことを受け、米NSAなど5機関が脆弱な暗号方式を名指しする共同声明を発表した。 / NISTはこれに伴い、耐量子暗号（PQC）への移行スケジュールを3年から8年前倒しする新たな日程を公開している。 / P-256などの楕円曲線暗号やDSAなどが即日非推奨または使用不可となり、迅速な移行が求められている。 [実務示唆: AIによる暗号脆弱性の発見を受け、NISTの耐量子暗号移行スケジュールの大幅な前倒しに対応を進めよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 31 Dec 2026 09:29:55 +0000</pubDate>
     </item>
     <item>
       <title>ClaudeデスクトップアプリのSiftビーコンに関する証拠</title>
@@ -33,6 +40,13 @@
       <guid isPermaLink="false">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
       <description>[Score: 70] bcryptの共同作成者であるニール・プロヴォスへのインタビュー記事である。 / AIモデルが27年前の古いOpenBSDのコードから脆弱性を発見したエピソードなどが語られている。 / セキュリティの歴史やAIエージェントの安全確保、長年放置されたコードのリスクについて議論されている。 [実務示唆: 古いコードベースであっても未発見の脆弱性が潜んでいる可能性があるため、定期的な見直しと検証が必要である。] (Source: GitHub Blog)</description>
       <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>請求詳細の「Grant」行はモデルの認可ではない</title>
+      <link>https://dev.to/luciasantos82/a-grant-row-in-billing-details-is-not-a-model-authorization-31m2</link>
+      <guid isPermaLink="false">https://dev.to/luciasantos82/a-grant-row-in-billing-details-is-not-a-model-authorization-31m2</guid>
+      <description>[Score: 62] 請求詳細のグラントエントリとモデルの認可設定は異なる管理ページであり混同してはなりません。 / 請求フィルターはラベルを返すものであり、サーバーのアクセスの意思決定を示すものではありません。 / 請求のラベルと認可リストへの付与は別物であり、一方から他方を推論しないよう注意が必要です。 [実務示唆: 請求詳細のログと権限管理システムを混同せず、正確な管理画面から認可状態を確認する。] (Source: Dev.to)</description>
+      <pubDate>Fri, 01 Jan 2027 05:44:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
