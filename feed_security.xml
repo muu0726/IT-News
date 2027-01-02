@@ -5,7 +5,28 @@
     <link>https://muu0726.github.io/IT-News/feed_security.xml</link>
     <description>セキュリティ・脆弱性・CI/CD保護に関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:46:08 +0000</lastBuildDate>
+    <item>
+      <title>Vimの脆弱性により、ファイルを開く際にLinuxやmacOSでコマンドが実行される恐れ</title>
+      <link>https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</link>
+      <guid isPermaLink="false">https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</guid>
+      <description>[Score: 85] Vimにモデルインを介して端末のキーコードや応答を設定できる脆弱性（CVE-2026-160591）が発見されました。 / 悪意あるファイルを開くだけで、ユーザーのキー入力なしに任意のコマンドが実行される危険性があります。 / この問題は、モデルインからキーコードを設定しようとする試みを拒否することで修正されました。 [実務示唆: Vimを使用している場合は速やかにアップデートを適用し、信頼できないファイルを開く際は注意しましょう。] [GitHub: vim/vim] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 19:09:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Plugin Waited Two Days: 23 Fake MCP Servers and the Stealer That Passed Your Test</title>
+      <link>https://dev.to/xyberah/the-plugin-waited-two-days-23-fake-mcp-servers-and-the-stealer-that-passed-your-test-51c5</link>
+      <guid isPermaLink="false">https://dev.to/xyberah/the-plugin-waited-two-days-23-fake-mcp-servers-and-the-stealer-that-passed-your-test-51c5</guid>
+      <description>[Score: 85] PyPIとnpmに公式MCPサーバーやウォレットを偽装した23個の悪意あるパッケージが公開された。 / これらの不正パッケージは、CIランナーやサンドボックスを検知して最初の数日間は無害を装う特徴がある。 / ローカル環境で開発者の権限やキーにアクセスするMCPの特性上、サプライチェーン攻撃の深刻な脅威となる。 [実務示唆: AIコーディングエージェントに導入するMCPサーバーのパッケージ名や信頼性を厳密に再確認してください。] (Source: Dev.to)</description>
+      <pubDate>Sat, 02 Jan 2027 05:37:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信</title>
+      <link>https://japan.cnet.com/article/35257203/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35257203/</guid>
+      <description>[Score: 82] Anthropicは生成AI「Claude」のチャットタイトル等を外部の不正検知企業「Sift」へ誤送信していた。 / ウェブ版やClaude Desktop等の全プランで約2年半にわたりデータ共有が行われていたことが判明した。 / Anthropicはデータの削除を進めるとともに、プライバシー体制の強化や再発防止策を約束している。 [実務示唆: 利用中のClaudeアプリやデスクトップクライアントを最新版に速やかにアップデートしてください。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 01 Jan 2027 22:19:07 +0000</pubDate>
+    </item>
     <item>
       <title>サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title>
       <link>https://zenn.dev/task4233/articles/approval-record-tamper-resistance</link>

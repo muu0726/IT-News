@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:46:08 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -21,6 +21,20 @@
       <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
     </item>
     <item>
+      <title>Vimの脆弱性により、ファイルを開く際にLinuxやmacOSでコマンドが実行される恐れ</title>
+      <link>https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</link>
+      <guid isPermaLink="false">https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</guid>
+      <description>[Score: 85] Vimにモデルインを介して端末のキーコードや応答を設定できる脆弱性（CVE-2026-160591）が発見されました。 / 悪意あるファイルを開くだけで、ユーザーのキー入力なしに任意のコマンドが実行される危険性があります。 / この問題は、モデルインからキーコードを設定しようとする試みを拒否することで修正されました。 [実務示唆: Vimを使用している場合は速やかにアップデートを適用し、信頼できないファイルを開く際は注意しましょう。] [GitHub: vim/vim] (Source: Hacker News)</description>
+      <pubDate>Mon, 28 Dec 2026 19:09:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Plugin Waited Two Days: 23 Fake MCP Servers and the Stealer That Passed Your Test</title>
+      <link>https://dev.to/xyberah/the-plugin-waited-two-days-23-fake-mcp-servers-and-the-stealer-that-passed-your-test-51c5</link>
+      <guid isPermaLink="false">https://dev.to/xyberah/the-plugin-waited-two-days-23-fake-mcp-servers-and-the-stealer-that-passed-your-test-51c5</guid>
+      <description>[Score: 85] PyPIとnpmに公式MCPサーバーやウォレットを偽装した23個の悪意あるパッケージが公開された。 / これらの不正パッケージは、CIランナーやサンドボックスを検知して最初の数日間は無害を装う特徴がある。 / ローカル環境で開発者の権限やキーにアクセスするMCPの特性上、サプライチェーン攻撃の深刻な脅威となる。 [実務示唆: AIコーディングエージェントに導入するMCPサーバーのパッケージ名や信頼性を厳密に再確認してください。] (Source: Dev.to)</description>
+      <pubDate>Sat, 02 Jan 2027 05:37:24 +0000</pubDate>
+    </item>
+    <item>
       <title>Git 2.98のハイライト</title>
       <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
       <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
@@ -28,11 +42,32 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信</title>
+      <link>https://japan.cnet.com/article/35257203/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35257203/</guid>
+      <description>[Score: 82] Anthropicは生成AI「Claude」のチャットタイトル等を外部の不正検知企業「Sift」へ誤送信していた。 / ウェブ版やClaude Desktop等の全プランで約2年半にわたりデータ共有が行われていたことが判明した。 / Anthropicはデータの削除を進めるとともに、プライバシー体制の強化や再発防止策を約束している。 [実務示唆: 利用中のClaudeアプリやデスクトップクライアントを最新版に速やかにアップデートしてください。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 01 Jan 2027 22:19:07 +0000</pubDate>
+    </item>
+    <item>
       <title>サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title>
       <link>https://zenn.dev/task4233/articles/approval-record-tamper-resistance</link>
       <guid isPermaLink="false">https://zenn.dev/task4233/articles/approval-record-tamper-resistance</guid>
       <description>[Score: 78] 送金や権限付与などの重要な操作において監査ログの信頼性を確保する方法を考察している。 / 攻撃者のAI活用によりサーバ侵害の脅威が高まる中で記録の書き換えや偽造の課題を取り上げている。 / パスキーの秘密鍵を用いた操作の署名を監査ログと一緒に残す対策について検討している。 [実務示唆: サーバー侵害時の改ざんや偽造を防ぐため、ユーザーの秘密鍵を用いた操作署名を監査ログに含める設計を検討しよう。] (Source: Zenn)</description>
       <pubDate>Thu, 31 Dec 2026 22:05:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年のLLM：ツールをループさせる年</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <description>[Score: 78] 2026年はLLMにとって非常に大きな進展があった年となりました。 / エージェントがゴール達成のためにツールをループして実行するパターンが標準化されました。 / このアプローチによりソフトウェア開発が変革される一方、脆弱性や暗号への影響も指摘されています。 [実務示唆: LLMエージェントを活用する際は、目標に向かってツールをループ実行させるパターンを意識して設計に組み込みましょう。] (Source: Hacker News)</description>
+      <pubDate>Sat, 02 Jan 2027 01:14:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027 年は Applied AI と Anything Factory の元年になる</title>
+      <link>https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</link>
+      <guid isPermaLink="false">https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</guid>
+      <description>[Score: 78] クラウド上で自律的に動作するAIエージェントを活用し、エラー調査や資料作成などの業務を完全に任せる運用体制について述べている。 / プロンプトを投げて指示する時代から、エージェントが自らタスクを見つけて遂行する仕組みへと移行している。 / 人間はエージェントから求められる判断に集中するという、次世代のシステム構成や開発のあり方が提案されている。 [実務示唆: AIエージェントをクラウド上で自律稼働させ、人間は意思決定と判断に特化するワークフローの導入を検討しよう。] (Source: Zenn)</description>
+      <pubDate>Fri, 01 Jan 2027 16:42:30 +0000</pubDate>
     </item>
     <item>
       <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
@@ -70,6 +105,20 @@
       <pubDate>Fri, 01 Jan 2027 21:40:22 +0000</pubDate>
     </item>
     <item>
+      <title>Ask HN: AIのベンダーロックインを避けるためにどのようなツールを使っていますか？</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51147014</guid>
+      <description>[Score: 75] AIコーディングエージェントがビジネスインフラとして不可欠になる中、単一ベンダーへの依存のリスクが議論されています。 / 市場のボラティリティやモデルの急速な変化に対応するため、ベンダーロックインを回避する手段が求められています。 / 独自のはーネス（harness）の構築などが推奨されています。 [実務示唆: 単一のAIベンダーへの依存リスクを避けるため、独自にラッパーやハーネスを構築して柔軟性を確保しましょう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた</title>
+      <link>https://dev.classmethod.jp/articles/fastapi-official-mcp-server/</link>
+      <guid isPermaLink="false">https://dev.classmethod.jp/articles/fastapi-official-mcp-server/</guid>
+      <description>[Score: 75] FastAPI 0.169.0から公式でMCP（Model Context Protocol）サーバーがサポートされた。 / 既存のAPIやビジネスロジック、データベース接続をそのまま活用してMCPサーバーを追加できる。 / Lambda等で別途用意する必要がなくなり、既存リソースをAIエージェントから容易に利用可能になる。 [実務示唆: FastAPIアプリをアップデートし、数行の追加で既存のAPIロジックをMCPサーバーとして活用しましょう。] [GitHub: tiangolo/fastapi] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 01 Jan 2027 08:06:12 +0000</pubDate>
+    </item>
+    <item>
       <title>Travis CIが2027年7月をもって終了へ</title>
       <link>https://news.ycombinator.com/item?id=51150413</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51150413</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="false">https://zenn.dev/polyco/articles/cd1c9f6991aa7d</guid>
       <description>[Score: 72] コードベースを唯一の正とするアプローチにおいて関数型ドメインモデリングが有効であると主張している。 / 設計・アーキテクチャの層とlint・型・テストの層を組み合わせることでAIエージェントの動きを制限できる。 / TypeScriptモノレポ構成の解体業向けSaaSでの実装例を通じて業務ロジックを表現している。 [実務示唆: AIエージェントが正しく動作する環境を作るため、型システムや純粋関数を用いたドメインモデリングを活用しよう。] (Source: Zenn)</description>
       <pubDate>Fri, 01 Jan 2027 14:43:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Codeと組み合わせるおすすめツール6選</title>
-      <link>https://www.docker.com/ja-jp/blog/best-tools-claude-code/</link>
-      <guid isPermaLink="false">https://www.docker.com/ja-jp/blog/best-tools-claude-code/</guid>
-      <description>[Score: 72] Claude Codeの単体での不足を補う6つの最適な組み合わせツールが紹介されている。 / Docker SandboxesやContext7、Playwright MCPなどを追加することで作業効率や安全性が向上する。 / シェルコマンドの確認プロンプトを減らしつつ、エージェントの作業品質を高める環境構築手法が解説されている。 [実務示唆: Docker SandboxesやMCPツールを導入してClaude Codeの安全な自動化と機能拡張を図る。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 01 Jan 2027 01:10:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について</title>
-      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
-      <description>[Score: 70] bcryptの共同作成者であるニール・プロヴォスへのインタビュー記事である。 / AIモデルが27年前の古いOpenBSDのコードから脆弱性を発見したエピソードなどが語られている。 / セキュリティの歴史やAIエージェントの安全確保、長年放置されたコードのリスクについて議論されている。 [実務示唆: 古いコードベースであっても未発見の脆弱性が潜んでいる可能性があるため、定期的な見直しと検証が必要である。] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
-      <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>localhostには自動サブドメインが存在する</title>
-      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
-      <guid isPermaLink="false">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
-      <description>[Score: 70] localhostには、anything.localhostや多階層のネストしたサブドメインなど、127.0.0.1に解決される自動サブドメインが存在します。 / /etc/hostsファイルを書き換える手間がなく、複数の異なるドメインを扱う複雑なWebアプリケーションの開発に便利です。 / ブラウザはこれらのドメインをHTTPSなしでもセキュアなものとして扱うため、そのまま動作確認が行えます。 [実務示唆: マルチドメインを扱うWebアプリの開発時は、/etc/hostsを編集せず*.localhostのサブドメインを活用すると効率的です。] (Source: Hacker News)</description>
-      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32-S3を小型サーバーにするOSを個人が開発 - espix</title>
-      <link>https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/</link>
-      <guid isPermaLink="false">https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/</guid>
-      <description>[Score: 70] ESP32-S3ボード上で動作するSSH対応のUnix風OS「espix」がGitHubで公開された。 / ESP-IDF上で動作しLinux共通のシステムコールを持つため、htopやSQLiteなどのプログラムが利用可能。 / 家庭での常時稼働タスクやTailscale経由のネットワーク接続など、Raspberry Piの代役としての活用が想定されている。 [実務示唆: ESP32-S3ボードにespixを導入して、低消費電力な小型SSHサーバーやマイコン環境を構築する。] (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 01 Jan 2027 06:03:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境</title>
-      <link>https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace</link>
-      <guid isPermaLink="false">https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace</guid>
-      <description>[Score: 68] T3 CodeとLinux VPSを活用した個人用のAI開発・知識管理環境の構築事例を紹介している。 / 複数のAIエージェント間で会話や差分をシームレスに共有し、スマホやPCから同じタスクを継続できる。 / ファイル操作はVPS上で行いながら外部モデルの推論を利用することで、マルチデバイスな開発を実現している。 [実務示唆: 複数のAIエージェントとVPSを組み合わせることで、マルチデバイスでシームレスな開発環境を構築できる。] (Source: Zenn)</description>
-      <pubDate>Fri, 01 Jan 2027 01:32:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術</title>
-      <link>https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] 筆者がOpenAIのパーソナルエージェント「Dots」と「Claude Code」をどう使い分けているかを紹介している。 / 移動中のスマホからのメモ作成やログインが必要な日常のタスクにはDotsを活用している。 / 一方、資料作成や高度な開発作業にはClaude Codeが適していると述べている。 [実務示唆: モバイルからの簡易なタスクや認証が必要な作業にはDotsを、開発や資料作成にはClaude Codeを使い分ける。] (Source: Qiita)</description>
-      <pubDate>Thu, 31 Dec 2026 07:45:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

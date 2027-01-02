@@ -5,7 +5,7 @@
     <link>https://muu0726.github.io/IT-News/feed_web.xml</link>
     <description>Web・フロントエンド・バックエンド・インフラに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:46:08 +0000</lastBuildDate>
     <item>
       <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料すベてのプログラミング言語に対応、AIエージェント標準搭載</title>
       <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
@@ -33,6 +33,13 @@
       <guid isPermaLink="false">https://dev.to/said_olano/analyzing-application-interface-batch-connectivity-and-data-flow-issues-across-teams-3887</guid>
       <description>[Score: 75] エンタープライズシステムにおける本番障害の多くは単一コンポーネントではなく、システム間の「境界」で発生する。 / Webフロントエンドやバッチ、データベースなど、各チームの責任範囲の隙間で起きる問題の分析手法を解説している。 / 記事には、Javaを使った問題分類やバッチ件数の照合、再試行付き接続確認のサンプルコードが含まれている。 [実務示唆: システム間の境界（データコントラクトやバッチの実行順序）の不整合に備え、境界でのバリデーションと監視を実装しましょう。] (Source: Dev.to)</description>
       <pubDate>Fri, 01 Jan 2027 21:40:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた</title>
+      <link>https://dev.classmethod.jp/articles/fastapi-official-mcp-server/</link>
+      <guid isPermaLink="false">https://dev.classmethod.jp/articles/fastapi-official-mcp-server/</guid>
+      <description>[Score: 75] FastAPI 0.169.0から公式でMCP（Model Context Protocol）サーバーがサポートされた。 / 既存のAPIやビジネスロジック、データベース接続をそのまま活用してMCPサーバーを追加できる。 / Lambda等で別途用意する必要がなくなり、既存リソースをAIエージェントから容易に利用可能になる。 [実務示唆: FastAPIアプリをアップデートし、数行の追加で既存のAPIロジックをMCPサーバーとして活用しましょう。] [GitHub: tiangolo/fastapi] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 01 Jan 2027 08:06:12 +0000</pubDate>
     </item>
     <item>
       <title>Travis CIが2027年7月をもって終了へ</title>
@@ -77,11 +84,25 @@
       <pubDate>Wed, 30 Dec 2026 03:37:13 +0000</pubDate>
     </item>
     <item>
+      <title>31言語対応・メール登録不要の心理測定プラットフォームの構築手法</title>
+      <link>https://dev.to/selffacet/how-i-built-a-31-language-zero-email-wall-psychometrics-platform-open-source-scoring-engine--5d7i</link>
+      <guid isPermaLink="false">https://dev.to/selffacet/how-i-built-a-31-language-zero-email-wall-psychometrics-platform-open-source-scoring-engine--5d7i</guid>
+      <description>[Score: 68] 31言語に対応し登録不要で利用できる心理測定プラットフォーム「SelfFacet」の開発背景と技術的な内製化について解説しています。 / AIによる不確実なスコア判定を避け、決定論的な数理モデルによって常に再現性の高い診断結果を提供するスコアリングエンジンをオープンソース化しました。 / Next.jsとnext-intlを利用するグローバルSEOサイト構築における、ルーティングやミドルウェア設定の注意点についても言及されています。 [実務示唆: 心理テストやクイズ機能の実装では、AIに直接スコアを算出させず決定論的なコードで処理することで再現性を担保する。] [GitHub: LucaZ-git/open-psychometrics] (Source: Dev.to)</description>
+      <pubDate>Sat, 02 Jan 2027 05:37:07 +0000</pubDate>
+    </item>
+    <item>
       <title>韓国のフリーランス源泉徴収税を3.3%から2.2%に変更し、2つのライブWebアプリを更新（および32ページの学習プランナーを公開）</title>
       <link>https://dev.to/craftdesk/changing-koreas-freelancer-withholding-tax-from-33-to-22-in-two-live-web-apps-and-launching-a-441</link>
       <guid isPermaLink="false">https://dev.to/craftdesk/changing-koreas-freelancer-withholding-tax-from-33-to-22-in-two-live-web-apps-and-launching-a-441</guid>
       <description>[Score: 65] 韓国の所得税法改正に伴い、フリーランスの源泉徴収税率が3.3%から2.2%へ変更された。 / ドライバー向けWebアプリ2件において、ハードコードされていた税率の修正や集計バグの修正を行った。 / 同日にPayhipで32ページの学習プランナーも公開したことを記録している。 [実務示唆: 税率などの定数はハードコードせず単一の定数や設定に集約し、集計ロジックのループ範囲に漏れがないか確認しましょう。] (Source: Dev.to)</description>
       <pubDate>Fri, 01 Jan 2027 21:40:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>町丁・字のベクトルタイルを1枚抜いたら、6,678件消えても元の件数を上回った</title>
+      <link>https://zenn.dev/penguin_2026/articles/cfd2ac36d8fb8b</link>
+      <guid isPermaLink="false">https://zenn.dev/penguin_2026/articles/cfd2ac36d8fb8b</guid>
+      <description>[Score: 65] 町丁・字の地名を探す地図の作成において、配信用のベクトルタイルから1枚を除外して件数の変化を確認した。 / 代表点と境界を別ファイルで配信している構造上、一部を抜いても元の総件数を上回る現象が発生した。 / タイルの欠落やデータの整合性を検証する際には、単純な総件数チェックでは不十分であることが示されている。 [実務示唆: ベクトルタイルの整合性検証では総件数だけでなく各タイルの欠損を直接確認すべきである。] (Source: Zenn)</description>
+      <pubDate>Sat, 02 Jan 2027 01:20:51 +0000</pubDate>
     </item>
     <item>
       <title>私の脳が忘れるトラックを、私の手が覚えている</title>

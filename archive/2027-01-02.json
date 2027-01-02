@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T06:45:23.183904+09:00",
-  "total_count": 43,
-  "success_count": 43,
+  "generated_at": "2027-01-02T14:45:20.469887+09:00",
+  "total_count": 64,
+  "success_count": 64,
   "error_count": 0,
   "gemini_model": "gemini-2.5-flash",
   "articles": [
@@ -58,6 +58,57 @@
       "is_prev_seen": true
     },
     {
+      "title": "Vimの脆弱性により、ファイルを開く際にLinuxやmacOSでコマンドが実行される恐れ",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:09:21+00:00",
+      "hn_score": 190,
+      "hn_comments": 49,
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Vimにモデルインを介して端末のキーコードや応答を設定できる脆弱性（CVE-2026-160591）が発見されました。\n悪意あるファイルを開くだけで、ユーザーのキー入力なしに任意のコマンドが実行される危険性があります。\nこの問題は、モデルインからキーコードを設定しようとする試みを拒否することで修正されました。",
+      "actionable_takeaway": "Vimを使用している場合は速やかにアップデートを適用し、信頼できないファイルを開く際は注意しましょう。",
+      "github_repo": "vim/vim",
+      "tags": [
+        "Vim",
+        "脆弱性",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "主要なテキストエディタにおける重大なOSコマンドインジェクション脆弱性であり、実務への影響が高いため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "The Plugin Waited Two Days: 23 Fake MCP Servers and the Stealer That Passed Your Test",
+      "url": "https://dev.to/xyberah/the-plugin-waited-two-days-23-fake-mcp-servers-and-the-stealer-that-passed-your-test-51c5",
+      "source": "Dev.to",
+      "published": "2027-01-02T05:37:24+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "PyPIとnpmに公式MCPサーバーやウォレットを偽装した23個の悪意あるパッケージが公開された。\nこれらの不正パッケージは、CIランナーやサンドボックスを検知して最初の数日間は無害を装う特徴がある。\nローカル環境で開発者の権限やキーにアクセスするMCPの特性上、サプライチェーン攻撃の深刻な脅威となる。",
+      "actionable_takeaway": "AIコーディングエージェントに導入するMCPサーバーのパッケージ名や信頼性を厳密に再確認してください。",
+      "tags": [
+        "セキュリティ",
+        "MCP",
+        "サプライチェーン"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "AIエージェントの普及に伴う新たなMCPサプライチェーン攻撃の脅威を警告する非常に重要なセキュリティ記事です。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Git 2.98のハイライト",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "source": "GitHub Blog",
@@ -84,6 +135,30 @@
       "is_prev_seen": true
     },
     {
+      "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+      "url": "https://japan.cnet.com/article/35257203/",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T22:19:07+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Anthropicは生成AI「Claude」のチャットタイトル等を外部の不正検知企業「Sift」へ誤送信していた。\nウェブ版やClaude Desktop等の全プランで約2年半にわたりデータ共有が行われていたことが判明した。\nAnthropicはデータの削除を進めるとともに、プライバシー体制の強化や再発防止策を約束している。",
+      "actionable_takeaway": "利用中のClaudeアプリやデスクトップクライアントを最新版に速やかにアップデートしてください。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "主要な生成AIサービスにおける長期間のデータ誤送信という重大なプライバシーインシデントだからです。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 36
+    },
+    {
       "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
       "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
       "source": "Zenn",
@@ -108,6 +183,56 @@
       "hatena_count": 1
     },
     {
+      "title": "2026年のLLM：ツールをループさせる年",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "published": "2027-01-02T01:14:47+00:00",
+      "hn_score": 139,
+      "hn_comments": 65,
+      "body_fetched": true,
+      "reading_min": 23,
+      "source_basis": "body",
+      "summary": "2026年はLLMにとって非常に大きな進展があった年となりました。\nエージェントがゴール達成のためにツールをループして実行するパターンが標準化されました。\nこのアプローチによりソフトウェア開発が変革される一方、脆弱性や暗号への影響も指摘されています。",
+      "actionable_takeaway": "LLMエージェントを活用する際は、目標に向かってツールをループ実行させるパターンを意識して設計に組み込みましょう。",
+      "tags": [
+        "LLM",
+        "AIエージェント",
+        "トレンド"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "昨年のLLMのトレンドを総括する有益な技術考察記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 8
+    },
+    {
+      "title": "2027 年は Applied AI と Anything Factory の元年になる",
+      "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+      "source": "Zenn",
+      "published": "2027-01-01T16:42:30+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "クラウド上で自律的に動作するAIエージェントを活用し、エラー調査や資料作成などの業務を完全に任せる運用体制について述べている。\nプロンプトを投げて指示する時代から、エージェントが自らタスクを見つけて遂行する仕組みへと移行している。\n人間はエージェントから求められる判断に集中するという、次世代のシステム構成や開発のあり方が提案されている。",
+      "actionable_takeaway": "AIエージェントをクラウド上で自律稼働させ、人間は意思決定と判断に特化するワークフローの導入を検討しよう。",
+      "tags": [
+        "AI",
+        "エージェント",
+        "アーキテクチャ"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIエージェントを活用した実践的なシステム構成や将来のワークフローの展望を示しており、実務に携わるエンジニアにとって示唆に富むため高めのスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
       "source": "Zenn",
@@ -129,7 +254,7 @@
       "new_at": "2027-01-01T14:45:27.203965+09:00",
       "first_seen": "2027-01-01T14:45:27.203965+09:00",
       "is_hot": false,
-      "hatena_count": 33,
+      "hatena_count": 48,
       "topic_group": 1,
       "topic_size": 2,
       "is_prev_seen": true
@@ -165,8 +290,8 @@
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
       "published": "2027-01-01T17:06:58+00:00",
-      "hn_score": 494,
-      "hn_comments": 156,
+      "hn_score": 752,
+      "hn_comments": 243,
       "body_fetched": true,
       "reading_min": 3,
       "source_basis": "body",
@@ -185,7 +310,7 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "title": "2027年、新言語Bloodで変わるAI駆動開発",
@@ -209,7 +334,7 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 104
+      "hatena_count": 152
     },
     {
       "title": "チーム間におけるアプリケーション、インターフェース、バッチ、接続性、データフローの課題分析",
@@ -234,6 +359,57 @@
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
       "hatena_count": 0
+    },
+    {
+      "title": "Ask HN: AIのベンダーロックインを避けるためにどのようなツールを使っていますか？",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "published": "2027-01-01T14:12:19+00:00",
+      "hn_score": 428,
+      "hn_comments": 390,
+      "body_fetched": true,
+      "reading_min": 60,
+      "source_basis": "body",
+      "summary": "AIコーディングエージェントがビジネスインフラとして不可欠になる中、単一ベンダーへの依存のリスクが議論されています。\n市場のボラティリティやモデルの急速な変化に対応するため、ベンダーロックインを回避する手段が求められています。\n独自のはーネス（harness）の構築などが推奨されています。",
+      "actionable_takeaway": "単一のAIベンダーへの依存リスクを避けるため、独自にラッパーやハーネスを構築して柔軟性を確保しましょう。",
+      "tags": [
+        "AI",
+        "LLM",
+        "ベンダーロックイン"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "AI開発におけるベンダーロックインという多くのエンジニアが直面する課題を扱っているため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた",
+      "url": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T08:06:12+00:00",
+      "body_fetched": true,
+      "reading_min": 10,
+      "source_basis": "body",
+      "summary": "FastAPI 0.169.0から公式でMCP（Model Context Protocol）サーバーがサポートされた。\n既存のAPIやビジネスロジック、データベース接続をそのまま活用してMCPサーバーを追加できる。\nLambda等で別途用意する必要がなくなり、既存リソースをAIエージェントから容易に利用可能になる。",
+      "actionable_takeaway": "FastAPIアプリをアップデートし、数行の追加で既存のAPIロジックをMCPサーバーとして活用しましょう。",
+      "github_repo": "tiangolo/fastapi",
+      "tags": [
+        "FastAPI",
+        "Python",
+        "MCP"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 75,
+      "score_reason": "FastAPIの公式MCPサポートについて実コードを交えて解説した実用的な技術記事です。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 85
     },
     {
       "title": "Travis CIが2027年7月をもって終了へ",
@@ -312,7 +488,7 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
@@ -336,7 +512,7 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 1
+      "hatena_count": 34
     },
     {
       "title": "Claude Codeと組み合わせるおすすめツール6選",
@@ -360,7 +536,31 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 317
+      "hatena_count": 364
+    },
+    {
+      "title": "データアナリストの仕事と生成AI時代の立ち回り方",
+      "url": "https://zenn.dev/hawkymisc/articles/data-analyst-genai-era",
+      "source": "Zenn",
+      "published": "2027-01-01T15:18:13+00:00",
+      "body_fetched": true,
+      "reading_min": 6,
+      "source_basis": "body",
+      "summary": "ビジネスの問いにデータで答えるデータアナリストの業務プロセスが、生成AIによってどのように代替されていくかを考察している。\n問題設定からデータ収集、集計、インサイトの導出に至るサイクル全体がAIによって自動化される可能性が高い。\n人間が担うべき役割は初期の問いの定義や施策への接続など、ビジネス側の文脈にシフトしていくことが論じられている。",
+      "actionable_takeaway": "生成AIによるデータ分析の自動化が進む中、データアナリストは問いの定義やビジネス価値への接続に注力する必要がある。",
+      "tags": [
+        "データ分析",
+        "生成AI",
+        "キャリア"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 72,
+      "score_reason": "生成AIの普及による職種の変容を構造的に分析しており、多くのデータ関連エンジニアにとって示唆深い良記事であるため標準よりやや高いスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 3
     },
     {
       "title": "ニール・プロヴォスが語るbcrypt、ハニーポット、AIエージェント、そして障害の想像について",
@@ -437,7 +637,7 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "title": "ESP32-S3を小型サーバーにするOSを個人が開発 - espix",
@@ -461,7 +661,31 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 15
+      "hatena_count": 27
+    },
+    {
+      "title": "RTX 3060 12GB の Nemotron Cascade-3：Q3は15問中8問で答えが出ず, Q4は1問だけ",
+      "url": "https://zenn.dev/bpf/articles/e8ffddc9bd0ac6",
+      "source": "Zenn",
+      "published": "2027-01-01T18:53:19+00:00",
+      "body_fetched": true,
+      "reading_min": 7,
+      "source_basis": "body",
+      "summary": "NVIDIAのMoEモデル「Nemotron-Labs Cascade-3-30B-A3B」の量子化モデルをVRAM 12GB環境で検証した。\nQ3_K_Mでは時間切れやループが発生する問題が見られたが、Q4_K_Mに変更することで正常に回答できるケースが確認された。\n量子化の度合いやモデルの構造、ハードウェアへの配置が推論挙動に与える影響について考察されている。",
+      "actionable_takeaway": "ローカルLLMを動かす際は量子化フォーマットの違いが推論のループや安定性に影響するため適切なビット数を選択すること。",
+      "tags": [
+        "LLM",
+        "NVIDIA",
+        "量子化"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "ローカル環境での大規模言語モデルの量子化検証という実用的な関心に応える内容であり、エンジニアの参考になるため標準をやや上回るスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
@@ -485,7 +709,7 @@
       "new_at": "2027-01-01T14:45:27.203965+09:00",
       "first_seen": "2027-01-01T14:45:27.203965+09:00",
       "is_hot": false,
-      "hatena_count": 3,
+      "hatena_count": 50,
       "is_prev_seen": true
     },
     {
@@ -583,7 +807,80 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 68
+      "hatena_count": 113
+    },
+    {
+      "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+      "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T22:31:33+00:00",
+      "body_fetched": true,
+      "reading_min": 56,
+      "source_basis": "body",
+      "summary": "メールサーバーの構築をきっかけに複数のAIエージェントを立ち上げ、一週間で多数のエージェントが連携する環境を作り上げた体験談。\nセキュリティ対応や各種開発タスクを分担させる中で、人間の頭脳ではエージェントの管理が限界に達する課題に直面している。\n多種多様なプロジェクトを並行して進めるためのエージェント組織の運営と、その難しさがユーモラスに描かれている。",
+      "actionable_takeaway": "多数のAIエージェントを自律連携させる際は、人間の管理能力や組織設計の限界を考慮した運用体制を構築しよう。",
+      "tags": [
+        "AI",
+        "エージェント",
+        "開発体制"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "個人のユニークな実験とエージェント活用のリアルな課題を描いており興味深い読み物ですが、普遍的な実務ノウハウというよりは個人開発のトピックであるため標準的なスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 117
+    },
+    {
+      "title": "知性がオワコン化した2026年",
+      "url": "https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b",
+      "source": "はてなブックマーク",
+      "published": "2027-01-02T01:10:45+00:00",
+      "body_fetched": true,
+      "reading_min": 9,
+      "source_basis": "body",
+      "summary": "AIの普及と知性の低コスト化によりソフトウェア開発やSaaS業界の構造が根本から変化している。\n2026年はサイバーセキュリティの脅威が急増し、メジャーなWebサービスやSaaS企業が次々と攻撃を受けた。\nかつての「80%の仕事をSaaSに任せる」という前提が崩れ、ビジネスモデルの再構築が迫られている。",
+      "actionable_takeaway": "AIによる開発の低コスト化とSaaSビジネスの変容を見据えた事業戦略の再検討が求められます。",
+      "tags": [
+        "AI",
+        "SaaS",
+        "セキュリティ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "AI時代のソフトウェア産業の変容を多角的な視点で論じた興味深いニュースレターです。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 52
+    },
+    {
+      "title": "31言語対応・メール登録不要の心理測定プラットフォームの構築手法",
+      "url": "https://dev.to/selffacet/how-i-built-a-31-language-zero-email-wall-psychometrics-platform-open-source-scoring-engine--5d7i",
+      "source": "Dev.to",
+      "published": "2027-01-02T05:37:07+00:00",
+      "body_fetched": true,
+      "reading_min": 1,
+      "source_basis": "body",
+      "summary": "31言語に対応し登録不要で利用できる心理測定プラットフォーム「SelfFacet」の開発背景と技術的な内製化について解説しています。\nAIによる不確実なスコア判定を避け、決定論的な数理モデルによって常に再現性の高い診断結果を提供するスコアリングエンジンをオープンソース化しました。\nNext.jsとnext-intlを利用するグローバルSEOサイト構築における、ルーティングやミドルウェア設定の注意点についても言及されています。",
+      "actionable_takeaway": "心理テストやクイズ機能の実装では、AIに直接スコアを算出させず決定論的なコードで処理することで再現性を担保する。",
+      "github_repo": "LucaZ-git/open-psychometrics",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "オープンソース"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 68,
+      "score_reason": "実用的なオープンソースのスコアリングエンジンや多言語対応の知見が共有されているため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
     },
     {
       "title": "「AIくささ」の指摘まとめ 2026年版",
@@ -665,8 +962,8 @@
       "url": "https://ooopsie.dev/",
       "source": "Hacker News",
       "published": "2027-01-01T13:29:19+00:00",
-      "hn_score": 53,
-      "hn_comments": 77,
+      "hn_score": 205,
+      "hn_comments": 99,
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -707,6 +1004,30 @@
       "analysis_status": "ok",
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "町丁・字のベクトルタイルを1枚抜いたら、6,678件消えても元の件数を上回った",
+      "url": "https://zenn.dev/penguin_2026/articles/cfd2ac36d8fb8b",
+      "source": "Zenn",
+      "published": "2027-01-02T01:20:51+00:00",
+      "body_fetched": true,
+      "reading_min": 5,
+      "source_basis": "body",
+      "summary": "町丁・字の地名を探す地図の作成において、配信用のベクトルタイルから1枚を除外して件数の変化を確認した。\n代表点と境界を別ファイルで配信している構造上、一部を抜いても元の総件数を上回る現象が発生した。\nタイルの欠落やデータの整合性を検証する際には、単純な総件数チェックでは不十分であることが示されている。",
+      "actionable_takeaway": "ベクトルタイルの整合性検証では総件数だけでなく各タイルの欠損を直接確認すべきである。",
+      "tags": [
+        "地理情報",
+        "ベクトルタイル",
+        "Python"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 65,
+      "score_reason": "地理情報データやベクトルタイルの品質検証に関する具体的な気づきや検証プロセスが述べられているため標準的な良記事としてスコアを設定しました。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -759,7 +1080,7 @@
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
-      "hatena_count": 11
+      "hatena_count": 72
     },
     {
       "title": "私の脳が忘れるトラックを、私の手が覚えている",
@@ -782,6 +1103,30 @@
       "analysis_status": "ok",
       "new_at": "2027-01-02T06:45:23.183904+09:00",
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "データベースのスキーマ設計とプロビジョニングのガイドライン",
+      "url": "https://dev.to/sagardua297/schema-design-provisioning-guidelines-2f0d",
+      "source": "Dev.to",
+      "published": "2027-01-02T05:36:34+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "アプリケーションオブジェクトを作成する前に、明確な所有権やアカウントの責任範囲、アクセス制御を確立するためのベストプラクティスです。\n特権を持つデプロイメント作業と日常的なアプリケーション処理を分離し、バージョン管理されたスクリプトで一貫したプロビジョニングを行います。\nOracle DatabaseおよびADB-Sを対象に、アカウント分離や最小権限の原則に基づくバックエンド接続、所有者ログインのセキュリティ確保を推奨しています。",
+      "actionable_takeaway": "データベースオブジェクトの所有者と日常的な実行用アカウントを分離し、最小権限の原則を適用してセキュリティを向上させる。",
+      "tags": [
+        "データベース",
+        "Oracle",
+        "セキュリティ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 62,
+      "score_reason": "データベースの権限分離や設計に関する手堅いベストプラクティスをまとめた記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
       "is_hot": false,
       "hatena_count": 0
     },
@@ -837,10 +1182,34 @@
       "hatena_count": 1
     },
     {
+      "title": "ChatGPTにおみくじを作ったら、PNGの仕様を読むことになった",
+      "url": "https://zenn.dev/takahashin/articles/5b7a4c7a6154ca",
+      "source": "Zenn",
+      "published": "2027-01-01T23:00:05+00:00",
+      "body_fetched": true,
+      "reading_min": 8,
+      "source_basis": "body",
+      "summary": "AIに実装を依頼したおみくじアプリのコードをきっかけに、HTML/CSSによる高度なアニメーションや抽選処理の仕組みを解説している。\n多摩地域の情報も交えながら、ブラウザ上だけで動作するおみくじの演出や重みづけ抽選のロジックが実装されている。\n普段触れないWebフロントエンドの表現力やPNG仕様に触れることになった開発の裏側が紹介されている。",
+      "actionable_takeaway": "Webフロントエンドの表現力を高めるためにCSSアニメーションや乱数重みづけ処理の仕組みを検証してみよう。",
+      "tags": [
+        "HTML",
+        "CSS",
+        "ChatGPT"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 60,
+      "score_reason": "個人的な開発エピソードやフロントエンドの小ネタとして楽しく読める内容ですが実務への直接的なインパクトは限定的なため標準的なスコアとしました。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "EU AI法、DORA、GDPRに対応するAIエージェント向けのエージェントネイティブ・コンプライアンスデータベースに関する研究",
       "url": "https://arxiv.org/abs/2612.49247",
       "source": "arXiv cs.AI",
-      "published": "2027-01-01T05:00:00+00:00",
+      "published": "2027-01-02T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -864,7 +1233,7 @@
       "title": "言語モデルにおける内省的自己報告の信頼性について",
       "url": "https://arxiv.org/abs/2612.49305",
       "source": "arXiv cs.AI",
-      "published": "2027-01-01T05:00:00+00:00",
+      "published": "2027-01-02T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -935,10 +1304,59 @@
       "hatena_count": 0
     },
     {
+      "title": "スタークラフト：ゴーストの完全版ゲームが復元（ほぼ）",
+      "url": "https://ghost.hack.build",
+      "source": "Hacker News",
+      "published": "2027-01-02T04:13:42+00:00",
+      "hn_score": 51,
+      "hn_comments": 7,
+      "body_fetched": true,
+      "reading_min": 60,
+      "source_basis": "body",
+      "summary": "2004年5月ビルドの「StarCraft: Ghost」が復元されました。\n移動、ステルス、射撃、ハックなどの多彩なゲームプレイ要素が含まれています。\n未完成のステージやボス戦などのデータが確認できます。",
+      "tags": [
+        "ゲーム",
+        "リバースエンジニアリング",
+        "レトロゲーム"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "未発売に終わったゲームの復元という興味深いトピックだが、実務への影響は限定的であるため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 1
+    },
+    {
+      "title": "クリーンなハンドオフを求める開発者のためのFigma代替ツール",
+      "url": "https://dev.to/basantkshaw/figma-alternatives-for-developers-who-just-need-clean-handoff-344p",
+      "source": "Dev.to",
+      "published": "2027-01-02T05:36:34+00:00",
+      "body_fetched": true,
+      "reading_min": 4,
+      "source_basis": "body",
+      "summary": "Figmaほど多機能ではなく、レイアウトの検査やCSSの値の確認、SVGのエクスポートなど軽量な作業に特化したデザインツールの代替案を紹介しています。\nオープンソースかつセルフホスト可能な「Penpot」やMac向けの「Sketch」を取り上げ、開発者目線のハンドオフ品質や無料プライトの比較を行っています。\nチームの要件やコスト構造に合わせて、適切なツールを選択するための評価基準を提示しています。",
+      "actionable_takeaway": "デザインのハンドオフ専用ツールを選定する際は、開発者に必要なインスペクト機能とセルフホストやコストの要件を比較する。",
+      "tags": [
+        "デザイン",
+        "オープンソース",
+        "開発ツール"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 58,
+      "score_reason": "開発者向けの代替デザインツールを紹介する一般的なまとめ記事であるため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "Akili: 制限された言語モデルメモリ下での過去の露出の認識に関する研究",
       "url": "https://arxiv.org/abs/2612.49257",
       "source": "arXiv cs.AI",
-      "published": "2027-01-01T05:00:00+00:00",
+      "published": "2027-01-02T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -962,7 +1380,7 @@
       "title": "菌類の電気的パターンを評価する大規模言語モデルエージェントにおける科学的調査プロトコルのモデル依存的影響",
       "url": "https://arxiv.org/abs/2612.49295",
       "source": "arXiv cs.AI",
-      "published": "2027-01-01T05:00:00+00:00",
+      "published": "2027-01-02T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -1009,6 +1427,54 @@
       "topic_size": 2
     },
     {
+      "title": "ジボダン・センス・カラーでの致命的な暴走反応と爆発事故",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "source": "Hacker News",
+      "published": "2027-01-02T04:43:15+00:00",
+      "hn_score": 12,
+      "hn_comments": 0,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "ジボダン・センス・カラーで発生した致命的な暴走反応と爆発事故に関する調査報告書が公開されました。\n化学プラントにおける安全上の問題や事故の原因が調査されています。\n詳細は公式のPDFレポートに記載されています。",
+      "tags": [
+        "事故調査",
+        "安全性",
+        "化学"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "重大な事故報告書ではあるが、IT・ソフトウェアエンジニアリングの実務に直接関連しないため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
+      "title": "ProShop E-Commerce Software Testing: A Practical Case Study",
+      "url": "https://dev.to/ahmadraza07/proshop-e-commerce-software-testing-a-practical-case-study-3302",
+      "source": "Dev.to",
+      "published": "2027-01-02T05:37:16+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "ECサイト向けWebアプリケーション「ProShop」を用いたソフトウェアテストの実践ケーススタディ。\nマニュアルテスト、ブラックボックス・ホワイトボックステスト、自動テストの手法について解説している。\n学生の学術プロジェクトの一環として、品質保証（SQA）の具体的な適用例が示されている。",
+      "actionable_takeaway": "ECサイトの品質保証におけるマニュアルおよび自動テストの設計手法をケーススタディとして参考にしましょう。",
+      "tags": [
+        "QA",
+        "ソフトウェアテスト",
+        "Eコマース"
+      ],
+      "category": "プログラミング言語",
+      "score": 55,
+      "score_reason": "学術プロジェクトに基づく一般的なソフトウェアテストの解説記事であり、限定的なトピックです。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "見ず知らずの誰かからの指示：私の2027年の目標",
       "url": "https://dev.to/lily-ilands/one-order-from-somebody-who-has-never-met-me-my-2027-goals-3o7d",
       "source": "Dev.to",
@@ -1032,10 +1498,34 @@
       "hatena_count": 0
     },
     {
+      "title": "スチュアート・ブランドが逝去",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "published": "2027-01-02T02:42:33+00:00",
+      "hn_score": 266,
+      "hn_comments": 45,
+      "body_fetched": false,
+      "source_basis": "title",
+      "summary": "スチュアート・ブランドが逝去したことが報じられました。\n詳細な死因や生涯の業績については記事のタイトルおよび外部ソースを参照してください。\n本件に関する続報が待たれます。",
+      "tags": [
+        "訃報",
+        "人物",
+        "社会"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 50,
+      "score_reason": "著名人の訃報に関する簡潔なニュースであり、技術的な実務への直接的影響はないため。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 0
+    },
+    {
       "title": "SLMCoach: 効率的な小規模言語モデル推論のためのクロスターン再利用を伴うコンテキスト適応型LMヘッドキャッシング",
       "url": "https://arxiv.org/abs/2612.49216",
       "source": "arXiv cs.AI",
-      "published": "2027-01-01T05:00:00+00:00",
+      "published": "2027-01-02T05:00:00+00:00",
       "body_fetched": true,
       "reading_min": 1,
       "source_basis": "body",
@@ -1080,22 +1570,44 @@
       "first_seen": "2027-01-02T06:45:23.183904+09:00",
       "is_hot": false,
       "hatena_count": 1
+    },
+    {
+      "title": "シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める",
+      "url": "https://goldennews.blog.jp/archives/52312043.html",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T23:21:35+00:00",
+      "body_fetched": true,
+      "reading_min": 2,
+      "source_basis": "body",
+      "summary": "Amazonのベストセラーランキングにシェイクスピアの作品が突如入り始めるという話題。\n記事の本文には具体的な詳細や因果関係は記載されておらず、定型文の繰り返しが含まれている。\n内容は極めて希薄であり、実質的な技術情報やニュースとしての価値は見当たらない。",
+      "tags": [
+        "書籍",
+        "Amazon",
+        "その他"
+      ],
+      "category": "その他",
+      "score": 15,
+      "score_reason": "内容が重複するテキストのみで構成されており、ニュースとしての実質的な価値がないためです。",
+      "analysis_status": "ok",
+      "new_at": "2027-01-02T14:45:20.469887+09:00",
+      "first_seen": "2027-01-02T14:45:20.469887+09:00",
+      "is_hot": false,
+      "hatena_count": 60
     }
   ],
   "briefing": {
-    "edition": "朝刊",
-    "generated_at": "2027-01-02T06:45:23.183904+09:00",
+    "edition": "夕刊",
+    "generated_at": "2027-01-02T14:45:20.469887+09:00",
     "summary_lines": [
-      "セキュリティ分野ではWebAuthnを活用した改ざん不可能な監査ログ記録の仕組みに高い関心が集まっています。",
-      "AI駆動開発の進展に伴い2027年登場の新言語BloodやTRELLIS.3など次世代技術の動向が注目されています。",
-      "Travis CIの終了発表を受けCI/CDツールの移行やClaude Code等の新しい開発環境への最適化が進んでいます。"
+      "Vimの脆弱性やAnthropicの誤送信など深刻なセキュリティインシデントが相次ぎ報告されています。",
+      "2026年から2027年にかけてのLLMやAIエージェントのトレンドとアーキテクチャの進化に注目が集まっています。",
+      "新言語Bloodの登場やサプライチェーン攻撃への対策など、開発現場における新たな課題が浮き彫りになりました。"
     ],
     "focus_tags": [
       "セキュリティ",
-      "AI",
-      "DevOps",
-      "プログラミング言語",
-      "アーキテクチャ"
+      "LLM",
+      "AIエージェント",
+      "脆弱性"
     ]
   }
 }

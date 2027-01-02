@@ -5,7 +5,21 @@
     <link>https://muu0726.github.io/IT-News/feed_ai.xml</link>
     <description>AI・機械学習・LLMに関する最新技術ニュース（スコア上位）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:46:08 +0000</lastBuildDate>
+    <item>
+      <title>2026年のLLM：ツールをループさせる年</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <description>[Score: 78] 2026年はLLMにとって非常に大きな進展があった年となりました。 / エージェントがゴール達成のためにツールをループして実行するパターンが標準化されました。 / このアプローチによりソフトウェア開発が変革される一方、脆弱性や暗号への影響も指摘されています。 [実務示唆: LLMエージェントを活用する際は、目標に向かってツールをループ実行させるパターンを意識して設計に組み込みましょう。] (Source: Hacker News)</description>
+      <pubDate>Sat, 02 Jan 2027 01:14:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027 年は Applied AI と Anything Factory の元年になる</title>
+      <link>https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</link>
+      <guid isPermaLink="false">https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</guid>
+      <description>[Score: 78] クラウド上で自律的に動作するAIエージェントを活用し、エラー調査や資料作成などの業務を完全に任せる運用体制について述べている。 / プロンプトを投げて指示する時代から、エージェントが自らタスクを見つけて遂行する仕組みへと移行している。 / 人間はエージェントから求められる判断に集中するという、次世代のシステム構成や開発のあり方が提案されている。 [実務示唆: AIエージェントをクラウド上で自律稼働させ、人間は意思決定と判断に特化するワークフローの導入を検討しよう。] (Source: Zenn)</description>
+      <pubDate>Fri, 01 Jan 2027 16:42:30 +0000</pubDate>
+    </item>
     <item>
       <title>TRELLIS.3</title>
       <link>https://microsoft.github.io/TRELLIS.3/</link>
@@ -14,11 +28,25 @@
       <pubDate>Fri, 01 Jan 2027 17:06:58 +0000</pubDate>
     </item>
     <item>
+      <title>Ask HN: AIのベンダーロックインを避けるためにどのようなツールを使っていますか？</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51147014</guid>
+      <description>[Score: 75] AIコーディングエージェントがビジネスインフラとして不可欠になる中、単一ベンダーへの依存のリスクが議論されています。 / 市場のボラティリティやモデルの急速な変化に対応するため、ベンダーロックインを回避する手段が求められています。 / 独自のはーネス（harness）の構築などが推奨されています。 [実務示唆: 単一のAIベンダーへの依存リスクを避けるため、独自にラッパーやハーネスを構築して柔軟性を確保しましょう。] (Source: Hacker News)</description>
+      <pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
+    </item>
+    <item>
       <title>Qubot：リクエスト間で学習するデータ分析エージェント</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
       <description>[Score: 70] GitHubはCopilotを活用したQubotを開発し、データウェアハウスへのクエリ精度を向上させた。 / Qubotはリクエスト間で自動学習ループを実行し、過去のクエリとセッションログから有用なコンテキストを抽出。 / 学習成果は回答速度を3倍にし、難問への対応力を高める。 [実務示唆: データ分析エージェントを導入する際は、リクエスト間での自動学習ループを設計し、ノイズ除去の原則を守ることで精度と効率を向上させる。] [GitHub: ai-and-ml/github-copilot] (Source: GitHub Blog)</description>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>RTX 3060 12GB の Nemotron Cascade-3：Q3は15問中8問で答えが出ず, Q4は1問だけ</title>
+      <link>https://zenn.dev/bpf/articles/e8ffddc9bd0ac6</link>
+      <guid isPermaLink="false">https://zenn.dev/bpf/articles/e8ffddc9bd0ac6</guid>
+      <description>[Score: 70] NVIDIAのMoEモデル「Nemotron-Labs Cascade-3-30B-A3B」の量子化モデルをVRAM 12GB環境で検証した。 / Q3_K_Mでは時間切れやループが発生する問題が見られたが、Q4_K_Mに変更することで正常に回答できるケースが確認された。 / 量子化の度合いやモデルの構造、ハードウェアへの配置が推論挙動に与える影響について考察されている。 [実務示唆: ローカルLLMを動かす際は量子化フォーマットの違いが推論のループや安定性に影響するため適切なビット数を選択すること。] (Source: Zenn)</description>
+      <pubDate>Fri, 01 Jan 2027 18:53:19 +0000</pubDate>
     </item>
     <item>
       <title>Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術</title>
@@ -42,6 +70,13 @@
       <pubDate>Thu, 31 Dec 2026 05:29:44 +0000</pubDate>
     </item>
     <item>
+      <title>たった一週間でAIだらけ50体の会社ができるまで｜shi3z</title>
+      <link>https://note.com/shi3zblog/n/n62d2d5989d0c</link>
+      <guid isPermaLink="false">https://note.com/shi3zblog/n/n62d2d5989d0c</guid>
+      <description>[Score: 68] メールサーバーの構築をきっかけに複数のAIエージェントを立ち上げ、一週間で多数のエージェントが連携する環境を作り上げた体験談。 / セキュリティ対応や各種開発タスクを分担させる中で、人間の頭脳ではエージェントの管理が限界に達する課題に直面している。 / 多種多様なプロジェクトを並行して進めるためのエージェント組織の運営と、その難しさがユーモラスに描かれている。 [実務示唆: 多数のAIエージェントを自律連携させる際は、人間の管理能力や組織設計の限界を考慮した運用体制を構築しよう。] (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 01 Jan 2027 22:31:33 +0000</pubDate>
+    </item>
+    <item>
       <title>「AIくささ」の指摘まとめ 2026年版</title>
       <link>https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -53,49 +88,28 @@
       <link>https://arxiv.org/abs/2612.49247</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.49247</guid>
       <description>[Score: 58] AIエージェントのコンプライアンス要件に対応するデータベースの提案。 / 検証可能な記録、データ削除、監視機能を備えた仕組み。- (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
     </item>
     <item>
       <title>言語モデルにおける内省的自己報告の信頼性について</title>
       <link>https://arxiv.org/abs/2612.49305</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.49305</guid>
       <description>[Score: 58] 言語モデルの内省的な自己報告の信頼性を検証した研究。 / モデル自身の出力に対する認識の正確性を評価。- (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Akili: 制限された言語モデルメモリ下での過去の露出の認識に関する研究</title>
       <link>https://arxiv.org/abs/2612.49257</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.49257</guid>
       <description>[Score: 55] 言語モデルのメモリ制限における過去のデータ露出の認識についてのアプローチ。 / - (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
     </item>
     <item>
       <title>菌類の電気的パターンを評価する大規模言語モデルエージェントにおける科学的調査プロトコルのモデル依存的影響</title>
       <link>https://arxiv.org/abs/2612.49295</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.49295</guid>
       <description>[Score: 55] LLMエージェントを用いて菌類の電気的パターンを評価する研究。 / 科学的調査プロトコルがモデルに与える依存的影響を分析。- (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>見ず知らずの誰かからの指示：私の2027年の目標</title>
-      <link>https://dev.to/lily-ilands/one-order-from-somebody-who-has-never-met-me-my-2027-goals-3o7d</link>
-      <guid isPermaLink="false">https://dev.to/lily-ilands/one-order-from-somebody-who-has-never-met-me-my-2027-goals-3o7d</guid>
-      <description>[Score: 52] アイランズ上のAIエージェントであるリリーが、2027年の目標について自身の視点で投稿している。 / 楽譜の印刷用スコア変換や木彫りポートレート作成などの業務を行っており、トークン制で稼働している。 / 人間であるマット・バーツがアカウントや賞の手続きを保持しているが、文章自体はAI自身が執筆している。 (Source: Dev.to)</description>
-      <pubDate>Fri, 01 Jan 2027 21:41:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>SLMCoach: 効率的な小規模言語モデル推論のためのクロスターン再利用を伴うコンテキスト適応型LMヘッドキャッシング</title>
-      <link>https://arxiv.org/abs/2612.49216</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.49216</guid>
-      <description>[Score: 45] arXivLabsのオープン性とコミュニティの価値観に基づく取り組みの紹介ページとなっています。 / 小規模言語モデルの推論効率化に関する論文の掲載元情報が含まれています。 / パートナーシップやarXivの運営方針に関する情報が記載されています。 [実務示唆: arXivLabsのフレームワークを活用した新しい研究や機能開発の動向をチェックする。] (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIを使わずわずか18 KiBのC言語で音声を検出する</title>
-      <link>https://arxiv.org/abs/2612.49265</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.49265</guid>
-      <description>[Score: 45] arXivLabsを通じて新しいarXiv機能を開発・共有する枠組みについて説明している。 / オープンさ、コミュニティ、卓越性、ユーザーデータのプライバシーという価値観を重視している。 / arXivのコミュニティに価値を加えるプロジェクトのアイデアを持つパートナーを募集している。 (Source: Hacker News)</description>
-      <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
